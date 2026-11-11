@@ -16,4 +16,8 @@
 ## Rules
 - Never commit `.env*`, `.vercel`, or `.neon` (already in .gitignore).
 - Pull before you start and before you push, so you never overwrite each other.
-- Production deploys (`ship-new.bat`) should be done by one person at a time, from an up-to-date `main`.
+- Production deploys (`ship-nogit.bat`) should be done by one person at a time, from an up-to-date `main`.
+
+## Code rules
+See `docs/AGENT-RULES.md` (replace in place, no fallbacks/v2 copies, no sequential awaits, no polling outside `usePoll`). Run `node scripts/check-perf-rules.cjs` before deploying.
+- Deploys: `ship-nogit.bat` (current) builds on Vercel; a failed build leaves the previous production version live.

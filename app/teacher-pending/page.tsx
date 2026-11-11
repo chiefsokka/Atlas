@@ -1,9 +1,10 @@
 "use client";
 
-import { useCallback, useEffect, useState } from "react";
+import { useCallback, useState } from "react";
 import { useRouter } from "next/navigation";
 import { signOut, useSession } from "next-auth/react";
 import { Button } from "@/components/ui/button";
+import { usePoll } from "@/lib/use-poll";
 import { AuthShell } from "@/components/marketing/auth-shell";
 import { CONTACT_EMAIL } from "@/components/marketing/legal-page";
 
@@ -31,11 +32,7 @@ export default function TeacherPendingPage() {
     }
   }, [router, update]);
 
-  useEffect(() => {
-    void load();
-    const t = setInterval(() => void load(), 20_000);
-    return () => clearInterval(t);
-  }, [load]);
+  usePoll(load, 20_000, { maxMs: 60_000 });
 
   const name = session?.user?.name ?? "";
   const subject = `Atlas teacher verification ${s?.code ?? ""}`.trim();

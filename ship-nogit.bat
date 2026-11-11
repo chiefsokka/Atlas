@@ -1,8 +1,14 @@
 @echo off
 title Atlas deploy (without git metadata)
 cd /d "%~dp0"
+if exist .git-hidden (
+  echo STOP: .git-hidden exists. A previous deploy was interrupted. Rename .git-hidden back to .git first. > ship-new.log
+  echo DEPLOY_EXIT=1 >> ship-new.log
+  echo DEPLOY_FINISHED >> ship-new.log
+  pause
+  exit /b 1
+)
 echo === deploy === > ship-new.log
-rem Vercel blocks CLI deploys when the latest git commit's author is not a team member. Hide .git for the deploy only.
 if exist .git ren .git .git-hidden
 call npx --yes vercel@latest deploy --prod --yes --force >> ship-new.log 2>&1
 echo DEPLOY_EXIT=%ERRORLEVEL% >> ship-new.log

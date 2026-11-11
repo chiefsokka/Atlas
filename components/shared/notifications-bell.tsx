@@ -1,10 +1,11 @@
 "use client";
 
-import { useEffect, useState } from "react";
+import { useCallback, useRef, useState } from "react";
 import Link from "next/link";
 import { Bell } from "lucide-react";
 import { formatDistanceToNow } from "date-fns";
 import { Button } from "@/components/ui/button";
+import { usePoll } from "@/lib/use-poll";
 
 interface Notification {
   id: string;
@@ -19,26 +20,24 @@ export function NotificationsBell() {
   const [open, setOpen] = useState(false);
   const [items, setItems] = useState<Notification[]>([]);
   const [unread, setUnread] = useState(0);
+  const unreadRef = useRef(0);
 
-  useEffect(() => {
-    let active = true;
-    const load = () =>
+  const load = useCallback(
+    () =>
       fetch("/api/notifications")
         .then((r) => (r.ok ? r.json() : null))
         .then((d: { notifications: Notification[]; unread: number } | null) => {
-          if (d && active) {
-            setItems(d.notifications);
-            setUnread(d.unread);
-          }
+          if (!d) return false;
+          const changed = d.unread !== unreadRef.current;
+          setItems(d.notifications);
+          setUnread(d.unread);
+          unreadRef.current = d.unread;
+          return changed;
         })
-        .catch(() => {});
-    load();
-    const t = setInterval(load, 60_000);
-    return () => {
-      active = false;
-      clearInterval(t);
-    };
-  }, []);
+        .catch(() => false),
+    [],
+  );
+  usePoll(load, 120_000, { maxMs: 300_000 });
 
   const markRead = () => {
     if (unread > 0) {

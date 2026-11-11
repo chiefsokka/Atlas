@@ -3,3 +3,4 @@
 - restore/2026-11-12-0131-dashboard-v3 — before: dashboard v3 redesign
 - restore/2026-11-12-0204-cleanup-ratelimit — before: remove Econ/BM, rate limiting, pip chat fix, stray files
 - restore/2026-11-12-0234-dashboard-polish — before: dashboard premium polish
+- restore/2026-11-12-0247-hardening — before: scaling/anti-clone/polling/rate-limit hardening batch
