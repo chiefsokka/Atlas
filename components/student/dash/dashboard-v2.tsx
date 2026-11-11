@@ -9,6 +9,7 @@ import { format } from "date-fns";
 import { subjectColor } from "@/lib/subject-color";
 import { EmptyState } from "@/components/shared/empty-state";
 import { FunFact, pool, type G } from "@/components/shared/greeting";
+import { demoData } from "./demo-data";
 
 export interface DashboardData {
   performance: { levelIndex: number; levelName: string; ascentScore: number; progress: number; nextName: string | null; attempts: number; adviceLine: string | null; adviceFromPip: boolean } | null;
@@ -92,7 +93,7 @@ const TILES = [
   { href: "/student/coursework-checker", label: "Coursework check", hint: "Criterion feedback", icon: FileSearch },
 ];
 
-export function DashboardV2({ demo }: { demo?: DashboardData } = {}) {
+export function DashboardV2({ demo }: { demo?: boolean } = {}) {
   const { data: session } = useSession();
   const [data, setData] = useState<DashboardData | null>(null);
   const [error, setError] = useState(false);
@@ -103,7 +104,7 @@ export function DashboardV2({ demo }: { demo?: DashboardData } = {}) {
   const dayKey = format(new Date(), "yyyy-MM-dd");
 
   useEffect(() => {
-    if (demo) { setData(demo); return; }
+    if (demo) { setData(demoData()); return; }
     fetch("/api/student/dashboard", { cache: "no-store" })
       .then((r) => (r.ok ? r.json() : Promise.reject()))
       .then(setData)
