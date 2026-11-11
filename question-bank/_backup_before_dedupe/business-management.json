@@ -1,0 +1,3174 @@
+[
+ {
+  "id": "BUS-001",
+  "subject": "Business Management",
+  "topic": "Finance and accounts",
+  "subtopic": "Break-even analysis",
+  "difficulty": "EASY",
+  "qType": "STRUCTURED",
+  "maxMarks": 4,
+  "title": "Break-even analysis: A bakery has fixed costs of $3000 per month. Each loaf costs $6 to mak",
+  "text": "A bakery has fixed costs of $3000 per month. Each loaf costs $6 to make (variable cost) and sells for $10.\n(a) Calculate the contribution per loaf. [1]\n(b) Calculate the break-even output. [2]\n(c) State what happens to profit when sales exceed this output. [1]",
+  "answer": "(a) $4 (b) 750.0 loaves",
+  "markScheme": "(a) BP1 (1): 10 − 6 = $4\n(b) BP1 (1): fixed costs ÷ contribution = 3000 ÷ 4\nBP2 (1): 750.0 loaves\n(c) BP1 (1): the business makes a profit",
+  "commandTerms": [
+   "Calculate",
+   "State"
+  ],
+  "calculator": true,
+  "criteria": {
+   "A": 3,
+   "D": 1
+  },
+  "criterion": "A"
+ },
+ {
+  "id": "BUS-002",
+  "subject": "Business Management",
+  "topic": "Finance and accounts",
+  "subtopic": "Profit margins",
+  "difficulty": "EASY",
+  "qType": "STRUCTURED",
+  "maxMarks": 4,
+  "title": "Profit margins: A company's sales revenue is $450000, cost of sales $292500 and other ",
+  "text": "A company's sales revenue is $450000, cost of sales $292500 and other expenses $90000.\n(a) Calculate gross profit. [1]\n(b) Calculate net profit. [1]\n(c) Calculate the net profit margin, to 1 decimal place. [2]",
+  "answer": "(a) $157500 (b) $67500 (c) 15.0%",
+  "markScheme": "(a) BP1 (1): 450000 − 292500 = $157500\n(b) BP1 (1): 157500 − 90000 = $67500\n(c) BP1 (1): 67500 ÷ 450000 × 100\nBP2 (1): 15.0%",
+  "commandTerms": [
+   "Calculate"
+  ],
+  "calculator": true,
+  "criteria": {
+   "A": 4
+  },
+  "criterion": "A"
+ },
+ {
+  "id": "BUS-003",
+  "subject": "Business Management",
+  "topic": "Finance and accounts",
+  "subtopic": "Liquidity: current ratio",
+  "difficulty": "EASY",
+  "qType": "STRUCTURED",
+  "maxMarks": 3,
+  "title": "Liquidity: current ratio: A firm has current assets of $120000 and current liabilities of $80000",
+  "text": "A firm has current assets of $120000 and current liabilities of $80000.\n(a) Calculate the current ratio to 2 decimal places. [2]\n(b) Comment on whether the firm can easily pay its short-term debts. [1]",
+  "answer": "(a) 1.50",
+  "markScheme": "(a) BP1 (1): 120000 ÷ 80000\nBP2 (1): 1.50 : 1\n(b) BP1 (1): ratio above about 1.5–2: it should be able to cover short-term debts",
+  "commandTerms": [
+   "Calculate",
+   "Comment"
+  ],
+  "calculator": true,
+  "criteria": {
+   "A": 2,
+   "D": 1
+  },
+  "criterion": "A"
+ },
+ {
+  "id": "BUS-004",
+  "subject": "Business Management",
+  "topic": "Human resources",
+  "subtopic": "Labour turnover",
+  "difficulty": "EASY",
+  "qType": "STRUCTURED",
+  "maxMarks": 3,
+  "title": "Labour turnover: A company with an average of 200 employees sees 6 leave in a year. Cal",
+  "text": "A company with an average of 200 employees sees 6 leave in a year. Calculate the labour turnover rate and suggest one reason a business may want it to be low. [3]",
+  "answer": "3.0%",
+  "markScheme": "BP1 (1): 6 ÷ 200 × 100\nBP2 (1): 3.0%\nBP3 (1): lower recruitment and training costs / retains experience",
+  "commandTerms": [
+   "Calculate",
+   "Suggest"
+  ],
+  "calculator": true,
+  "criteria": {
+   "D": 3
+  },
+  "criterion": "D"
+ },
+ {
+  "id": "BUS-005",
+  "subject": "Business Management",
+  "topic": "Marketing",
+  "subtopic": "Market share",
+  "difficulty": "EASY",
+  "qType": "STRUCTURED",
+  "maxMarks": 3,
+  "title": "Market share: The total sales in a market are $200 million. A firm's sales are $50 m",
+  "text": "The total sales in a market are $200 million. A firm's sales are $50 million. Calculate its market share and explain one advantage of a high market share. [3]",
+  "answer": "25%",
+  "markScheme": "BP1 (1): 50 ÷ 200 × 100\nBP2 (1): 25%\nBP3 (1): more bargaining power / economies of scale / brand recognition",
+  "commandTerms": [
+   "Calculate",
+   "Explain"
+  ],
+  "calculator": false,
+  "criteria": {
+   "D": 3
+  },
+  "criterion": "D"
+ },
+ {
+  "id": "BUS-006",
+  "subject": "Business Management",
+  "topic": "Finance and accounts",
+  "subtopic": "Break-even analysis",
+  "difficulty": "EASY",
+  "qType": "STRUCTURED",
+  "maxMarks": 4,
+  "title": "Break-even analysis: A bakery has fixed costs of $8000 per month. Each loaf costs $10 to ma",
+  "text": "A bakery has fixed costs of $8000 per month. Each loaf costs $10 to make (variable cost) and sells for $14.\n(a) Calculate the contribution per loaf. [1]\n(b) Calculate the break-even output. [2]\n(c) State what happens to profit when sales exceed this output. [1]",
+  "answer": "(a) $4 (b) 2000 loaves",
+  "markScheme": "(a) BP1 (1): 14 − 10 = $4\n(b) BP1 (1): fixed costs ÷ contribution = 8000 ÷ 4\nBP2 (1): 2000 loaves\n(c) BP1 (1): the business makes a profit",
+  "commandTerms": [
+   "Calculate",
+   "State"
+  ],
+  "calculator": true,
+  "criteria": {
+   "A": 3,
+   "D": 1
+  },
+  "criterion": "A"
+ },
+ {
+  "id": "BUS-007",
+  "subject": "Business Management",
+  "topic": "Finance and accounts",
+  "subtopic": "Profit margins",
+  "difficulty": "EASY",
+  "qType": "STRUCTURED",
+  "maxMarks": 4,
+  "title": "Profit margins: A company's sales revenue is $120000, cost of sales $78000 and other e",
+  "text": "A company's sales revenue is $120000, cost of sales $78000 and other expenses $12000.\n(a) Calculate gross profit. [1]\n(b) Calculate net profit. [1]\n(c) Calculate the net profit margin, to 1 decimal place. [2]",
+  "answer": "(a) $42000 (b) $30000 (c) 25.0%",
+  "markScheme": "(a) BP1 (1): 120000 − 78000 = $42000\n(b) BP1 (1): 42000 − 12000 = $30000\n(c) BP1 (1): 30000 ÷ 120000 × 100\nBP2 (1): 25.0%",
+  "commandTerms": [
+   "Calculate"
+  ],
+  "calculator": true,
+  "criteria": {
+   "A": 4
+  },
+  "criterion": "A"
+ },
+ {
+  "id": "BUS-008",
+  "subject": "Business Management",
+  "topic": "Finance and accounts",
+  "subtopic": "Liquidity: current ratio",
+  "difficulty": "EASY",
+  "qType": "STRUCTURED",
+  "maxMarks": 3,
+  "title": "Liquidity: current ratio: A firm has current assets of $40000 and current liabilities of $80000.",
+  "text": "A firm has current assets of $40000 and current liabilities of $80000.\n(a) Calculate the current ratio to 2 decimal places. [2]\n(b) Comment on whether the firm can easily pay its short-term debts. [1]",
+  "answer": "(a) 0.50",
+  "markScheme": "(a) BP1 (1): 40000 ÷ 80000\nBP2 (1): 0.50 : 1\n(b) BP1 (1): ratio is low: the firm may struggle to pay short-term debts",
+  "commandTerms": [
+   "Calculate",
+   "Comment"
+  ],
+  "calculator": true,
+  "criteria": {
+   "A": 2,
+   "D": 1
+  },
+  "criterion": "A"
+ },
+ {
+  "id": "BUS-009",
+  "subject": "Business Management",
+  "topic": "Human resources",
+  "subtopic": "Labour turnover",
+  "difficulty": "EASY",
+  "qType": "STRUCTURED",
+  "maxMarks": 3,
+  "title": "Labour turnover: A company with an average of 400 employees sees 6 leave in a year. Cal",
+  "text": "A company with an average of 400 employees sees 6 leave in a year. Calculate the labour turnover rate and suggest one reason a business may want it to be low. [3]",
+  "answer": "1.5%",
+  "markScheme": "BP1 (1): 6 ÷ 400 × 100\nBP2 (1): 1.5%\nBP3 (1): lower recruitment and training costs / retains experience",
+  "commandTerms": [
+   "Calculate",
+   "Suggest"
+  ],
+  "calculator": true,
+  "criteria": {
+   "D": 3
+  },
+  "criterion": "D"
+ },
+ {
+  "id": "BUS-010",
+  "subject": "Business Management",
+  "topic": "Marketing",
+  "subtopic": "Market share",
+  "difficulty": "EASY",
+  "qType": "STRUCTURED",
+  "maxMarks": 3,
+  "title": "Market share: The total sales in a market are $800 million. A firm's sales are $280 ",
+  "text": "The total sales in a market are $800 million. A firm's sales are $280 million. Calculate its market share and explain one advantage of a high market share. [3]",
+  "answer": "35%",
+  "markScheme": "BP1 (1): 280 ÷ 800 × 100\nBP2 (1): 35%\nBP3 (1): more bargaining power / economies of scale / brand recognition",
+  "commandTerms": [
+   "Calculate",
+   "Explain"
+  ],
+  "calculator": false,
+  "criteria": {
+   "D": 3
+  },
+  "criterion": "D"
+ },
+ {
+  "id": "BUS-011",
+  "subject": "Business Management",
+  "topic": "Finance and accounts",
+  "subtopic": "Break-even analysis",
+  "difficulty": "EASY",
+  "qType": "STRUCTURED",
+  "maxMarks": 4,
+  "title": "Break-even analysis: A bakery has fixed costs of $8000 per month. Each loaf costs $10 to ma",
+  "text": "A bakery has fixed costs of $8000 per month. Each loaf costs $10 to make (variable cost) and sells for $18.\n(a) Calculate the contribution per loaf. [1]\n(b) Calculate the break-even output. [2]\n(c) State what happens to profit when sales exceed this output. [1]",
+  "answer": "(a) $8 (b) 1000 loaves",
+  "markScheme": "(a) BP1 (1): 18 − 10 = $8\n(b) BP1 (1): fixed costs ÷ contribution = 8000 ÷ 8\nBP2 (1): 1000 loaves\n(c) BP1 (1): the business makes a profit",
+  "commandTerms": [
+   "Calculate",
+   "State"
+  ],
+  "calculator": true,
+  "criteria": {
+   "A": 3,
+   "D": 1
+  },
+  "criterion": "A"
+ },
+ {
+  "id": "BUS-012",
+  "subject": "Business Management",
+  "topic": "Finance and accounts",
+  "subtopic": "Profit margins",
+  "difficulty": "EASY",
+  "qType": "STRUCTURED",
+  "maxMarks": 4,
+  "title": "Profit margins: A company's sales revenue is $450000, cost of sales $225000 and other ",
+  "text": "A company's sales revenue is $450000, cost of sales $225000 and other expenses $67500.\n(a) Calculate gross profit. [1]\n(b) Calculate net profit. [1]\n(c) Calculate the net profit margin, to 1 decimal place. [2]",
+  "answer": "(a) $225000 (b) $157500 (c) 35.0%",
+  "markScheme": "(a) BP1 (1): 450000 − 225000 = $225000\n(b) BP1 (1): 225000 − 67500 = $157500\n(c) BP1 (1): 157500 ÷ 450000 × 100\nBP2 (1): 35.0%",
+  "commandTerms": [
+   "Calculate"
+  ],
+  "calculator": true,
+  "criteria": {
+   "A": 4
+  },
+  "criterion": "A"
+ },
+ {
+  "id": "BUS-013",
+  "subject": "Business Management",
+  "topic": "Finance and accounts",
+  "subtopic": "Liquidity: current ratio",
+  "difficulty": "EASY",
+  "qType": "STRUCTURED",
+  "maxMarks": 3,
+  "title": "Liquidity: current ratio: A firm has current assets of $60000 and current liabilities of $80000.",
+  "text": "A firm has current assets of $60000 and current liabilities of $80000.\n(a) Calculate the current ratio to 2 decimal places. [2]\n(b) Comment on whether the firm can easily pay its short-term debts. [1]",
+  "answer": "(a) 0.75",
+  "markScheme": "(a) BP1 (1): 60000 ÷ 80000\nBP2 (1): 0.75 : 1\n(b) BP1 (1): ratio is low: the firm may struggle to pay short-term debts",
+  "commandTerms": [
+   "Calculate",
+   "Comment"
+  ],
+  "calculator": true,
+  "criteria": {
+   "A": 2,
+   "D": 1
+  },
+  "criterion": "A"
+ },
+ {
+  "id": "BUS-014",
+  "subject": "Business Management",
+  "topic": "Human resources",
+  "subtopic": "Labour turnover",
+  "difficulty": "EASY",
+  "qType": "STRUCTURED",
+  "maxMarks": 3,
+  "title": "Labour turnover: A company with an average of 120 employees sees 16 leave in a year. Ca",
+  "text": "A company with an average of 120 employees sees 16 leave in a year. Calculate the labour turnover rate and suggest one reason a business may want it to be low. [3]",
+  "answer": "13.3%",
+  "markScheme": "BP1 (1): 16 ÷ 120 × 100\nBP2 (1): 13.3%\nBP3 (1): lower recruitment and training costs / retains experience",
+  "commandTerms": [
+   "Calculate",
+   "Suggest"
+  ],
+  "calculator": true,
+  "criteria": {
+   "D": 3
+  },
+  "criterion": "D"
+ },
+ {
+  "id": "BUS-015",
+  "subject": "Business Management",
+  "topic": "Marketing",
+  "subtopic": "Market share",
+  "difficulty": "EASY",
+  "qType": "STRUCTURED",
+  "maxMarks": 3,
+  "title": "Market share: The total sales in a market are $400 million. A firm's sales are $100 ",
+  "text": "The total sales in a market are $400 million. A firm's sales are $100 million. Calculate its market share and explain one advantage of a high market share. [3]",
+  "answer": "25%",
+  "markScheme": "BP1 (1): 100 ÷ 400 × 100\nBP2 (1): 25%\nBP3 (1): more bargaining power / economies of scale / brand recognition",
+  "commandTerms": [
+   "Calculate",
+   "Explain"
+  ],
+  "calculator": false,
+  "criteria": {
+   "D": 3
+  },
+  "criterion": "D"
+ },
+ {
+  "id": "BUS-016",
+  "subject": "Business Management",
+  "topic": "Finance and accounts",
+  "subtopic": "Break-even analysis",
+  "difficulty": "EASY",
+  "qType": "STRUCTURED",
+  "maxMarks": 4,
+  "title": "Break-even analysis: A bakery has fixed costs of $3000 per month. Each loaf costs $4 to mak",
+  "text": "A bakery has fixed costs of $3000 per month. Each loaf costs $4 to make (variable cost) and sells for $10.\n(a) Calculate the contribution per loaf. [1]\n(b) Calculate the break-even output. [2]\n(c) State what happens to profit when sales exceed this output. [1]",
+  "answer": "(a) $6 (b) 500.0 loaves",
+  "markScheme": "(a) BP1 (1): 10 − 4 = $6\n(b) BP1 (1): fixed costs ÷ contribution = 3000 ÷ 6\nBP2 (1): 500.0 loaves\n(c) BP1 (1): the business makes a profit",
+  "commandTerms": [
+   "Calculate",
+   "State"
+  ],
+  "calculator": true,
+  "criteria": {
+   "A": 3,
+   "D": 1
+  },
+  "criterion": "A"
+ },
+ {
+  "id": "BUS-017",
+  "subject": "Business Management",
+  "topic": "Finance and accounts",
+  "subtopic": "Profit margins",
+  "difficulty": "EASY",
+  "qType": "STRUCTURED",
+  "maxMarks": 4,
+  "title": "Profit margins: A company's sales revenue is $450000, cost of sales $225000 and other ",
+  "text": "A company's sales revenue is $450000, cost of sales $225000 and other expenses $90000.\n(a) Calculate gross profit. [1]\n(b) Calculate net profit. [1]\n(c) Calculate the net profit margin, to 1 decimal place. [2]",
+  "answer": "(a) $225000 (b) $135000 (c) 30.0%",
+  "markScheme": "(a) BP1 (1): 450000 − 225000 = $225000\n(b) BP1 (1): 225000 − 90000 = $135000\n(c) BP1 (1): 135000 ÷ 450000 × 100\nBP2 (1): 30.0%",
+  "commandTerms": [
+   "Calculate"
+  ],
+  "calculator": true,
+  "criteria": {
+   "A": 4
+  },
+  "criterion": "A"
+ },
+ {
+  "id": "BUS-018",
+  "subject": "Business Management",
+  "topic": "Finance and accounts",
+  "subtopic": "Liquidity: current ratio",
+  "difficulty": "EASY",
+  "qType": "STRUCTURED",
+  "maxMarks": 3,
+  "title": "Liquidity: current ratio: A firm has current assets of $60000 and current liabilities of $20000.",
+  "text": "A firm has current assets of $60000 and current liabilities of $20000.\n(a) Calculate the current ratio to 2 decimal places. [2]\n(b) Comment on whether the firm can easily pay its short-term debts. [1]",
+  "answer": "(a) 3.00",
+  "markScheme": "(a) BP1 (1): 60000 ÷ 20000\nBP2 (1): 3.00 : 1\n(b) BP1 (1): ratio above about 1.5–2: it should be able to cover short-term debts",
+  "commandTerms": [
+   "Calculate",
+   "Comment"
+  ],
+  "calculator": true,
+  "criteria": {
+   "A": 2,
+   "D": 1
+  },
+  "criterion": "A"
+ },
+ {
+  "id": "BUS-019",
+  "subject": "Business Management",
+  "topic": "Human resources",
+  "subtopic": "Labour turnover",
+  "difficulty": "EASY",
+  "qType": "STRUCTURED",
+  "maxMarks": 3,
+  "title": "Labour turnover: A company with an average of 400 employees sees 10 leave in a year. Ca",
+  "text": "A company with an average of 400 employees sees 10 leave in a year. Calculate the labour turnover rate and suggest one reason a business may want it to be low. [3]",
+  "answer": "2.5%",
+  "markScheme": "BP1 (1): 10 ÷ 400 × 100\nBP2 (1): 2.5%\nBP3 (1): lower recruitment and training costs / retains experience",
+  "commandTerms": [
+   "Calculate",
+   "Suggest"
+  ],
+  "calculator": true,
+  "criteria": {
+   "D": 3
+  },
+  "criterion": "D"
+ },
+ {
+  "id": "BUS-021",
+  "subject": "Business Management",
+  "topic": "Finance and accounts",
+  "subtopic": "Break-even analysis",
+  "difficulty": "EASY",
+  "qType": "STRUCTURED",
+  "maxMarks": 4,
+  "title": "Break-even analysis: A bakery has fixed costs of $8000 per month. Each loaf costs $8 to mak",
+  "text": "A bakery has fixed costs of $8000 per month. Each loaf costs $8 to make (variable cost) and sells for $12.\n(a) Calculate the contribution per loaf. [1]\n(b) Calculate the break-even output. [2]\n(c) State what happens to profit when sales exceed this output. [1]",
+  "answer": "(a) $4 (b) 2000 loaves",
+  "markScheme": "(a) BP1 (1): 12 − 8 = $4\n(b) BP1 (1): fixed costs ÷ contribution = 8000 ÷ 4\nBP2 (1): 2000 loaves\n(c) BP1 (1): the business makes a profit",
+  "commandTerms": [
+   "Calculate",
+   "State"
+  ],
+  "calculator": true,
+  "criteria": {
+   "A": 3,
+   "D": 1
+  },
+  "criterion": "A"
+ },
+ {
+  "id": "BUS-022",
+  "subject": "Business Management",
+  "topic": "Finance and accounts",
+  "subtopic": "Profit margins",
+  "difficulty": "EASY",
+  "qType": "STRUCTURED",
+  "maxMarks": 4,
+  "title": "Profit margins: A company's sales revenue is $900000, cost of sales $585000 and other ",
+  "text": "A company's sales revenue is $900000, cost of sales $585000 and other expenses $180000.\n(a) Calculate gross profit. [1]\n(b) Calculate net profit. [1]\n(c) Calculate the net profit margin, to 1 decimal place. [2]",
+  "answer": "(a) $315000 (b) $135000 (c) 15.0%",
+  "markScheme": "(a) BP1 (1): 900000 − 585000 = $315000\n(b) BP1 (1): 315000 − 180000 = $135000\n(c) BP1 (1): 135000 ÷ 900000 × 100\nBP2 (1): 15.0%",
+  "commandTerms": [
+   "Calculate"
+  ],
+  "calculator": true,
+  "criteria": {
+   "A": 4
+  },
+  "criterion": "A"
+ },
+ {
+  "id": "BUS-023",
+  "subject": "Business Management",
+  "topic": "Finance and accounts",
+  "subtopic": "Liquidity: current ratio",
+  "difficulty": "EASY",
+  "qType": "STRUCTURED",
+  "maxMarks": 3,
+  "title": "Liquidity: current ratio: A firm has current assets of $90000 and current liabilities of $80000.",
+  "text": "A firm has current assets of $90000 and current liabilities of $80000.\n(a) Calculate the current ratio to 2 decimal places. [2]\n(b) Comment on whether the firm can easily pay its short-term debts. [1]",
+  "answer": "(a) 1.12",
+  "markScheme": "(a) BP1 (1): 90000 ÷ 80000\nBP2 (1): 1.12 : 1\n(b) BP1 (1): ratio is low: the firm may struggle to pay short-term debts",
+  "commandTerms": [
+   "Calculate",
+   "Comment"
+  ],
+  "calculator": true,
+  "criteria": {
+   "A": 2,
+   "D": 1
+  },
+  "criterion": "A"
+ },
+ {
+  "id": "BUS-024",
+  "subject": "Business Management",
+  "topic": "Human resources",
+  "subtopic": "Labour turnover",
+  "difficulty": "EASY",
+  "qType": "STRUCTURED",
+  "maxMarks": 3,
+  "title": "Labour turnover: A company with an average of 400 employees sees 4 leave in a year. Cal",
+  "text": "A company with an average of 400 employees sees 4 leave in a year. Calculate the labour turnover rate and suggest one reason a business may want it to be low. [3]",
+  "answer": "1.0%",
+  "markScheme": "BP1 (1): 4 ÷ 400 × 100\nBP2 (1): 1.0%\nBP3 (1): lower recruitment and training costs / retains experience",
+  "commandTerms": [
+   "Calculate",
+   "Suggest"
+  ],
+  "calculator": true,
+  "criteria": {
+   "D": 3
+  },
+  "criterion": "D"
+ },
+ {
+  "id": "BUS-025",
+  "subject": "Business Management",
+  "topic": "Marketing",
+  "subtopic": "Market share",
+  "difficulty": "EASY",
+  "qType": "STRUCTURED",
+  "maxMarks": 3,
+  "title": "Market share: The total sales in a market are $400 million. A firm's sales are $120 ",
+  "text": "The total sales in a market are $400 million. A firm's sales are $120 million. Calculate its market share and explain one advantage of a high market share. [3]",
+  "answer": "30%",
+  "markScheme": "BP1 (1): 120 ÷ 400 × 100\nBP2 (1): 30%\nBP3 (1): more bargaining power / economies of scale / brand recognition",
+  "commandTerms": [
+   "Calculate",
+   "Explain"
+  ],
+  "calculator": false,
+  "criteria": {
+   "D": 3
+  },
+  "criterion": "D"
+ },
+ {
+  "id": "BUS-026",
+  "subject": "Business Management",
+  "topic": "Finance and accounts",
+  "subtopic": "Break-even analysis",
+  "difficulty": "EASY",
+  "qType": "STRUCTURED",
+  "maxMarks": 4,
+  "title": "Break-even analysis: A bakery has fixed costs of $8000 per month. Each loaf costs $4 to mak",
+  "text": "A bakery has fixed costs of $8000 per month. Each loaf costs $4 to make (variable cost) and sells for $12.\n(a) Calculate the contribution per loaf. [1]\n(b) Calculate the break-even output. [2]\n(c) State what happens to profit when sales exceed this output. [1]",
+  "answer": "(a) $8 (b) 1000 loaves",
+  "markScheme": "(a) BP1 (1): 12 − 4 = $8\n(b) BP1 (1): fixed costs ÷ contribution = 8000 ÷ 8\nBP2 (1): 1000 loaves\n(c) BP1 (1): the business makes a profit",
+  "commandTerms": [
+   "Calculate",
+   "State"
+  ],
+  "calculator": true,
+  "criteria": {
+   "A": 3,
+   "D": 1
+  },
+  "criterion": "A"
+ },
+ {
+  "id": "BUS-028",
+  "subject": "Business Management",
+  "topic": "Finance and accounts",
+  "subtopic": "Liquidity: current ratio",
+  "difficulty": "EASY",
+  "qType": "STRUCTURED",
+  "maxMarks": 3,
+  "title": "Liquidity: current ratio: A firm has current assets of $90000 and current liabilities of $30000.",
+  "text": "A firm has current assets of $90000 and current liabilities of $30000.\n(a) Calculate the current ratio to 2 decimal places. [2]\n(b) Comment on whether the firm can easily pay its short-term debts. [1]",
+  "answer": "(a) 3.00",
+  "markScheme": "(a) BP1 (1): 90000 ÷ 30000\nBP2 (1): 3.00 : 1\n(b) BP1 (1): ratio above about 1.5–2: it should be able to cover short-term debts",
+  "commandTerms": [
+   "Calculate",
+   "Comment"
+  ],
+  "calculator": true,
+  "criteria": {
+   "A": 2,
+   "D": 1
+  },
+  "criterion": "A"
+ },
+ {
+  "id": "BUS-029",
+  "subject": "Business Management",
+  "topic": "Human resources",
+  "subtopic": "Labour turnover",
+  "difficulty": "EASY",
+  "qType": "STRUCTURED",
+  "maxMarks": 3,
+  "title": "Labour turnover: A company with an average of 400 employees sees 16 leave in a year. Ca",
+  "text": "A company with an average of 400 employees sees 16 leave in a year. Calculate the labour turnover rate and suggest one reason a business may want it to be low. [3]",
+  "answer": "4.0%",
+  "markScheme": "BP1 (1): 16 ÷ 400 × 100\nBP2 (1): 4.0%\nBP3 (1): lower recruitment and training costs / retains experience",
+  "commandTerms": [
+   "Calculate",
+   "Suggest"
+  ],
+  "calculator": true,
+  "criteria": {
+   "D": 3
+  },
+  "criterion": "D"
+ },
+ {
+  "id": "BUS-030",
+  "subject": "Business Management",
+  "topic": "Marketing",
+  "subtopic": "Market share",
+  "difficulty": "EASY",
+  "qType": "STRUCTURED",
+  "maxMarks": 3,
+  "title": "Market share: The total sales in a market are $800 million. A firm's sales are $200 ",
+  "text": "The total sales in a market are $800 million. A firm's sales are $200 million. Calculate its market share and explain one advantage of a high market share. [3]",
+  "answer": "25%",
+  "markScheme": "BP1 (1): 200 ÷ 800 × 100\nBP2 (1): 25%\nBP3 (1): more bargaining power / economies of scale / brand recognition",
+  "commandTerms": [
+   "Calculate",
+   "Explain"
+  ],
+  "calculator": false,
+  "criteria": {
+   "D": 3
+  },
+  "criterion": "D"
+ },
+ {
+  "id": "BUS-031",
+  "subject": "Business Management",
+  "topic": "Finance and accounts",
+  "subtopic": "Break-even analysis",
+  "difficulty": "EASY",
+  "qType": "STRUCTURED",
+  "maxMarks": 4,
+  "title": "Break-even analysis: A bakery has fixed costs of $3000 per month. Each loaf costs $10 to ma",
+  "text": "A bakery has fixed costs of $3000 per month. Each loaf costs $10 to make (variable cost) and sells for $13.\n(a) Calculate the contribution per loaf. [1]\n(b) Calculate the break-even output. [2]\n(c) State what happens to profit when sales exceed this output. [1]",
+  "answer": "(a) $3 (b) 1000 loaves",
+  "markScheme": "(a) BP1 (1): 13 − 10 = $3\n(b) BP1 (1): fixed costs ÷ contribution = 3000 ÷ 3\nBP2 (1): 1000 loaves\n(c) BP1 (1): the business makes a profit",
+  "commandTerms": [
+   "Calculate",
+   "State"
+  ],
+  "calculator": true,
+  "criteria": {
+   "A": 3,
+   "D": 1
+  },
+  "criterion": "A"
+ },
+ {
+  "id": "BUS-032",
+  "subject": "Business Management",
+  "topic": "Finance and accounts",
+  "subtopic": "Profit margins",
+  "difficulty": "EASY",
+  "qType": "STRUCTURED",
+  "maxMarks": 4,
+  "title": "Profit margins: A company's sales revenue is $80000, cost of sales $48000 and other ex",
+  "text": "A company's sales revenue is $80000, cost of sales $48000 and other expenses $16000.\n(a) Calculate gross profit. [1]\n(b) Calculate net profit. [1]\n(c) Calculate the net profit margin, to 1 decimal place. [2]",
+  "answer": "(a) $32000 (b) $16000 (c) 20.0%",
+  "markScheme": "(a) BP1 (1): 80000 − 48000 = $32000\n(b) BP1 (1): 32000 − 16000 = $16000\n(c) BP1 (1): 16000 ÷ 80000 × 100\nBP2 (1): 20.0%",
+  "commandTerms": [
+   "Calculate"
+  ],
+  "calculator": true,
+  "criteria": {
+   "A": 4
+  },
+  "criterion": "A"
+ },
+ {
+  "id": "BUS-035",
+  "subject": "Business Management",
+  "topic": "Marketing",
+  "subtopic": "Market share",
+  "difficulty": "EASY",
+  "qType": "STRUCTURED",
+  "maxMarks": 3,
+  "title": "Market share: The total sales in a market are $800 million. A firm's sales are $160 ",
+  "text": "The total sales in a market are $800 million. A firm's sales are $160 million. Calculate its market share and explain one advantage of a high market share. [3]",
+  "answer": "20%",
+  "markScheme": "BP1 (1): 160 ÷ 800 × 100\nBP2 (1): 20%\nBP3 (1): more bargaining power / economies of scale / brand recognition",
+  "commandTerms": [
+   "Calculate",
+   "Explain"
+  ],
+  "calculator": false,
+  "criteria": {
+   "D": 3
+  },
+  "criterion": "D"
+ },
+ {
+  "id": "BUS-036",
+  "subject": "Business Management",
+  "topic": "Finance and accounts",
+  "subtopic": "Break-even analysis",
+  "difficulty": "EASY",
+  "qType": "STRUCTURED",
+  "maxMarks": 4,
+  "title": "Break-even analysis: A bakery has fixed costs of $8000 per month. Each loaf costs $6 to mak",
+  "text": "A bakery has fixed costs of $8000 per month. Each loaf costs $6 to make (variable cost) and sells for $11.\n(a) Calculate the contribution per loaf. [1]\n(b) Calculate the break-even output. [2]\n(c) State what happens to profit when sales exceed this output. [1]",
+  "answer": "(a) $5 (b) 1600 loaves",
+  "markScheme": "(a) BP1 (1): 11 − 6 = $5\n(b) BP1 (1): fixed costs ÷ contribution = 8000 ÷ 5\nBP2 (1): 1600 loaves\n(c) BP1 (1): the business makes a profit",
+  "commandTerms": [
+   "Calculate",
+   "State"
+  ],
+  "calculator": true,
+  "criteria": {
+   "A": 3,
+   "D": 1
+  },
+  "criterion": "A"
+ },
+ {
+  "id": "BUS-037",
+  "subject": "Business Management",
+  "topic": "Finance and accounts",
+  "subtopic": "Profit margins",
+  "difficulty": "EASY",
+  "qType": "STRUCTURED",
+  "maxMarks": 4,
+  "title": "Profit margins: A company's sales revenue is $200000, cost of sales $80000 and other e",
+  "text": "A company's sales revenue is $200000, cost of sales $80000 and other expenses $30000.\n(a) Calculate gross profit. [1]\n(b) Calculate net profit. [1]\n(c) Calculate the net profit margin, to 1 decimal place. [2]",
+  "answer": "(a) $120000 (b) $90000 (c) 45.0%",
+  "markScheme": "(a) BP1 (1): 200000 − 80000 = $120000\n(b) BP1 (1): 120000 − 30000 = $90000\n(c) BP1 (1): 90000 ÷ 200000 × 100\nBP2 (1): 45.0%",
+  "commandTerms": [
+   "Calculate"
+  ],
+  "calculator": true,
+  "criteria": {
+   "A": 4
+  },
+  "criterion": "A"
+ },
+ {
+  "id": "BUS-038",
+  "subject": "Business Management",
+  "topic": "Finance and accounts",
+  "subtopic": "Liquidity: current ratio",
+  "difficulty": "EASY",
+  "qType": "STRUCTURED",
+  "maxMarks": 3,
+  "title": "Liquidity: current ratio: A firm has current assets of $60000 and current liabilities of $30000.",
+  "text": "A firm has current assets of $60000 and current liabilities of $30000.\n(a) Calculate the current ratio to 2 decimal places. [2]\n(b) Comment on whether the firm can easily pay its short-term debts. [1]",
+  "answer": "(a) 2.00",
+  "markScheme": "(a) BP1 (1): 60000 ÷ 30000\nBP2 (1): 2.00 : 1\n(b) BP1 (1): ratio above about 1.5–2: it should be able to cover short-term debts",
+  "commandTerms": [
+   "Calculate",
+   "Comment"
+  ],
+  "calculator": true,
+  "criteria": {
+   "A": 2,
+   "D": 1
+  },
+  "criterion": "A"
+ },
+ {
+  "id": "BUS-041",
+  "subject": "Business Management",
+  "topic": "Finance and accounts",
+  "subtopic": "Break-even analysis",
+  "difficulty": "EASY",
+  "qType": "STRUCTURED",
+  "maxMarks": 4,
+  "title": "Break-even analysis: A bakery has fixed costs of $5000 per month. Each loaf costs $10 to ma",
+  "text": "A bakery has fixed costs of $5000 per month. Each loaf costs $10 to make (variable cost) and sells for $15.\n(a) Calculate the contribution per loaf. [1]\n(b) Calculate the break-even output. [2]\n(c) State what happens to profit when sales exceed this output. [1]",
+  "answer": "(a) $5 (b) 1000 loaves",
+  "markScheme": "(a) BP1 (1): 15 − 10 = $5\n(b) BP1 (1): fixed costs ÷ contribution = 5000 ÷ 5\nBP2 (1): 1000 loaves\n(c) BP1 (1): the business makes a profit",
+  "commandTerms": [
+   "Calculate",
+   "State"
+  ],
+  "calculator": true,
+  "criteria": {
+   "A": 3,
+   "D": 1
+  },
+  "criterion": "A"
+ },
+ {
+  "id": "BUS-042",
+  "subject": "Business Management",
+  "topic": "Finance and accounts",
+  "subtopic": "Profit margins",
+  "difficulty": "EASY",
+  "qType": "STRUCTURED",
+  "maxMarks": 4,
+  "title": "Profit margins: A company's sales revenue is $900000, cost of sales $540000 and other ",
+  "text": "A company's sales revenue is $900000, cost of sales $540000 and other expenses $135000.\n(a) Calculate gross profit. [1]\n(b) Calculate net profit. [1]\n(c) Calculate the net profit margin, to 1 decimal place. [2]",
+  "answer": "(a) $360000 (b) $225000 (c) 25.0%",
+  "markScheme": "(a) BP1 (1): 900000 − 540000 = $360000\n(b) BP1 (1): 360000 − 135000 = $225000\n(c) BP1 (1): 225000 ÷ 900000 × 100\nBP2 (1): 25.0%",
+  "commandTerms": [
+   "Calculate"
+  ],
+  "calculator": true,
+  "criteria": {
+   "A": 4
+  },
+  "criterion": "A"
+ },
+ {
+  "id": "BUS-044",
+  "subject": "Business Management",
+  "topic": "Human resources",
+  "subtopic": "Labour turnover",
+  "difficulty": "EASY",
+  "qType": "STRUCTURED",
+  "maxMarks": 3,
+  "title": "Labour turnover: A company with an average of 80 employees sees 2 leave in a year. Calc",
+  "text": "A company with an average of 80 employees sees 2 leave in a year. Calculate the labour turnover rate and suggest one reason a business may want it to be low. [3]",
+  "answer": "2.5%",
+  "markScheme": "BP1 (1): 2 ÷ 80 × 100\nBP2 (1): 2.5%\nBP3 (1): lower recruitment and training costs / retains experience",
+  "commandTerms": [
+   "Calculate",
+   "Suggest"
+  ],
+  "calculator": true,
+  "criteria": {
+   "D": 3
+  },
+  "criterion": "D"
+ },
+ {
+  "id": "BUS-045",
+  "subject": "Business Management",
+  "topic": "Marketing",
+  "subtopic": "Market share",
+  "difficulty": "EASY",
+  "qType": "STRUCTURED",
+  "maxMarks": 3,
+  "title": "Market share: The total sales in a market are $200 million. A firm's sales are $70 m",
+  "text": "The total sales in a market are $200 million. A firm's sales are $70 million. Calculate its market share and explain one advantage of a high market share. [3]",
+  "answer": "35%",
+  "markScheme": "BP1 (1): 70 ÷ 200 × 100\nBP2 (1): 35%\nBP3 (1): more bargaining power / economies of scale / brand recognition",
+  "commandTerms": [
+   "Calculate",
+   "Explain"
+  ],
+  "calculator": false,
+  "criteria": {
+   "D": 3
+  },
+  "criterion": "D"
+ },
+ {
+  "id": "BUS-046",
+  "subject": "Business Management",
+  "topic": "Finance and accounts",
+  "subtopic": "Break-even analysis",
+  "difficulty": "EASY",
+  "qType": "STRUCTURED",
+  "maxMarks": 4,
+  "title": "Break-even analysis: A bakery has fixed costs of $3000 per month. Each loaf costs $10 to ma",
+  "text": "A bakery has fixed costs of $3000 per month. Each loaf costs $10 to make (variable cost) and sells for $16.\n(a) Calculate the contribution per loaf. [1]\n(b) Calculate the break-even output. [2]\n(c) State what happens to profit when sales exceed this output. [1]",
+  "answer": "(a) $6 (b) 500.0 loaves",
+  "markScheme": "(a) BP1 (1): 16 − 10 = $6\n(b) BP1 (1): fixed costs ÷ contribution = 3000 ÷ 6\nBP2 (1): 500.0 loaves\n(c) BP1 (1): the business makes a profit",
+  "commandTerms": [
+   "Calculate",
+   "State"
+  ],
+  "calculator": true,
+  "criteria": {
+   "A": 3,
+   "D": 1
+  },
+  "criterion": "A"
+ },
+ {
+  "id": "BUS-047",
+  "subject": "Business Management",
+  "topic": "Finance and accounts",
+  "subtopic": "Profit margins",
+  "difficulty": "EASY",
+  "qType": "STRUCTURED",
+  "maxMarks": 4,
+  "title": "Profit margins: A company's sales revenue is $200000, cost of sales $130000 and other ",
+  "text": "A company's sales revenue is $200000, cost of sales $130000 and other expenses $40000.\n(a) Calculate gross profit. [1]\n(b) Calculate net profit. [1]\n(c) Calculate the net profit margin, to 1 decimal place. [2]",
+  "answer": "(a) $70000 (b) $30000 (c) 15.0%",
+  "markScheme": "(a) BP1 (1): 200000 − 130000 = $70000\n(b) BP1 (1): 70000 − 40000 = $30000\n(c) BP1 (1): 30000 ÷ 200000 × 100\nBP2 (1): 15.0%",
+  "commandTerms": [
+   "Calculate"
+  ],
+  "calculator": true,
+  "criteria": {
+   "A": 4
+  },
+  "criterion": "A"
+ },
+ {
+  "id": "BUS-051",
+  "subject": "Business Management",
+  "topic": "Finance and accounts",
+  "subtopic": "Break-even analysis",
+  "difficulty": "EASY",
+  "qType": "STRUCTURED",
+  "maxMarks": 4,
+  "title": "Break-even analysis: A bakery has fixed costs of $8000 per month. Each loaf costs $6 to mak",
+  "text": "A bakery has fixed costs of $8000 per month. Each loaf costs $6 to make (variable cost) and sells for $9.\n(a) Calculate the contribution per loaf. [1]\n(b) Calculate the break-even output. [2]\n(c) State what happens to profit when sales exceed this output. [1]",
+  "answer": "(a) $3 (b) 2667 loaves",
+  "markScheme": "(a) BP1 (1): 9 − 6 = $3\n(b) BP1 (1): fixed costs ÷ contribution = 8000 ÷ 3\nBP2 (1): 2667 loaves\n(c) BP1 (1): the business makes a profit",
+  "commandTerms": [
+   "Calculate",
+   "State"
+  ],
+  "calculator": true,
+  "criteria": {
+   "A": 3,
+   "D": 1
+  },
+  "criterion": "A"
+ },
+ {
+  "id": "BUS-052",
+  "subject": "Business Management",
+  "topic": "Finance and accounts",
+  "subtopic": "Profit margins",
+  "difficulty": "EASY",
+  "qType": "STRUCTURED",
+  "maxMarks": 4,
+  "title": "Profit margins: A company's sales revenue is $900000, cost of sales $585000 and other ",
+  "text": "A company's sales revenue is $900000, cost of sales $585000 and other expenses $90000.\n(a) Calculate gross profit. [1]\n(b) Calculate net profit. [1]\n(c) Calculate the net profit margin, to 1 decimal place. [2]",
+  "answer": "(a) $315000 (b) $225000 (c) 25.0%",
+  "markScheme": "(a) BP1 (1): 900000 − 585000 = $315000\n(b) BP1 (1): 315000 − 90000 = $225000\n(c) BP1 (1): 225000 ÷ 900000 × 100\nBP2 (1): 25.0%",
+  "commandTerms": [
+   "Calculate"
+  ],
+  "calculator": true,
+  "criteria": {
+   "A": 4
+  },
+  "criterion": "A"
+ },
+ {
+  "id": "BUS-056",
+  "subject": "Business Management",
+  "topic": "Finance and accounts",
+  "subtopic": "Break-even analysis",
+  "difficulty": "EASY",
+  "qType": "STRUCTURED",
+  "maxMarks": 4,
+  "title": "Break-even analysis: A bakery has fixed costs of $12000 per month. Each loaf costs $4 to ma",
+  "text": "A bakery has fixed costs of $12000 per month. Each loaf costs $4 to make (variable cost) and sells for $9.\n(a) Calculate the contribution per loaf. [1]\n(b) Calculate the break-even output. [2]\n(c) State what happens to profit when sales exceed this output. [1]",
+  "answer": "(a) $5 (b) 2400 loaves",
+  "markScheme": "(a) BP1 (1): 9 − 4 = $5\n(b) BP1 (1): fixed costs ÷ contribution = 12000 ÷ 5\nBP2 (1): 2400 loaves\n(c) BP1 (1): the business makes a profit",
+  "commandTerms": [
+   "Calculate",
+   "State"
+  ],
+  "calculator": true,
+  "criteria": {
+   "A": 3,
+   "D": 1
+  },
+  "criterion": "A"
+ },
+ {
+  "id": "BUS-057",
+  "subject": "Business Management",
+  "topic": "Finance and accounts",
+  "subtopic": "Profit margins",
+  "difficulty": "EASY",
+  "qType": "STRUCTURED",
+  "maxMarks": 4,
+  "title": "Profit margins: A company's sales revenue is $200000, cost of sales $120000 and other ",
+  "text": "A company's sales revenue is $200000, cost of sales $120000 and other expenses $20000.\n(a) Calculate gross profit. [1]\n(b) Calculate net profit. [1]\n(c) Calculate the net profit margin, to 1 decimal place. [2]",
+  "answer": "(a) $80000 (b) $60000 (c) 30.0%",
+  "markScheme": "(a) BP1 (1): 200000 − 120000 = $80000\n(b) BP1 (1): 80000 − 20000 = $60000\n(c) BP1 (1): 60000 ÷ 200000 × 100\nBP2 (1): 30.0%",
+  "commandTerms": [
+   "Calculate"
+  ],
+  "calculator": true,
+  "criteria": {
+   "A": 4
+  },
+  "criterion": "A"
+ },
+ {
+  "id": "BUS-059",
+  "subject": "Business Management",
+  "topic": "Human resources",
+  "subtopic": "Labour turnover",
+  "difficulty": "EASY",
+  "qType": "STRUCTURED",
+  "maxMarks": 3,
+  "title": "Labour turnover: A company with an average of 50 employees sees 16 leave in a year. Cal",
+  "text": "A company with an average of 50 employees sees 16 leave in a year. Calculate the labour turnover rate and suggest one reason a business may want it to be low. [3]",
+  "answer": "32.0%",
+  "markScheme": "BP1 (1): 16 ÷ 50 × 100\nBP2 (1): 32.0%\nBP3 (1): lower recruitment and training costs / retains experience",
+  "commandTerms": [
+   "Calculate",
+   "Suggest"
+  ],
+  "calculator": true,
+  "criteria": {
+   "D": 3
+  },
+  "criterion": "D"
+ },
+ {
+  "id": "BUS-061",
+  "subject": "Business Management",
+  "topic": "Finance and accounts",
+  "subtopic": "Break-even analysis",
+  "difficulty": "EASY",
+  "qType": "STRUCTURED",
+  "maxMarks": 4,
+  "title": "Break-even analysis: A bakery has fixed costs of $5000 per month. Each loaf costs $8 to mak",
+  "text": "A bakery has fixed costs of $5000 per month. Each loaf costs $8 to make (variable cost) and sells for $11.\n(a) Calculate the contribution per loaf. [1]\n(b) Calculate the break-even output. [2]\n(c) State what happens to profit when sales exceed this output. [1]",
+  "answer": "(a) $3 (b) 1667 loaves",
+  "markScheme": "(a) BP1 (1): 11 − 8 = $3\n(b) BP1 (1): fixed costs ÷ contribution = 5000 ÷ 3\nBP2 (1): 1667 loaves\n(c) BP1 (1): the business makes a profit",
+  "commandTerms": [
+   "Calculate",
+   "State"
+  ],
+  "calculator": true,
+  "criteria": {
+   "A": 3,
+   "D": 1
+  },
+  "criterion": "A"
+ },
+ {
+  "id": "BUS-062",
+  "subject": "Business Management",
+  "topic": "Finance and accounts",
+  "subtopic": "Profit margins",
+  "difficulty": "EASY",
+  "qType": "STRUCTURED",
+  "maxMarks": 4,
+  "title": "Profit margins: A company's sales revenue is $120000, cost of sales $48000 and other e",
+  "text": "A company's sales revenue is $120000, cost of sales $48000 and other expenses $24000.\n(a) Calculate gross profit. [1]\n(b) Calculate net profit. [1]\n(c) Calculate the net profit margin, to 1 decimal place. [2]",
+  "answer": "(a) $72000 (b) $48000 (c) 40.0%",
+  "markScheme": "(a) BP1 (1): 120000 − 48000 = $72000\n(b) BP1 (1): 72000 − 24000 = $48000\n(c) BP1 (1): 48000 ÷ 120000 × 100\nBP2 (1): 40.0%",
+  "commandTerms": [
+   "Calculate"
+  ],
+  "calculator": true,
+  "criteria": {
+   "A": 4
+  },
+  "criterion": "A"
+ },
+ {
+  "id": "BUS-063",
+  "subject": "Business Management",
+  "topic": "Finance and accounts",
+  "subtopic": "Liquidity: current ratio",
+  "difficulty": "EASY",
+  "qType": "STRUCTURED",
+  "maxMarks": 3,
+  "title": "Liquidity: current ratio: A firm has current assets of $90000 and current liabilities of $45000.",
+  "text": "A firm has current assets of $90000 and current liabilities of $45000.\n(a) Calculate the current ratio to 2 decimal places. [2]\n(b) Comment on whether the firm can easily pay its short-term debts. [1]",
+  "answer": "(a) 2.00",
+  "markScheme": "(a) BP1 (1): 90000 ÷ 45000\nBP2 (1): 2.00 : 1\n(b) BP1 (1): ratio above about 1.5–2: it should be able to cover short-term debts",
+  "commandTerms": [
+   "Calculate",
+   "Comment"
+  ],
+  "calculator": true,
+  "criteria": {
+   "A": 2,
+   "D": 1
+  },
+  "criterion": "A"
+ },
+ {
+  "id": "BUS-066",
+  "subject": "Business Management",
+  "topic": "Finance and accounts",
+  "subtopic": "Break-even analysis",
+  "difficulty": "EASY",
+  "qType": "STRUCTURED",
+  "maxMarks": 4,
+  "title": "Break-even analysis: A bakery has fixed costs of $8000 per month. Each loaf costs $10 to ma",
+  "text": "A bakery has fixed costs of $8000 per month. Each loaf costs $10 to make (variable cost) and sells for $13.\n(a) Calculate the contribution per loaf. [1]\n(b) Calculate the break-even output. [2]\n(c) State what happens to profit when sales exceed this output. [1]",
+  "answer": "(a) $3 (b) 2667 loaves",
+  "markScheme": "(a) BP1 (1): 13 − 10 = $3\n(b) BP1 (1): fixed costs ÷ contribution = 8000 ÷ 3\nBP2 (1): 2667 loaves\n(c) BP1 (1): the business makes a profit",
+  "commandTerms": [
+   "Calculate",
+   "State"
+  ],
+  "calculator": true,
+  "criteria": {
+   "A": 3,
+   "D": 1
+  },
+  "criterion": "A"
+ },
+ {
+  "id": "BUS-074",
+  "subject": "Business Management",
+  "topic": "Human resources",
+  "subtopic": "Labour turnover",
+  "difficulty": "EASY",
+  "qType": "STRUCTURED",
+  "maxMarks": 3,
+  "title": "Labour turnover: A company with an average of 80 employees sees 6 leave in a year. Calc",
+  "text": "A company with an average of 80 employees sees 6 leave in a year. Calculate the labour turnover rate and suggest one reason a business may want it to be low. [3]",
+  "answer": "7.5%",
+  "markScheme": "BP1 (1): 6 ÷ 80 × 100\nBP2 (1): 7.5%\nBP3 (1): lower recruitment and training costs / retains experience",
+  "commandTerms": [
+   "Calculate",
+   "Suggest"
+  ],
+  "calculator": true,
+  "criteria": {
+   "D": 3
+  },
+  "criterion": "D"
+ },
+ {
+  "id": "BUS-076",
+  "subject": "Business Management",
+  "topic": "Finance and accounts",
+  "subtopic": "Break-even analysis",
+  "difficulty": "EASY",
+  "qType": "STRUCTURED",
+  "maxMarks": 4,
+  "title": "Break-even analysis: A bakery has fixed costs of $12000 per month. Each loaf costs $8 to ma",
+  "text": "A bakery has fixed costs of $12000 per month. Each loaf costs $8 to make (variable cost) and sells for $13.\n(a) Calculate the contribution per loaf. [1]\n(b) Calculate the break-even output. [2]\n(c) State what happens to profit when sales exceed this output. [1]",
+  "answer": "(a) $5 (b) 2400 loaves",
+  "markScheme": "(a) BP1 (1): 13 − 8 = $5\n(b) BP1 (1): fixed costs ÷ contribution = 12000 ÷ 5\nBP2 (1): 2400 loaves\n(c) BP1 (1): the business makes a profit",
+  "commandTerms": [
+   "Calculate",
+   "State"
+  ],
+  "calculator": true,
+  "criteria": {
+   "A": 3,
+   "D": 1
+  },
+  "criterion": "A"
+ },
+ {
+  "id": "BUS-078",
+  "subject": "Business Management",
+  "topic": "Finance and accounts",
+  "subtopic": "Liquidity: current ratio",
+  "difficulty": "EASY",
+  "qType": "STRUCTURED",
+  "maxMarks": 3,
+  "title": "Liquidity: current ratio: A firm has current assets of $40000 and current liabilities of $30000.",
+  "text": "A firm has current assets of $40000 and current liabilities of $30000.\n(a) Calculate the current ratio to 2 decimal places. [2]\n(b) Comment on whether the firm can easily pay its short-term debts. [1]",
+  "answer": "(a) 1.33",
+  "markScheme": "(a) BP1 (1): 40000 ÷ 30000\nBP2 (1): 1.33 : 1\n(b) BP1 (1): ratio is low: the firm may struggle to pay short-term debts",
+  "commandTerms": [
+   "Calculate",
+   "Comment"
+  ],
+  "calculator": true,
+  "criteria": {
+   "A": 2,
+   "D": 1
+  },
+  "criterion": "A"
+ },
+ {
+  "id": "BUS-079",
+  "subject": "Business Management",
+  "topic": "Human resources",
+  "subtopic": "Labour turnover",
+  "difficulty": "EASY",
+  "qType": "STRUCTURED",
+  "maxMarks": 3,
+  "title": "Labour turnover: A company with an average of 120 employees sees 4 leave in a year. Cal",
+  "text": "A company with an average of 120 employees sees 4 leave in a year. Calculate the labour turnover rate and suggest one reason a business may want it to be low. [3]",
+  "answer": "3.3%",
+  "markScheme": "BP1 (1): 4 ÷ 120 × 100\nBP2 (1): 3.3%\nBP3 (1): lower recruitment and training costs / retains experience",
+  "commandTerms": [
+   "Calculate",
+   "Suggest"
+  ],
+  "calculator": true,
+  "criteria": {
+   "D": 3
+  },
+  "criterion": "D"
+ },
+ {
+  "id": "BUS-080",
+  "subject": "Business Management",
+  "topic": "Marketing",
+  "subtopic": "Market share",
+  "difficulty": "EASY",
+  "qType": "STRUCTURED",
+  "maxMarks": 3,
+  "title": "Market share: The total sales in a market are $200 million. A firm's sales are $60 m",
+  "text": "The total sales in a market are $200 million. A firm's sales are $60 million. Calculate its market share and explain one advantage of a high market share. [3]",
+  "answer": "30%",
+  "markScheme": "BP1 (1): 60 ÷ 200 × 100\nBP2 (1): 30%\nBP3 (1): more bargaining power / economies of scale / brand recognition",
+  "commandTerms": [
+   "Calculate",
+   "Explain"
+  ],
+  "calculator": false,
+  "criteria": {
+   "D": 3
+  },
+  "criterion": "D"
+ },
+ {
+  "id": "BUS-081",
+  "subject": "Business Management",
+  "topic": "Finance and accounts",
+  "subtopic": "Break-even analysis",
+  "difficulty": "EASY",
+  "qType": "STRUCTURED",
+  "maxMarks": 4,
+  "title": "Break-even analysis: A bakery has fixed costs of $5000 per month. Each loaf costs $8 to mak",
+  "text": "A bakery has fixed costs of $5000 per month. Each loaf costs $8 to make (variable cost) and sells for $16.\n(a) Calculate the contribution per loaf. [1]\n(b) Calculate the break-even output. [2]\n(c) State what happens to profit when sales exceed this output. [1]",
+  "answer": "(a) $8 (b) 625.0 loaves",
+  "markScheme": "(a) BP1 (1): 16 − 8 = $8\n(b) BP1 (1): fixed costs ÷ contribution = 5000 ÷ 8\nBP2 (1): 625.0 loaves\n(c) BP1 (1): the business makes a profit",
+  "commandTerms": [
+   "Calculate",
+   "State"
+  ],
+  "calculator": true,
+  "criteria": {
+   "A": 3,
+   "D": 1
+  },
+  "criterion": "A"
+ },
+ {
+  "id": "BUS-086",
+  "subject": "Business Management",
+  "topic": "Finance and accounts",
+  "subtopic": "Break-even analysis",
+  "difficulty": "EASY",
+  "qType": "STRUCTURED",
+  "maxMarks": 4,
+  "title": "Break-even analysis: A bakery has fixed costs of $3000 per month. Each loaf costs $4 to mak",
+  "text": "A bakery has fixed costs of $3000 per month. Each loaf costs $4 to make (variable cost) and sells for $12.\n(a) Calculate the contribution per loaf. [1]\n(b) Calculate the break-even output. [2]\n(c) State what happens to profit when sales exceed this output. [1]",
+  "answer": "(a) $8 (b) 375.0 loaves",
+  "markScheme": "(a) BP1 (1): 12 − 4 = $8\n(b) BP1 (1): fixed costs ÷ contribution = 3000 ÷ 8\nBP2 (1): 375.0 loaves\n(c) BP1 (1): the business makes a profit",
+  "commandTerms": [
+   "Calculate",
+   "State"
+  ],
+  "calculator": true,
+  "criteria": {
+   "A": 3,
+   "D": 1
+  },
+  "criterion": "A"
+ },
+ {
+  "id": "BUS-087",
+  "subject": "Business Management",
+  "topic": "Finance and accounts",
+  "subtopic": "Profit margins",
+  "difficulty": "EASY",
+  "qType": "STRUCTURED",
+  "maxMarks": 4,
+  "title": "Profit margins: A company's sales revenue is $200000, cost of sales $100000 and other ",
+  "text": "A company's sales revenue is $200000, cost of sales $100000 and other expenses $30000.\n(a) Calculate gross profit. [1]\n(b) Calculate net profit. [1]\n(c) Calculate the net profit margin, to 1 decimal place. [2]",
+  "answer": "(a) $100000 (b) $70000 (c) 35.0%",
+  "markScheme": "(a) BP1 (1): 200000 − 100000 = $100000\n(b) BP1 (1): 100000 − 30000 = $70000\n(c) BP1 (1): 70000 ÷ 200000 × 100\nBP2 (1): 35.0%",
+  "commandTerms": [
+   "Calculate"
+  ],
+  "calculator": true,
+  "criteria": {
+   "A": 4
+  },
+  "criterion": "A"
+ },
+ {
+  "id": "BUS-091",
+  "subject": "Business Management",
+  "topic": "Finance and accounts",
+  "subtopic": "Break-even analysis",
+  "difficulty": "EASY",
+  "qType": "STRUCTURED",
+  "maxMarks": 4,
+  "title": "Break-even analysis: A bakery has fixed costs of $3000 per month. Each loaf costs $10 to ma",
+  "text": "A bakery has fixed costs of $3000 per month. Each loaf costs $10 to make (variable cost) and sells for $14.\n(a) Calculate the contribution per loaf. [1]\n(b) Calculate the break-even output. [2]\n(c) State what happens to profit when sales exceed this output. [1]",
+  "answer": "(a) $4 (b) 750.0 loaves",
+  "markScheme": "(a) BP1 (1): 14 − 10 = $4\n(b) BP1 (1): fixed costs ÷ contribution = 3000 ÷ 4\nBP2 (1): 750.0 loaves\n(c) BP1 (1): the business makes a profit",
+  "commandTerms": [
+   "Calculate",
+   "State"
+  ],
+  "calculator": true,
+  "criteria": {
+   "A": 3,
+   "D": 1
+  },
+  "criterion": "A"
+ },
+ {
+  "id": "BUS-092",
+  "subject": "Business Management",
+  "topic": "Finance and accounts",
+  "subtopic": "Profit margins",
+  "difficulty": "EASY",
+  "qType": "STRUCTURED",
+  "maxMarks": 4,
+  "title": "Profit margins: A company's sales revenue is $450000, cost of sales $292500 and other ",
+  "text": "A company's sales revenue is $450000, cost of sales $292500 and other expenses $45000.\n(a) Calculate gross profit. [1]\n(b) Calculate net profit. [1]\n(c) Calculate the net profit margin, to 1 decimal place. [2]",
+  "answer": "(a) $157500 (b) $112500 (c) 25.0%",
+  "markScheme": "(a) BP1 (1): 450000 − 292500 = $157500\n(b) BP1 (1): 157500 − 45000 = $112500\n(c) BP1 (1): 112500 ÷ 450000 × 100\nBP2 (1): 25.0%",
+  "commandTerms": [
+   "Calculate"
+  ],
+  "calculator": true,
+  "criteria": {
+   "A": 4
+  },
+  "criterion": "A"
+ },
+ {
+  "id": "BUS-093",
+  "subject": "Business Management",
+  "topic": "Finance and accounts",
+  "subtopic": "Liquidity: current ratio",
+  "difficulty": "EASY",
+  "qType": "STRUCTURED",
+  "maxMarks": 3,
+  "title": "Liquidity: current ratio: A firm has current assets of $40000 and current liabilities of $45000.",
+  "text": "A firm has current assets of $40000 and current liabilities of $45000.\n(a) Calculate the current ratio to 2 decimal places. [2]\n(b) Comment on whether the firm can easily pay its short-term debts. [1]",
+  "answer": "(a) 0.89",
+  "markScheme": "(a) BP1 (1): 40000 ÷ 45000\nBP2 (1): 0.89 : 1\n(b) BP1 (1): ratio is low: the firm may struggle to pay short-term debts",
+  "commandTerms": [
+   "Calculate",
+   "Comment"
+  ],
+  "calculator": true,
+  "criteria": {
+   "A": 2,
+   "D": 1
+  },
+  "criterion": "A"
+ },
+ {
+  "id": "BUS-094",
+  "subject": "Business Management",
+  "topic": "Human resources",
+  "subtopic": "Labour turnover",
+  "difficulty": "EASY",
+  "qType": "STRUCTURED",
+  "maxMarks": 3,
+  "title": "Labour turnover: A company with an average of 80 employees sees 10 leave in a year. Cal",
+  "text": "A company with an average of 80 employees sees 10 leave in a year. Calculate the labour turnover rate and suggest one reason a business may want it to be low. [3]",
+  "answer": "12.5%",
+  "markScheme": "BP1 (1): 10 ÷ 80 × 100\nBP2 (1): 12.5%\nBP3 (1): lower recruitment and training costs / retains experience",
+  "commandTerms": [
+   "Calculate",
+   "Suggest"
+  ],
+  "calculator": true,
+  "criteria": {
+   "D": 3
+  },
+  "criterion": "D"
+ },
+ {
+  "id": "BUS-097",
+  "subject": "Business Management",
+  "topic": "Finance and accounts",
+  "subtopic": "Profit margins",
+  "difficulty": "EASY",
+  "qType": "STRUCTURED",
+  "maxMarks": 4,
+  "title": "Profit margins: A company's sales revenue is $80000, cost of sales $32000 and other ex",
+  "text": "A company's sales revenue is $80000, cost of sales $32000 and other expenses $16000.\n(a) Calculate gross profit. [1]\n(b) Calculate net profit. [1]\n(c) Calculate the net profit margin, to 1 decimal place. [2]",
+  "answer": "(a) $48000 (b) $32000 (c) 40.0%",
+  "markScheme": "(a) BP1 (1): 80000 − 32000 = $48000\n(b) BP1 (1): 48000 − 16000 = $32000\n(c) BP1 (1): 32000 ÷ 80000 × 100\nBP2 (1): 40.0%",
+  "commandTerms": [
+   "Calculate"
+  ],
+  "calculator": true,
+  "criteria": {
+   "A": 4
+  },
+  "criterion": "A"
+ },
+ {
+  "id": "BUS-098",
+  "subject": "Business Management",
+  "topic": "Finance and accounts",
+  "subtopic": "Liquidity: current ratio",
+  "difficulty": "EASY",
+  "qType": "STRUCTURED",
+  "maxMarks": 3,
+  "title": "Liquidity: current ratio: A firm has current assets of $120000 and current liabilities of $20000",
+  "text": "A firm has current assets of $120000 and current liabilities of $20000.\n(a) Calculate the current ratio to 2 decimal places. [2]\n(b) Comment on whether the firm can easily pay its short-term debts. [1]",
+  "answer": "(a) 6.00",
+  "markScheme": "(a) BP1 (1): 120000 ÷ 20000\nBP2 (1): 6.00 : 1\n(b) BP1 (1): ratio above about 1.5–2: it should be able to cover short-term debts",
+  "commandTerms": [
+   "Calculate",
+   "Comment"
+  ],
+  "calculator": true,
+  "criteria": {
+   "A": 2,
+   "D": 1
+  },
+  "criterion": "A"
+ },
+ {
+  "id": "BUS-099",
+  "subject": "Business Management",
+  "topic": "Human resources",
+  "subtopic": "Labour turnover",
+  "difficulty": "EASY",
+  "qType": "STRUCTURED",
+  "maxMarks": 3,
+  "title": "Labour turnover: A company with an average of 400 employees sees 2 leave in a year. Cal",
+  "text": "A company with an average of 400 employees sees 2 leave in a year. Calculate the labour turnover rate and suggest one reason a business may want it to be low. [3]",
+  "answer": "0.5%",
+  "markScheme": "BP1 (1): 2 ÷ 400 × 100\nBP2 (1): 0.5%\nBP3 (1): lower recruitment and training costs / retains experience",
+  "commandTerms": [
+   "Calculate",
+   "Suggest"
+  ],
+  "calculator": true,
+  "criteria": {
+   "D": 3
+  },
+  "criterion": "D"
+ },
+ {
+  "id": "BUS-101",
+  "subject": "Business Management",
+  "topic": "Finance and accounts",
+  "subtopic": "Break-even analysis",
+  "difficulty": "EASY",
+  "qType": "STRUCTURED",
+  "maxMarks": 4,
+  "title": "Break-even analysis: A bakery has fixed costs of $8000 per month. Each loaf costs $6 to mak",
+  "text": "A bakery has fixed costs of $8000 per month. Each loaf costs $6 to make (variable cost) and sells for $14.\n(a) Calculate the contribution per loaf. [1]\n(b) Calculate the break-even output. [2]\n(c) State what happens to profit when sales exceed this output. [1]",
+  "answer": "(a) $8 (b) 1000 loaves",
+  "markScheme": "(a) BP1 (1): 14 − 6 = $8\n(b) BP1 (1): fixed costs ÷ contribution = 8000 ÷ 8\nBP2 (1): 1000 loaves\n(c) BP1 (1): the business makes a profit",
+  "commandTerms": [
+   "Calculate",
+   "State"
+  ],
+  "calculator": true,
+  "criteria": {
+   "A": 3,
+   "D": 1
+  },
+  "criterion": "A"
+ },
+ {
+  "id": "BUS-102",
+  "subject": "Business Management",
+  "topic": "Finance and accounts",
+  "subtopic": "Profit margins",
+  "difficulty": "EASY",
+  "qType": "STRUCTURED",
+  "maxMarks": 4,
+  "title": "Profit margins: A company's sales revenue is $450000, cost of sales $270000 and other ",
+  "text": "A company's sales revenue is $450000, cost of sales $270000 and other expenses $90000.\n(a) Calculate gross profit. [1]\n(b) Calculate net profit. [1]\n(c) Calculate the net profit margin, to 1 decimal place. [2]",
+  "answer": "(a) $180000 (b) $90000 (c) 20.0%",
+  "markScheme": "(a) BP1 (1): 450000 − 270000 = $180000\n(b) BP1 (1): 180000 − 90000 = $90000\n(c) BP1 (1): 90000 ÷ 450000 × 100\nBP2 (1): 20.0%",
+  "commandTerms": [
+   "Calculate"
+  ],
+  "calculator": true,
+  "criteria": {
+   "A": 4
+  },
+  "criterion": "A"
+ },
+ {
+  "id": "BUS-104",
+  "subject": "Business Management",
+  "topic": "Human resources",
+  "subtopic": "Labour turnover",
+  "difficulty": "EASY",
+  "qType": "STRUCTURED",
+  "maxMarks": 3,
+  "title": "Labour turnover: A company with an average of 50 employees sees 2 leave in a year. Calc",
+  "text": "A company with an average of 50 employees sees 2 leave in a year. Calculate the labour turnover rate and suggest one reason a business may want it to be low. [3]",
+  "answer": "4.0%",
+  "markScheme": "BP1 (1): 2 ÷ 50 × 100\nBP2 (1): 4.0%\nBP3 (1): lower recruitment and training costs / retains experience",
+  "commandTerms": [
+   "Calculate",
+   "Suggest"
+  ],
+  "calculator": true,
+  "criteria": {
+   "D": 3
+  },
+  "criterion": "D"
+ },
+ {
+  "id": "BUS-105",
+  "subject": "Business Management",
+  "topic": "Marketing",
+  "subtopic": "Market share",
+  "difficulty": "EASY",
+  "qType": "STRUCTURED",
+  "maxMarks": 3,
+  "title": "Market share: The total sales in a market are $800 million. A firm's sales are $240 ",
+  "text": "The total sales in a market are $800 million. A firm's sales are $240 million. Calculate its market share and explain one advantage of a high market share. [3]",
+  "answer": "30%",
+  "markScheme": "BP1 (1): 240 ÷ 800 × 100\nBP2 (1): 30%\nBP3 (1): more bargaining power / economies of scale / brand recognition",
+  "commandTerms": [
+   "Calculate",
+   "Explain"
+  ],
+  "calculator": false,
+  "criteria": {
+   "D": 3
+  },
+  "criterion": "D"
+ },
+ {
+  "id": "BUS-107",
+  "subject": "Business Management",
+  "topic": "Finance and accounts",
+  "subtopic": "Profit margins",
+  "difficulty": "EASY",
+  "qType": "STRUCTURED",
+  "maxMarks": 4,
+  "title": "Profit margins: A company's sales revenue is $900000, cost of sales $450000 and other ",
+  "text": "A company's sales revenue is $900000, cost of sales $450000 and other expenses $135000.\n(a) Calculate gross profit. [1]\n(b) Calculate net profit. [1]\n(c) Calculate the net profit margin, to 1 decimal place. [2]",
+  "answer": "(a) $450000 (b) $315000 (c) 35.0%",
+  "markScheme": "(a) BP1 (1): 900000 − 450000 = $450000\n(b) BP1 (1): 450000 − 135000 = $315000\n(c) BP1 (1): 315000 ÷ 900000 × 100\nBP2 (1): 35.0%",
+  "commandTerms": [
+   "Calculate"
+  ],
+  "calculator": true,
+  "criteria": {
+   "A": 4
+  },
+  "criterion": "A"
+ },
+ {
+  "id": "BUS-108",
+  "subject": "Business Management",
+  "topic": "Finance and accounts",
+  "subtopic": "Liquidity: current ratio",
+  "difficulty": "EASY",
+  "qType": "STRUCTURED",
+  "maxMarks": 3,
+  "title": "Liquidity: current ratio: A firm has current assets of $90000 and current liabilities of $20000.",
+  "text": "A firm has current assets of $90000 and current liabilities of $20000.\n(a) Calculate the current ratio to 2 decimal places. [2]\n(b) Comment on whether the firm can easily pay its short-term debts. [1]",
+  "answer": "(a) 4.50",
+  "markScheme": "(a) BP1 (1): 90000 ÷ 20000\nBP2 (1): 4.50 : 1\n(b) BP1 (1): ratio above about 1.5–2: it should be able to cover short-term debts",
+  "commandTerms": [
+   "Calculate",
+   "Comment"
+  ],
+  "calculator": true,
+  "criteria": {
+   "A": 2,
+   "D": 1
+  },
+  "criterion": "A"
+ },
+ {
+  "id": "BUS-109",
+  "subject": "Business Management",
+  "topic": "Human resources",
+  "subtopic": "Labour turnover",
+  "difficulty": "EASY",
+  "qType": "STRUCTURED",
+  "maxMarks": 3,
+  "title": "Labour turnover: A company with an average of 50 employees sees 10 leave in a year. Cal",
+  "text": "A company with an average of 50 employees sees 10 leave in a year. Calculate the labour turnover rate and suggest one reason a business may want it to be low. [3]",
+  "answer": "20.0%",
+  "markScheme": "BP1 (1): 10 ÷ 50 × 100\nBP2 (1): 20.0%\nBP3 (1): lower recruitment and training costs / retains experience",
+  "commandTerms": [
+   "Calculate",
+   "Suggest"
+  ],
+  "calculator": true,
+  "criteria": {
+   "D": 3
+  },
+  "criterion": "D"
+ },
+ {
+  "id": "BUS-110",
+  "subject": "Business Management",
+  "topic": "Marketing",
+  "subtopic": "Market share",
+  "difficulty": "EASY",
+  "qType": "STRUCTURED",
+  "maxMarks": 3,
+  "title": "Market share: The total sales in a market are $400 million. A firm's sales are $140 ",
+  "text": "The total sales in a market are $400 million. A firm's sales are $140 million. Calculate its market share and explain one advantage of a high market share. [3]",
+  "answer": "35%",
+  "markScheme": "BP1 (1): 140 ÷ 400 × 100\nBP2 (1): 35%\nBP3 (1): more bargaining power / economies of scale / brand recognition",
+  "commandTerms": [
+   "Calculate",
+   "Explain"
+  ],
+  "calculator": false,
+  "criteria": {
+   "D": 3
+  },
+  "criterion": "D"
+ },
+ {
+  "id": "BUS-114",
+  "subject": "Business Management",
+  "topic": "Human resources",
+  "subtopic": "Labour turnover",
+  "difficulty": "EASY",
+  "qType": "STRUCTURED",
+  "maxMarks": 3,
+  "title": "Labour turnover: A company with an average of 200 employees sees 2 leave in a year. Cal",
+  "text": "A company with an average of 200 employees sees 2 leave in a year. Calculate the labour turnover rate and suggest one reason a business may want it to be low. [3]",
+  "answer": "1.0%",
+  "markScheme": "BP1 (1): 2 ÷ 200 × 100\nBP2 (1): 1.0%\nBP3 (1): lower recruitment and training costs / retains experience",
+  "commandTerms": [
+   "Calculate",
+   "Suggest"
+  ],
+  "calculator": true,
+  "criteria": {
+   "D": 3
+  },
+  "criterion": "D"
+ },
+ {
+  "id": "BUS-116",
+  "subject": "Business Management",
+  "topic": "Finance and accounts",
+  "subtopic": "Break-even analysis",
+  "difficulty": "EASY",
+  "qType": "STRUCTURED",
+  "maxMarks": 4,
+  "title": "Break-even analysis: A bakery has fixed costs of $3000 per month. Each loaf costs $8 to mak",
+  "text": "A bakery has fixed costs of $3000 per month. Each loaf costs $8 to make (variable cost) and sells for $12.\n(a) Calculate the contribution per loaf. [1]\n(b) Calculate the break-even output. [2]\n(c) State what happens to profit when sales exceed this output. [1]",
+  "answer": "(a) $4 (b) 750.0 loaves",
+  "markScheme": "(a) BP1 (1): 12 − 8 = $4\n(b) BP1 (1): fixed costs ÷ contribution = 3000 ÷ 4\nBP2 (1): 750.0 loaves\n(c) BP1 (1): the business makes a profit",
+  "commandTerms": [
+   "Calculate",
+   "State"
+  ],
+  "calculator": true,
+  "criteria": {
+   "A": 3,
+   "D": 1
+  },
+  "criterion": "A"
+ },
+ {
+  "id": "BUS-117",
+  "subject": "Business Management",
+  "topic": "Finance and accounts",
+  "subtopic": "Profit margins",
+  "difficulty": "EASY",
+  "qType": "STRUCTURED",
+  "maxMarks": 4,
+  "title": "Profit margins: A company's sales revenue is $900000, cost of sales $540000 and other ",
+  "text": "A company's sales revenue is $900000, cost of sales $540000 and other expenses $90000.\n(a) Calculate gross profit. [1]\n(b) Calculate net profit. [1]\n(c) Calculate the net profit margin, to 1 decimal place. [2]",
+  "answer": "(a) $360000 (b) $270000 (c) 30.0%",
+  "markScheme": "(a) BP1 (1): 900000 − 540000 = $360000\n(b) BP1 (1): 360000 − 90000 = $270000\n(c) BP1 (1): 270000 ÷ 900000 × 100\nBP2 (1): 30.0%",
+  "commandTerms": [
+   "Calculate"
+  ],
+  "calculator": true,
+  "criteria": {
+   "A": 4
+  },
+  "criterion": "A"
+ },
+ {
+  "id": "BUS-123",
+  "subject": "Business Management",
+  "topic": "Finance and accounts",
+  "subtopic": "Liquidity: current ratio",
+  "difficulty": "EASY",
+  "qType": "STRUCTURED",
+  "maxMarks": 3,
+  "title": "Liquidity: current ratio: A firm has current assets of $60000 and current liabilities of $45000.",
+  "text": "A firm has current assets of $60000 and current liabilities of $45000.\n(a) Calculate the current ratio to 2 decimal places. [2]\n(b) Comment on whether the firm can easily pay its short-term debts. [1]",
+  "answer": "(a) 1.33",
+  "markScheme": "(a) BP1 (1): 60000 ÷ 45000\nBP2 (1): 1.33 : 1\n(b) BP1 (1): ratio is low: the firm may struggle to pay short-term debts",
+  "commandTerms": [
+   "Calculate",
+   "Comment"
+  ],
+  "calculator": true,
+  "criteria": {
+   "A": 2,
+   "D": 1
+  },
+  "criterion": "A"
+ },
+ {
+  "id": "BUS-126",
+  "subject": "Business Management",
+  "topic": "Finance and accounts",
+  "subtopic": "Break-even analysis",
+  "difficulty": "EASY",
+  "qType": "STRUCTURED",
+  "maxMarks": 4,
+  "title": "Break-even analysis: A bakery has fixed costs of $12000 per month. Each loaf costs $8 to ma",
+  "text": "A bakery has fixed costs of $12000 per month. Each loaf costs $8 to make (variable cost) and sells for $16.\n(a) Calculate the contribution per loaf. [1]\n(b) Calculate the break-even output. [2]\n(c) State what happens to profit when sales exceed this output. [1]",
+  "answer": "(a) $8 (b) 1500 loaves",
+  "markScheme": "(a) BP1 (1): 16 − 8 = $8\n(b) BP1 (1): fixed costs ÷ contribution = 12000 ÷ 8\nBP2 (1): 1500 loaves\n(c) BP1 (1): the business makes a profit",
+  "commandTerms": [
+   "Calculate",
+   "State"
+  ],
+  "calculator": true,
+  "criteria": {
+   "A": 3,
+   "D": 1
+  },
+  "criterion": "A"
+ },
+ {
+  "id": "BUS-127",
+  "subject": "Business Management",
+  "topic": "Finance and accounts",
+  "subtopic": "Profit margins",
+  "difficulty": "EASY",
+  "qType": "STRUCTURED",
+  "maxMarks": 4,
+  "title": "Profit margins: A company's sales revenue is $120000, cost of sales $72000 and other e",
+  "text": "A company's sales revenue is $120000, cost of sales $72000 and other expenses $12000.\n(a) Calculate gross profit. [1]\n(b) Calculate net profit. [1]\n(c) Calculate the net profit margin, to 1 decimal place. [2]",
+  "answer": "(a) $48000 (b) $36000 (c) 30.0%",
+  "markScheme": "(a) BP1 (1): 120000 − 72000 = $48000\n(b) BP1 (1): 48000 − 12000 = $36000\n(c) BP1 (1): 36000 ÷ 120000 × 100\nBP2 (1): 30.0%",
+  "commandTerms": [
+   "Calculate"
+  ],
+  "calculator": true,
+  "criteria": {
+   "A": 4
+  },
+  "criterion": "A"
+ },
+ {
+  "id": "BUS-128",
+  "subject": "Business Management",
+  "topic": "Finance and accounts",
+  "subtopic": "Liquidity: current ratio",
+  "difficulty": "EASY",
+  "qType": "STRUCTURED",
+  "maxMarks": 3,
+  "title": "Liquidity: current ratio: A firm has current assets of $120000 and current liabilities of $45000",
+  "text": "A firm has current assets of $120000 and current liabilities of $45000.\n(a) Calculate the current ratio to 2 decimal places. [2]\n(b) Comment on whether the firm can easily pay its short-term debts. [1]",
+  "answer": "(a) 2.67",
+  "markScheme": "(a) BP1 (1): 120000 ÷ 45000\nBP2 (1): 2.67 : 1\n(b) BP1 (1): ratio above about 1.5–2: it should be able to cover short-term debts",
+  "commandTerms": [
+   "Calculate",
+   "Comment"
+  ],
+  "calculator": true,
+  "criteria": {
+   "A": 2,
+   "D": 1
+  },
+  "criterion": "A"
+ },
+ {
+  "id": "BUS-129",
+  "subject": "Business Management",
+  "topic": "Human resources",
+  "subtopic": "Labour turnover",
+  "difficulty": "EASY",
+  "qType": "STRUCTURED",
+  "maxMarks": 3,
+  "title": "Labour turnover: A company with an average of 200 employees sees 16 leave in a year. Ca",
+  "text": "A company with an average of 200 employees sees 16 leave in a year. Calculate the labour turnover rate and suggest one reason a business may want it to be low. [3]",
+  "answer": "8.0%",
+  "markScheme": "BP1 (1): 16 ÷ 200 × 100\nBP2 (1): 8.0%\nBP3 (1): lower recruitment and training costs / retains experience",
+  "commandTerms": [
+   "Calculate",
+   "Suggest"
+  ],
+  "calculator": true,
+  "criteria": {
+   "D": 3
+  },
+  "criterion": "D"
+ },
+ {
+  "id": "BUS-131",
+  "subject": "Business Management",
+  "topic": "Finance and accounts",
+  "subtopic": "Break-even analysis",
+  "difficulty": "EASY",
+  "qType": "STRUCTURED",
+  "maxMarks": 4,
+  "title": "Break-even analysis: A bakery has fixed costs of $3000 per month. Each loaf costs $8 to mak",
+  "text": "A bakery has fixed costs of $3000 per month. Each loaf costs $8 to make (variable cost) and sells for $14.\n(a) Calculate the contribution per loaf. [1]\n(b) Calculate the break-even output. [2]\n(c) State what happens to profit when sales exceed this output. [1]",
+  "answer": "(a) $6 (b) 500.0 loaves",
+  "markScheme": "(a) BP1 (1): 14 − 8 = $6\n(b) BP1 (1): fixed costs ÷ contribution = 3000 ÷ 6\nBP2 (1): 500.0 loaves\n(c) BP1 (1): the business makes a profit",
+  "commandTerms": [
+   "Calculate",
+   "State"
+  ],
+  "calculator": true,
+  "criteria": {
+   "A": 3,
+   "D": 1
+  },
+  "criterion": "A"
+ },
+ {
+  "id": "BUS-132",
+  "subject": "Business Management",
+  "topic": "Finance and accounts",
+  "subtopic": "Profit margins",
+  "difficulty": "EASY",
+  "qType": "STRUCTURED",
+  "maxMarks": 4,
+  "title": "Profit margins: A company's sales revenue is $80000, cost of sales $52000 and other ex",
+  "text": "A company's sales revenue is $80000, cost of sales $52000 and other expenses $16000.\n(a) Calculate gross profit. [1]\n(b) Calculate net profit. [1]\n(c) Calculate the net profit margin, to 1 decimal place. [2]",
+  "answer": "(a) $28000 (b) $12000 (c) 15.0%",
+  "markScheme": "(a) BP1 (1): 80000 − 52000 = $28000\n(b) BP1 (1): 28000 − 16000 = $12000\n(c) BP1 (1): 12000 ÷ 80000 × 100\nBP2 (1): 15.0%",
+  "commandTerms": [
+   "Calculate"
+  ],
+  "calculator": true,
+  "criteria": {
+   "A": 4
+  },
+  "criterion": "A"
+ },
+ {
+  "id": "BUS-133",
+  "subject": "Business Management",
+  "topic": "Finance and accounts",
+  "subtopic": "Liquidity: current ratio",
+  "difficulty": "EASY",
+  "qType": "STRUCTURED",
+  "maxMarks": 3,
+  "title": "Liquidity: current ratio: A firm has current assets of $120000 and current liabilities of $30000",
+  "text": "A firm has current assets of $120000 and current liabilities of $30000.\n(a) Calculate the current ratio to 2 decimal places. [2]\n(b) Comment on whether the firm can easily pay its short-term debts. [1]",
+  "answer": "(a) 4.00",
+  "markScheme": "(a) BP1 (1): 120000 ÷ 30000\nBP2 (1): 4.00 : 1\n(b) BP1 (1): ratio above about 1.5–2: it should be able to cover short-term debts",
+  "commandTerms": [
+   "Calculate",
+   "Comment"
+  ],
+  "calculator": true,
+  "criteria": {
+   "A": 2,
+   "D": 1
+  },
+  "criterion": "A"
+ },
+ {
+  "id": "BUS-136",
+  "subject": "Business Management",
+  "topic": "Finance and accounts",
+  "subtopic": "Break-even analysis",
+  "difficulty": "EASY",
+  "qType": "STRUCTURED",
+  "maxMarks": 4,
+  "title": "Break-even analysis: A bakery has fixed costs of $12000 per month. Each loaf costs $6 to ma",
+  "text": "A bakery has fixed costs of $12000 per month. Each loaf costs $6 to make (variable cost) and sells for $9.\n(a) Calculate the contribution per loaf. [1]\n(b) Calculate the break-even output. [2]\n(c) State what happens to profit when sales exceed this output. [1]",
+  "answer": "(a) $3 (b) 4000 loaves",
+  "markScheme": "(a) BP1 (1): 9 − 6 = $3\n(b) BP1 (1): fixed costs ÷ contribution = 12000 ÷ 3\nBP2 (1): 4000 loaves\n(c) BP1 (1): the business makes a profit",
+  "commandTerms": [
+   "Calculate",
+   "State"
+  ],
+  "calculator": true,
+  "criteria": {
+   "A": 3,
+   "D": 1
+  },
+  "criterion": "A"
+ },
+ {
+  "id": "BUS-139",
+  "subject": "Business Management",
+  "topic": "Human resources",
+  "subtopic": "Labour turnover",
+  "difficulty": "EASY",
+  "qType": "STRUCTURED",
+  "maxMarks": 3,
+  "title": "Labour turnover: A company with an average of 50 employees sees 4 leave in a year. Calc",
+  "text": "A company with an average of 50 employees sees 4 leave in a year. Calculate the labour turnover rate and suggest one reason a business may want it to be low. [3]",
+  "answer": "8.0%",
+  "markScheme": "BP1 (1): 4 ÷ 50 × 100\nBP2 (1): 8.0%\nBP3 (1): lower recruitment and training costs / retains experience",
+  "commandTerms": [
+   "Calculate",
+   "Suggest"
+  ],
+  "calculator": true,
+  "criteria": {
+   "D": 3
+  },
+  "criterion": "D"
+ },
+ {
+  "id": "BUS-141",
+  "subject": "Business Management",
+  "topic": "Finance and accounts",
+  "subtopic": "Break-even analysis",
+  "difficulty": "EASY",
+  "qType": "STRUCTURED",
+  "maxMarks": 4,
+  "title": "Break-even analysis: A bakery has fixed costs of $12000 per month. Each loaf costs $10 to m",
+  "text": "A bakery has fixed costs of $12000 per month. Each loaf costs $10 to make (variable cost) and sells for $14.\n(a) Calculate the contribution per loaf. [1]\n(b) Calculate the break-even output. [2]\n(c) State what happens to profit when sales exceed this output. [1]",
+  "answer": "(a) $4 (b) 3000 loaves",
+  "markScheme": "(a) BP1 (1): 14 − 10 = $4\n(b) BP1 (1): fixed costs ÷ contribution = 12000 ÷ 4\nBP2 (1): 3000 loaves\n(c) BP1 (1): the business makes a profit",
+  "commandTerms": [
+   "Calculate",
+   "State"
+  ],
+  "calculator": true,
+  "criteria": {
+   "A": 3,
+   "D": 1
+  },
+  "criterion": "A"
+ },
+ {
+  "id": "BUS-142",
+  "subject": "Business Management",
+  "topic": "Finance and accounts",
+  "subtopic": "Profit margins",
+  "difficulty": "EASY",
+  "qType": "STRUCTURED",
+  "maxMarks": 4,
+  "title": "Profit margins: A company's sales revenue is $900000, cost of sales $360000 and other ",
+  "text": "A company's sales revenue is $900000, cost of sales $360000 and other expenses $180000.\n(a) Calculate gross profit. [1]\n(b) Calculate net profit. [1]\n(c) Calculate the net profit margin, to 1 decimal place. [2]",
+  "answer": "(a) $540000 (b) $360000 (c) 40.0%",
+  "markScheme": "(a) BP1 (1): 900000 − 360000 = $540000\n(b) BP1 (1): 540000 − 180000 = $360000\n(c) BP1 (1): 360000 ÷ 900000 × 100\nBP2 (1): 40.0%",
+  "commandTerms": [
+   "Calculate"
+  ],
+  "calculator": true,
+  "criteria": {
+   "A": 4
+  },
+  "criterion": "A"
+ },
+ {
+  "id": "BUS-144",
+  "subject": "Business Management",
+  "topic": "Human resources",
+  "subtopic": "Labour turnover",
+  "difficulty": "EASY",
+  "qType": "STRUCTURED",
+  "maxMarks": 3,
+  "title": "Labour turnover: A company with an average of 120 employees sees 10 leave in a year. Ca",
+  "text": "A company with an average of 120 employees sees 10 leave in a year. Calculate the labour turnover rate and suggest one reason a business may want it to be low. [3]",
+  "answer": "8.3%",
+  "markScheme": "BP1 (1): 10 ÷ 120 × 100\nBP2 (1): 8.3%\nBP3 (1): lower recruitment and training costs / retains experience",
+  "commandTerms": [
+   "Calculate",
+   "Suggest"
+  ],
+  "calculator": true,
+  "criteria": {
+   "D": 3
+  },
+  "criterion": "D"
+ },
+ {
+  "id": "BUS-145",
+  "subject": "Business Management",
+  "topic": "Marketing",
+  "subtopic": "Market share",
+  "difficulty": "EASY",
+  "qType": "STRUCTURED",
+  "maxMarks": 3,
+  "title": "Market share: The total sales in a market are $200 million. A firm's sales are $40 m",
+  "text": "The total sales in a market are $200 million. A firm's sales are $40 million. Calculate its market share and explain one advantage of a high market share. [3]",
+  "answer": "20%",
+  "markScheme": "BP1 (1): 40 ÷ 200 × 100\nBP2 (1): 20%\nBP3 (1): more bargaining power / economies of scale / brand recognition",
+  "commandTerms": [
+   "Calculate",
+   "Explain"
+  ],
+  "calculator": false,
+  "criteria": {
+   "D": 3
+  },
+  "criterion": "D"
+ },
+ {
+  "id": "BUS-147",
+  "subject": "Business Management",
+  "topic": "Finance and accounts",
+  "subtopic": "Profit margins",
+  "difficulty": "EASY",
+  "qType": "STRUCTURED",
+  "maxMarks": 4,
+  "title": "Profit margins: A company's sales revenue is $120000, cost of sales $78000 and other e",
+  "text": "A company's sales revenue is $120000, cost of sales $78000 and other expenses $18000.\n(a) Calculate gross profit. [1]\n(b) Calculate net profit. [1]\n(c) Calculate the net profit margin, to 1 decimal place. [2]",
+  "answer": "(a) $42000 (b) $24000 (c) 20.0%",
+  "markScheme": "(a) BP1 (1): 120000 − 78000 = $42000\n(b) BP1 (1): 42000 − 18000 = $24000\n(c) BP1 (1): 24000 ÷ 120000 × 100\nBP2 (1): 20.0%",
+  "commandTerms": [
+   "Calculate"
+  ],
+  "calculator": true,
+  "criteria": {
+   "A": 4
+  },
+  "criterion": "A"
+ },
+ {
+  "id": "BUS-156",
+  "subject": "Business Management",
+  "topic": "Finance and accounts",
+  "subtopic": "Break-even analysis",
+  "difficulty": "MEDIUM",
+  "qType": "STRUCTURED",
+  "maxMarks": 4,
+  "title": "Break-even analysis: A bakery has fixed costs of $3000 per month. Each loaf costs $10 to ma",
+  "text": "A bakery has fixed costs of $3000 per month. Each loaf costs $10 to make (variable cost) and sells for $15.\n(a) Calculate the contribution per loaf. [1]\n(b) Calculate the break-even output. [2]\n(c) State what happens to profit when sales exceed this output. [1]",
+  "answer": "(a) $5 (b) 600.0 loaves",
+  "markScheme": "(a) BP1 (1): 15 − 10 = $5\n(b) BP1 (1): fixed costs ÷ contribution = 3000 ÷ 5\nBP2 (1): 600.0 loaves\n(c) BP1 (1): the business makes a profit",
+  "commandTerms": [
+   "Calculate",
+   "State"
+  ],
+  "calculator": true,
+  "criteria": {
+   "A": 3,
+   "D": 1
+  },
+  "criterion": "A"
+ },
+ {
+  "id": "BUS-157",
+  "subject": "Business Management",
+  "topic": "Finance and accounts",
+  "subtopic": "Profit margins",
+  "difficulty": "MEDIUM",
+  "qType": "STRUCTURED",
+  "maxMarks": 4,
+  "title": "Profit margins: A company's sales revenue is $80000, cost of sales $32000 and other ex",
+  "text": "A company's sales revenue is $80000, cost of sales $32000 and other expenses $8000.\n(a) Calculate gross profit. [1]\n(b) Calculate net profit. [1]\n(c) Calculate the net profit margin, to 1 decimal place. [2]",
+  "answer": "(a) $48000 (b) $40000 (c) 50.0%",
+  "markScheme": "(a) BP1 (1): 80000 − 32000 = $48000\n(b) BP1 (1): 48000 − 8000 = $40000\n(c) BP1 (1): 40000 ÷ 80000 × 100\nBP2 (1): 50.0%",
+  "commandTerms": [
+   "Calculate"
+  ],
+  "calculator": true,
+  "criteria": {
+   "A": 4
+  },
+  "criterion": "A"
+ },
+ {
+  "id": "BUS-161",
+  "subject": "Business Management",
+  "topic": "Finance and accounts",
+  "subtopic": "Break-even analysis",
+  "difficulty": "MEDIUM",
+  "qType": "STRUCTURED",
+  "maxMarks": 4,
+  "title": "Break-even analysis: A bakery has fixed costs of $8000 per month. Each loaf costs $8 to mak",
+  "text": "A bakery has fixed costs of $8000 per month. Each loaf costs $8 to make (variable cost) and sells for $16.\n(a) Calculate the contribution per loaf. [1]\n(b) Calculate the break-even output. [2]\n(c) State what happens to profit when sales exceed this output. [1]",
+  "answer": "(a) $8 (b) 1000 loaves",
+  "markScheme": "(a) BP1 (1): 16 − 8 = $8\n(b) BP1 (1): fixed costs ÷ contribution = 8000 ÷ 8\nBP2 (1): 1000 loaves\n(c) BP1 (1): the business makes a profit",
+  "commandTerms": [
+   "Calculate",
+   "State"
+  ],
+  "calculator": true,
+  "criteria": {
+   "A": 3,
+   "D": 1
+  },
+  "criterion": "A"
+ },
+ {
+  "id": "BUS-165",
+  "subject": "Business Management",
+  "topic": "Marketing",
+  "subtopic": "Market share",
+  "difficulty": "MEDIUM",
+  "qType": "STRUCTURED",
+  "maxMarks": 3,
+  "title": "Market share: The total sales in a market are $400 million. A firm's sales are $80 m",
+  "text": "The total sales in a market are $400 million. A firm's sales are $80 million. Calculate its market share and explain one advantage of a high market share. [3]",
+  "answer": "20%",
+  "markScheme": "BP1 (1): 80 ÷ 400 × 100\nBP2 (1): 20%\nBP3 (1): more bargaining power / economies of scale / brand recognition",
+  "commandTerms": [
+   "Calculate",
+   "Explain"
+  ],
+  "calculator": false,
+  "criteria": {
+   "D": 3
+  },
+  "criterion": "D"
+ },
+ {
+  "id": "BUS-166",
+  "subject": "Business Management",
+  "topic": "Finance and accounts",
+  "subtopic": "Break-even analysis",
+  "difficulty": "MEDIUM",
+  "qType": "STRUCTURED",
+  "maxMarks": 4,
+  "title": "Break-even analysis: A bakery has fixed costs of $12000 per month. Each loaf costs $4 to ma",
+  "text": "A bakery has fixed costs of $12000 per month. Each loaf costs $4 to make (variable cost) and sells for $10.\n(a) Calculate the contribution per loaf. [1]\n(b) Calculate the break-even output. [2]\n(c) State what happens to profit when sales exceed this output. [1]",
+  "answer": "(a) $6 (b) 2000 loaves",
+  "markScheme": "(a) BP1 (1): 10 − 4 = $6\n(b) BP1 (1): fixed costs ÷ contribution = 12000 ÷ 6\nBP2 (1): 2000 loaves\n(c) BP1 (1): the business makes a profit",
+  "commandTerms": [
+   "Calculate",
+   "State"
+  ],
+  "calculator": true,
+  "criteria": {
+   "A": 3,
+   "D": 1
+  },
+  "criterion": "A"
+ },
+ {
+  "id": "BUS-171",
+  "subject": "Business Management",
+  "topic": "Finance and accounts",
+  "subtopic": "Break-even analysis",
+  "difficulty": "MEDIUM",
+  "qType": "STRUCTURED",
+  "maxMarks": 4,
+  "title": "Break-even analysis: A bakery has fixed costs of $3000 per month. Each loaf costs $4 to mak",
+  "text": "A bakery has fixed costs of $3000 per month. Each loaf costs $4 to make (variable cost) and sells for $8.\n(a) Calculate the contribution per loaf. [1]\n(b) Calculate the break-even output. [2]\n(c) State what happens to profit when sales exceed this output. [1]",
+  "answer": "(a) $4 (b) 750.0 loaves",
+  "markScheme": "(a) BP1 (1): 8 − 4 = $4\n(b) BP1 (1): fixed costs ÷ contribution = 3000 ÷ 4\nBP2 (1): 750.0 loaves\n(c) BP1 (1): the business makes a profit",
+  "commandTerms": [
+   "Calculate",
+   "State"
+  ],
+  "calculator": true,
+  "criteria": {
+   "A": 3,
+   "D": 1
+  },
+  "criterion": "A"
+ },
+ {
+  "id": "BUS-172",
+  "subject": "Business Management",
+  "topic": "Finance and accounts",
+  "subtopic": "Profit margins",
+  "difficulty": "MEDIUM",
+  "qType": "STRUCTURED",
+  "maxMarks": 4,
+  "title": "Profit margins: A company's sales revenue is $80000, cost of sales $52000 and other ex",
+  "text": "A company's sales revenue is $80000, cost of sales $52000 and other expenses $8000.\n(a) Calculate gross profit. [1]\n(b) Calculate net profit. [1]\n(c) Calculate the net profit margin, to 1 decimal place. [2]",
+  "answer": "(a) $28000 (b) $20000 (c) 25.0%",
+  "markScheme": "(a) BP1 (1): 80000 − 52000 = $28000\n(b) BP1 (1): 28000 − 8000 = $20000\n(c) BP1 (1): 20000 ÷ 80000 × 100\nBP2 (1): 25.0%",
+  "commandTerms": [
+   "Calculate"
+  ],
+  "calculator": true,
+  "criteria": {
+   "A": 4
+  },
+  "criterion": "A"
+ },
+ {
+  "id": "BUS-176",
+  "subject": "Business Management",
+  "topic": "Finance and accounts",
+  "subtopic": "Break-even analysis",
+  "difficulty": "MEDIUM",
+  "qType": "STRUCTURED",
+  "maxMarks": 4,
+  "title": "Break-even analysis: A bakery has fixed costs of $8000 per month. Each loaf costs $10 to ma",
+  "text": "A bakery has fixed costs of $8000 per month. Each loaf costs $10 to make (variable cost) and sells for $15.\n(a) Calculate the contribution per loaf. [1]\n(b) Calculate the break-even output. [2]\n(c) State what happens to profit when sales exceed this output. [1]",
+  "answer": "(a) $5 (b) 1600 loaves",
+  "markScheme": "(a) BP1 (1): 15 − 10 = $5\n(b) BP1 (1): fixed costs ÷ contribution = 8000 ÷ 5\nBP2 (1): 1600 loaves\n(c) BP1 (1): the business makes a profit",
+  "commandTerms": [
+   "Calculate",
+   "State"
+  ],
+  "calculator": true,
+  "criteria": {
+   "A": 3,
+   "D": 1
+  },
+  "criterion": "A"
+ },
+ {
+  "id": "BUS-177",
+  "subject": "Business Management",
+  "topic": "Finance and accounts",
+  "subtopic": "Profit margins",
+  "difficulty": "MEDIUM",
+  "qType": "STRUCTURED",
+  "maxMarks": 4,
+  "title": "Profit margins: A company's sales revenue is $900000, cost of sales $450000 and other ",
+  "text": "A company's sales revenue is $900000, cost of sales $450000 and other expenses $180000.\n(a) Calculate gross profit. [1]\n(b) Calculate net profit. [1]\n(c) Calculate the net profit margin, to 1 decimal place. [2]",
+  "answer": "(a) $450000 (b) $270000 (c) 30.0%",
+  "markScheme": "(a) BP1 (1): 900000 − 450000 = $450000\n(b) BP1 (1): 450000 − 180000 = $270000\n(c) BP1 (1): 270000 ÷ 900000 × 100\nBP2 (1): 30.0%",
+  "commandTerms": [
+   "Calculate"
+  ],
+  "calculator": true,
+  "criteria": {
+   "A": 4
+  },
+  "criterion": "A"
+ },
+ {
+  "id": "BUS-179",
+  "subject": "Business Management",
+  "topic": "Human resources",
+  "subtopic": "Labour turnover",
+  "difficulty": "MEDIUM",
+  "qType": "STRUCTURED",
+  "maxMarks": 3,
+  "title": "Labour turnover: A company with an average of 120 employees sees 6 leave in a year. Cal",
+  "text": "A company with an average of 120 employees sees 6 leave in a year. Calculate the labour turnover rate and suggest one reason a business may want it to be low. [3]",
+  "answer": "5.0%",
+  "markScheme": "BP1 (1): 6 ÷ 120 × 100\nBP2 (1): 5.0%\nBP3 (1): lower recruitment and training costs / retains experience",
+  "commandTerms": [
+   "Calculate",
+   "Suggest"
+  ],
+  "calculator": true,
+  "criteria": {
+   "D": 3
+  },
+  "criterion": "D"
+ },
+ {
+  "id": "BUS-181",
+  "subject": "Business Management",
+  "topic": "Finance and accounts",
+  "subtopic": "Break-even analysis",
+  "difficulty": "MEDIUM",
+  "qType": "STRUCTURED",
+  "maxMarks": 4,
+  "title": "Break-even analysis: A bakery has fixed costs of $8000 per month. Each loaf costs $4 to mak",
+  "text": "A bakery has fixed costs of $8000 per month. Each loaf costs $4 to make (variable cost) and sells for $7.\n(a) Calculate the contribution per loaf. [1]\n(b) Calculate the break-even output. [2]\n(c) State what happens to profit when sales exceed this output. [1]",
+  "answer": "(a) $3 (b) 2667 loaves",
+  "markScheme": "(a) BP1 (1): 7 − 4 = $3\n(b) BP1 (1): fixed costs ÷ contribution = 8000 ÷ 3\nBP2 (1): 2667 loaves\n(c) BP1 (1): the business makes a profit",
+  "commandTerms": [
+   "Calculate",
+   "State"
+  ],
+  "calculator": true,
+  "criteria": {
+   "A": 3,
+   "D": 1
+  },
+  "criterion": "A"
+ },
+ {
+  "id": "BUS-186",
+  "subject": "Business Management",
+  "topic": "Finance and accounts",
+  "subtopic": "Break-even analysis",
+  "difficulty": "MEDIUM",
+  "qType": "STRUCTURED",
+  "maxMarks": 4,
+  "title": "Break-even analysis: A bakery has fixed costs of $8000 per month. Each loaf costs $10 to ma",
+  "text": "A bakery has fixed costs of $8000 per month. Each loaf costs $10 to make (variable cost) and sells for $16.\n(a) Calculate the contribution per loaf. [1]\n(b) Calculate the break-even output. [2]\n(c) State what happens to profit when sales exceed this output. [1]",
+  "answer": "(a) $6 (b) 1333 loaves",
+  "markScheme": "(a) BP1 (1): 16 − 10 = $6\n(b) BP1 (1): fixed costs ÷ contribution = 8000 ÷ 6\nBP2 (1): 1333 loaves\n(c) BP1 (1): the business makes a profit",
+  "commandTerms": [
+   "Calculate",
+   "State"
+  ],
+  "calculator": true,
+  "criteria": {
+   "A": 3,
+   "D": 1
+  },
+  "criterion": "A"
+ },
+ {
+  "id": "BUS-191",
+  "subject": "Business Management",
+  "topic": "Finance and accounts",
+  "subtopic": "Break-even analysis",
+  "difficulty": "MEDIUM",
+  "qType": "STRUCTURED",
+  "maxMarks": 4,
+  "title": "Break-even analysis: A bakery has fixed costs of $3000 per month. Each loaf costs $8 to mak",
+  "text": "A bakery has fixed costs of $3000 per month. Each loaf costs $8 to make (variable cost) and sells for $13.\n(a) Calculate the contribution per loaf. [1]\n(b) Calculate the break-even output. [2]\n(c) State what happens to profit when sales exceed this output. [1]",
+  "answer": "(a) $5 (b) 600.0 loaves",
+  "markScheme": "(a) BP1 (1): 13 − 8 = $5\n(b) BP1 (1): fixed costs ÷ contribution = 3000 ÷ 5\nBP2 (1): 600.0 loaves\n(c) BP1 (1): the business makes a profit",
+  "commandTerms": [
+   "Calculate",
+   "State"
+  ],
+  "calculator": true,
+  "criteria": {
+   "A": 3,
+   "D": 1
+  },
+  "criterion": "A"
+ },
+ {
+  "id": "BUS-197",
+  "subject": "Business Management",
+  "topic": "Finance and accounts",
+  "subtopic": "Profit margins",
+  "difficulty": "MEDIUM",
+  "qType": "STRUCTURED",
+  "maxMarks": 4,
+  "title": "Profit margins: A company's sales revenue is $200000, cost of sales $120000 and other ",
+  "text": "A company's sales revenue is $200000, cost of sales $120000 and other expenses $40000.\n(a) Calculate gross profit. [1]\n(b) Calculate net profit. [1]\n(c) Calculate the net profit margin, to 1 decimal place. [2]",
+  "answer": "(a) $80000 (b) $40000 (c) 20.0%",
+  "markScheme": "(a) BP1 (1): 200000 − 120000 = $80000\n(b) BP1 (1): 80000 − 40000 = $40000\n(c) BP1 (1): 40000 ÷ 200000 × 100\nBP2 (1): 20.0%",
+  "commandTerms": [
+   "Calculate"
+  ],
+  "calculator": true,
+  "criteria": {
+   "A": 4
+  },
+  "criterion": "A"
+ },
+ {
+  "id": "BUS-201",
+  "subject": "Business Management",
+  "topic": "Finance and accounts",
+  "subtopic": "Break-even analysis",
+  "difficulty": "MEDIUM",
+  "qType": "STRUCTURED",
+  "maxMarks": 4,
+  "title": "Break-even analysis: A bakery has fixed costs of $3000 per month. Each loaf costs $6 to mak",
+  "text": "A bakery has fixed costs of $3000 per month. Each loaf costs $6 to make (variable cost) and sells for $14.\n(a) Calculate the contribution per loaf. [1]\n(b) Calculate the break-even output. [2]\n(c) State what happens to profit when sales exceed this output. [1]",
+  "answer": "(a) $8 (b) 375.0 loaves",
+  "markScheme": "(a) BP1 (1): 14 − 6 = $8\n(b) BP1 (1): fixed costs ÷ contribution = 3000 ÷ 8\nBP2 (1): 375.0 loaves\n(c) BP1 (1): the business makes a profit",
+  "commandTerms": [
+   "Calculate",
+   "State"
+  ],
+  "calculator": true,
+  "criteria": {
+   "A": 3,
+   "D": 1
+  },
+  "criterion": "A"
+ },
+ {
+  "id": "BUS-202",
+  "subject": "Business Management",
+  "topic": "Finance and accounts",
+  "subtopic": "Profit margins",
+  "difficulty": "MEDIUM",
+  "qType": "STRUCTURED",
+  "maxMarks": 4,
+  "title": "Profit margins: A company's sales revenue is $200000, cost of sales $100000 and other ",
+  "text": "A company's sales revenue is $200000, cost of sales $100000 and other expenses $40000.\n(a) Calculate gross profit. [1]\n(b) Calculate net profit. [1]\n(c) Calculate the net profit margin, to 1 decimal place. [2]",
+  "answer": "(a) $100000 (b) $60000 (c) 30.0%",
+  "markScheme": "(a) BP1 (1): 200000 − 100000 = $100000\n(b) BP1 (1): 100000 − 40000 = $60000\n(c) BP1 (1): 60000 ÷ 200000 × 100\nBP2 (1): 30.0%",
+  "commandTerms": [
+   "Calculate"
+  ],
+  "calculator": true,
+  "criteria": {
+   "A": 4
+  },
+  "criterion": "A"
+ },
+ {
+  "id": "BUS-206",
+  "subject": "Business Management",
+  "topic": "Finance and accounts",
+  "subtopic": "Break-even analysis",
+  "difficulty": "MEDIUM",
+  "qType": "STRUCTURED",
+  "maxMarks": 4,
+  "title": "Break-even analysis: A bakery has fixed costs of $12000 per month. Each loaf costs $6 to ma",
+  "text": "A bakery has fixed costs of $12000 per month. Each loaf costs $6 to make (variable cost) and sells for $12.\n(a) Calculate the contribution per loaf. [1]\n(b) Calculate the break-even output. [2]\n(c) State what happens to profit when sales exceed this output. [1]",
+  "answer": "(a) $6 (b) 2000 loaves",
+  "markScheme": "(a) BP1 (1): 12 − 6 = $6\n(b) BP1 (1): fixed costs ÷ contribution = 12000 ÷ 6\nBP2 (1): 2000 loaves\n(c) BP1 (1): the business makes a profit",
+  "commandTerms": [
+   "Calculate",
+   "State"
+  ],
+  "calculator": true,
+  "criteria": {
+   "A": 3,
+   "D": 1
+  },
+  "criterion": "A"
+ },
+ {
+  "id": "BUS-212",
+  "subject": "Business Management",
+  "topic": "Finance and accounts",
+  "subtopic": "Profit margins",
+  "difficulty": "MEDIUM",
+  "qType": "STRUCTURED",
+  "maxMarks": 4,
+  "title": "Profit margins: A company's sales revenue is $450000, cost of sales $180000 and other ",
+  "text": "A company's sales revenue is $450000, cost of sales $180000 and other expenses $67500.\n(a) Calculate gross profit. [1]\n(b) Calculate net profit. [1]\n(c) Calculate the net profit margin, to 1 decimal place. [2]",
+  "answer": "(a) $270000 (b) $202500 (c) 45.0%",
+  "markScheme": "(a) BP1 (1): 450000 − 180000 = $270000\n(b) BP1 (1): 270000 − 67500 = $202500\n(c) BP1 (1): 202500 ÷ 450000 × 100\nBP2 (1): 45.0%",
+  "commandTerms": [
+   "Calculate"
+  ],
+  "calculator": true,
+  "criteria": {
+   "A": 4
+  },
+  "criterion": "A"
+ },
+ {
+  "id": "BUS-216",
+  "subject": "Business Management",
+  "topic": "Finance and accounts",
+  "subtopic": "Break-even analysis",
+  "difficulty": "MEDIUM",
+  "qType": "STRUCTURED",
+  "maxMarks": 4,
+  "title": "Break-even analysis: A bakery has fixed costs of $5000 per month. Each loaf costs $4 to mak",
+  "text": "A bakery has fixed costs of $5000 per month. Each loaf costs $4 to make (variable cost) and sells for $9.\n(a) Calculate the contribution per loaf. [1]\n(b) Calculate the break-even output. [2]\n(c) State what happens to profit when sales exceed this output. [1]",
+  "answer": "(a) $5 (b) 1000 loaves",
+  "markScheme": "(a) BP1 (1): 9 − 4 = $5\n(b) BP1 (1): fixed costs ÷ contribution = 5000 ÷ 5\nBP2 (1): 1000 loaves\n(c) BP1 (1): the business makes a profit",
+  "commandTerms": [
+   "Calculate",
+   "State"
+  ],
+  "calculator": true,
+  "criteria": {
+   "A": 3,
+   "D": 1
+  },
+  "criterion": "A"
+ },
+ {
+  "id": "BUS-217",
+  "subject": "Business Management",
+  "topic": "Finance and accounts",
+  "subtopic": "Profit margins",
+  "difficulty": "MEDIUM",
+  "qType": "STRUCTURED",
+  "maxMarks": 4,
+  "title": "Profit margins: A company's sales revenue is $450000, cost of sales $225000 and other ",
+  "text": "A company's sales revenue is $450000, cost of sales $225000 and other expenses $45000.\n(a) Calculate gross profit. [1]\n(b) Calculate net profit. [1]\n(c) Calculate the net profit margin, to 1 decimal place. [2]",
+  "answer": "(a) $225000 (b) $180000 (c) 40.0%",
+  "markScheme": "(a) BP1 (1): 450000 − 225000 = $225000\n(b) BP1 (1): 225000 − 45000 = $180000\n(c) BP1 (1): 180000 ÷ 450000 × 100\nBP2 (1): 40.0%",
+  "commandTerms": [
+   "Calculate"
+  ],
+  "calculator": true,
+  "criteria": {
+   "A": 4
+  },
+  "criterion": "A"
+ },
+ {
+  "id": "BUS-221",
+  "subject": "Business Management",
+  "topic": "Finance and accounts",
+  "subtopic": "Break-even analysis",
+  "difficulty": "MEDIUM",
+  "qType": "STRUCTURED",
+  "maxMarks": 4,
+  "title": "Break-even analysis: A bakery has fixed costs of $5000 per month. Each loaf costs $6 to mak",
+  "text": "A bakery has fixed costs of $5000 per month. Each loaf costs $6 to make (variable cost) and sells for $10.\n(a) Calculate the contribution per loaf. [1]\n(b) Calculate the break-even output. [2]\n(c) State what happens to profit when sales exceed this output. [1]",
+  "answer": "(a) $4 (b) 1250 loaves",
+  "markScheme": "(a) BP1 (1): 10 − 6 = $4\n(b) BP1 (1): fixed costs ÷ contribution = 5000 ÷ 4\nBP2 (1): 1250 loaves\n(c) BP1 (1): the business makes a profit",
+  "commandTerms": [
+   "Calculate",
+   "State"
+  ],
+  "calculator": true,
+  "criteria": {
+   "A": 3,
+   "D": 1
+  },
+  "criterion": "A"
+ },
+ {
+  "id": "BUS-224",
+  "subject": "Business Management",
+  "topic": "Human resources",
+  "subtopic": "Labour turnover",
+  "difficulty": "MEDIUM",
+  "qType": "STRUCTURED",
+  "maxMarks": 3,
+  "title": "Labour turnover: A company with an average of 200 employees sees 10 leave in a year. Ca",
+  "text": "A company with an average of 200 employees sees 10 leave in a year. Calculate the labour turnover rate and suggest one reason a business may want it to be low. [3]",
+  "answer": "5.0%",
+  "markScheme": "BP1 (1): 10 ÷ 200 × 100\nBP2 (1): 5.0%\nBP3 (1): lower recruitment and training costs / retains experience",
+  "commandTerms": [
+   "Calculate",
+   "Suggest"
+  ],
+  "calculator": true,
+  "criteria": {
+   "D": 3
+  },
+  "criterion": "D"
+ },
+ {
+  "id": "BUS-226",
+  "subject": "Business Management",
+  "topic": "Finance and accounts",
+  "subtopic": "Break-even analysis",
+  "difficulty": "MEDIUM",
+  "qType": "STRUCTURED",
+  "maxMarks": 4,
+  "title": "Break-even analysis: A bakery has fixed costs of $12000 per month. Each loaf costs $10 to m",
+  "text": "A bakery has fixed costs of $12000 per month. Each loaf costs $10 to make (variable cost) and sells for $18.\n(a) Calculate the contribution per loaf. [1]\n(b) Calculate the break-even output. [2]\n(c) State what happens to profit when sales exceed this output. [1]",
+  "answer": "(a) $8 (b) 1500 loaves",
+  "markScheme": "(a) BP1 (1): 18 − 10 = $8\n(b) BP1 (1): fixed costs ÷ contribution = 12000 ÷ 8\nBP2 (1): 1500 loaves\n(c) BP1 (1): the business makes a profit",
+  "commandTerms": [
+   "Calculate",
+   "State"
+  ],
+  "calculator": true,
+  "criteria": {
+   "A": 3,
+   "D": 1
+  },
+  "criterion": "A"
+ },
+ {
+  "id": "BUS-242",
+  "subject": "Business Management",
+  "topic": "Finance and accounts",
+  "subtopic": "Profit margins",
+  "difficulty": "MEDIUM",
+  "qType": "STRUCTURED",
+  "maxMarks": 4,
+  "title": "Profit margins: A company's sales revenue is $900000, cost of sales $360000 and other ",
+  "text": "A company's sales revenue is $900000, cost of sales $360000 and other expenses $90000.\n(a) Calculate gross profit. [1]\n(b) Calculate net profit. [1]\n(c) Calculate the net profit margin, to 1 decimal place. [2]",
+  "answer": "(a) $540000 (b) $450000 (c) 50.0%",
+  "markScheme": "(a) BP1 (1): 900000 − 360000 = $540000\n(b) BP1 (1): 540000 − 90000 = $450000\n(c) BP1 (1): 450000 ÷ 900000 × 100\nBP2 (1): 50.0%",
+  "commandTerms": [
+   "Calculate"
+  ],
+  "calculator": true,
+  "criteria": {
+   "A": 4
+  },
+  "criterion": "A"
+ },
+ {
+  "id": "BUS-246",
+  "subject": "Business Management",
+  "topic": "Finance and accounts",
+  "subtopic": "Break-even analysis",
+  "difficulty": "MEDIUM",
+  "qType": "STRUCTURED",
+  "maxMarks": 4,
+  "title": "Break-even analysis: A bakery has fixed costs of $5000 per month. Each loaf costs $10 to ma",
+  "text": "A bakery has fixed costs of $5000 per month. Each loaf costs $10 to make (variable cost) and sells for $18.\n(a) Calculate the contribution per loaf. [1]\n(b) Calculate the break-even output. [2]\n(c) State what happens to profit when sales exceed this output. [1]",
+  "answer": "(a) $8 (b) 625.0 loaves",
+  "markScheme": "(a) BP1 (1): 18 − 10 = $8\n(b) BP1 (1): fixed costs ÷ contribution = 5000 ÷ 8\nBP2 (1): 625.0 loaves\n(c) BP1 (1): the business makes a profit",
+  "commandTerms": [
+   "Calculate",
+   "State"
+  ],
+  "calculator": true,
+  "criteria": {
+   "A": 3,
+   "D": 1
+  },
+  "criterion": "A"
+ },
+ {
+  "id": "BUS-256",
+  "subject": "Business Management",
+  "topic": "Finance and accounts",
+  "subtopic": "Break-even analysis",
+  "difficulty": "MEDIUM",
+  "qType": "STRUCTURED",
+  "maxMarks": 4,
+  "title": "Break-even analysis: A bakery has fixed costs of $12000 per month. Each loaf costs $4 to ma",
+  "text": "A bakery has fixed costs of $12000 per month. Each loaf costs $4 to make (variable cost) and sells for $7.\n(a) Calculate the contribution per loaf. [1]\n(b) Calculate the break-even output. [2]\n(c) State what happens to profit when sales exceed this output. [1]",
+  "answer": "(a) $3 (b) 4000 loaves",
+  "markScheme": "(a) BP1 (1): 7 − 4 = $3\n(b) BP1 (1): fixed costs ÷ contribution = 12000 ÷ 3\nBP2 (1): 4000 loaves\n(c) BP1 (1): the business makes a profit",
+  "commandTerms": [
+   "Calculate",
+   "State"
+  ],
+  "calculator": true,
+  "criteria": {
+   "A": 3,
+   "D": 1
+  },
+  "criterion": "A"
+ },
+ {
+  "id": "BUS-257",
+  "subject": "Business Management",
+  "topic": "Finance and accounts",
+  "subtopic": "Profit margins",
+  "difficulty": "MEDIUM",
+  "qType": "STRUCTURED",
+  "maxMarks": 4,
+  "title": "Profit margins: A company's sales revenue is $900000, cost of sales $360000 and other ",
+  "text": "A company's sales revenue is $900000, cost of sales $360000 and other expenses $135000.\n(a) Calculate gross profit. [1]\n(b) Calculate net profit. [1]\n(c) Calculate the net profit margin, to 1 decimal place. [2]",
+  "answer": "(a) $540000 (b) $405000 (c) 45.0%",
+  "markScheme": "(a) BP1 (1): 900000 − 360000 = $540000\n(b) BP1 (1): 540000 − 135000 = $405000\n(c) BP1 (1): 405000 ÷ 900000 × 100\nBP2 (1): 45.0%",
+  "commandTerms": [
+   "Calculate"
+  ],
+  "calculator": true,
+  "criteria": {
+   "A": 4
+  },
+  "criterion": "A"
+ },
+ {
+  "id": "BUS-259",
+  "subject": "Business Management",
+  "topic": "Human resources",
+  "subtopic": "Labour turnover",
+  "difficulty": "MEDIUM",
+  "qType": "STRUCTURED",
+  "maxMarks": 3,
+  "title": "Labour turnover: A company with an average of 200 employees sees 4 leave in a year. Cal",
+  "text": "A company with an average of 200 employees sees 4 leave in a year. Calculate the labour turnover rate and suggest one reason a business may want it to be low. [3]",
+  "answer": "2.0%",
+  "markScheme": "BP1 (1): 4 ÷ 200 × 100\nBP2 (1): 2.0%\nBP3 (1): lower recruitment and training costs / retains experience",
+  "commandTerms": [
+   "Calculate",
+   "Suggest"
+  ],
+  "calculator": true,
+  "criteria": {
+   "D": 3
+  },
+  "criterion": "D"
+ },
+ {
+  "id": "BUS-267",
+  "subject": "Business Management",
+  "topic": "Finance and accounts",
+  "subtopic": "Profit margins",
+  "difficulty": "MEDIUM",
+  "qType": "STRUCTURED",
+  "maxMarks": 4,
+  "title": "Profit margins: A company's sales revenue is $80000, cost of sales $40000 and other ex",
+  "text": "A company's sales revenue is $80000, cost of sales $40000 and other expenses $12000.\n(a) Calculate gross profit. [1]\n(b) Calculate net profit. [1]\n(c) Calculate the net profit margin, to 1 decimal place. [2]",
+  "answer": "(a) $40000 (b) $28000 (c) 35.0%",
+  "markScheme": "(a) BP1 (1): 80000 − 40000 = $40000\n(b) BP1 (1): 40000 − 12000 = $28000\n(c) BP1 (1): 28000 ÷ 80000 × 100\nBP2 (1): 35.0%",
+  "commandTerms": [
+   "Calculate"
+  ],
+  "calculator": true,
+  "criteria": {
+   "A": 4
+  },
+  "criterion": "A"
+ },
+ {
+  "id": "BUS-281",
+  "subject": "Business Management",
+  "topic": "Finance and accounts",
+  "subtopic": "Break-even analysis",
+  "difficulty": "MEDIUM",
+  "qType": "STRUCTURED",
+  "maxMarks": 4,
+  "title": "Break-even analysis: A bakery has fixed costs of $5000 per month. Each loaf costs $4 to mak",
+  "text": "A bakery has fixed costs of $5000 per month. Each loaf costs $4 to make (variable cost) and sells for $12.\n(a) Calculate the contribution per loaf. [1]\n(b) Calculate the break-even output. [2]\n(c) State what happens to profit when sales exceed this output. [1]",
+  "answer": "(a) $8 (b) 625.0 loaves",
+  "markScheme": "(a) BP1 (1): 12 − 4 = $8\n(b) BP1 (1): fixed costs ÷ contribution = 5000 ÷ 8\nBP2 (1): 625.0 loaves\n(c) BP1 (1): the business makes a profit",
+  "commandTerms": [
+   "Calculate",
+   "State"
+  ],
+  "calculator": true,
+  "criteria": {
+   "A": 3,
+   "D": 1
+  },
+  "criterion": "A"
+ },
+ {
+  "id": "BUS-287",
+  "subject": "Business Management",
+  "topic": "Finance and accounts",
+  "subtopic": "Profit margins",
+  "difficulty": "MEDIUM",
+  "qType": "STRUCTURED",
+  "maxMarks": 4,
+  "title": "Profit margins: A company's sales revenue is $120000, cost of sales $60000 and other e",
+  "text": "A company's sales revenue is $120000, cost of sales $60000 and other expenses $24000.\n(a) Calculate gross profit. [1]\n(b) Calculate net profit. [1]\n(c) Calculate the net profit margin, to 1 decimal place. [2]",
+  "answer": "(a) $60000 (b) $36000 (c) 30.0%",
+  "markScheme": "(a) BP1 (1): 120000 − 60000 = $60000\n(b) BP1 (1): 60000 − 24000 = $36000\n(c) BP1 (1): 36000 ÷ 120000 × 100\nBP2 (1): 30.0%",
+  "commandTerms": [
+   "Calculate"
+  ],
+  "calculator": true,
+  "criteria": {
+   "A": 4
+  },
+  "criterion": "A"
+ },
+ {
+  "id": "BUS-292",
+  "subject": "Business Management",
+  "topic": "Finance and accounts",
+  "subtopic": "Profit margins",
+  "difficulty": "MEDIUM",
+  "qType": "STRUCTURED",
+  "maxMarks": 4,
+  "title": "Profit margins: A company's sales revenue is $450000, cost of sales $270000 and other ",
+  "text": "A company's sales revenue is $450000, cost of sales $270000 and other expenses $67500.\n(a) Calculate gross profit. [1]\n(b) Calculate net profit. [1]\n(c) Calculate the net profit margin, to 1 decimal place. [2]",
+  "answer": "(a) $180000 (b) $112500 (c) 25.0%",
+  "markScheme": "(a) BP1 (1): 450000 − 270000 = $180000\n(b) BP1 (1): 180000 − 67500 = $112500\n(c) BP1 (1): 112500 ÷ 450000 × 100\nBP2 (1): 25.0%",
+  "commandTerms": [
+   "Calculate"
+  ],
+  "calculator": true,
+  "criteria": {
+   "A": 4
+  },
+  "criterion": "A"
+ },
+ {
+  "id": "BUS-296",
+  "subject": "Business Management",
+  "topic": "Finance and accounts",
+  "subtopic": "Break-even analysis",
+  "difficulty": "MEDIUM",
+  "qType": "STRUCTURED",
+  "maxMarks": 4,
+  "title": "Break-even analysis: A bakery has fixed costs of $5000 per month. Each loaf costs $4 to mak",
+  "text": "A bakery has fixed costs of $5000 per month. Each loaf costs $4 to make (variable cost) and sells for $7.\n(a) Calculate the contribution per loaf. [1]\n(b) Calculate the break-even output. [2]\n(c) State what happens to profit when sales exceed this output. [1]",
+  "answer": "(a) $3 (b) 1667 loaves",
+  "markScheme": "(a) BP1 (1): 7 − 4 = $3\n(b) BP1 (1): fixed costs ÷ contribution = 5000 ÷ 3\nBP2 (1): 1667 loaves\n(c) BP1 (1): the business makes a profit",
+  "commandTerms": [
+   "Calculate",
+   "State"
+  ],
+  "calculator": true,
+  "criteria": {
+   "A": 3,
+   "D": 1
+  },
+  "criterion": "A"
+ },
+ {
+  "id": "BUS-297",
+  "subject": "Business Management",
+  "topic": "Finance and accounts",
+  "subtopic": "Profit margins",
+  "difficulty": "MEDIUM",
+  "qType": "STRUCTURED",
+  "maxMarks": 4,
+  "title": "Profit margins: A company's sales revenue is $120000, cost of sales $60000 and other e",
+  "text": "A company's sales revenue is $120000, cost of sales $60000 and other expenses $18000.\n(a) Calculate gross profit. [1]\n(b) Calculate net profit. [1]\n(c) Calculate the net profit margin, to 1 decimal place. [2]",
+  "answer": "(a) $60000 (b) $42000 (c) 35.0%",
+  "markScheme": "(a) BP1 (1): 120000 − 60000 = $60000\n(b) BP1 (1): 60000 − 18000 = $42000\n(c) BP1 (1): 42000 ÷ 120000 × 100\nBP2 (1): 35.0%",
+  "commandTerms": [
+   "Calculate"
+  ],
+  "calculator": true,
+  "criteria": {
+   "A": 4
+  },
+  "criterion": "A"
+ },
+ {
+  "id": "BUS-298",
+  "subject": "Business Management",
+  "topic": "Finance and accounts",
+  "subtopic": "Liquidity: current ratio",
+  "difficulty": "MEDIUM",
+  "qType": "STRUCTURED",
+  "maxMarks": 3,
+  "title": "Liquidity: current ratio: A firm has current assets of $40000 and current liabilities of $20000.",
+  "text": "A firm has current assets of $40000 and current liabilities of $20000.\n(a) Calculate the current ratio to 2 decimal places. [2]\n(b) Comment on whether the firm can easily pay its short-term debts. [1]",
+  "answer": "(a) 2.00",
+  "markScheme": "(a) BP1 (1): 40000 ÷ 20000\nBP2 (1): 2.00 : 1\n(b) BP1 (1): ratio above about 1.5–2: it should be able to cover short-term debts",
+  "commandTerms": [
+   "Calculate",
+   "Comment"
+  ],
+  "calculator": true,
+  "criteria": {
+   "A": 2,
+   "D": 1
+  },
+  "criterion": "A"
+ },
+ {
+  "id": "BUS-301",
+  "subject": "Business Management",
+  "topic": "Finance and accounts",
+  "subtopic": "Break-even analysis",
+  "difficulty": "HARD",
+  "qType": "STRUCTURED",
+  "maxMarks": 4,
+  "title": "Break-even analysis: A bakery has fixed costs of $12000 per month. Each loaf costs $6 to ma",
+  "text": "A bakery has fixed costs of $12000 per month. Each loaf costs $6 to make (variable cost) and sells for $11.\n(a) Calculate the contribution per loaf. [1]\n(b) Calculate the break-even output. [2]\n(c) State what happens to profit when sales exceed this output. [1]",
+  "answer": "(a) $5 (b) 2400 loaves",
+  "markScheme": "(a) BP1 (1): 11 − 6 = $5\n(b) BP1 (1): fixed costs ÷ contribution = 12000 ÷ 5\nBP2 (1): 2400 loaves\n(c) BP1 (1): the business makes a profit",
+  "commandTerms": [
+   "Calculate",
+   "State"
+  ],
+  "calculator": true,
+  "criteria": {
+   "A": 3,
+   "D": 1
+  },
+  "criterion": "A"
+ },
+ {
+  "id": "BUS-307",
+  "subject": "Business Management",
+  "topic": "Finance and accounts",
+  "subtopic": "Profit margins",
+  "difficulty": "HARD",
+  "qType": "STRUCTURED",
+  "maxMarks": 4,
+  "title": "Profit margins: A company's sales revenue is $450000, cost of sales $180000 and other ",
+  "text": "A company's sales revenue is $450000, cost of sales $180000 and other expenses $45000.\n(a) Calculate gross profit. [1]\n(b) Calculate net profit. [1]\n(c) Calculate the net profit margin, to 1 decimal place. [2]",
+  "answer": "(a) $270000 (b) $225000 (c) 50.0%",
+  "markScheme": "(a) BP1 (1): 450000 − 180000 = $270000\n(b) BP1 (1): 270000 − 45000 = $225000\n(c) BP1 (1): 225000 ÷ 450000 × 100\nBP2 (1): 50.0%",
+  "commandTerms": [
+   "Calculate"
+  ],
+  "calculator": true,
+  "criteria": {
+   "A": 4
+  },
+  "criterion": "A"
+ },
+ {
+  "id": "BUS-309",
+  "subject": "Business Management",
+  "topic": "Human resources",
+  "subtopic": "Labour turnover",
+  "difficulty": "HARD",
+  "qType": "STRUCTURED",
+  "maxMarks": 3,
+  "title": "Labour turnover: A company with an average of 120 employees sees 2 leave in a year. Cal",
+  "text": "A company with an average of 120 employees sees 2 leave in a year. Calculate the labour turnover rate and suggest one reason a business may want it to be low. [3]",
+  "answer": "1.7%",
+  "markScheme": "BP1 (1): 2 ÷ 120 × 100\nBP2 (1): 1.7%\nBP3 (1): lower recruitment and training costs / retains experience",
+  "commandTerms": [
+   "Calculate",
+   "Suggest"
+  ],
+  "calculator": true,
+  "criteria": {
+   "D": 3
+  },
+  "criterion": "D"
+ },
+ {
+  "id": "BUS-312",
+  "subject": "Business Management",
+  "topic": "Finance and accounts",
+  "subtopic": "Profit margins",
+  "difficulty": "HARD",
+  "qType": "STRUCTURED",
+  "maxMarks": 4,
+  "title": "Profit margins: A company's sales revenue is $200000, cost of sales $130000 and other ",
+  "text": "A company's sales revenue is $200000, cost of sales $130000 and other expenses $30000.\n(a) Calculate gross profit. [1]\n(b) Calculate net profit. [1]\n(c) Calculate the net profit margin, to 1 decimal place. [2]",
+  "answer": "(a) $70000 (b) $40000 (c) 20.0%",
+  "markScheme": "(a) BP1 (1): 200000 − 130000 = $70000\n(b) BP1 (1): 70000 − 30000 = $40000\n(c) BP1 (1): 40000 ÷ 200000 × 100\nBP2 (1): 20.0%",
+  "commandTerms": [
+   "Calculate"
+  ],
+  "calculator": true,
+  "criteria": {
+   "A": 4
+  },
+  "criterion": "A"
+ },
+ {
+  "id": "BUS-316",
+  "subject": "Business Management",
+  "topic": "Finance and accounts",
+  "subtopic": "Break-even analysis",
+  "difficulty": "HARD",
+  "qType": "STRUCTURED",
+  "maxMarks": 4,
+  "title": "Break-even analysis: A bakery has fixed costs of $12000 per month. Each loaf costs $4 to ma",
+  "text": "A bakery has fixed costs of $12000 per month. Each loaf costs $4 to make (variable cost) and sells for $12.\n(a) Calculate the contribution per loaf. [1]\n(b) Calculate the break-even output. [2]\n(c) State what happens to profit when sales exceed this output. [1]",
+  "answer": "(a) $8 (b) 1500 loaves",
+  "markScheme": "(a) BP1 (1): 12 − 4 = $8\n(b) BP1 (1): fixed costs ÷ contribution = 12000 ÷ 8\nBP2 (1): 1500 loaves\n(c) BP1 (1): the business makes a profit",
+  "commandTerms": [
+   "Calculate",
+   "State"
+  ],
+  "calculator": true,
+  "criteria": {
+   "A": 3,
+   "D": 1
+  },
+  "criterion": "A"
+ },
+ {
+  "id": "BUS-317",
+  "subject": "Business Management",
+  "topic": "Finance and accounts",
+  "subtopic": "Profit margins",
+  "difficulty": "HARD",
+  "qType": "STRUCTURED",
+  "maxMarks": 4,
+  "title": "Profit margins: A company's sales revenue is $80000, cost of sales $32000 and other ex",
+  "text": "A company's sales revenue is $80000, cost of sales $32000 and other expenses $12000.\n(a) Calculate gross profit. [1]\n(b) Calculate net profit. [1]\n(c) Calculate the net profit margin, to 1 decimal place. [2]",
+  "answer": "(a) $48000 (b) $36000 (c) 45.0%",
+  "markScheme": "(a) BP1 (1): 80000 − 32000 = $48000\n(b) BP1 (1): 48000 − 12000 = $36000\n(c) BP1 (1): 36000 ÷ 80000 × 100\nBP2 (1): 45.0%",
+  "commandTerms": [
+   "Calculate"
+  ],
+  "calculator": true,
+  "criteria": {
+   "A": 4
+  },
+  "criterion": "A"
+ },
+ {
+  "id": "BUS-321",
+  "subject": "Business Management",
+  "topic": "Finance and accounts",
+  "subtopic": "Break-even analysis",
+  "difficulty": "HARD",
+  "qType": "STRUCTURED",
+  "maxMarks": 4,
+  "title": "Break-even analysis: A bakery has fixed costs of $12000 per month. Each loaf costs $6 to ma",
+  "text": "A bakery has fixed costs of $12000 per month. Each loaf costs $6 to make (variable cost) and sells for $14.\n(a) Calculate the contribution per loaf. [1]\n(b) Calculate the break-even output. [2]\n(c) State what happens to profit when sales exceed this output. [1]",
+  "answer": "(a) $8 (b) 1500 loaves",
+  "markScheme": "(a) BP1 (1): 14 − 6 = $8\n(b) BP1 (1): fixed costs ÷ contribution = 12000 ÷ 8\nBP2 (1): 1500 loaves\n(c) BP1 (1): the business makes a profit",
+  "commandTerms": [
+   "Calculate",
+   "State"
+  ],
+  "calculator": true,
+  "criteria": {
+   "A": 3,
+   "D": 1
+  },
+  "criterion": "A"
+ },
+ {
+  "id": "BUS-337",
+  "subject": "Business Management",
+  "topic": "Finance and accounts",
+  "subtopic": "Profit margins",
+  "difficulty": "HARD",
+  "qType": "STRUCTURED",
+  "maxMarks": 4,
+  "title": "Profit margins: A company's sales revenue is $900000, cost of sales $450000 and other ",
+  "text": "A company's sales revenue is $900000, cost of sales $450000 and other expenses $90000.\n(a) Calculate gross profit. [1]\n(b) Calculate net profit. [1]\n(c) Calculate the net profit margin, to 1 decimal place. [2]",
+  "answer": "(a) $450000 (b) $360000 (c) 40.0%",
+  "markScheme": "(a) BP1 (1): 900000 − 450000 = $450000\n(b) BP1 (1): 450000 − 90000 = $360000\n(c) BP1 (1): 360000 ÷ 900000 × 100\nBP2 (1): 40.0%",
+  "commandTerms": [
+   "Calculate"
+  ],
+  "calculator": true,
+  "criteria": {
+   "A": 4
+  },
+  "criterion": "A"
+ },
+ {
+  "id": "BUS-341",
+  "subject": "Business Management",
+  "topic": "Finance and accounts",
+  "subtopic": "Break-even analysis",
+  "difficulty": "HARD",
+  "qType": "STRUCTURED",
+  "maxMarks": 4,
+  "title": "Break-even analysis: A bakery has fixed costs of $8000 per month. Each loaf costs $6 to mak",
+  "text": "A bakery has fixed costs of $8000 per month. Each loaf costs $6 to make (variable cost) and sells for $10.\n(a) Calculate the contribution per loaf. [1]\n(b) Calculate the break-even output. [2]\n(c) State what happens to profit when sales exceed this output. [1]",
+  "answer": "(a) $4 (b) 2000 loaves",
+  "markScheme": "(a) BP1 (1): 10 − 6 = $4\n(b) BP1 (1): fixed costs ÷ contribution = 8000 ÷ 4\nBP2 (1): 2000 loaves\n(c) BP1 (1): the business makes a profit",
+  "commandTerms": [
+   "Calculate",
+   "State"
+  ],
+  "calculator": true,
+  "criteria": {
+   "A": 3,
+   "D": 1
+  },
+  "criterion": "A"
+ },
+ {
+  "id": "BUS-361",
+  "subject": "Business Management",
+  "topic": "Finance and accounts",
+  "subtopic": "Break-even analysis",
+  "difficulty": "HARD",
+  "qType": "STRUCTURED",
+  "maxMarks": 4,
+  "title": "Break-even analysis: A bakery has fixed costs of $5000 per month. Each loaf costs $8 to mak",
+  "text": "A bakery has fixed costs of $5000 per month. Each loaf costs $8 to make (variable cost) and sells for $12.\n(a) Calculate the contribution per loaf. [1]\n(b) Calculate the break-even output. [2]\n(c) State what happens to profit when sales exceed this output. [1]",
+  "answer": "(a) $4 (b) 1250 loaves",
+  "markScheme": "(a) BP1 (1): 12 − 8 = $4\n(b) BP1 (1): fixed costs ÷ contribution = 5000 ÷ 4\nBP2 (1): 1250 loaves\n(c) BP1 (1): the business makes a profit",
+  "commandTerms": [
+   "Calculate",
+   "State"
+  ],
+  "calculator": true,
+  "criteria": {
+   "A": 3,
+   "D": 1
+  },
+  "criterion": "A"
+ },
+ {
+  "id": "BUS-362",
+  "subject": "Business Management",
+  "topic": "Finance and accounts",
+  "subtopic": "Profit margins",
+  "difficulty": "HARD",
+  "qType": "STRUCTURED",
+  "maxMarks": 4,
+  "title": "Profit margins: A company's sales revenue is $80000, cost of sales $52000 and other ex",
+  "text": "A company's sales revenue is $80000, cost of sales $52000 and other expenses $12000.\n(a) Calculate gross profit. [1]\n(b) Calculate net profit. [1]\n(c) Calculate the net profit margin, to 1 decimal place. [2]",
+  "answer": "(a) $28000 (b) $16000 (c) 20.0%",
+  "markScheme": "(a) BP1 (1): 80000 − 52000 = $28000\n(b) BP1 (1): 28000 − 12000 = $16000\n(c) BP1 (1): 16000 ÷ 80000 × 100\nBP2 (1): 20.0%",
+  "commandTerms": [
+   "Calculate"
+  ],
+  "calculator": true,
+  "criteria": {
+   "A": 4
+  },
+  "criterion": "A"
+ },
+ {
+  "id": "BUS-376",
+  "subject": "Business Management",
+  "topic": "Finance and accounts",
+  "subtopic": "Break-even analysis",
+  "difficulty": "HARD",
+  "qType": "STRUCTURED",
+  "maxMarks": 4,
+  "title": "Break-even analysis: A bakery has fixed costs of $5000 per month. Each loaf costs $10 to ma",
+  "text": "A bakery has fixed costs of $5000 per month. Each loaf costs $10 to make (variable cost) and sells for $16.\n(a) Calculate the contribution per loaf. [1]\n(b) Calculate the break-even output. [2]\n(c) State what happens to profit when sales exceed this output. [1]",
+  "answer": "(a) $6 (b) 833.3 loaves",
+  "markScheme": "(a) BP1 (1): 16 − 10 = $6\n(b) BP1 (1): fixed costs ÷ contribution = 5000 ÷ 6\nBP2 (1): 833.3 loaves\n(c) BP1 (1): the business makes a profit",
+  "commandTerms": [
+   "Calculate",
+   "State"
+  ],
+  "calculator": true,
+  "criteria": {
+   "A": 3,
+   "D": 1
+  },
+  "criterion": "A"
+ },
+ {
+  "id": "BUS-381",
+  "subject": "Business Management",
+  "topic": "Finance and accounts",
+  "subtopic": "Break-even analysis",
+  "difficulty": "HARD",
+  "qType": "STRUCTURED",
+  "maxMarks": 4,
+  "title": "Break-even analysis: A bakery has fixed costs of $3000 per month. Each loaf costs $10 to ma",
+  "text": "A bakery has fixed costs of $3000 per month. Each loaf costs $10 to make (variable cost) and sells for $18.\n(a) Calculate the contribution per loaf. [1]\n(b) Calculate the break-even output. [2]\n(c) State what happens to profit when sales exceed this output. [1]",
+  "answer": "(a) $8 (b) 375.0 loaves",
+  "markScheme": "(a) BP1 (1): 18 − 10 = $8\n(b) BP1 (1): fixed costs ÷ contribution = 3000 ÷ 8\nBP2 (1): 375.0 loaves\n(c) BP1 (1): the business makes a profit",
+  "commandTerms": [
+   "Calculate",
+   "State"
+  ],
+  "calculator": true,
+  "criteria": {
+   "A": 3,
+   "D": 1
+  },
+  "criterion": "A"
+ },
+ {
+  "id": "BUS-387",
+  "subject": "Business Management",
+  "topic": "Finance and accounts",
+  "subtopic": "Profit margins",
+  "difficulty": "HARD",
+  "qType": "STRUCTURED",
+  "maxMarks": 4,
+  "title": "Profit margins: A company's sales revenue is $120000, cost of sales $72000 and other e",
+  "text": "A company's sales revenue is $120000, cost of sales $72000 and other expenses $18000.\n(a) Calculate gross profit. [1]\n(b) Calculate net profit. [1]\n(c) Calculate the net profit margin, to 1 decimal place. [2]",
+  "answer": "(a) $48000 (b) $30000 (c) 25.0%",
+  "markScheme": "(a) BP1 (1): 120000 − 72000 = $48000\n(b) BP1 (1): 48000 − 18000 = $30000\n(c) BP1 (1): 30000 ÷ 120000 × 100\nBP2 (1): 25.0%",
+  "commandTerms": [
+   "Calculate"
+  ],
+  "calculator": true,
+  "criteria": {
+   "A": 4
+  },
+  "criterion": "A"
+ },
+ {
+  "id": "BUS-389",
+  "subject": "Business Management",
+  "topic": "Human resources",
+  "subtopic": "Labour turnover",
+  "difficulty": "HARD",
+  "qType": "STRUCTURED",
+  "maxMarks": 3,
+  "title": "Labour turnover: A company with an average of 80 employees sees 16 leave in a year. Cal",
+  "text": "A company with an average of 80 employees sees 16 leave in a year. Calculate the labour turnover rate and suggest one reason a business may want it to be low. [3]",
+  "answer": "20.0%",
+  "markScheme": "BP1 (1): 16 ÷ 80 × 100\nBP2 (1): 20.0%\nBP3 (1): lower recruitment and training costs / retains experience",
+  "commandTerms": [
+   "Calculate",
+   "Suggest"
+  ],
+  "calculator": true,
+  "criteria": {
+   "D": 3
+  },
+  "criterion": "D"
+ },
+ {
+  "id": "BUS-391",
+  "subject": "Business Management",
+  "topic": "Finance and accounts",
+  "subtopic": "Break-even analysis",
+  "difficulty": "HARD",
+  "qType": "STRUCTURED",
+  "maxMarks": 4,
+  "title": "Break-even analysis: A bakery has fixed costs of $3000 per month. Each loaf costs $6 to mak",
+  "text": "A bakery has fixed costs of $3000 per month. Each loaf costs $6 to make (variable cost) and sells for $12.\n(a) Calculate the contribution per loaf. [1]\n(b) Calculate the break-even output. [2]\n(c) State what happens to profit when sales exceed this output. [1]",
+  "answer": "(a) $6 (b) 500.0 loaves",
+  "markScheme": "(a) BP1 (1): 12 − 6 = $6\n(b) BP1 (1): fixed costs ÷ contribution = 3000 ÷ 6\nBP2 (1): 500.0 loaves\n(c) BP1 (1): the business makes a profit",
+  "commandTerms": [
+   "Calculate",
+   "State"
+  ],
+  "calculator": true,
+  "criteria": {
+   "A": 3,
+   "D": 1
+  },
+  "criterion": "A"
+ },
+ {
+  "id": "BUS-401",
+  "subject": "Business Management",
+  "topic": "Finance and accounts",
+  "subtopic": "Break-even analysis",
+  "difficulty": "HARD",
+  "qType": "STRUCTURED",
+  "maxMarks": 4,
+  "title": "Break-even analysis: A bakery has fixed costs of $8000 per month. Each loaf costs $6 to mak",
+  "text": "A bakery has fixed costs of $8000 per month. Each loaf costs $6 to make (variable cost) and sells for $12.\n(a) Calculate the contribution per loaf. [1]\n(b) Calculate the break-even output. [2]\n(c) State what happens to profit when sales exceed this output. [1]",
+  "answer": "(a) $6 (b) 1333 loaves",
+  "markScheme": "(a) BP1 (1): 12 − 6 = $6\n(b) BP1 (1): fixed costs ÷ contribution = 8000 ÷ 6\nBP2 (1): 1333 loaves\n(c) BP1 (1): the business makes a profit",
+  "commandTerms": [
+   "Calculate",
+   "State"
+  ],
+  "calculator": true,
+  "criteria": {
+   "A": 3,
+   "D": 1
+  },
+  "criterion": "A"
+ },
+ {
+  "id": "BUS-426",
+  "subject": "Business Management",
+  "topic": "Finance and accounts",
+  "subtopic": "Break-even analysis",
+  "difficulty": "HARD",
+  "qType": "STRUCTURED",
+  "maxMarks": 4,
+  "title": "Break-even analysis: A bakery has fixed costs of $3000 per month. Each loaf costs $4 to mak",
+  "text": "A bakery has fixed costs of $3000 per month. Each loaf costs $4 to make (variable cost) and sells for $9.\n(a) Calculate the contribution per loaf. [1]\n(b) Calculate the break-even output. [2]\n(c) State what happens to profit when sales exceed this output. [1]",
+  "answer": "(a) $5 (b) 600.0 loaves",
+  "markScheme": "(a) BP1 (1): 9 − 4 = $5\n(b) BP1 (1): fixed costs ÷ contribution = 3000 ÷ 5\nBP2 (1): 600.0 loaves\n(c) BP1 (1): the business makes a profit",
+  "commandTerms": [
+   "Calculate",
+   "State"
+  ],
+  "calculator": true,
+  "criteria": {
+   "A": 3,
+   "D": 1
+  },
+  "criterion": "A"
+ }
+]

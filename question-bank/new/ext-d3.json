@@ -1,0 +1,1386 @@
+[
+ {
+  "id": "EXT-PP-001",
+  "subject": "Extended Mathematics",
+  "topic": "Number",
+  "subtopic": "D-REALLIFE",
+  "difficulty": "EASY",
+  "qType": "STRUCTURED",
+  "maxMarks": 15,
+  "title": "Number: An e-scooter battery has a capacity of 480 Wh when new. Its maker says",
+  "text": "An e-scooter battery has a capacity of 480 Wh when new. Its maker says the battery loses 4% of its current capacity at the end of every year of use. The scooter needs a capacity of at least 400 Wh for the daily commute of a courier.\n\n(a) Calculate the battery capacity after one year. [1]\n(b) Calculate the capacity after 3 years. Give your answer to 1 decimal place. [2]\n(c) Calculate the total percentage of its original capacity that the battery has lost after 3 years. Give your answer to 3 significant figures. [2]\n(d) Determine the first whole year in which the capacity falls below 400 Wh. Show the capacities you checked. [3]\n(e) A second model says the battery loses 4% of its ORIGINAL capacity each year (19.2 Wh per year). Calculate the capacity after 3 years under this model and state which model gives the larger value. [3]\n(f) The maker claims that after 25 years the battery will have lost all its capacity. Comment on this claim using the compound model. [2]\n(g) Suggest one real factor, not included in the model, that affects how fast the battery loses capacity. [2]",
+  "answer": "(a) 460.8 Wh\n(b) 424.7 Wh\n(c) 11.5%\n(d) Year 5\n(e) 422.4 Wh; compound model larger (424.7 Wh)\n(f) Not supported: about 173 Wh remains\n(g) e.g. number of charge cycles",
+  "markScheme": "(a) BP1 (1): 480 × 0.96 = 460.8 Wh\n(b) BP1 (1): 480 × 0.96³\nBP2 (1): 424.7 Wh\n(c) BP1 (1): Remaining fraction 0.884736\nBP2 (1): Loss = 11.5%\n(d) BP1 (1): After 4 years 407.7 Wh (still above 400)\nBP2 (1): After 5 years 391.4 Wh (below 400)\nBP3 (1): So year 5\n(e) BP1 (2): 480 − 3 × 19.2 = 422.4 Wh\nBP2 (1): The 4% of current capacity (compound) model is larger\n(f) BP1 (1): Under the model 480 × 0.96^25 is about 173 Wh, never zero\nBP2 (1): Claim not supported by the model\n(g) BP1 (2): Temperature, number of charge cycles, fast charging, depth of discharge (any one, 2 if explained)",
+  "commandTerms": [
+   "Calculate",
+   "Comment",
+   "Determine",
+   "Suggest"
+  ],
+  "criterion": "D",
+  "criteria": {
+   "D": 10,
+   "C": 5
+  },
+  "calculator": true,
+  "format": "D-REALLIFE",
+  "tags": [
+   "pp",
+   "D-REALLIFE",
+   "gc:scientific and technical innovation"
+  ]
+ },
+ {
+  "id": "EXT-PP-002",
+  "subject": "Extended Mathematics",
+  "topic": "Number",
+  "subtopic": "D-REALLIFE",
+  "difficulty": "MEDIUM",
+  "qType": "STRUCTURED",
+  "maxMarks": 15,
+  "title": "Number: A maker space buys a spool of 3D printer filament. The filament is a c",
+  "text": "A maker space buys a spool of 3D printer filament. The filament is a cylinder of diameter 1.75 mm and total length 330 m. The plastic has density 1.24 g/cm³. A printed phone stand uses 42 g of plastic, and a further 8% of that mass is wasted as support material and test lines.\n\n(a) Write down the radius of the filament in centimetres. [1]\n(b) Calculate the volume of the whole spool of filament in cm³, to 3 significant figures. [3]\n(c) Calculate the mass of the spool in grams, to 3 significant figures. [2]\n(d) Calculate the number of complete phone stands that can be printed from one spool, including the waste. [3]\n(e) Write the mass of waste per stand in kilograms in standard form. [2]\n(f) The spool costs $24.50. A shop sells the same stand for $1.90. Justify whether printing is cheaper per stand. [3]\n(g) State one assumption made in your calculations. [1]",
+  "answer": "(a) 0.0875 cm\n(b) 794 cm³\n(c) 984 g\n(d) 21 stands\n(e) 3.36 × 10⁻³ kg\n(f) Printing, $1.13 < $1.90 per stand\n(g) e.g. uniform diameter",
+  "markScheme": "(a) BP1 (1): 0.0875 cm\n(b) BP1 (1): Length 33 000 cm\nBP2 (1): V = π × 0.0875² × 33 000\nBP3 (1): 794 cm³\n(c) BP1 (1): 793.7 × 1.24\nBP2 (1): 984 g\n(d) BP1 (1): Mass per stand with waste 42 × 1.08 = 45.36 g\nBP2 (1): 984.2 ÷ 45.36 = 21.70\nBP3 (1): 21 stands\n(e) BP1 (2): 0.08 × 42 = 3.36 g = 3.36 × 10⁻³ kg\n(f) BP1 (1): Cost per stand 24.50 ÷ 21.70 = $1.13\nBP2 (1): Compare with $1.90: printing is cheaper\nBP3 (1): Statement that only material cost is counted / ECF\n(g) BP1 (1): Filament is perfectly cylindrical / no gaps; density uniform; accept any sensible assumption",
+  "commandTerms": [
+   "Calculate",
+   "Justify",
+   "State",
+   "Write down"
+  ],
+  "criterion": "D",
+  "criteria": {
+   "D": 12,
+   "C": 3
+  },
+  "calculator": true,
+  "format": "D-REALLIFE",
+  "tags": [
+   "pp",
+   "D-REALLIFE",
+   "gc:scientific and technical innovation"
+  ]
+ },
+ {
+  "id": "EXT-PP-003",
+  "subject": "Extended Mathematics",
+  "topic": "Number",
+  "subtopic": "D-REALLIFE",
+  "difficulty": "EASY",
+  "qType": "STRUCTURED",
+  "maxMarks": 16,
+  "title": "Number: A household in a new fibre-optic district is offered a plan with a rat",
+  "text": "A household in a new fibre-optic district is offered a plan with a rated download speed of 940 megabits per second (Mbps). Because of network overheads, the actual speed is 85% of the rated speed. Use 1 byte = 8 bits, so 8 Mbps = 1 megabyte per second (MB/s), and 1 GB = 1000 MB.\n\n(a) Calculate the rated speed in MB/s. [1]\n(b) Calculate the time, to 1 decimal place, to download a 2.4 GB update at the rated speed. [2]\n(c) Find the time to download the same update at the actual speed. Give your answer to 1 decimal place. [2]\n(d) A 150 Mbps mobile plan is rated for the same overheads. Calculate how many times faster the fibre plan is. Give your answer to 3 significant figures. [2]\n(e) A 4K film is 18 GB. Calculate the download time on the fibre plan at actual speed, in minutes, to 3 significant figures. [3]\n(f) The plan has a monthly cap of 1.5 TB (1 TB = 1000 GB). Calculate the greatest whole number of 18 GB films that can be downloaded in a month. [2]\n(g) A family downloads 4 of these films every day for 30 days. Comment on whether they stay within the cap. [3]\n(h) Suggest one reason the measured speed may be lower in the evening. [1]",
+  "answer": "(a) 117.5 MB/s\n(b) 20.4 s\n(c) 24.0 s\n(d) 6.27\n(e) 3 min\n(f) 83\n(g) No: 2160 GB exceeds 1500 GB\n(h) Network congestion",
+  "markScheme": "(a) BP1 (1): 940 ÷ 8 = 117.5 MB/s\n(b) BP1 (1): 2400 ÷ 117.5\nBP2 (1): 20.4 s\n(c) BP1 (1): Actual speed 117.5 × 0.85 = 99.875 MB/s\nBP2 (1): 24.0 s\n(d) BP1 (1): 940 ÷ 150\nBP2 (1): 6.27 times\n(e) BP1 (1): 18 000 MB ÷ 99.875 MB/s\nBP2 (1): 180.2 s\nBP3 (1): 3 minutes\n(f) BP1 (1): 1500 ÷ 18 = 83.33\nBP2 (1): 83 films\n(g) BP1 (1): 4 × 30 × 18 = 2160 GB\nBP2 (1): 2160 > 1500, exceeds cap by 660 GB\nBP3 (1): Conclusion stated\n(h) BP1 (1): Many users share the network / congestion (any sensible)",
+  "commandTerms": [
+   "Calculate",
+   "Comment",
+   "Suggest"
+  ],
+  "criterion": "D",
+  "criteria": {
+   "D": 13,
+   "C": 3
+  },
+  "calculator": true,
+  "format": "D-REALLIFE",
+  "tags": [
+   "pp",
+   "D-REALLIFE",
+   "gc:scientific and technical innovation"
+  ]
+ },
+ {
+  "id": "EXT-PP-004",
+  "subject": "Extended Mathematics",
+  "topic": "Number",
+  "subtopic": "D-REALLIFE",
+  "difficulty": "HARD",
+  "qType": "STRUCTURED",
+  "maxMarks": 15,
+  "title": "Number: The rocket equation links the change in speed Δv (m/s) of a rocket to ",
+  "text": "The rocket equation links the change in speed Δv (m/s) of a rocket to the speed ve of its exhaust and its mass ratio R = m0 ÷ mf, where m0 is the mass at lift-off and mf the mass after the fuel is burned: Δv = ve × ln R (ln is the natural logarithm key on a calculator). A test rocket has ve = 3200 m/s, m0 = 5.4 × 10⁵ kg and mf = 1.2 × 10⁵ kg.\n\n(a) Calculate the mass ratio R. [1]\n(b) Calculate Δv, to the nearest m/s. [2]\n(c) Write the mass of fuel burned in standard form. [1]\n(d) To reach orbit, a rocket with this exhaust speed needs Δv = 9400 m/s. Calculate the mass ratio needed, to 3 significant figures. [3]\n(e) A rocket has mf = 1.2 × 10⁵ kg and the mass ratio you found in (d). Calculate its lift-off mass in kg, to 3 significant figures in standard form. [2]\n(f) Calculate the percentage of the lift-off mass that is fuel in part (e), to 3 significant figures. [2]\n(g) An engineer claims that doubling the fuel mass of the test rocket doubles its Δv. Evaluate this claim using calculations. [4]",
+  "answer": "(a) 4.5\n(b) 4813 m/s\n(c) 4.2 × 10⁵ kg\n(d) R = 18.9\n(e) 2.26 × 10⁶ kg\n(f) 94.7%\n(g) False: about 6650 m/s, not 9630 m/s",
+  "markScheme": "(a) BP1 (1): 5.4×10⁵ ÷ 1.2×10⁵ = 4.5\n(b) BP1 (1): 3200 × ln 4.5\nBP2 (1): 4813 m/s\n(c) BP1 (1): 5.4×10⁵ − 1.2×10⁵ = 4.2 × 10⁵ kg\n(d) BP1 (1): ln R = 9400 ÷ 3200 = 2.9375\nBP2 (1): R = e^2.9375\nBP3 (1): R = 18.9\n(e) BP1 (1): 18.869 × 1.2×10⁵\nBP2 (1): 2.26e+06 kg i.e. 2.26 × 10⁶ kg\n(f) BP1 (1): 1 − 1/R\nBP2 (1): 94.7%\n(g) BP1 (1): New m0 = 5.4×10⁵ + 4.2×10⁵ = 9.6×10⁵ kg, R = 8\nBP2 (1): New Δv = 3200 × ln 8 = 6654 m/s\nBP3 (1): Double the original would be 9626 m/s\nBP4 (1): Claim false: Δv rises by less than double (logarithmic relationship)",
+  "commandTerms": [
+   "Calculate",
+   "Evaluate",
+   "Write down"
+  ],
+  "criterion": "D",
+  "criteria": {
+   "D": 11,
+   "C": 4
+  },
+  "calculator": true,
+  "format": "D-REALLIFE",
+  "tags": [
+   "pp",
+   "D-REALLIFE",
+   "gc:scientific and technical innovation"
+  ]
+ },
+ {
+  "id": "EXT-PP-005",
+  "subject": "Extended Mathematics",
+  "topic": "Number",
+  "subtopic": "D-REALLIFE",
+  "difficulty": "MEDIUM",
+  "qType": "STRUCTURED",
+  "maxMarks": 15,
+  "title": "Number: A rural clinic receives 2400 vials of a vaccine. Each vial contains 5 ",
+  "text": "A rural clinic receives 2400 vials of a vaccine. Each vial contains 5 doses. In transport, 6.5% of the vials spoil because the cold chain fails and cannot be used. Each person needs 2 doses, and 15 300 people in the area are eligible.\n\n(a) Calculate the number of doses in the delivery before any spoilage. [1]\n(b) Calculate the number of vials that spoil. [1]\n(c) Calculate the number of usable doses. [2]\n(d) Calculate the percentage of the eligible population that can be fully vaccinated with the usable doses. Give your answer to 3 significant figures. [3]\n(e) The clinic wants to fully vaccinate all 15 300 people and expects the same 6.5% spoilage. Calculate the least number of vials it must order in total, and how many more than 2400 that is. [4]\n(f) Six nurses each give 45 injections per hour and work 8 hours a day. Calculate how many days are needed to give 11 220 doses. [3]\n(g) State one assumption made in part (f). [1]",
+  "answer": "(a) 12 000 doses\n(b) 156 vials\n(c) 11 220 doses\n(d) 36.7%\n(e) 6546 vials; 4146 more\n(f) 6 days\n(g) Constant injection rate",
+  "markScheme": "(a) BP1 (1): 2400 × 5 = 12 000\n(b) BP1 (1): 0.065 × 2400 = 156\n(c) BP1 (1): 2400 − 156 = 2244 vials\nBP2 (1): 2244 × 5 = 11 220\n(d) BP1 (1): 11 220 ÷ 2 = 5610 people\nBP2 (1): 5610 ÷ 15 300\nBP3 (1): 36.7%\n(e) BP1 (1): Doses needed 30 600, vials needed 6120 usable\nBP2 (1): 6120 ÷ 0.935 = 6545.45\nBP3 (1): Order 6546 vials\nBP4 (1): 4146 more vials\n(f) BP1 (1): 6 × 45 × 8 = 2160 per day\nBP2 (1): 11 220 ÷ 2160 = 5.19\nBP3 (1): 6 days\n(g) BP1 (1): Nurses work at a constant rate / no breaks / no queueing / all doses given",
+  "commandTerms": [
+   "Calculate",
+   "State"
+  ],
+  "criterion": "D",
+  "criteria": {
+   "D": 14,
+   "C": 1
+  },
+  "calculator": true,
+  "format": "D-REALLIFE",
+  "tags": [
+   "pp",
+   "D-REALLIFE",
+   "gc:scientific and technical innovation"
+  ]
+ },
+ {
+  "id": "EXT-PP-006",
+  "subject": "Extended Mathematics",
+  "topic": "Number",
+  "subtopic": "D-REALLIFE",
+  "difficulty": "HARD",
+  "qType": "STRUCTURED",
+  "maxMarks": 16,
+  "title": "Number: A village co-operative borrows $18 500 to install a solar-panel system",
+  "text": "A village co-operative borrows $18 500 to install a solar-panel system. The bank charges 5.2% per year compound interest, applied monthly. The panels will reduce the village's electricity bill by $1640 every year. A rival lender offers the same loan at 5.9% per year simple interest.\n\n(a) Write down the monthly interest rate as a decimal, to 5 significant figures. [1]\n(b) Calculate the amount owed after 8 years if nothing is repaid in that time. Give your answer to the nearest dollar. [3]\n(c) Calculate the interest charged over the 8 years. [1]\n(d) Ignoring interest, calculate how many years of savings are needed to cover the cost. Give your answer to 3 significant figures. [2]\n(e) Justify which lender is cheaper if nothing is repaid for 8 years. [4]\n(f) Use trial and improvement or logarithms to find after how many whole years the amount owed to the bank first exceeds double the loan. [3]\n(g) Comment on one limit of using these figures to decide between the lenders. [2]",
+  "answer": "(a) 0.0043333\n(b) $28,019\n(c) $9,519\n(d) 11.3 years\n(e) The bank with 5.2% compound\n(f) 14 years\n(g) Instalments and changing savings",
+  "markScheme": "(a) BP1 (1): 0.052 ÷ 12 = 0.0043333\n(b) BP1 (1): 18 500 × (1 + 0.052/12)\nBP2 (1): Power 96\nBP3 (1): $28,019\n(c) BP1 (1): 28,019 − 18 500 = $9,519 (accept ECF)\n(d) BP1 (1): 18 500 ÷ 1640\nBP2 (1): 11.3 years\n(e) BP1 (2): Simple interest total 18 500 × (1 + 0.059 × 8) = $27,232\nBP2 (1): Compound $28,019 is lower than $27,232\nBP3 (1): Rival (simple) lender costs more, so the first bank is cheaper\n(f) BP1 (1): Need (1.00433…)^(12n) > 2\nBP2 (1): 12n > 160.3 i.e. n > 13.36\nBP3 (1): n = 14 years\n(g) BP1 (1): Real loans are repaid in instalments, so owed amount is lower\nBP2 (1): Savings may change / interest rates may change",
+  "commandTerms": [
+   "Calculate",
+   "Comment",
+   "Determine",
+   "Justify",
+   "Write down"
+  ],
+  "criterion": "D",
+  "criteria": {
+   "D": 10,
+   "C": 6
+  },
+  "calculator": true,
+  "format": "D-REALLIFE",
+  "tags": [
+   "pp",
+   "D-REALLIFE",
+   "gc:scientific and technical innovation"
+  ]
+ },
+ {
+  "id": "EXT-PP-007",
+  "subject": "Extended Mathematics",
+  "topic": "Algebra",
+  "subtopic": "D-REALLIFE",
+  "difficulty": "EASY",
+  "qType": "STRUCTURED",
+  "maxMarks": 12,
+  "title": "Algebra: A warehouse can hire one of two robot arms. Robot A costs $1200 to set",
+  "text": "A warehouse can hire one of two robot arms. Robot A costs $1200 to set up plus $35 per hour of use. Robot B costs $400 to set up plus $60 per hour of use. The warehouse manager has a budget of $2500.\n\n(a) Write an expression for the total cost $C of using Robot A for h hours. [1]\n(b) Calculate the cost of using Robot A for 40 hours. [1]\n(c) Write an expression for the total cost $C of using Robot B for h hours. [1]\n(d) Find the number of hours for which the two robots cost the same. [3]\n(e) Find the greatest whole number of hours each robot can be used within the $2500 budget. [2]\n(f) State what the number 35 means in the context of Robot A's cost. [1]\n(g) The manager needs a robot for 50 hours. Justify which robot to hire. [3]",
+  "answer": "(a) C = 1200 + 35h\n(b) $2600\n(c) C = 400 + 60h\n(d) 32 hours\n(e) A 37 h; B 35 h\n(f) Cost per hour of using Robot A\n(g) Robot A",
+  "markScheme": "(a) BP1 (1): C = 1200 + 35h\n(b) BP1 (1): 1200 + 35 × 40 = 2600\n(c) BP1 (1): C = 400 + 60h\n(d) BP1 (1): 1200 + 35h = 400 + 60h\nBP2 (1): 800 = 25h\nBP3 (1): h = 32 hours\n(e) BP1 (1): A: 35h ≤ 1300, h ≤ 37.1 so 37\nBP2 (1): B: 60h ≤ 2100, h = 35\n(f) BP1 (1): The cost per hour of use / gradient of the cost graph\n(g) BP1 (1): A: 1200 + 1750 = 2950\nBP2 (1): B: 400 + 3000 = 3400\nBP3 (1): A is cheaper by $450",
+  "commandTerms": [
+   "Calculate",
+   "Determine",
+   "Interpret",
+   "Justify",
+   "Solve",
+   "Write down"
+  ],
+  "criterion": "D",
+  "criteria": {
+   "D": 9,
+   "C": 3
+  },
+  "calculator": true,
+  "format": "D-REALLIFE",
+  "tags": [
+   "pp",
+   "D-REALLIFE",
+   "gc:scientific and technical innovation"
+  ]
+ },
+ {
+  "id": "EXT-PP-008",
+  "subject": "Extended Mathematics",
+  "topic": "Algebra",
+  "subtopic": "D-REALLIFE",
+  "difficulty": "MEDIUM",
+  "qType": "STRUCTURED",
+  "maxMarks": 16,
+  "title": "Algebra: A parcel firm tests two types of drone. In one test, 3 Alpha drones an",
+  "text": "A parcel firm tests two types of drone. In one test, 3 Alpha drones and 2 Beta drones together carried 21 kg. In a second test, 2 Alpha drones and 5 Beta drones together carried 36 kg. Each Alpha drone carries a kg and each Beta drone carries b kg in every flight. An Alpha trip costs $2.40 and a Beta trip costs $4.50.\n\n(a) Write two equations for a and b. [2]\n(b) Solve the equations to find a and b. [3]\n(c) A fleet has 7 Alpha drones and n Beta drones. It must carry at least 100 kg. Write an inequality and find the least whole value of n. [3]\n(d) Show that the cost per kilogram is lower for the Beta drone. [2]\n(e) The firm must deliver one very light 2 kg package. Justify which drone it should use. [2]\n(f) The total load is W = 3x + 6y, where x is the number of Alpha and y the number of Beta drones. Make y the subject. [2]\n(g) Use your answer to (f) to find y when W = 60 and x = 8. [2]",
+  "answer": "(a) 3a+2b=21; 2a+5b=36\n(b) a = 3, b = 6\n(c) n = 14\n(d) Beta $0.75 < Alpha $0.80\n(e) Alpha\n(f) y = (W − 3x)/6\n(g) 6",
+  "markScheme": "(a) BP1 (1): 3a + 2b = 21\nBP2 (1): 2a + 5b = 36\n(b) BP1 (1): Eliminate one variable\nBP2 (1): a = 3\nBP3 (1): b = 6\n(c) BP1 (1): 21 + 6n ≥ 100\nBP2 (1): n ≥ 13.17\nBP3 (1): n = 14\n(d) BP1 (1): Alpha 2.40 ÷ 3 = $0.80 per kg\nBP2 (1): Beta 4.50 ÷ 6 = $0.75 per kg\n(e) BP1 (2): Beta capacity is wasted, cost per trip is lower for Alpha ($2.40 < $4.50)\n(f) BP1 (1): 6y = W − 3x\nBP2 (1): y = (W − 3x) ÷ 6\n(g) BP1 (1): (60 − 24) ÷ 6\nBP2 (1): y = 6",
+  "commandTerms": [
+   "Calculate",
+   "Justify",
+   "Rearrange",
+   "Show that",
+   "Solve",
+   "Write down"
+  ],
+  "criterion": "D",
+  "criteria": {
+   "D": 14,
+   "C": 2
+  },
+  "calculator": true,
+  "format": "D-REALLIFE",
+  "tags": [
+   "pp",
+   "D-REALLIFE",
+   "gc:scientific and technical innovation"
+  ]
+ },
+ {
+  "id": "EXT-PP-009",
+  "subject": "Extended Mathematics",
+  "topic": "Algebra",
+  "subtopic": "D-REALLIFE",
+  "difficulty": "HARD",
+  "qType": "STRUCTURED",
+  "maxMarks": 17,
+  "title": "Algebra: A factory assembles x temperature sensors and y motion sensors per day",
+  "text": "A factory assembles x temperature sensors and y motion sensors per day. A temperature sensor needs 15 minutes of assembly and 6 minutes of testing. A motion sensor needs 25 minutes of assembly and 4 minutes of testing. Each day there are 1800 minutes available for assembly and 504 minutes for testing. Profit is $9 per temperature sensor and $14 per motion sensor.\n\n(a) Write two inequalities, in x and y, for the assembly and testing time limits. [2]\n(b) Show that producing 60 temperature and 30 motion sensors is possible in one day. [2]\n(c) Solve 15x + 25y = 1800 and 6x + 4y = 504 simultaneously. [3]\n(d) The corner points of the feasible region are (0, 0), (84, 0), (0, 72) and your point from (c). Calculate the daily profit at each of the three non-zero corners and state the greatest. [4]\n(e) Justify why the maximum profit is found at a corner point of the feasible region. [2]\n(f) The profit on a motion sensor falls to $9.50. Decide whether the best production plan changes. [2]\n(g) State one practical reason why the factory may not run the plan found in (d). [2]",
+  "answer": "(a) 15x+25y≤1800; 6x+4y≤504\n(b) Both limits satisfied\n(c) (60, 36)\n(d) $1044 at (60, 36)\n(e) Linear function reaches its maximum at a vertex\n(f) No change\n(g) Limited demand for one sensor type",
+  "markScheme": "(a) BP1 (1): 15x + 25y ≤ 1800\nBP2 (1): 6x + 4y ≤ 504\n(b) BP1 (1): 15×60 + 25×30 = 1650 ≤ 1800\nBP2 (1): 6×60 + 4×30 = 480 ≤ 504\n(c) BP1 (1): Method for elimination/substitution\nBP2 (1): x = 60\nBP3 (1): y = 36\n(d) BP1 (1): P = 9x + 14y\nBP2 (1): (84, 0): $756\nBP3 (1): (0, 72): $1008 and (60, 36): $1044\nBP4 (1): Greatest $1044 at (60, 36)\n(e) BP1 (1): Profit is a linear function, so it changes steadily across the region\nBP2 (1): Largest value is at an extreme point (corner)\n(f) BP1 (1): (0, 72): $684\nBP2 (1): (60, 36): $882 and (84, 0): $756, best is still (60, 36)\n(g) BP1 (2): Sensors must be whole numbers (met); demand limit; staff absence; supply shortages (any, with a reason)",
+  "commandTerms": [
+   "Calculate",
+   "Determine",
+   "Justify",
+   "Show that",
+   "Solve",
+   "State",
+   "Write down"
+  ],
+  "criterion": "D",
+  "criteria": {
+   "D": 13,
+   "C": 4
+  },
+  "calculator": true,
+  "format": "D-REALLIFE",
+  "tags": [
+   "pp",
+   "D-REALLIFE",
+   "gc:scientific and technical innovation"
+  ]
+ },
+ {
+  "id": "EXT-PP-010",
+  "subject": "Extended Mathematics",
+  "topic": "Algebra",
+  "subtopic": "D-REALLIFE",
+  "difficulty": "EASY",
+  "qType": "STRUCTURED",
+  "maxMarks": 14,
+  "title": "Algebra: A hospital uses an infusion pump to deliver medicine through a drip. T",
+  "text": "A hospital uses an infusion pump to deliver medicine through a drip. The pump delivers V mL in t hours at a rate R = V ÷ t mL per hour. The pump has a maximum rate of 120 mL per hour. The dose of the medicine for a patient of mass m kg is D = 0.2m + 3 milligrams.\n\n(a) Calculate the rate when 240 mL is delivered in 8 hours. [1]\n(b) Rearrange R = V ÷ t to make t the subject, and use it to find the time to deliver 450 mL at 75 mL/h. [2]\n(c) Calculate the dose for a patient of mass 65 kg. [1]\n(d) A patient receives a dose of 19 mg. Find the patient's mass. [2]\n(e) The 16 mg dose is mixed in 50 mL of liquid. Calculate the concentration in mg per mL. [2]\n(f) Write an inequality for the volume V that can be delivered in t hours, and find the greatest volume in 3.5 hours. [3]\n(g) A nurse sets the pump to deliver 150 mL in 1.2 hours. Justify whether this setting is allowed. [3]",
+  "answer": "(a) 30 mL/h\n(b) t = V/R; 6 h\n(c) 16 mg\n(d) 80 kg\n(e) 0.32 mg/mL\n(f) V ≤ 120t; 420 mL\n(g) Not allowed: 125 > 120",
+  "markScheme": "(a) BP1 (1): 240 ÷ 8 = 30 mL/h\n(b) BP1 (1): t = V ÷ R\nBP2 (1): 450 ÷ 75 = 6 hours\n(c) BP1 (1): 0.2 × 65 + 3 = 16 mg\n(d) BP1 (1): 0.2m + 3 = 19\nBP2 (1): m = 80 kg\n(e) BP1 (1): 16 ÷ 50\nBP2 (1): 0.32 mg/mL\n(f) BP1 (1): V ≤ 120t\nBP2 (1): 120 × 3.5\nBP3 (1): 420 mL\n(g) BP1 (1): 150 ÷ 1.2 = 125 mL/h\nBP2 (1): 125 > 120, exceeds maximum\nBP3 (1): Not allowed",
+  "commandTerms": [
+   "Calculate",
+   "Justify",
+   "Rearrange",
+   "Solve"
+  ],
+  "criterion": "D",
+  "criteria": {
+   "D": 11,
+   "C": 3
+  },
+  "calculator": true,
+  "format": "D-REALLIFE",
+  "tags": [
+   "pp",
+   "D-REALLIFE",
+   "gc:scientific and technical innovation"
+  ]
+ },
+ {
+  "id": "EXT-PP-011",
+  "subject": "Extended Mathematics",
+  "topic": "Algebra",
+  "subtopic": "D-REALLIFE",
+  "difficulty": "MEDIUM",
+  "qType": "STRUCTURED",
+  "maxMarks": 15,
+  "title": "Algebra: A research team lays a rectangular array of solar panels. The array ha",
+  "text": "A research team lays a rectangular array of solar panels. The array has length (2x + 3) metres and width (x + 5) metres. Each panel measures 1.1 m by 0.5 m. A fence of cost $14 per metre will go around the array.\n\n(a) Expand and simplify an expression for the area of the array. [2]\n(b) Write a simplified expression for the perimeter. [2]\n(c) The area of the array is 165 m². Form and solve an equation by factorising to find x. [3]\n(d) Write down the length and width of the array. [1]\n(e) Calculate the number of panels needed to cover the whole area exactly. [2]\n(f) Calculate the cost of the fence. [2]\n(g) A designer says: doubling x doubles the area. Show that this is false when x = 6. [3]",
+  "answer": "(a) 2x² + 13x + 15\n(b) 6x + 16\n(c) x = 6\n(d) 15 m × 11 m\n(e) 300 panels\n(f) $728\n(g) 459 ≠ 330",
+  "markScheme": "(a) BP1 (1): 2x² + 10x + 3x + 15\nBP2 (1): 2x² + 13x + 15\n(b) BP1 (1): 2(2x + 3 + x + 5)\nBP2 (1): 6x + 16\n(c) BP1 (1): 2x² + 13x − 150 = 0\nBP2 (1): (2x + 25)(x − 6) = 0\nBP3 (1): x = 6 (reject −12.5)\n(d) BP1 (1): 15 m by 11 m\n(e) BP1 (1): Panel area 0.55 m²\nBP2 (1): 165 ÷ 0.55 = 300\n(f) BP1 (1): Perimeter 52 m\nBP2 (1): 52 × 14 = $728\n(g) BP1 (1): x = 12: 27 × 17 = 459 m²\nBP2 (1): 2 × 165 = 330, not 459\nBP3 (1): Area depends on x² so it grows faster",
+  "commandTerms": [
+   "Calculate",
+   "Expand",
+   "Show that",
+   "Solve",
+   "Write down"
+  ],
+  "criterion": "D",
+  "criteria": {
+   "D": 12,
+   "C": 3
+  },
+  "calculator": true,
+  "format": "D-REALLIFE",
+  "tags": [
+   "pp",
+   "D-REALLIFE",
+   "gc:scientific and technical innovation"
+  ]
+ },
+ {
+  "id": "EXT-PP-012",
+  "subject": "Extended Mathematics",
+  "topic": "Functions and graphs",
+  "subtopic": "D-REALLIFE",
+  "difficulty": "HARD",
+  "qType": "STRUCTURED",
+  "maxMarks": 17,
+  "title": "Functions and graphs: An AI research lab models the number of parameters P (in millions) of ",
+  "text": "An AI research lab models the number of parameters P (in millions) of its largest language model t years after 2020 by P = 120 × 2^(t ÷ 1.5). The lab pays $0.35 per million parameters for each training run.\n\n(a) State the number of parameters in 2020. [1]\n(b) Calculate P when t = 3. [1]\n(c) Show that P doubles every 1.5 years. [1]\n(d) Find the value of t when P = 7680. [3]\n(e) Find t when P = 1000 million. Give your answer to 3 significant figures (use trial and improvement or logarithms). [3]\n(f) Write the model in the form P = 120 × a^t, giving a to 3 significant figures, and state the yearly percentage growth. [3]\n(g) Calculate the cost of one training run when t = 6. [2]\n(h) Comment on whether this model could remain valid for 30 years. [3]",
+  "answer": "(a) 120 million\n(b) 480 million\n(c) Shown\n(d) t = 9\n(e) 4.59\n(f) a = 1.59; 58.7% per year\n(g) $672\n(h) Not valid long term",
+  "markScheme": "(a) BP1 (1): 120 million\n(b) BP1 (1): 120 × 2² = 480\n(c) BP1 (1): P(t + 1.5) = 120 × 2^(t/1.5 + 1) = 2P(t)\n(d) BP1 (1): 2^(t/1.5) = 64\nBP2 (1): t ÷ 1.5 = 6\nBP3 (1): t = 9\n(e) BP1 (1): 2^(t/1.5) = 8.33\nBP2 (1): t = 1.5 × log₂(8.33)\nBP3 (1): t = 4.59 years\n(f) BP1 (1): a = 2^(1/1.5) = 1.59\nBP2 (2): Growth 58.7% per year\n(g) BP1 (1): P = 1920\nBP2 (1): 1920 × 0.35 = $672\n(h) BP1 (1): P would be about 120 × 2^20 = 1.26 × 10⁸ million\nBP2 (1): Limits of data, energy, chips mean exponential growth cannot continue\nBP3 (1): Valid only for a limited period",
+  "commandTerms": [
+   "Calculate",
+   "Comment",
+   "Solve",
+   "State"
+  ],
+  "criterion": "D",
+  "criteria": {
+   "D": 13,
+   "C": 4
+  },
+  "calculator": true,
+  "format": "D-REALLIFE",
+  "tags": [
+   "pp",
+   "D-REALLIFE",
+   "gc:scientific and technical innovation"
+  ]
+ },
+ {
+  "id": "EXT-PP-013",
+  "subject": "Extended Mathematics",
+  "topic": "Algebra",
+  "subtopic": "D-REALLIFE",
+  "difficulty": "EASY",
+  "qType": "STRUCTURED",
+  "maxMarks": 14,
+  "title": "Algebra: A temperature sensor outputs a voltage V (volts) that is linear in tem",
+  "text": "A temperature sensor outputs a voltage V (volts) that is linear in temperature T (°C). At 0 °C it outputs 0.5 V and at 100 °C it outputs 2.5 V. The sensor board can accept a maximum of 3.3 V.\n\n(a) Calculate the gradient of the line relating V and T. [2]\n(b) Write the equation of the line in the form V = mT + c. [1]\n(c) Find the voltage at 35 °C. [1]\n(d) Find the temperature when the sensor outputs 1.9 V. [2]\n(e) Find the highest temperature the board can measure. [2]\n(f) A second sensor follows V = 0.018T + 0.62. Find the temperature at which both sensors output the same voltage. [3]\n(g) Comment on whether the linear model is valid at 150 °C. [3]",
+  "answer": "(a) 0.02\n(b) V = 0.02T + 0.5\n(c) 1.2 V\n(d) 70 °C\n(e) 140 °C\n(f) 60 °C\n(g) Not valid",
+  "markScheme": "(a) BP1 (1): (2.5 − 0.5) ÷ 100\nBP2 (1): 0.02 V per °C\n(b) BP1 (1): V = 0.02T + 0.5\n(c) BP1 (1): 0.02 × 35 + 0.5 = 1.2 V\n(d) BP1 (1): 0.02T = 1.4\nBP2 (1): T = 70 °C\n(e) BP1 (1): 0.02T + 0.5 = 3.3\nBP2 (1): T = 140 °C\n(f) BP1 (1): 0.02T + 0.5 = 0.018T + 0.62\nBP2 (1): 0.002T = 0.12\nBP3 (1): T = 60 °C\n(g) BP1 (1): Output would be 3.5 V > 3.3 V maximum\nBP2 (1): Board saturates/limits, so model invalid beyond 140 °C\nBP3 (1): Real sensors may become non-linear at extremes",
+  "commandTerms": [
+   "Calculate",
+   "Comment",
+   "Solve",
+   "Write down"
+  ],
+  "criterion": "D",
+  "criteria": {
+   "D": 11,
+   "C": 3
+  },
+  "calculator": true,
+  "format": "D-REALLIFE",
+  "tags": [
+   "pp",
+   "D-REALLIFE",
+   "gc:scientific and technical innovation"
+  ]
+ },
+ {
+  "id": "EXT-PP-014",
+  "subject": "Extended Mathematics",
+  "topic": "Algebra",
+  "subtopic": "D-REALLIFE",
+  "difficulty": "MEDIUM",
+  "qType": "STRUCTURED",
+  "maxMarks": 15,
+  "title": "Algebra: A 3D printer prints a model in a time T minutes that is inversely prop",
+  "text": "A 3D printer prints a model in a time T minutes that is inversely proportional to its print speed v mm/s. At 60 mm/s the model takes 150 minutes. The printer uses 0.35 kW of power and electricity costs $0.18 per kWh. Print quality drops if the speed is above 110 mm/s.\n\n(a) Find the constant k in T = k ÷ v. [2]\n(b) Calculate the printing time at 90 mm/s. [1]\n(c) Find the speed needed to print in 75 minutes. [2]\n(d) Calculate the shortest print time with good quality. [2]\n(e) Calculate the electricity cost of the 150 minute print, to the nearest cent. [3]\n(f) State the shape of the graph of T against v. [1]\n(g) Setting A prints at 60 mm/s. Setting B prints at 100 mm/s but 12% of prints fail and must be reprinted. Justify which setting gives the shorter expected time per successful print. [4]",
+  "answer": "(a) 9000\n(b) 100 min\n(c) 120 mm/s\n(d) 81.8 min\n(e) $0.16\n(f) Reciprocal curve\n(g) Setting B, about 102 min",
+  "markScheme": "(a) BP1 (1): k = 150 × 60\nBP2 (1): k = 9000\n(b) BP1 (1): 9000 ÷ 90 = 100 minutes\n(c) BP1 (1): 75 = 9000 ÷ v\nBP2 (1): v = 120 mm/s\n(d) BP1 (1): 9000 ÷ 110\nBP2 (1): 81.8 min\n(e) BP1 (1): 0.35 × 2.5 h = 0.875 kWh\nBP2 (1): × 0.18 = $0.1575\nBP3 (1): $0.16\n(f) BP1 (1): Reciprocal curve (hyperbola)\n(g) BP1 (1): B time 90 min\nBP2 (2): Expected 90 ÷ 0.88 = 102.3 min\nBP3 (1): Compare with 150 min: B is shorter",
+  "commandTerms": [
+   "Calculate",
+   "Justify",
+   "State"
+  ],
+  "criterion": "D",
+  "criteria": {
+   "D": 11,
+   "C": 4
+  },
+  "calculator": true,
+  "format": "D-REALLIFE",
+  "tags": [
+   "pp",
+   "D-REALLIFE",
+   "gc:scientific and technical innovation"
+  ]
+ },
+ {
+  "id": "EXT-PP-015",
+  "subject": "Extended Mathematics",
+  "topic": "Functions and graphs",
+  "subtopic": "D-REALLIFE",
+  "difficulty": "HARD",
+  "qType": "STRUCTURED",
+  "maxMarks": 16,
+  "title": "Functions and graphs: The signal strength S (in units) of a Wi-Fi router at distance d metre",
+  "text": "The signal strength S (in units) of a Wi-Fi router at distance d metres is S = 4000 ÷ d². A second, stronger router follows S = 9000 ÷ d². A device needs a signal strength of at least 8 units to work reliably.\n\n(a) Calculate S for the first router at d = 5 m. [1]\n(b) Calculate S for the first router at d = 20 m. [1]\n(c) Make d the subject of S = 4000 ÷ d². [2]\n(d) Find the greatest distance at which the first router works reliably, to 3 significant figures. [2]\n(e) Show that doubling the distance divides S by 4. [2]\n(f) The second router is much stronger. Find its greatest reliable distance, to 3 significant figures. [2]\n(g) The two routers are 40 m apart. A point x m from the first router, on the line between them, has equal signal from both routers when 4000 ÷ x² = 9000 ÷ (40 − x)². Show that x = 16 satisfies this. [3]\n(h) A device sits 30 m from the first router and 10 m from the second. Justify whether it works reliably using the signal from the stronger router. [3]",
+  "answer": "(a) 160\n(b) 10\n(c) d = √(4000/S)\n(d) 22.4 m\n(e) Shown\n(f) 33.5 m\n(g) Both 15.625\n(h) Yes",
+  "markScheme": "(a) BP1 (1): 4000 ÷ 25 = 160\n(b) BP1 (1): 4000 ÷ 400 = 10\n(c) BP1 (1): d² = 4000 ÷ S\nBP2 (1): d = √(4000 ÷ S)\n(d) BP1 (1): √(4000 ÷ 8) = √500\nBP2 (1): 22.4 m\n(e) BP1 (1): 4000 ÷ (2d)² = 4000 ÷ 4d²\nBP2 (1): = S ÷ 4\n(f) BP1 (1): √(9000 ÷ 8) = √1125\nBP2 (1): 33.5 m\n(g) BP1 (1): 4000 ÷ 256 = 15.625\nBP2 (1): 9000 ÷ 576 = 15.625\nBP3 (1): Equal, so x = 16\n(h) BP1 (1): Second router: 9000 ÷ 100 = 90\nBP2 (1): 90 ≥ 8\nBP3 (1): Works reliably",
+  "commandTerms": [
+   "Calculate",
+   "Justify",
+   "Rearrange",
+   "Show that"
+  ],
+  "criterion": "D",
+  "criteria": {
+   "D": 11,
+   "C": 5
+  },
+  "calculator": true,
+  "format": "D-REALLIFE",
+  "tags": [
+   "pp",
+   "D-REALLIFE",
+   "gc:scientific and technical innovation"
+  ]
+ },
+ {
+  "id": "EXT-PP-016",
+  "subject": "Extended Mathematics",
+  "topic": "Geometry and trigonometry",
+  "subtopic": "D-REALLIFE",
+  "difficulty": "EASY",
+  "qType": "STRUCTURED",
+  "maxMarks": 13,
+  "title": "Geometry and trigonometry: A solar panel of length 1.7 m and width 1.0 m is mounted on a flat roo",
+  "text": "A solar panel of length 1.7 m and width 1.0 m is mounted on a flat roof. A support leg lifts its upper edge so that the panel makes an angle of 32° with the roof. The panel converts 21% of the sunlight energy falling on it, and full sun delivers 1000 W per square metre of panel.\n\n(a) Calculate the height of the upper edge above the roof, to 2 decimal places. [2]\n(b) Calculate the horizontal distance the panel covers along the roof, to 2 decimal places. [2]\n(c) Show that your answers to (a) and (b) are consistent with the panel length of 1.7 m. [2]\n(d) The installer raises the upper edge to 1.1 m. Calculate the new angle of the panel with the roof, to 1 decimal place. [2]\n(e) Calculate the power produced by one panel in full sun. [2]\n(f) A school needs 6 kW from panels in full sun. Justify whether 16 panels are enough. [3]",
+  "answer": "(a) 0.90 m\n(b) 1.44 m\n(c) Pythagoras gives 1.7 m\n(d) 40.3°\n(e) 357 W\n(f) No: 17 needed",
+  "markScheme": "(a) BP1 (1): 1.7 × sin 32°\nBP2 (1): 0.90 m\n(b) BP1 (1): 1.7 × cos 32°\nBP2 (1): 1.44 m\n(c) BP1 (1): 0.90² + 1.44² = 2.89\nBP2 (1): √2.89 = 1.7\n(d) BP1 (1): sin θ = 1.1 ÷ 1.7\nBP2 (1): θ = 40.3°\n(e) BP1 (1): Area 1.7 m²\nBP2 (1): 1.7 × 1000 × 0.21 = 357 W\n(f) BP1 (1): 16 × 357 = 5712 W\nBP2 (1): 5712 < 6000\nBP3 (1): Not enough; 17 panels needed",
+  "commandTerms": [
+   "Calculate",
+   "Justify",
+   "Show that"
+  ],
+  "criterion": "D",
+  "criteria": {
+   "D": 8,
+   "C": 5
+  },
+  "calculator": true,
+  "format": "D-REALLIFE",
+  "tags": [
+   "pp",
+   "D-REALLIFE",
+   "gc:scientific and technical innovation"
+  ]
+ },
+ {
+  "id": "EXT-PP-017",
+  "subject": "Extended Mathematics",
+  "topic": "Geometry and trigonometry",
+  "subtopic": "D-REALLIFE",
+  "difficulty": "MEDIUM",
+  "qType": "STRUCTURED",
+  "maxMarks": 17,
+  "title": "Geometry and trigonometry: Three air-quality sensor stations A, B and C are placed around a reser",
+  "text": "Three air-quality sensor stations A, B and C are placed around a reserve. Station B is 6.4 km from A on a bearing of 070°. Station C is 8.1 km from A on a bearing of 150°. A survey drone flies between stations at 54 km/h and its battery lasts 12 minutes.\n\n(a) Write down the size of angle BAC. [1]\n(b) Calculate the distance BC, to 3 significant figures. [3]\n(c) Calculate angle ABC, to 1 decimal place. [3]\n(d) Calculate the area of triangle ABC, to 3 significant figures. [2]\n(e) The bearing of A from B is 250°. Calculate the bearing of C from B, to the nearest degree. [3]\n(f) Calculate the time the drone needs to fly from B to C, in minutes to 3 significant figures. [2]\n(g) Justify whether the drone can fly from B to C and back to B on one battery. [3]",
+  "answer": "(a) 80°\n(b) 9.41 km\n(c) 58.0°\n(d) 25.5 km²\n(e) 192°\n(f) 10.5 min\n(g) No",
+  "markScheme": "(a) BP1 (1): 150° − 70° = 80°\n(b) BP1 (1): BC² = 6.4² + 8.1² − 2 × 6.4 × 8.1 × cos 80°\nBP2 (1): BC² = 88.57\nBP3 (1): BC = 9.41 km\n(c) BP1 (1): sin B ÷ 8.1 = sin 80° ÷ BC\nBP2 (1): sin B = 0.8476\nBP3 (1): B = 58.0°\n(d) BP1 (1): ½ × 6.4 × 8.1 × sin 80°\nBP2 (1): 25.5 km²\n(e) BP1 (1): Bearing of C = 250° − angle ABC\nBP2 (1): 250 − 58.0\nBP3 (1): 192°\n(f) BP1 (2): 9.41 ÷ 54 × 60 = 10.5 min\n(g) BP1 (1): Round trip 20.9 min\nBP2 (1): > 12 min\nBP3 (1): Cannot; must recharge or land at C",
+  "commandTerms": [
+   "Calculate",
+   "Justify"
+  ],
+  "criterion": "D",
+  "criteria": {
+   "D": 14,
+   "C": 3
+  },
+  "calculator": true,
+  "format": "D-REALLIFE",
+  "tags": [
+   "pp",
+   "D-REALLIFE",
+   "gc:scientific and technical innovation"
+  ]
+ },
+ {
+  "id": "EXT-PP-018",
+  "subject": "Extended Mathematics",
+  "topic": "Geometry and trigonometry",
+  "subtopic": "D-REALLIFE",
+  "difficulty": "EASY",
+  "qType": "STRUCTURED",
+  "maxMarks": 15,
+  "title": "Geometry and trigonometry: A medical device company designs a plastic syringe. The barrel is a cy",
+  "text": "A medical device company designs a plastic syringe. The barrel is a cylinder of internal diameter 1.8 cm and length 6 cm. The needle is a thin cylinder of radius 0.04 cm and length 3.8 cm. Use 1 cm³ = 1 mL.\n\n(a) Calculate the volume of the barrel in mL, to 3 significant figures. [2]\n(b) The plunger is pushed 2.5 cm into the barrel. Calculate the volume of liquid pushed out. [2]\n(c) Calculate the volume of liquid left inside the needle when it is full, to 3 significant figures. [2]\n(d) Calculate the curved surface area of the barrel, to 3 significant figures. [2]\n(e) A nurse needs to deliver exactly 0.35 mL. Calculate how far the plunger must move, in mm to 2 significant figures. [3]\n(f) A 12 mL syringe keeps the length 6 cm. Calculate the diameter of its barrel, to 2 significant figures. [3]\n(g) State one assumption made when calculating the liquid volumes. [1]",
+  "answer": "(a) 15.3 mL\n(b) 6.36 mL\n(c) 0.0191 cm³\n(d) 33.9 cm²\n(e) 1.4 mm\n(f) 1.6 cm\n(g) Perfect cylinder",
+  "markScheme": "(a) BP1 (1): π × 0.9² × 6\nBP2 (1): 15.3 mL\n(b) BP1 (1): π × 0.9² × 2.5\nBP2 (1): 6.36 mL\n(c) BP1 (1): π × 0.04² × 3.8\nBP2 (1): 0.0191 cm³\n(d) BP1 (1): 2π × 0.9 × 6\nBP2 (1): 33.9 cm²\n(e) BP1 (1): 0.35 ÷ (π × 0.9²)\nBP2 (1): 0.138 cm\nBP3 (1): 1.4 mm\n(f) BP1 (1): 12 = π r² × 6\nBP2 (1): r = 0.798 cm\nBP3 (1): diameter 1.6 cm\n(g) BP1 (1): Barrel is a perfect cylinder / no air or liquid lost",
+  "commandTerms": [
+   "Calculate",
+   "State"
+  ],
+  "criterion": "D",
+  "criteria": {
+   "D": 15
+  },
+  "calculator": true,
+  "format": "D-REALLIFE",
+  "tags": [
+   "pp",
+   "D-REALLIFE",
+   "gc:scientific and technical innovation"
+  ]
+ },
+ {
+  "id": "EXT-PP-019",
+  "subject": "Extended Mathematics",
+  "topic": "Geometry and trigonometry",
+  "subtopic": "D-REALLIFE",
+  "difficulty": "MEDIUM",
+  "qType": "STRUCTURED",
+  "maxMarks": 15,
+  "title": "Geometry and trigonometry: A student club builds a model rocket whose nose cone is a solid cone o",
+  "text": "A student club builds a model rocket whose nose cone is a solid cone of base radius 6 cm and vertical height 30 cm. The club then plans a full-size nose cone that is an exact enlargement of the model with scale factor 8. One litre of paint covers 6.5 m².\n\n(a) Calculate the slant height of the model cone, to 3 significant figures. [2]\n(b) Calculate the curved surface area of the model cone (πrl), to 3 significant figures. [2]\n(c) Calculate the volume of the model cone, to 3 significant figures. [2]\n(d) Calculate how many litres of paint the full-size cone needs for one coat of its curved surface. Give your answer to 2 significant figures. [3]\n(e) Calculate the volume of the full-size cone in m³, to 3 significant figures. [2]\n(f) Calculate the angle between the axis and the slant edge of the cone, to 1 decimal place. [2]\n(g) Explain why the full-size cone needs 64 times the paint but 512 times the material by volume. [2]",
+  "answer": "(a) 30.6 cm\n(b) 577 cm²\n(c) 1.13e+03 cm³\n(d) 0.57 litres\n(e) 0.579 m³\n(f) 11.3°\n(g) Area × k², volume × k³",
+  "markScheme": "(a) BP1 (1): √(30² + 6²)\nBP2 (1): 30.6 cm\n(b) BP1 (1): π × 6 × 30.59\nBP2 (1): 577 cm²\n(c) BP1 (1): ⅓ × π × 6² × 30\nBP2 (1): 1.13e+03 cm³\n(d) BP1 (1): Area scale factor 8² = 64\nBP2 (1): Area 3.69 m²\nBP3 (1): 0.57 litres, so 0.57 litres\n(e) BP1 (1): Volume factor 8³ = 512\nBP2 (1): 0.579 m³\n(f) BP1 (1): tan θ = 6 ÷ 30\nBP2 (1): 11.3°\n(g) BP1 (1): Area scales with the square of the scale factor\nBP2 (1): Volume scales with the cube of the scale factor",
+  "commandTerms": [
+   "Calculate",
+   "Explain"
+  ],
+  "criterion": "D",
+  "criteria": {
+   "D": 13,
+   "C": 2
+  },
+  "calculator": true,
+  "format": "D-REALLIFE",
+  "tags": [
+   "pp",
+   "D-REALLIFE",
+   "gc:scientific and technical innovation"
+  ]
+ },
+ {
+  "id": "EXT-PP-020",
+  "subject": "Extended Mathematics",
+  "topic": "Geometry and trigonometry",
+  "subtopic": "D-REALLIFE",
+  "difficulty": "HARD",
+  "qType": "STRUCTURED",
+  "maxMarks": 17,
+  "title": "Geometry and trigonometry: A vertical radio mast OT of height 45 m stands on level ground with it",
+  "text": "A vertical radio mast OT of height 45 m stands on level ground with its base at O. A steel wire runs from the top T to point A on the ground, 24 m due north of O, and another wire runs from T to point B on the ground, 32 m due east of O. The wires need 2.5% extra length for the fixings, and wire costs $3.80 per metre.\n\n(a) Calculate the length of wire TA, to 3 significant figures. [2]\n(b) Calculate the angle wire TA makes with the ground, to 1 decimal place. [2]\n(c) Calculate the distance AB between the two ground points. [1]\n(d) Calculate the length of wire TB, to 3 significant figures. [2]\n(e) Calculate the angle wire TB makes with the ground, to 1 decimal place. [2]\n(f) Calculate angle ATB, to 1 decimal place. [3]\n(g) Calculate the area of triangle TAB, to 3 significant figures. [2]\n(h) Calculate the cost of the two wires including the extra length, to the nearest dollar. [3]",
+  "answer": "(a) 51 m\n(b) 61.9°\n(c) 40 m\n(d) 55.2 m\n(e) 54.6°\n(f) 44.0°\n(g) 978 m²\n(h) $414",
+  "markScheme": "(a) BP1 (1): √(45² + 24²)\nBP2 (1): 51 m\n(b) BP1 (1): tan θ = 45 ÷ 24\nBP2 (1): 61.9°\n(c) BP1 (1): √(24² + 32²) = 40 m\n(d) BP1 (1): √(45² + 32²)\nBP2 (1): 55.2 m\n(e) BP1 (1): tan θ = 45 ÷ 32\nBP2 (1): 54.6°\n(f) BP1 (1): cos T = (TA² + TB² − AB²) ÷ (2 × TA × TB)\nBP2 (1): cos T = 0.7191\nBP3 (1): 44.0°\n(g) BP1 (1): ½ × TA × TB × sin T\nBP2 (1): 978 m²\n(h) BP1 (2): (51.00 + 55.22) × 1.025 = 108.9 m\nBP2 (1): × 3.80 = $414",
+  "commandTerms": [
+   "Calculate"
+  ],
+  "criterion": "D",
+  "criteria": {
+   "D": 17
+  },
+  "calculator": true,
+  "format": "D-REALLIFE",
+  "tags": [
+   "pp",
+   "D-REALLIFE",
+   "gc:scientific and technical innovation"
+  ]
+ },
+ {
+  "id": "EXT-PP-021",
+  "subject": "Extended Mathematics",
+  "topic": "Geometry and trigonometry",
+  "subtopic": "D-REALLIFE",
+  "difficulty": "EASY",
+  "qType": "STRUCTURED",
+  "maxMarks": 14,
+  "title": "Geometry and trigonometry: Engineers 3D print a model of a wind turbine blade at a scale of 1 : 2",
+  "text": "Engineers 3D print a model of a wind turbine blade at a scale of 1 : 25. The real blade is 54 m long and 3 m wide at its widest point. The model has a surface area of 0.35 m² and a volume of 1800 cm³. The real blade material has a density of 1.6 tonnes per m³.\n\n(a) Calculate the length of the model blade in metres. [1]\n(b) Calculate the width of the model blade at its widest point in centimetres. [1]\n(c) Calculate the surface area of the real blade, in m². [2]\n(d) Calculate the volume of the real blade in m³, to 3 significant figures. [3]\n(e) Calculate the mass of the real blade in tonnes. [2]\n(f) The printer bed allows pieces up to 0.5 m long. Calculate how many pieces a 1 : 10 model of the blade must be split into. [2]\n(g) A 1 : 10 model rather than 1 : 25 would use how many times as much plastic? Justify why cost rises faster than size. [3]",
+  "answer": "(a) 2.16 m\n(b) 12 cm\n(c) 218.75 m²\n(d) 28.1 m³\n(e) 45 tonnes\n(f) 11 pieces\n(g) 15.6 times",
+  "markScheme": "(a) BP1 (1): 54 ÷ 25 = 2.16 m\n(b) BP1 (1): 300 ÷ 25 = 12 cm\n(c) BP1 (1): Area factor 25² = 625\nBP2 (1): 0.35 × 625 = 218.75 m²\n(d) BP1 (1): Volume factor 25³ = 15 625\nBP2 (1): 1800 × 15 625 = 28 125 000 cm³\nBP3 (1): 28.1 m³\n(e) BP1 (1): 28.125 × 1.6\nBP2 (1): 45 tonnes\n(f) BP1 (1): 54 ÷ 10 = 5.4 m\nBP2 (1): 5.4 ÷ 0.5 = 10.8, so 11 pieces\n(g) BP1 (1): (25 ÷ 10)³ = 15.625\nBP2 (1): Volume scales with the cube of the length scale\nBP3 (1): So material cost rises faster than length",
+  "commandTerms": [
+   "Calculate",
+   "Justify"
+  ],
+  "criterion": "D",
+  "criteria": {
+   "D": 11,
+   "C": 3
+  },
+  "calculator": true,
+  "format": "D-REALLIFE",
+  "tags": [
+   "pp",
+   "D-REALLIFE",
+   "gc:scientific and technical innovation"
+  ]
+ },
+ {
+  "id": "EXT-PP-022",
+  "subject": "Extended Mathematics",
+  "topic": "Geometry and trigonometry",
+  "subtopic": "D-REALLIFE",
+  "difficulty": "MEDIUM",
+  "qType": "STRUCTURED",
+  "maxMarks": 17,
+  "title": "Geometry and trigonometry: A self-driving car carries a LiDAR sensor that scans a circular sector",
+  "text": "A self-driving car carries a LiDAR sensor that scans a circular sector in front of it. The sensor has a range of 40 m and a field of view of 120°. It rotates its scan 10 times every second. A second sensor type has a range of 25 m and a field of view of 200°.\n\n(a) Calculate the area of the sector scanned by the first sensor, to 3 significant figures. [2]\n(b) Calculate the length of the outer arc of that sector, to 3 significant figures. [2]\n(c) Calculate the perimeter of the sector. [2]\n(d) Calculate the area scanned by the second sensor and state which sensor scans the larger area. [2]\n(e) Calculate the straight-line distance between the two ends of the outer arc of the first sensor, to 3 significant figures. [2]\n(f) A car 1.8 m wide is 40 m directly ahead. Calculate the angle the car subtends at the sensor, to 2 decimal places. [3]\n(g) Calculate for how many seconds in each rotation a fixed object is inside the 120° field, if one full rotation takes 0.1 s. [2]\n(h) Suggest one reason the real range of the sensor may be shorter than 40 m. [2]",
+  "answer": "(a) 1.68e+03 m²\n(b) 83.8 m\n(c) 163.8 m\n(d) 1091 m²; first sensor larger\n(e) 69.3 m\n(f) 2.58°\n(g) 0.0333 s\n(h) Rain or fog scatters the laser",
+  "markScheme": "(a) BP1 (1): (120 ÷ 360) × π × 40²\nBP2 (1): 1676 m² = 1.68e+03 m²\n(b) BP1 (1): (120 ÷ 360) × 2π × 40\nBP2 (1): 83.8 m\n(c) BP1 (1): arc + 2 × 40\nBP2 (1): 163.8 m\n(d) BP1 (1): (200 ÷ 360) × π × 25² = 1091 m²\nBP2 (1): First sensor scans the larger area\n(e) BP1 (1): 2 × 40 × sin 60°\nBP2 (1): 69.3 m\n(f) BP1 (1): tan(θ/2) = 0.9 ÷ 40\nBP2 (1): θ = 2 × tan⁻¹(0.0225)\nBP3 (1): 2.58°\n(g) BP1 (1): 120 ÷ 360 = 1/3\nBP2 (1): 0.0333 s\n(h) BP1 (2): Rain, fog, dark or reflective surfaces, dust, sensor fault (any, explained)",
+  "commandTerms": [
+   "Calculate",
+   "Compare",
+   "Suggest"
+  ],
+  "criterion": "D",
+  "criteria": {
+   "D": 15,
+   "C": 2
+  },
+  "calculator": true,
+  "format": "D-REALLIFE",
+  "tags": [
+   "pp",
+   "D-REALLIFE",
+   "gc:scientific and technical innovation"
+  ]
+ },
+ {
+  "id": "EXT-PP-023",
+  "subject": "Extended Mathematics",
+  "topic": "Geometry and trigonometry",
+  "subtopic": "D-REALLIFE",
+  "difficulty": "HARD",
+  "qType": "STRUCTURED",
+  "maxMarks": 17,
+  "title": "Geometry and trigonometry: A drone hovers at a height h metres above level ground. Two observers,",
+  "text": "A drone hovers at a height h metres above level ground. Two observers, A and B, stand 120 m apart on the same straight line directly below the drone's path, with B closer to the drone. A measures an angle of elevation of 28° to the drone and B measures 41°. A drone-landing team wants to know the drone's height.\n\n(a) Let x be the horizontal distance from B to the point below the drone. Show that x = h ÷ tan 41°. [1]\n(b) Show that h × (1/tan 28° − 1/tan 41°) = 120. [3]\n(c) Calculate h, to 3 significant figures. [2]\n(d) Calculate the horizontal distance from B to the point below the drone, to 3 significant figures. [2]\n(e) Calculate the direct distance from B to the drone, to 3 significant figures. [2]\n(f) The drone descends vertically at 3.5 m/s. Calculate how long it takes to land, to the nearest second. [2]\n(g) B's reading is uncertain by ±0.5°. Recalculate h using 41.5° for B (keep 28° for A) and find the change in h, to 3 significant figures. [3]\n(h) Comment on whether the team should trust the height as an exact value. [2]",
+  "answer": "(a) Shown\n(b) Shown\n(c) 164 m\n(d) 189 m\n(e) 250 m\n(f) 47 s\n(g) h = 160 m\n(h) An estimate only",
+  "markScheme": "(a) BP1 (1): tan 41° = h ÷ x, so x = h ÷ tan 41°\n(b) BP1 (1): From A: tan 28° = h ÷ (x + 120)\nBP2 (1): x + 120 = h ÷ tan 28°\nBP3 (1): Substitute x: h/tan 28° − h/tan 41° = 120\n(c) BP1 (1): 1/tan 28° = 1.8807; 1/tan 41° = 1.1504\nBP2 (1): h = 120 ÷ 0.7303 = 164 m\n(d) BP1 (2): 164.3 ÷ tan 41° = 189 m\n(e) BP1 (1): h ÷ sin 41° or Pythagoras\nBP2 (1): 250 m\n(f) BP1 (1): 164.3 ÷ 3.5 = 46.9\nBP2 (1): 47 s\n(g) BP1 (1): Use 1/tan 41.5°\nBP2 (1): h = 160 m\nBP3 (1): Change 4.4 m\n(h) BP1 (1): Small angle error changes h by several metres\nBP2 (1): So the value is an estimate; repeat measurements/average",
+  "commandTerms": [
+   "Calculate",
+   "Comment",
+   "Show that"
+  ],
+  "criterion": "D",
+  "criteria": {
+   "D": 15,
+   "C": 2
+  },
+  "calculator": true,
+  "format": "D-REALLIFE",
+  "tags": [
+   "pp",
+   "D-REALLIFE",
+   "gc:scientific and technical innovation"
+  ]
+ },
+ {
+  "id": "EXT-PP-024",
+  "subject": "Extended Mathematics",
+  "topic": "Statistics and probability",
+  "subtopic": "D-REALLIFE",
+  "difficulty": "EASY",
+  "qType": "STRUCTURED",
+  "maxMarks": 14,
+  "title": "Statistics and probability: A smartphone company tests the battery life, in hours of video playbac",
+  "text": "A smartphone company tests the battery life, in hours of video playback, of ten phones: 11.2, 12.5, 12.9, 13.1, 13.4, 13.8, 14.0, 14.6, 15.1, 22.3. The advertising team want to promise a typical battery life in its brochure.\n\n(a) Calculate the mean battery life. [2]\n(b) Write down the median. [1]\n(c) Write down the range. [1]\n(d) Find the lower quartile, upper quartile and interquartile range. [3]\n(e) A value is an outlier if it is more than 1.5 × IQR above Q3. Determine whether 22.3 is an outlier. [2]\n(f) Calculate the mean with 22.3 removed, to 2 decimal places. [2]\n(g) Justify which average, the mean or the median, the company should use in its brochure. [3]",
+  "answer": "(a) 14.29 h\n(b) 13.6 h\n(c) 11.1 h\n(d) 12.9; 14.6; 1.7\n(e) Yes, outlier\n(f) 13.40 h\n(g) Median",
+  "markScheme": "(a) BP1 (1): Total 142.9\nBP2 (1): 14.29 hours\n(b) BP1 (1): (13.4 + 13.8) ÷ 2 = 13.6 hours\n(c) BP1 (1): 22.3 − 11.2 = 11.1 hours\n(d) BP1 (1): Q1 = 12.9\nBP2 (1): Q3 = 14.6\nBP3 (1): IQR = 1.7\n(e) BP1 (1): 14.6 + 1.5 × 1.7 = 17.15\nBP2 (1): 22.3 > 17.15, so an outlier\n(f) BP1 (1): 120.6 ÷ 9\nBP2 (1): 13.40 hours\n(g) BP1 (1): Chooses median\nBP2 (1): Mean (14.29) is pulled up by the outlier 22.3\nBP3 (1): Median 13.6 is closer to most phones' results",
+  "commandTerms": [
+   "Calculate",
+   "Determine",
+   "Justify",
+   "Write down"
+  ],
+  "criterion": "D",
+  "criteria": {
+   "D": 11,
+   "C": 3
+  },
+  "calculator": true,
+  "format": "D-REALLIFE",
+  "tags": [
+   "pp",
+   "D-REALLIFE",
+   "gc:scientific and technical innovation"
+  ]
+ },
+ {
+  "id": "EXT-PP-025",
+  "subject": "Extended Mathematics",
+  "topic": "Statistics and probability",
+  "subtopic": "D-REALLIFE",
+  "difficulty": "MEDIUM",
+  "qType": "STRUCTURED",
+  "maxMarks": 17,
+  "title": "Statistics and probability: A company records the response time of its AI chatbot for 80 queries. ",
+  "text": "A company records the response time of its AI chatbot for 80 queries. Response times are grouped, in milliseconds (ms). Interpolate linearly within classes when estimating.\nTime t (ms) | 0 < t ≤ 100 | 100 < t ≤ 200 | 200 < t ≤ 300 | 300 < t ≤ 400 | 400 < t ≤ 600\nFrequency | 8 | 22 | 28 | 15 | 7\n\n(a) Write the cumulative frequencies for the five classes. [2]\n(b) Estimate the median response time, to 1 decimal place. [3]\n(c) Estimate the interquartile range, to 1 decimal place. [4]\n(d) Calculate the percentage of queries answered in 400 ms or less. [2]\n(e) The company promises that at least 95% of responses take 400 ms or less. Justify whether the promise is met. [2]\n(f) Explain why your answers in (b) and (c) are only estimates. [1]\n(g) A rival chatbot has a median of 210 ms and an IQR of 90 ms. Compare the two chatbots and state which is more consistent. [3]",
+  "answer": "(a) 8, 30, 58, 73, 80\n(b) 235.7 ms\n(c) 158.8 ms\n(d) 91.25%\n(e) Not met\n(f) Grouped data\n(g) Rival more consistent",
+  "markScheme": "(a) BP1 (2): 8, 30, 58, 73, 80\n(b) BP1 (1): 40th value lies in 200–300\nBP2 (1): 200 + (10 ÷ 28) × 100\nBP3 (1): 235.7 ms\n(c) BP1 (1): Q1 at 20th value: 100 + (12 ÷ 22) × 100 = 154.5\nBP2 (1): Q3 at 60th value: 300 + (2 ÷ 15) × 100 = 313.3\nBP3 (2): IQR = 158.8 ms\n(d) BP1 (1): 73 ÷ 80\nBP2 (1): 91.25%\n(e) BP1 (1): 91.25% < 95%\nBP2 (1): Promise not met\n(f) BP1 (1): Data is grouped so exact values are unknown\n(g) BP1 (1): Medians similar: rival is slightly faster\nBP2 (1): Rival IQR smaller (90 < 158.8)\nBP3 (1): Rival more consistent",
+  "commandTerms": [
+   "Calculate",
+   "Compare",
+   "Complete",
+   "Estimate",
+   "Explain",
+   "Justify"
+  ],
+  "criterion": "D",
+  "criteria": {
+   "D": 11,
+   "C": 6
+  },
+  "calculator": true,
+  "format": "D-REALLIFE",
+  "tags": [
+   "pp",
+   "D-REALLIFE",
+   "gc:scientific and technical innovation"
+  ]
+ },
+ {
+  "id": "EXT-PP-026",
+  "subject": "Extended Mathematics",
+  "topic": "Statistics and probability",
+  "subtopic": "D-REALLIFE",
+  "difficulty": "HARD",
+  "qType": "STRUCTURED",
+  "maxMarks": 18,
+  "title": "Statistics and probability: A hospital screens people for a disease using a rapid diagnostic devic",
+  "text": "A hospital screens people for a disease using a rapid diagnostic device. In the population, 2% of people have the disease. The device gives a positive result for 95% of people who have the disease and for 4% of people who do not have the disease.\n\n(a) Calculate the probability that a randomly chosen person has the disease and tests positive. [2]\n(b) Show that the probability of a positive result is 0.0582. [3]\n(c) Given a positive result, calculate the probability that the person has the disease. Give your answer to 3 significant figures. [3]\n(d) 5000 people are screened. Calculate the expected numbers of true positives and false positives, to the nearest whole number. [3]\n(e) Comment on what your answer to (c) shows about relying on a single positive result. [3]\n(f) A second, independent test is given to those who tested positive. Calculate the probability that a person who tests positive twice has the disease, to 3 significant figures. [4]",
+  "answer": "(a) 0.019\n(b) 0.0582\n(c) 0.326\n(d) 95 and 196\n(e) Most positives are false\n(f) 0.92",
+  "markScheme": "(a) BP1 (2): 0.02 × 0.95 = 0.019\n(b) BP1 (1): 0.98 × 0.04 = 0.0392\nBP2 (1): 0.019 + 0.0392\nBP3 (1): 0.0582\n(c) BP1 (2): 0.019 ÷ 0.0582\nBP2 (1): 0.326\n(d) BP1 (1): True positives 5000 × 0.019 = 95\nBP2 (1): False positives 4900 × 0.04 = 196\nBP3 (1): (Total positives 291)\n(e) BP1 (1): Only about one third of positives are truly ill\nBP2 (1): Many false positives because the disease is rare\nBP3 (1): A second confirmatory test is needed\n(f) BP1 (1): True: 0.02 × 0.95² = 0.01805\nBP2 (1): False: 0.98 × 0.04² = 0.001568\nBP3 (1): 0.01805 ÷ (0.01805 + 0.001568)\nBP4 (1): 0.92",
+  "commandTerms": [
+   "Calculate",
+   "Comment"
+  ],
+  "criterion": "D",
+  "criteria": {
+   "D": 15,
+   "C": 3
+  },
+  "calculator": true,
+  "format": "D-REALLIFE",
+  "tags": [
+   "pp",
+   "D-REALLIFE",
+   "gc:scientific and technical innovation"
+  ]
+ },
+ {
+  "id": "EXT-PP-027",
+  "subject": "Extended Mathematics",
+  "topic": "Statistics and probability",
+  "subtopic": "D-REALLIFE",
+  "difficulty": "EASY",
+  "qType": "STRUCTURED",
+  "maxMarks": 14,
+  "title": "Statistics and probability: A wind farm records the wind speed x (m/s) and the power output y (kW)",
+  "text": "A wind farm records the wind speed x (m/s) and the power output y (kW) of one turbine at eight times of the day.\nWind speed x | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11\nPower y | 38 | 61 | 92 | 118 | 149 | 171 | 205 | 226\nThe line of best fit for the data is y = 27.4x -73.2.\n\n(a) Describe the correlation between wind speed and power output. [1]\n(b) Calculate the mean wind speed and the mean power. [2]\n(c) Use the line of best fit to predict the power at a wind speed of 7.5 m/s, and compare it with the mean power. [2]\n(d) Interpret the gradient of the line in this context. [2]\n(e) Calculate the residual (actual minus predicted) at 9 m/s, to 1 decimal place. [2]\n(f) Find the wind speed at which the line predicts zero output, to 1 decimal place, and say what it might represent. [2]\n(g) Comment on using the line to predict the power at 25 m/s. [3]",
+  "answer": "(a) Strong positive\n(b) 7.5 and 132.5\n(c) 132.3 kW\n(d) 27.4 kW per m/s\n(e) -2.4 kW\n(f) 2.7 m/s\n(g) Unreliable extrapolation",
+  "markScheme": "(a) BP1 (1): Strong positive (linear) correlation\n(b) BP1 (1): Mean x = 7.5\nBP2 (1): Mean y = 132.5\n(c) BP1 (1): 27.4 × 7.5 -73.2 = 132.3 kW\nBP2 (1): Close to mean 132.5, as the line passes through (mean x, mean y)\n(d) BP1 (2): Each extra 1 m/s of wind speed adds about 27.4 kW of power\n(e) BP1 (1): Predicted 173.4 kW\nBP2 (1): Residual -2.4 kW\n(f) BP1 (1): x = 2.7 m/s\nBP2 (1): Approximate cut-in speed below which the turbine does not turn\n(g) BP1 (1): Outside the data range (extrapolation)\nBP2 (1): Turbines shut down at very high speeds and power is capped\nBP3 (1): Prediction unreliable",
+  "commandTerms": [
+   "Calculate",
+   "Comment",
+   "Describe",
+   "Interpret"
+  ],
+  "criterion": "D",
+  "criteria": {
+   "D": 11,
+   "C": 3
+  },
+  "calculator": true,
+  "format": "D-REALLIFE",
+  "tags": [
+   "pp",
+   "D-REALLIFE",
+   "gc:scientific and technical innovation"
+  ]
+ },
+ {
+  "id": "EXT-PP-028",
+  "subject": "Extended Mathematics",
+  "topic": "Statistics and probability",
+  "subtopic": "D-REALLIFE",
+  "difficulty": "MEDIUM",
+  "qType": "STRUCTURED",
+  "maxMarks": 15,
+  "title": "Statistics and probability: A company surveys 120 users of its smart-home app. Of these, 70 use th",
+  "text": "A company surveys 120 users of its smart-home app. Of these, 70 use the voice-control feature (V), 55 use the sensor-automation feature (S), 28 use both features and 23 use neither feature.\n\n(a) Find the number of users who use only voice control and the number who use only sensor automation. [2]\n(b) Find the probability that a user chosen at random uses both features. [1]\n(c) Find the probability that a user uses neither feature. [1]\n(d) Find P(S given V). [2]\n(e) Determine whether using voice control and using sensor automation are independent. [3]\n(f) Two users are chosen at random without replacement. Find the probability that both use only voice control. Give your answer to 3 significant figures. [3]\n(g) A marketer says: most voice-control users also use sensor automation. Comment on this claim. [3]",
+  "answer": "(a) 42 and 27\n(b) 0.233\n(c) 0.192\n(d) 0.4\n(e) Not independent\n(f) 0.121\n(g) Not supported",
+  "markScheme": "(a) BP1 (1): 70 − 28 = 42\nBP2 (1): 55 − 28 = 27\n(b) BP1 (1): 28 ÷ 120 = 7/30 = 0.233\n(c) BP1 (1): 23 ÷ 120 = 0.192\n(d) BP1 (1): 28 ÷ 70\nBP2 (1): 0.4\n(e) BP1 (1): P(V) × P(S) = 70/120 × 55/120 = 0.267\nBP2 (1): P(V and S) = 0.233\nBP3 (1): Not equal, so not independent\n(f) BP1 (2): 42/120 × 41/119\nBP2 (1): 0.121\n(g) BP1 (1): 40% of voice users also use S\nBP2 (1): 40% < 50%\nBP3 (1): Claim not supported",
+  "commandTerms": [
+   "Calculate",
+   "Comment",
+   "Complete",
+   "Determine"
+  ],
+  "criterion": "D",
+  "criteria": {
+   "D": 12,
+   "C": 3
+  },
+  "calculator": true,
+  "format": "D-REALLIFE",
+  "tags": [
+   "pp",
+   "D-REALLIFE",
+   "gc:scientific and technical innovation"
+  ]
+ },
+ {
+  "id": "EXT-PP-029",
+  "subject": "Extended Mathematics",
+  "topic": "Statistics and probability",
+  "subtopic": "D-REALLIFE",
+  "difficulty": "HARD",
+  "qType": "STRUCTURED",
+  "maxMarks": 16,
+  "title": "Statistics and probability: A firm makes motion sensors in batches of 12. Each sensor is independe",
+  "text": "A firm makes motion sensors in batches of 12. Each sensor is independently defective with probability 0.03. A batch is accepted if it has at most one defective sensor. A rejected batch costs the firm $350 to rework. The firm is considering a process upgrade that would cut the defect probability to 0.015 and add $9 to the cost of each batch.\n\n(a) Write down the probability that a sensor is not defective. [1]\n(b) Calculate the probability that a batch has no defective sensors, to 3 significant figures. [2]\n(c) Calculate the probability that a batch has at least one defective sensor. [2]\n(d) Calculate the expected number of defective sensors in 2400 sensors. [1]\n(e) Calculate the probability that a batch has exactly one defective sensor, to 3 significant figures. [3]\n(f) Calculate the probability that a batch is accepted, to 3 significant figures. [2]\n(g) After the upgrade, calculate the probability that a batch is accepted, to 3 significant figures. [2]\n(h) Justify whether the upgrade saves money per batch, using expected rework cost. [3]",
+  "answer": "(a) 0.97\n(b) 0.694\n(c) 0.306\n(d) 72\n(e) 0.258\n(f) 0.951\n(g) 0.987\n(h) Yes, saves about $12.4 > $9",
+  "markScheme": "(a) BP1 (1): 0.97\n(b) BP1 (1): 0.97¹²\nBP2 (1): 0.694\n(c) BP1 (1): 1 − 0.694\nBP2 (1): 0.306\n(d) BP1 (1): 2400 × 0.03 = 72\n(e) BP1 (1): 12 ways\nBP2 (1): 12 × 0.03 × 0.97¹¹\nBP3 (1): 0.258\n(f) BP1 (1): P(0) + P(1)\nBP2 (1): 0.951\n(g) BP1 (1): 0.985¹² + 12 × 0.015 × 0.985¹¹\nBP2 (1): 0.987\n(h) BP1 (1): Before: 0.0486 × 350 = $17.03\nBP2 (1): After: 0.0134 × 350 = $4.70\nBP3 (1): Saving $12.32 (accept 12.3-12.4) is more than $9",
+  "commandTerms": [
+   "Calculate",
+   "Justify",
+   "Write down"
+  ],
+  "criterion": "D",
+  "criteria": {
+   "D": 13,
+   "C": 3
+  },
+  "calculator": true,
+  "format": "D-REALLIFE",
+  "tags": [
+   "pp",
+   "D-REALLIFE",
+   "gc:scientific and technical innovation"
+  ]
+ },
+ {
+  "id": "EXT-PP-030",
+  "subject": "Extended Mathematics",
+  "topic": "Statistics and probability",
+  "subtopic": "D-REALLIFE",
+  "difficulty": "EASY",
+  "qType": "STRUCTURED",
+  "maxMarks": 12,
+  "title": "Statistics and probability: A health department publishes the vaccination coverage in a town of 60",
+  "text": "A health department publishes the vaccination coverage in a town of 60 000 people after the first three months of a rollout.\nAge group | 12–17 | 18–39 | 40–59 | 60 and over\nPopulation | 8400 | 21 500 | 18 200 | 11 900\nVaccinated | 5880 | 16 340 | 15 470 | 10 948\nThe department's target is that 85% of the whole population is vaccinated.\n\n(a) Calculate the percentage of the 12–17 group who are vaccinated. [1]\n(b) Calculate the total number vaccinated. [1]\n(c) Calculate the overall percentage of the town vaccinated, to 3 significant figures. [2]\n(d) A vaccinated person is chosen at random. Find the probability they are aged 18–39, to 3 significant figures. [2]\n(e) Calculate the sector angle for the 40–59 group in a pie chart of the vaccinated people, to the nearest degree. [2]\n(f) Calculate how many more people must be vaccinated to reach the target. [2]\n(g) Identify the age group with the lowest coverage and suggest one way the department could raise it. [2]",
+  "answer": "(a) 70%\n(b) 48 638\n(c) 81.1%\n(d) 0.336\n(e) 114°\n(f) 2362\n(g) 12–17; school clinics",
+  "markScheme": "(a) BP1 (1): 5880 ÷ 8400 = 70%\n(b) BP1 (1): 5880 + 16 340 + 15 470 + 10 948 = 48 638\n(c) BP1 (1): 48 638 ÷ 60 000\nBP2 (1): 81.1%\n(d) BP1 (1): 16 340 ÷ 48 638\nBP2 (1): 0.336\n(e) BP1 (1): 15 470 ÷ 48 638 × 360\nBP2 (1): 114°\n(f) BP1 (1): 0.85 × 60 000 = 51 000\nBP2 (1): 51 000 − 48 638 = 2362\n(g) BP1 (1): 12–17 (70%)\nBP2 (1): School-based clinics / campaigns, parental information",
+  "commandTerms": [
+   "Calculate",
+   "Suggest"
+  ],
+  "criterion": "D",
+  "criteria": {
+   "D": 10,
+   "C": 2
+  },
+  "calculator": true,
+  "format": "D-REALLIFE",
+  "tags": [
+   "pp",
+   "D-REALLIFE",
+   "gc:scientific and technical innovation"
+  ]
+ },
+ {
+  "id": "EXT-PP-031",
+  "subject": "Extended Mathematics",
+  "topic": "Functions and graphs",
+  "subtopic": "D-REALLIFE",
+  "difficulty": "EASY",
+  "qType": "STRUCTURED",
+  "maxMarks": 13,
+  "title": "Functions and graphs: A school science club launches a water rocket from a flat field. The h",
+  "text": "A school science club launches a water rocket from a flat field. The height of the rocket above the ground is modelled by h = 40t − 5t², where h is in metres and t is the time in seconds after launch, until it lands.\n\n(a) Calculate the height of the rocket at t = 2. [1]\n(b) Find the time at which the rocket lands. [2]\n(c) Find the maximum height reached and the time at which this occurs. [2]\n(d) Find the two times at which the rocket is at a height of 60 m. [3]\n(e) Write down a suitable domain for the model. [1]\n(f) Explain what the symmetry of the graph about t = 4 tells you about the flight. [2]\n(g) Comment on one way in which the real flight may differ from this model. [2]",
+  "answer": "(a) 60 m\n(b) 8 s\n(c) 80 m at t = 4 s\n(d) 2 s and 6 s\n(e) 0 ≤ t ≤ 8\n(f) Rise and fall take equal time\n(g) Air resistance",
+  "markScheme": "(a) BP1 (1): 40 × 2 − 5 × 4 = 60 m\n(b) BP1 (1): 40t − 5t² = 0, 5t(8 − t) = 0\nBP2 (1): t = 8 s\n(c) BP1 (1): Axis of symmetry t = 4\nBP2 (1): h = 160 − 80 = 80 m\n(d) BP1 (1): 40t − 5t² = 60, t² − 8t + 12 = 0\nBP2 (1): (t − 2)(t − 6) = 0\nBP3 (1): t = 2 s and t = 6 s\n(e) BP1 (1): 0 ≤ t ≤ 8\n(f) BP1 (1): Time rising equals time falling\nBP2 (1): Rocket is at the same height at t = 2 and t = 6\n(g) BP1 (2): Air resistance; wind; rocket runs out of water so thrust changes (any, with reason)",
+  "commandTerms": [
+   "Calculate",
+   "Comment",
+   "Interpret",
+   "Solve",
+   "Write down"
+  ],
+  "criterion": "D",
+  "criteria": {
+   "D": 9,
+   "C": 4
+  },
+  "calculator": true,
+  "format": "D-REALLIFE",
+  "tags": [
+   "pp",
+   "D-REALLIFE",
+   "gc:scientific and technical innovation"
+  ]
+ },
+ {
+  "id": "EXT-PP-032",
+  "subject": "Extended Mathematics",
+  "topic": "Functions and graphs",
+  "subtopic": "D-REALLIFE",
+  "difficulty": "MEDIUM",
+  "qType": "STRUCTURED",
+  "maxMarks": 15,
+  "title": "Functions and graphs: A mobile network operator models its monthly data traffic T, in petaby",
+  "text": "A mobile network operator models its monthly data traffic T, in petabytes (PB), t years after 2024 by T = 12 × 1.3^t. The network can carry at most 150 PB per month with the current equipment.\n\n(a) State the traffic in 2024. [1]\n(b) Calculate the traffic when t = 4, to 3 significant figures. [2]\n(c) State the percentage increase in traffic each year. [1]\n(d) Find the time when traffic reaches 100 PB. Give your answer to 2 significant figures. [3]\n(e) Calculate the average rate of change of traffic between t = 2 and t = 6, to 3 significant figures. [3]\n(f) Calculate the time for traffic to double, to 3 significant figures. [2]\n(g) The operator plans to upgrade the network when traffic reaches 150 PB. Find when this happens and evaluate whether the model is reliable for planning. [3]",
+  "answer": "(a) 12 PB\n(b) 34.3 PB\n(c) 30%\n(d) 8.1 years\n(e) 9.41 PB per year\n(f) 2.64 years\n(g) 9.6 years; short-term only",
+  "markScheme": "(a) BP1 (1): 12 PB\n(b) BP1 (1): 12 × 1.3⁴\nBP2 (1): 34.3 PB\n(c) BP1 (1): 30%\n(d) BP1 (1): 1.3^t = 8.33\nBP2 (1): t = ln 8.33 ÷ ln 1.3\nBP3 (1): t = 8.1 years\n(e) BP1 (1): T(2) = 20.28, T(6) = 57.92\nBP2 (1): (57.92 − 20.28) ÷ 4\nBP3 (1): 9.41 PB per year\n(f) BP1 (1): 1.3^t = 2\nBP2 (1): t = 2.64 years\n(g) BP1 (1): 1.3^t = 12.5, t = 9.6 years\nBP2 (1): Exponential growth cannot continue indefinitely; the growth rate may change\nBP3 (1): Reliable only for short-term planning, check with new data",
+  "commandTerms": [
+   "Calculate",
+   "Evaluate",
+   "Solve",
+   "State"
+  ],
+  "criterion": "D",
+  "criteria": {
+   "D": 12,
+   "C": 3
+  },
+  "calculator": true,
+  "format": "D-REALLIFE",
+  "tags": [
+   "pp",
+   "D-REALLIFE",
+   "gc:scientific and technical innovation"
+  ]
+ },
+ {
+  "id": "EXT-PP-033",
+  "subject": "Extended Mathematics",
+  "topic": "Functions and graphs",
+  "subtopic": "D-REALLIFE",
+  "difficulty": "HARD",
+  "qType": "STRUCTURED",
+  "maxMarks": 16,
+  "title": "Functions and graphs: The power output P kW of a rooftop solar panel on a clear day is model",
+  "text": "The power output P kW of a rooftop solar panel on a clear day is modelled by P = 3.6 sin(15(t − 6)°), where t is the time of day in hours (24-hour clock) for 6 ≤ t ≤ 18. A home battery stores energy whenever P is greater than 2 kW.\n\n(a) Calculate the power at midday (t = 12). [1]\n(b) Calculate the power at 09:00, to 3 significant figures. [2]\n(c) State the amplitude and the maximum power of the model. [2]\n(d) Find the two times when the power is 1.8 kW. [3]\n(e) Cloud reduces the output to 70% of the clear-day value. Write the new equation and the new maximum power. [2]\n(f) Find the times between which the battery charges on a clear day, and the number of hours. [4]\n(g) Comment on one limitation of this model for a real home. [2]",
+  "answer": "(a) 3.6 kW\n(b) 2.55 kW\n(c) 3.6\n(d) 08:00 and 16:00\n(e) P = 2.52 sin(15(t − 6)°)\n(f) about 08:15 to 15:45, 7.5 h\n(g) Seasonal and weather variation",
+  "markScheme": "(a) BP1 (1): 3.6 sin 90° = 3.6 kW\n(b) BP1 (1): 3.6 sin 45°\nBP2 (1): 2.55 kW\n(c) BP1 (1): Amplitude 3.6\nBP2 (1): Maximum 3.6 kW\n(d) BP1 (1): sin(15(t − 6)°) = 0.5\nBP2 (1): 15(t − 6) = 30 or 150\nBP3 (1): t = 8 and t = 16\n(e) BP1 (1): P = 2.52 sin(15(t − 6)°)\nBP2 (1): Max 2.52 kW\n(f) BP1 (1): sin(15(t − 6)°) > 0.5556\nBP2 (1): 15(t − 6) = 33.75°\nBP3 (1): t = 8.25 to 15.75\nBP4 (1): 7.5 hours\n(g) BP1 (1): Model is symmetric; real output varies with season, shade, temperature\nBP2 (1): Only valid for a clear day / daylight hours",
+  "commandTerms": [
+   "Calculate",
+   "Comment",
+   "Solve",
+   "State"
+  ],
+  "criterion": "D",
+  "criteria": {
+   "D": 14,
+   "C": 2
+  },
+  "calculator": true,
+  "format": "D-REALLIFE",
+  "tags": [
+   "pp",
+   "D-REALLIFE",
+   "gc:scientific and technical innovation"
+  ]
+ },
+ {
+  "id": "EXT-PP-034",
+  "subject": "Extended Mathematics",
+  "topic": "Functions and graphs",
+  "subtopic": "D-REALLIFE",
+  "difficulty": "EASY",
+  "qType": "STRUCTURED",
+  "maxMarks": 13,
+  "title": "Functions and graphs: A medical thermometer sensor works in degrees Celsius (x). The device ",
+  "text": "A medical thermometer sensor works in degrees Celsius (x). The device display converts to degrees Fahrenheit using f(x) = 1.8x + 32. The sensor reads 0.6 °C too low, so a correction function g(x) = x + 0.6 is applied to the sensor reading first.\n\n(a) Calculate f(25). [1]\n(b) Find the inverse function f⁻¹(x). [2]\n(c) Use f⁻¹ to find the temperature in °C that corresponds to 98.6 °F. [1]\n(d) Find the composite function fg(x), written as 1.8x + k. [3]\n(e) The sensor reads 20 °C. Calculate the temperature the display shows after correction. [1]\n(f) Find the temperature at which Celsius and Fahrenheit readings are equal, using f(x) = x. [2]\n(g) Show that gf(x) is not the same as fg(x), and explain which order is correct for this device. [3]",
+  "answer": "(a) 77 °F\n(b) (x − 32)/1.8\n(c) 37 °C\n(d) 1.8x + 33.08\n(e) 69.08 °F\n(f) −40\n(g) fg is correct",
+  "markScheme": "(a) BP1 (1): 1.8 × 25 + 32 = 77\n(b) BP1 (1): y = 1.8x + 32, x = (y − 32) ÷ 1.8\nBP2 (1): f⁻¹(x) = (x − 32) ÷ 1.8\n(c) BP1 (1): (98.6 − 32) ÷ 1.8 = 37 °C\n(d) BP1 (1): f(g(x)) = 1.8(x + 0.6) + 32\nBP2 (1): 1.8x + 1.08 + 32\nBP3 (1): 1.8x + 33.08\n(e) BP1 (1): fg(20) = 36 + 33.08 = 69.08 °F\n(f) BP1 (1): 1.8x + 32 = x\nBP2 (1): x = −40\n(g) BP1 (1): gf(x) = 1.8x + 32.6\nBP2 (1): Differs from 1.8x + 33.08\nBP3 (1): Correction applies to the Celsius reading first, so fg is correct",
+  "commandTerms": [
+   "Calculate",
+   "Determine",
+   "Explain",
+   "Solve"
+  ],
+  "criterion": "D",
+  "criteria": {
+   "D": 10,
+   "C": 3
+  },
+  "calculator": true,
+  "format": "D-REALLIFE",
+  "tags": [
+   "pp",
+   "D-REALLIFE",
+   "gc:scientific and technical innovation"
+  ]
+ },
+ {
+  "id": "EXT-PP-035",
+  "subject": "Extended Mathematics",
+  "topic": "Functions and graphs",
+  "subtopic": "D-REALLIFE",
+  "difficulty": "MEDIUM",
+  "qType": "STRUCTURED",
+  "maxMarks": 14,
+  "title": "Functions and graphs: A smartwatch has a battery storing 15 watt-hours (Wh) of energy. When ",
+  "text": "A smartwatch has a battery storing 15 watt-hours (Wh) of energy. When the watch draws P watts of power, the battery lasts t = 15 ÷ P hours. A more accurate model includes a standby drain of 0.4 W: t = 15 ÷ (P + 0.4).\n\n(a) Use t = 15 ÷ P to find the battery life at P = 3 W. [1]\n(b) Describe what happens to the battery life as P increases, and state the shape of the graph. [2]\n(c) Find the power for a battery life of 12 hours using the first model. [2]\n(d) Use the accurate model to find the battery life at P = 3 W, to 3 significant figures. [2]\n(e) Use the accurate model to find P for a battery life of 8 hours. [2]\n(f) State the equation of the vertical asymptote of t = 15 ÷ (P + 0.4). [2]\n(g) Justify which model gives the more realistic battery life for a watch that draws 3 W. [3]",
+  "answer": "(a) 5 h\n(b) Decreases; reciprocal curve\n(c) 1.25 W\n(d) 4.41 h\n(e) 1.475 W\n(f) P = −0.4\n(g) Accurate model",
+  "markScheme": "(a) BP1 (1): 15 ÷ 3 = 5 hours\n(b) BP1 (1): Battery life decreases\nBP2 (1): Reciprocal (hyperbola) shape / never reaches zero\n(c) BP1 (1): 12 = 15 ÷ P\nBP2 (1): P = 1.25 W\n(d) BP1 (1): 15 ÷ 3.4\nBP2 (1): 4.41 hours\n(e) BP1 (1): 8(P + 0.4) = 15\nBP2 (1): P = 1.475 W\n(f) BP1 (2): P = −0.4\n(g) BP1 (1): Accurate model is shorter (4.41 < 5)\nBP2 (1): Includes standby drain that always uses energy\nBP3 (1): So it is more realistic",
+  "commandTerms": [
+   "Calculate",
+   "Describe",
+   "Justify",
+   "Solve",
+   "State"
+  ],
+  "criterion": "D",
+  "criteria": {
+   "D": 11,
+   "C": 3
+  },
+  "calculator": true,
+  "format": "D-REALLIFE",
+  "tags": [
+   "pp",
+   "D-REALLIFE",
+   "gc:scientific and technical innovation"
+  ]
+ },
+ {
+  "id": "EXT-PP-036",
+  "subject": "Extended Mathematics",
+  "topic": "Functions and graphs",
+  "subtopic": "D-REALLIFE",
+  "difficulty": "HARD",
+  "qType": "STRUCTURED",
+  "maxMarks": 16,
+  "title": "Functions and graphs: A hospital gives a patient a radioactive tracer, technetium-99m, for a",
+  "text": "A hospital gives a patient a radioactive tracer, technetium-99m, for a medical scan. The activity A (in MBq) of the tracer t hours after the dose is A = 600 × (½)^(t ÷ 6), because the half-life is 6 hours. A scan needs an activity of at least 150 MBq.\n\n(a) Calculate the activity after 6 hours. [1]\n(b) Calculate the activity after 15 hours, to 3 significant figures. [2]\n(c) The model can be written A = 600e^(−kt). Show that k = ln 2 ÷ 6 and calculate k to 3 significant figures. [3]\n(d) Find the time at which the activity has fallen to 5% of the original dose. Give your answer to 3 significant figures. [3]\n(e) Find the latest time after the dose at which a scan can start. [2]\n(f) A second dose of 400 MBq is given at t = 6 h. Calculate the total activity at t = 12 h. [3]\n(g) Explain why the model is only approximate for the tracer in a patient's body. [2]",
+  "answer": "(a) 300 MBq\n(b) 106 MBq\n(c) k = 0.116\n(d) 25.9 h\n(e) 12 h\n(f) 350 MBq\n(g) Biological clearance",
+  "markScheme": "(a) BP1 (1): 600 × ½ = 300 MBq\n(b) BP1 (1): 600 × 0.5^2.5\nBP2 (1): 106 MBq\n(c) BP1 (1): ½ = e^(−6k)\nBP2 (1): k = ln 2 ÷ 6\nBP3 (1): k = 0.116\n(d) BP1 (1): 600 × 0.05 = 30\nBP2 (1): (½)^(t/6) = 0.05\nBP3 (1): t = 25.9 hours\n(e) BP1 (1): A = 150 gives (½)^(t/6) = ¼\nBP2 (1): t = 12 hours\n(f) BP1 (1): First dose: 600 × ¼ = 150\nBP2 (1): Second dose after 6 h: 400 × ½ = 200\nBP3 (1): Total 350 MBq\n(g) BP1 (1): Body also removes the tracer biologically\nBP2 (1): So real activity in the body falls faster than the physical decay",
+  "commandTerms": [
+   "Calculate",
+   "Determine",
+   "Explain"
+  ],
+  "criterion": "D",
+  "criteria": {
+   "D": 14,
+   "C": 2
+  },
+  "calculator": true,
+  "format": "D-REALLIFE",
+  "tags": [
+   "pp",
+   "D-REALLIFE",
+   "gc:scientific and technical innovation"
+  ]
+ },
+ {
+  "id": "EXT-PP-037",
+  "subject": "Extended Mathematics",
+  "topic": "Functions and graphs",
+  "subtopic": "D-REALLIFE",
+  "difficulty": "MEDIUM",
+  "qType": "STRUCTURED",
+  "maxMarks": 15,
+  "title": "Functions and graphs: A research station stores sensor data in the cloud. The tiered monthly",
+  "text": "A research station stores sensor data in the cloud. The tiered monthly cost $C for g GB is: C = 0.30g for 0 ≤ g ≤ 50; C = 15 + 0.20(g − 50) for 50 < g ≤ 200; C = 45 + 0.10(g − 200) for g > 200. A flat plan charges $8 plus $0.14 per GB for any g.\n\n(a) Calculate the cost of storing 30 GB on the tiered plan. [1]\n(b) Calculate the cost of storing 120 GB on the tiered plan. [2]\n(c) Calculate the cost of storing 250 GB on the tiered plan. [2]\n(d) Show that the tiered cost is continuous at g = 50 and g = 200. [2]\n(e) Find the amount of data stored for a tiered cost of $38. [2]\n(f) State the gradient of the third piece and interpret it. [2]\n(g) Show that both plans cost $15 at 50 GB, then justify which plan is cheaper for a station that stores 120 GB. [4]",
+  "answer": "(a) $9\n(b) $29\n(c) $50\n(d) Both pieces agree\n(e) 165 GB\n(f) 0.10: $0.10 per GB\n(g) Flat plan, $24.80 < $29",
+  "markScheme": "(a) BP1 (1): 0.30 × 30 = $9\n(b) BP1 (1): 15 + 0.20 × 70\nBP2 (1): $29\n(c) BP1 (1): 45 + 0.10 × 50\nBP2 (1): $50\n(d) BP1 (1): At 50: 0.30 × 50 = 15 and 15 + 0 = 15\nBP2 (1): At 200: 15 + 0.2 × 150 = 45 and 45 + 0 = 45\n(e) BP1 (1): 15 + 0.20(g − 50) = 38\nBP2 (1): g = 165 GB\n(f) BP1 (1): 0.10\nBP2 (1): Each extra GB above 200 GB costs $0.10\n(g) BP1 (1): Flat plan 8 + 0.14 × 50 = $15\nBP2 (1): Flat at 120 GB: 8 + 16.8 = $24.80\nBP3 (1): Tiered $29\nBP4 (1): Flat plan is cheaper",
+  "commandTerms": [
+   "Calculate",
+   "Justify",
+   "Show that",
+   "Solve",
+   "State"
+  ],
+  "criterion": "D",
+  "criteria": {
+   "D": 11,
+   "C": 4
+  },
+  "calculator": true,
+  "format": "D-REALLIFE",
+  "tags": [
+   "pp",
+   "D-REALLIFE",
+   "gc:scientific and technical innovation"
+  ]
+ },
+ {
+  "id": "EXT-PP-038",
+  "subject": "Extended Mathematics",
+  "topic": "Calculus",
+  "subtopic": "D-REALLIFE",
+  "difficulty": "HARD",
+  "qType": "STRUCTURED",
+  "maxMarks": 15,
+  "title": "Calculus: A robot arm moves a tool along a path. The height y cm of the tool tip",
+  "text": "A robot arm moves a tool along a path. The height y cm of the tool tip above a table at a horizontal distance of x cm from the start is modelled by y = −0.1x(x − 2)(x − 6) for 0 ≤ x ≤ 6.\n\n(a) State the values of x for which the tip is at table level. [1]\n(b) Expand the expression for y. [2]\n(c) Find y when x = 1 and explain what the answer means in context. [2]\n(d) Find dy/dx. [2]\n(e) Solve dy/dx = 0 to find the x-coordinates of the turning points, to 3 significant figures. [3]\n(f) Calculate the maximum height of the tip between x = 2 and x = 6, to 2 decimal places. [2]\n(g) An obstacle 1.5 cm high stands on the table at x = 4.4. Evaluate whether the tip passes over it. [3]",
+  "answer": "(a) 0, 2, 6\n(b) y = −0.1x³ + 0.8x² − 1.2x\n(c) −0.5: below the table\n(d) −0.3x² + 1.6x − 1.2\n(e) 0.903, 4.43\n(f) 1.69 cm\n(g) Just clears it",
+  "markScheme": "(a) BP1 (1): x = 0, 2 and 6\n(b) BP1 (1): x(x − 2)(x − 6) = x³ − 8x² + 12x\nBP2 (1): y = −0.1x³ + 0.8x² − 1.2x\n(c) BP1 (1): y = −0.5\nBP2 (1): Tip is below the table level (impossible); model not valid there\n(d) BP1 (2): dy/dx = −0.3x² + 1.6x − 1.2\n(e) BP1 (1): Quadratic formula\nBP2 (1): x = 0.903\nBP3 (1): x = 4.43\n(f) BP1 (1): y at x = 4.43\nBP2 (1): 1.69 cm\n(g) BP1 (1): y(4.4) = 1.69 cm\nBP2 (1): 1.69 > 1.5\nBP3 (1): Tip clears the obstacle by about 0.2 cm, little margin for error",
+  "commandTerms": [
+   "Calculate",
+   "Evaluate",
+   "Solve",
+   "State"
+  ],
+  "criterion": "D",
+  "criteria": {
+   "D": 10,
+   "C": 5
+  },
+  "calculator": true,
+  "format": "D-REALLIFE",
+  "tags": [
+   "pp",
+   "D-REALLIFE",
+   "gc:scientific and technical innovation"
+  ]
+ },
+ {
+  "id": "EXT-PP-039",
+  "subject": "Extended Mathematics",
+  "topic": "Calculus",
+  "subtopic": "D-REALLIFE",
+  "difficulty": "EASY",
+  "qType": "STRUCTURED",
+  "maxMarks": 15,
+  "title": "Calculus: A delivery robot moves along a straight corridor. Its distance s metre",
+  "text": "A delivery robot moves along a straight corridor. Its distance s metres from the start after t seconds is s = 2t² + 3t, for 0 ≤ t ≤ 6. The robot must not travel faster than 18 m/s.\n\n(a) Calculate s when t = 4. [1]\n(b) Calculate the average speed over the first 4 seconds. [1]\n(c) Find an expression for the speed v = ds/dt. [2]\n(d) Calculate the speed at t = 4. [1]\n(e) Find t when the speed is 15 m/s. [2]\n(f) Find the acceleration. [2]\n(g) Calculate the distance travelled between t = 2 and t = 5, and the average speed over this period. [3]\n(h) Find when the robot first exceeds 18 m/s and comment on whether the model can be used for the whole 6 seconds. [3]",
+  "answer": "(a) 44 m\n(b) 11 m/s\n(c) 4t + 3\n(d) 19 m/s\n(e) t = 3\n(f) 4 m/s²\n(g) 51 m; 17 m/s\n(h) 3.75 s; not valid after",
+  "markScheme": "(a) BP1 (1): 2 × 16 + 12 = 44 m\n(b) BP1 (1): 44 ÷ 4 = 11 m/s\n(c) BP1 (2): ds/dt = 4t + 3\n(d) BP1 (1): 4 × 4 + 3 = 19 m/s\n(e) BP1 (1): 4t + 3 = 15\nBP2 (1): t = 3\n(f) BP1 (2): dv/dt = 4 m/s²\n(g) BP1 (1): s(5) = 65, s(2) = 14\nBP2 (1): Distance 51 m\nBP3 (1): Average speed 51 ÷ 3 = 17 m/s\n(h) BP1 (1): 4t + 3 = 18 gives t = 3.75 s\nBP2 (1): Speed exceeds 18 m/s for t > 3.75\nBP3 (1): Model not valid after 3.75 s, as the robot cannot exceed its limit",
+  "commandTerms": [
+   "Calculate",
+   "Comment",
+   "Determine",
+   "Solve"
+  ],
+  "criterion": "D",
+  "criteria": {
+   "D": 12,
+   "C": 3
+  },
+  "calculator": true,
+  "format": "D-REALLIFE",
+  "tags": [
+   "pp",
+   "D-REALLIFE",
+   "gc:scientific and technical innovation"
+  ]
+ },
+ {
+  "id": "EXT-PP-040",
+  "subject": "Extended Mathematics",
+  "topic": "Functions and graphs",
+  "subtopic": "D-REALLIFE",
+  "difficulty": "HARD",
+  "qType": "STRUCTURED",
+  "maxMarks": 14,
+  "title": "Functions and graphs: A farm lays a cable around a rectangular field of soil sensors. A wall",
+  "text": "A farm lays a cable around a rectangular field of soil sensors. A wall forms one side of the field, so the cable goes along three sides only. The cable is 40 m long. The width of the field (the sides at right angles to the wall) is x m. Cable costs $2.40 per metre and sensors cost $18 for each 10 m² of field. The budget is $450.\n\n(a) Write an expression, in terms of x, for the side parallel to the wall. [1]\n(b) Show that the area A m² of the field is A = 40x − 2x². [1]\n(c) Calculate the area when x = 8. [1]\n(d) Write A in the form −2(x − p)² + q. [3]\n(e) State the greatest possible area and the dimensions of the field that give it. [2]\n(f) Find the range of x for which the area is at least 150 m². [3]\n(g) Justify whether the farm can afford the cable and sensors for the largest field. [3]",
+  "answer": "(a) 40 − 2x\n(b) Shown\n(c) 192 m²\n(d) −2(x − 10)² + 200\n(e) 200 m²; 10 m × 20 m\n(f) 5 ≤ x ≤ 15\n(g) No: $456 > $450",
+  "markScheme": "(a) BP1 (1): 40 − 2x\n(b) BP1 (1): A = x(40 − 2x) = 40x − 2x²\n(c) BP1 (1): 320 − 128 = 192 m²\n(d) BP1 (1): −2(x² − 20x)\nBP2 (1): −2[(x − 10)² − 100]\nBP3 (1): −2(x − 10)² + 200\n(e) BP1 (1): 200 m²\nBP2 (1): 10 m by 20 m\n(f) BP1 (1): 2x² − 40x + 150 ≤ 0\nBP2 (1): (x − 5)(x − 15) ≤ 0\nBP3 (1): 5 ≤ x ≤ 15\n(g) BP1 (1): Cable 40 × 2.40 = $96\nBP2 (1): Sensors 200 ÷ 10 × 18 = $360\nBP3 (1): Total $456 > $450, cannot afford",
+  "commandTerms": [
+   "Calculate",
+   "Determine",
+   "Justify",
+   "Show that",
+   "Solve",
+   "State",
+   "Write down"
+  ],
+  "criterion": "D",
+  "criteria": {
+   "D": 11,
+   "C": 3
+  },
+  "calculator": true,
+  "format": "D-REALLIFE",
+  "tags": [
+   "pp",
+   "D-REALLIFE",
+   "gc:scientific and technical innovation"
+  ]
+ },
+ {
+  "id": "EXT-PP-041",
+  "subject": "Extended Mathematics",
+  "topic": "Sequences and series",
+  "subtopic": "D-REALLIFE",
+  "difficulty": "EASY",
+  "qType": "STRUCTURED",
+  "maxMarks": 16,
+  "title": "Sequences and series: A packing robot in a warehouse increases its daily output as it learns",
+  "text": "A packing robot in a warehouse increases its daily output as it learns. On day 1 it packs 120 parcels, and its output rises by 15 parcels each day, so the daily outputs form an arithmetic sequence. Running the robot costs $0.85 per parcel packed.\n\n(a) Write down the outputs for days 2 and 3. [1]\n(b) Find an expression for the output on day n. [2]\n(c) Calculate the output on day 20. [1]\n(d) Find the first day when the output is above 600 parcels. [3]\n(e) Calculate the total number of parcels packed in the first 20 days. [2]\n(f) Calculate the operating cost of packing those 5250 parcels. [2]\n(g) Find the number of days needed for the total to reach at least 20 000 parcels. [3]\n(h) The robot can pack at most 400 parcels per day. Comment on the validity of the model. [2]",
+  "answer": "(a) 135, 150\n(b) u_n = 105 + 15n\n(c) 405\n(d) Day 34\n(e) 5250\n(f) $4462.50\n(g) 45 days\n(h) Invalid after about day 19",
+  "markScheme": "(a) BP1 (1): 135 and 150\n(b) BP1 (1): u_n = 120 + 15(n − 1)\nBP2 (1): = 105 + 15n\n(c) BP1 (1): 105 + 300 = 405\n(d) BP1 (1): 105 + 15n > 600\nBP2 (1): n > 33\nBP3 (1): Day 34\n(e) BP1 (1): S = 20 ÷ 2 × (120 + 405)\nBP2 (1): 5250\n(f) BP1 (1): 5250 × 0.85\nBP2 (1): $4462.50\n(g) BP1 (1): S_n = n/2(240 + 15(n − 1)) ≥ 20 000\nBP2 (1): S_44 = 19470, S_45 = 20250\nBP3 (1): 45 days\n(h) BP1 (1): Model gives 405 on day 20, above 400\nBP2 (1): Model invalid beyond day 19",
+  "commandTerms": [
+   "Calculate",
+   "Comment",
+   "Determine",
+   "Solve",
+   "Write down"
+  ],
+  "criterion": "D",
+  "criteria": {
+   "D": 14,
+   "C": 2
+  },
+  "calculator": true,
+  "format": "D-REALLIFE",
+  "tags": [
+   "pp",
+   "D-REALLIFE",
+   "gc:scientific and technical innovation"
+  ]
+ },
+ {
+  "id": "EXT-PP-042",
+  "subject": "Extended Mathematics",
+  "topic": "Sequences and series",
+  "subtopic": "D-REALLIFE",
+  "difficulty": "MEDIUM",
+  "qType": "STRUCTURED",
+  "maxMarks": 15,
+  "title": "Sequences and series: A health-monitoring app is downloaded 2000 times in week 1. Each follo",
+  "text": "A health-monitoring app is downloaded 2000 times in week 1. Each following week the number of downloads is 18% higher than in the week before. The app's servers can support a total of 60 000 downloads before an upgrade is needed.\n\n(a) Calculate the number of downloads in week 2. [1]\n(b) State the common ratio of the sequence. [1]\n(c) Calculate the downloads in week 10, to the nearest whole number. [2]\n(d) Calculate the total number of downloads in the first 10 weeks, to the nearest whole number. [3]\n(e) Find the first week in which the downloads exceed 10 000. [3]\n(f) Find the first week in which the total downloads reach 60 000. [3]\n(g) Comment on how realistic a constant 18% weekly growth is. [2]",
+  "answer": "(a) 2360\n(b) 1.18\n(c) 8871\n(d) 47043\n(e) week 11\n(f) week 12\n(g) Unrealistic long term",
+  "markScheme": "(a) BP1 (1): 2000 × 1.18 = 2360\n(b) BP1 (1): 1.18\n(c) BP1 (1): 2000 × 1.18⁹\nBP2 (1): 8871\n(d) BP1 (1): S = 2000(1.18¹⁰ − 1) ÷ 0.18\nBP2 (1): 1.18¹⁰ = 5.2338\nBP3 (1): 47043\n(e) BP1 (1): 1.18^(n−1) > 5\nBP2 (1): n − 1 > 9.72\nBP3 (1): week 11\n(f) BP1 (1): Total after n weeks 2000(1.18ⁿ − 1) ÷ 0.18\nBP2 (1): After 11 weeks 57510; after 12 weeks 69862\nBP3 (1): week 12\n(g) BP1 (1): Downloads cannot rise forever; market saturates\nBP2 (1): Growth slows / varies with promotion",
+  "commandTerms": [
+   "Calculate",
+   "Comment",
+   "Determine",
+   "State"
+  ],
+  "criterion": "D",
+  "criteria": {
+   "D": 13,
+   "C": 2
+  },
+  "calculator": true,
+  "format": "D-REALLIFE",
+  "tags": [
+   "pp",
+   "D-REALLIFE",
+   "gc:scientific and technical innovation"
+  ]
+ },
+ {
+  "id": "EXT-PP-043",
+  "subject": "Extended Mathematics",
+  "topic": "Sequences and series",
+  "subtopic": "D-REALLIFE",
+  "difficulty": "HARD",
+  "qType": "STRUCTURED",
+  "maxMarks": 15,
+  "title": "Sequences and series: Environmental sensors are placed in a hexagonal pattern around a centr",
+  "text": "Environmental sensors are placed in a hexagonal pattern around a central sensor in a forest. The number of sensors in the whole pattern with n rings is: 1 (n = 1), 7 (n = 2), 19 (n = 3), 37 (n = 4). A network engineer wants to know how many sensors are needed for larger patterns.\n\n(a) Write down the next two terms. [1]\n(b) Find the first differences and the second differences. [2]\n(c) Find an expression for the number of sensors with n rings. [3]\n(d) Find the number of rings when there are 1801 sensors. [3]\n(e) Show that adding the nth ring adds 6(n − 1) sensors. [3]\n(f) The network can handle at most 5000 sensors. Find the greatest number of rings possible and the sensors used. [3]",
+  "answer": "(a) 61, 91\n(b) 6, 12, 18, 24; 6\n(c) 3n² − 3n + 1\n(d) 25 rings\n(e) Shown\n(f) 41 rings, 4921",
+  "markScheme": "(a) BP1 (1): 61 and 91\n(b) BP1 (1): 6, 12, 18, 24\nBP2 (1): Second difference constant 6\n(c) BP1 (1): Quadratic with a = 3\nBP2 (1): Substitutes to find b = −3, c = 1\nBP3 (1): 3n² − 3n + 1\n(d) BP1 (1): 3n² − 3n + 1 = 1801\nBP2 (1): n² − n − 600 = 0, (n − 25)(n + 24) = 0\nBP3 (1): n = 25\n(e) BP1 (1): u_n − u_(n−1) = 3n² − 3n − [3(n − 1)² − 3(n − 1)]\nBP2 (1): = 6n − 6\nBP3 (1): = 6(n − 1)\n(f) BP1 (1): n² − n ≤ 1666.3\nBP2 (1): n = 41 gives 4921, n = 42 gives 5167\nBP3 (1): 41 rings, 4921 sensors",
+  "commandTerms": [
+   "Describe",
+   "Determine",
+   "Show that",
+   "Solve",
+   "Write down"
+  ],
+  "criterion": "D",
+  "criteria": {
+   "D": 12,
+   "C": 3
+  },
+  "calculator": true,
+  "format": "D-REALLIFE",
+  "tags": [
+   "pp",
+   "D-REALLIFE",
+   "gc:scientific and technical innovation"
+  ]
+ },
+ {
+  "id": "EXT-PP-044",
+  "subject": "Extended Mathematics",
+  "topic": "Sequences and series",
+  "subtopic": "D-REALLIFE",
+  "difficulty": "HARD",
+  "qType": "STRUCTURED",
+  "maxMarks": 15,
+  "title": "Sequences and series: In a fibre-optic cable, a laser signal loses 8% of its power in every ",
+  "text": "In a fibre-optic cable, a laser signal loses 8% of its power in every 10 km section. The signal starts at 20 mW. The receiver needs at least 5 mW. Amplifiers can restore the signal to 20 mW whenever it is placed.\n\n(a) Calculate the power after the first 10 km. [1]\n(b) Calculate the power after 50 km, to 3 significant figures. [2]\n(c) State the common ratio of the sequence of powers. [1]\n(d) Find the least number of 10 km sections after which the power is below 5 mW. [3]\n(e) State the distance of the first point where the power is too low. [1]\n(f) Calculate the percentage of the original power lost after 50 km. [2]\n(g) Find the greatest cable length, in whole 10 km sections, before an amplifier is needed. [2]\n(h) A link is 400 km long. Determine the least number of amplifiers needed. [3]",
+  "answer": "(a) 18.4 mW\n(b) 13.2 mW\n(c) 0.92\n(d) 17\n(e) 170 km\n(f) 34.1%\n(g) 160 km\n(h) 2",
+  "markScheme": "(a) BP1 (1): 20 × 0.92 = 18.4 mW\n(b) BP1 (1): 20 × 0.92⁵\nBP2 (1): 13.2 mW\n(c) BP1 (1): 0.92\n(d) BP1 (1): 0.92ⁿ < 0.25\nBP2 (1): n > 16.63\nBP3 (1): n = 17\n(e) BP1 (1): 170 km\n(f) BP1 (1): 1 − 0.92⁵\nBP2 (1): 34.1%\n(g) BP1 (1): 16 sections: 5.27 mW ≥ 5\nBP2 (1): 160 km\n(h) BP1 (1): Receiver sees at most 160 km after each restore\nBP2 (1): At 160 km and 320 km\nBP3 (1): 2 amplifiers",
+  "commandTerms": [
+   "Calculate",
+   "Determine",
+   "Solve",
+   "State"
+  ],
+  "criterion": "D",
+  "criteria": {
+   "D": 15
+  },
+  "calculator": true,
+  "format": "D-REALLIFE",
+  "tags": [
+   "pp",
+   "D-REALLIFE",
+   "gc:scientific and technical innovation"
+  ]
+ },
+ {
+  "id": "EXT-PP-045",
+  "subject": "Extended Mathematics",
+  "topic": "Number",
+  "subtopic": "D-REALLIFE",
+  "difficulty": "MEDIUM",
+  "qType": "STRUCTURED",
+  "maxMarks": 16,
+  "title": "Number: A weather satellite takes 1.8 × 10⁴ images each day. Each image is 2.4",
+  "text": "A weather satellite takes 1.8 × 10⁴ images each day. Each image is 2.4 × 10⁶ bytes. It stores them on a drive of capacity 2 × 10¹² bytes. It sends the data to the ground at 5 × 10⁷ bits per second, with 1 byte = 8 bits. A ground station can see the satellite for 10 minutes per pass.\n\n(a) Calculate the data produced in one day, in bytes, in standard form. [2]\n(b) Write the amount from (a) in gigabytes, using 1 GB = 10⁹ bytes. [1]\n(c) Calculate the data produced in 30 days, in standard form. [2]\n(d) Calculate the number of complete days before the drive is full. [2]\n(e) Compression reduces image size by 35%. Calculate the new daily data volume in standard form. [2]\n(f) Calculate the number of complete days to fill the drive with compressed images. [2]\n(g) Calculate the time to transmit one uncompressed image, in seconds. [2]\n(h) Justify whether one 10-minute pass can send one day's uncompressed images. [3]",
+  "answer": "(a) 4.32 × 10¹⁰ bytes\n(b) 43.2 GB\n(c) 1.296 × 10¹² bytes\n(d) 46 days\n(e) 2.808 × 10¹⁰ bytes\n(f) 71 days\n(g) 0.384 s\n(h) No",
+  "markScheme": "(a) BP1 (1): 1.8 × 10⁴ × 2.4 × 10⁶\nBP2 (1): 4.32 × 10¹⁰ bytes\n(b) BP1 (1): 43.2 GB\n(c) BP1 (1): 4.32 × 10¹⁰ × 30\nBP2 (1): 1.296 × 10¹² bytes\n(d) BP1 (1): 2 × 10¹² ÷ 4.32 × 10¹⁰ = 46.3\nBP2 (1): 46 days\n(e) BP1 (1): 0.65 × 4.32 × 10¹⁰\nBP2 (1): 2.808 × 10¹⁰ bytes\n(f) BP1 (1): 2 × 10¹² ÷ 2.808 × 10¹⁰ = 71.2\nBP2 (1): 71 days\n(g) BP1 (1): 2.4 × 10⁶ × 8 = 1.92 × 10⁷ bits\nBP2 (1): ÷ 5 × 10⁷ = 0.384 s\n(h) BP1 (1): 18 000 × 0.384 = 6912 s\nBP2 (1): 10 min = 600 s\nBP3 (1): 6912 > 600, so no; about 12 passes needed",
+  "commandTerms": [
+   "Calculate",
+   "Justify"
+  ],
+  "criterion": "D",
+  "criteria": {
+   "D": 13,
+   "C": 3
+  },
+  "calculator": true,
+  "format": "D-REALLIFE",
+  "tags": [
+   "pp",
+   "D-REALLIFE",
+   "gc:scientific and technical innovation"
+  ]
+ }
+]

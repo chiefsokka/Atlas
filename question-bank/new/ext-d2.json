@@ -1,0 +1,1369 @@
+[
+ {
+  "id": "EXT-PP-001",
+  "subject": "Extended Mathematics",
+  "topic": "Number",
+  "subtopic": "D-REALLIFE",
+  "difficulty": "EASY",
+  "qType": "STRUCTURED",
+  "maxMarks": 15,
+  "title": "Number: A research team fits an Arctic tern with a light geolocator. On its so",
+  "text": "A research team fits an Arctic tern with a light geolocator. On its southward journey the bird flies 21,400 km in 96 days. On its northward journey it flies 23,100 km in 88 days. Earth's circumference is 40 075 km.\n\n(a) Calculate the mean distance flown per day on the southward journey, to 3 significant figures. [2]\n(b) Convert your answer to part (a) into kilometres per hour, to 3 significant figures. [3]\n(c) Calculate the mean distance per day on the northward journey. [2]\n(d) Calculate the total distance flown and the total number of days. [2]\n(e) Write the total distance in standard form. [1]\n(f) Find how many times the total distance would go around the Earth, to 2 decimal places. [2]\n(g) Tomasz says, \"The mean daily distance for the whole year is the mean of the two daily distances in (a) and (c).\" Justify whether he is correct by finding the overall mean distance per day. [3]",
+  "answer": "(a) 223 km/day\n(b) 9.29 km/h\n(c) 262.5 km/day\n(d) 44,500 km in 184 days\n(e) 4.45 × 10⁴ km\n(f) 1.11\n(g) Not correct",
+  "markScheme": "(a) BP1 (1): 21 400 ÷ 96\nBP2 (1): 223 km per day\n(b) BP1 (1): Uses 24 hours in a day\nBP2 (1): 222.92 ÷ 24\nBP3 (1): 9.29 km/h\n(c) BP1 (1): 23 100 ÷ 88\nBP2 (1): 262.5 km per day\n(d) BP1 (1): 44,500 km\nBP2 (1): 184 days\n(e) BP1 (1): 4.45 × 10⁴ km\n(f) BP1 (1): 44 500 ÷ 40 075\nBP2 (1): 1.11\n(g) BP1 (1): Overall mean = 44,500 ÷ 184 = 241.8 km/day\nBP2 (1): Mean of the two values = 242.7 km/day\nBP3 (1): The values differ (the journeys take different numbers of days), so Tomasz is not correct",
+  "commandTerms": [
+   "Calculate",
+   "Justify",
+   "Write"
+  ],
+  "criterion": "D",
+  "criteria": {
+   "D": 12,
+   "C": 3
+  },
+  "calculator": true,
+  "format": "D-REALLIFE",
+  "tags": [
+   "pp",
+   "D-REALLIFE",
+   "gc:orientation in space and time"
+  ]
+ },
+ {
+  "id": "EXT-PP-002",
+  "subject": "Extended Mathematics",
+  "topic": "Number",
+  "subtopic": "D-REALLIFE",
+  "difficulty": "EASY",
+  "qType": "STRUCTURED",
+  "maxMarks": 16,
+  "title": "Number: A walking map of the Cappadocia valleys in Türkiye has a scale of 1 : ",
+  "text": "A walking map of the Cappadocia valleys in Türkiye has a scale of 1 : 25 000. A walker measures a winding trail between two villages as 14.8 cm on the map. The straight-line distance between the same villages is 9.6 cm on the map. A lake appears on the map with an area of 6 cm².\n\n(a) Calculate the real length of the trail in kilometres. [2]\n(b) Calculate the real straight-line distance between the villages in kilometres. [2]\n(c) Find the percentage by which the trail is longer than the straight-line distance, to 1 decimal place. [2]\n(d) The walker travels at 4 km/h along the trail. Find the walking time in minutes. [2]\n(e) Find the real area of the lake in square kilometres. [3]\n(f) A second map of the same valley has scale 1 : 100 000. Justify which map is more suitable for a walker who needs to follow small footpaths. [3]\n(g) Suggest why the real trail may be even longer than the distance measured on the map. [2]",
+  "answer": "(a) 3.7 km\n(b) 2.4 km\n(c) 54.2%\n(d) 55.5 min\n(e) 0.375 km²\n(f) 1 : 25 000\n(g) Slopes and bends",
+  "markScheme": "(a) BP1 (1): 14.8 × 25 000 = 370 000 cm\nBP2 (1): 3.7 km\n(b) BP1 (1): 9.6 × 25 000 = 240 000 cm\nBP2 (1): 2.4 km\n(c) BP1 (1): (3.7 − 2.4) ÷ 2.4\nBP2 (1): 54.2%\n(d) BP1 (1): 3.7 ÷ 4 = 0.925 hours\nBP2 (1): 55.5 minutes\n(e) BP1 (1): Area scale factor = 25 000²\nBP2 (1): 6 × 6.25 × 10⁸ = 3.75 × 10⁹ cm² = 375 000 m²\nBP3 (1): 0.375 km²\n(f) BP1 (1): Chooses 1 : 25 000\nBP2 (1): Larger scale shows more detail / 1 cm is only 250 m\nBP3 (1): 1 : 100 000 would squeeze footpaths into very small lengths\n(g) BP1 (1): The map shows horizontal distance\nBP2 (1): Slopes and tight bends make the real path longer than the measured line",
+  "commandTerms": [
+   "Calculate",
+   "Justify",
+   "Suggest"
+  ],
+  "criterion": "D",
+  "criteria": {
+   "D": 11,
+   "C": 5
+  },
+  "calculator": true,
+  "format": "D-REALLIFE",
+  "tags": [
+   "pp",
+   "D-REALLIFE",
+   "gc:orientation in space and time"
+  ]
+ },
+ {
+  "id": "EXT-PP-003",
+  "subject": "Extended Mathematics",
+  "topic": "Number",
+  "subtopic": "D-REALLIFE",
+  "difficulty": "EASY",
+  "qType": "STRUCTURED",
+  "maxMarks": 15,
+  "title": "Number: Dubai uses UTC+4 and Sydney uses UTC+11 in January. Flight EK-X leaves",
+  "text": "Dubai uses UTC+4 and Sydney uses UTC+11 in January. Flight EK-X leaves Dubai at 02:35 local time on 14 January and takes 13 hours 50 minutes to reach Sydney. The return flight leaves Sydney at 21:10 local time on 16 January and takes 14 hours 20 minutes. The flight path is 12 050 km long.\n\n(a) Find the time difference between the two cities and state which city is ahead. [2]\n(b) Find the local time in Sydney when the first flight lands, including the day. [3]\n(c) Calculate the mean speed of the first flight in kilometres per hour, to the nearest whole number. [2]\n(d) Find the local time and date in Dubai when the return flight lands. [3]\n(e) The mean speed of the return flight is 841 km/h. Suggest a reason why it is lower than on the outward flight. [2]\n(f) After landing in Sydney, a passenger needs 55 minutes for baggage and immigration and 25 minutes to reach a station. The last train leaves at 00:15. Justify whether the passenger catches it. [3]",
+  "answer": "(a) 7 h, Sydney ahead\n(b) 23:25, 14 Jan\n(c) 871 km/h\n(d) 04:30, 17 Jan\n(e) Headwind\n(f) Missed",
+  "markScheme": "(a) BP1 (1): 7 hours\nBP2 (1): Sydney is ahead\n(b) BP1 (1): 02:35 + 13:50 = 16:25 Dubai time\nBP2 (1): Add 7 hours\nBP3 (1): 23:25 on 14 January\n(c) BP1 (1): 13 h 50 min = 13.83 h\nBP2 (1): 871 km/h\n(d) BP1 (1): 21:10 + 14:20 = 11:30 next day in Sydney time\nBP2 (1): Subtract 7 hours\nBP3 (1): 04:30 on 17 January\n(e) BP1 (1): Return speed 841 km/h is lower\nBP2 (1): Headwinds (jet stream) on the return journey\n(f) BP1 (1): 23:25 + 55 min + 25 min\nBP2 (1): Arrives 00:45\nBP3 (1): 00:45 is after 00:15, so the train is missed",
+  "commandTerms": [
+   "Calculate",
+   "Explain",
+   "Justify"
+  ],
+  "criterion": "D",
+  "criteria": {
+   "D": 10,
+   "C": 5
+  },
+  "calculator": true,
+  "format": "D-REALLIFE",
+  "tags": [
+   "pp",
+   "D-REALLIFE",
+   "gc:orientation in space and time"
+  ]
+ },
+ {
+  "id": "EXT-PP-004",
+  "subject": "Extended Mathematics",
+  "topic": "Algebra",
+  "subtopic": "D-REALLIFE",
+  "difficulty": "EASY",
+  "qType": "STRUCTURED",
+  "maxMarks": 15,
+  "title": "Algebra: Hall's Harbour has a very large tidal range. A harbour board publishes",
+  "text": "Hall's Harbour has a very large tidal range. A harbour board publishes these predictions for one day.\nTime | 03:10 | 09:25 | 15:35 | 21:50\nTide | high 11.8 m | low 1.6 m | high 12.1 m | low 1.4 m\nA fishing boat can only leave the harbour when the water is at least 5 m deep.\n\n(a) Calculate the tidal range for each of the two cycles (high to the following low). [2]\n(b) Find the time between the two high tides, in hours and minutes. [2]\n(c) Assuming the same gap, estimate the time of the next high tide. [2]\n(d) Between 03:10 and 09:25 the board assumes the water level falls at a constant rate. Find the depth at 06:20, to 2 decimal places. [3]\n(e) Using the same model, find the time (to the nearest minute) when the depth falls to 5 m. [3]\n(f) Real tides follow a smooth wave shape, flatter near high water. Comment on whether the boat can safely leave until 07:20. [3]",
+  "answer": "(a) 10.2 m and 10.7 m\n(b) 12 h 25 min\n(c) 04:00 next day\n(d) 6.63 m\n(e) 07:20\n(f) Leave earlier",
+  "markScheme": "(a) BP1 (1): 11.8 − 1.6 = 10.2 m\nBP2 (1): 12.1 − 1.4 = 10.7 m\n(b) BP1 (1): 15:35 − 03:10\nBP2 (1): 12 hours 25 minutes\n(c) BP1 (1): 15:35 + 12:25\nBP2 (1): 04:00 the next day\n(d) BP1 (1): Rate = 10.2 ÷ 6.25 = 1.632 m/h\nBP2 (1): Time elapsed 3 h 10 min = 3.167 h\nBP3 (1): 11.8 − 1.632 × 3.167 = 6.63 m\n(e) BP1 (1): 11.8 − 1.632t = 5\nBP2 (1): t = 4.17 h = 4 h 10 min\nBP3 (1): 07:20\n(f) BP1 (1): Near high water the true level falls more slowly than the line, but later falls faster\nBP2 (1): So at 07:20 the true depth is below the linear estimate (about 4.2 m)\nBP3 (1): The boat should leave earlier than 07:20 / the model overestimates the safe time",
+  "commandTerms": [
+   "Calculate",
+   "Comment",
+   "Estimate"
+  ],
+  "criterion": "D",
+  "criteria": {
+   "D": 12,
+   "C": 3
+  },
+  "calculator": true,
+  "format": "D-REALLIFE",
+  "tags": [
+   "pp",
+   "D-REALLIFE",
+   "gc:orientation in space and time"
+  ]
+ },
+ {
+  "id": "EXT-PP-005",
+  "subject": "Extended Mathematics",
+  "topic": "Number",
+  "subtopic": "D-REALLIFE",
+  "difficulty": "EASY",
+  "qType": "STRUCTURED",
+  "maxMarks": 16,
+  "title": "Number: The Gregorian calendar adds a leap day to every year divisible by 4, e",
+  "text": "The Gregorian calendar adds a leap day to every year divisible by 4, except century years (such as 1900) unless they are divisible by 400. The older Julian calendar added a leap day every 4 years without exception, so its mean year was 365.25 days. The true tropical year is about 365.2422 days.\n\n(a) How many leap years are there between 1900 and 2100 inclusive in the Gregorian calendar? [2]\n(b) Show that there are 97 leap years in every 400-year cycle, and hence find the number of days in the cycle. [3]\n(c) Find the mean length of a Gregorian year, to 4 decimal places. [1]\n(d) Find, to the nearest year, how long the Julian calendar took to gain 1 day on the tropical year. [3]\n(e) The Julian calendar was used from 325 AD until 1582. Show that it had gained about 10 days over this time. [3]\n(f) Find how many years the Gregorian calendar needs to gain 1 day on the tropical year. [2]\n(g) Comment on whether people living in the next 1000 years need a further calendar reform. [2]",
+  "answer": "(a) 49\n(b) 146,097 days\n(c) 365.2425\n(d) 128 years\n(e) 9.8 ≈ 10\n(f) about 3300 years\n(g) Not needed",
+  "markScheme": "(a) BP1 (1): 51 years divisible by 4\nBP2 (1): 1900 and 2100 are not leap years, so 49\n(b) BP1 (1): 100 − 4 + 1 = 97 leap years\nBP2 (1): 400 × 365 + 97\nBP3 (1): 146,097 days\n(c) BP1 (1): 146097 ÷ 400 = 365.2425\n(d) BP1 (1): 365.25 − 365.2422 = 0.0078 days per year\nBP2 (1): 1 ÷ 0.0078\nBP3 (1): 128 years\n(e) BP1 (1): 1582 − 325 = 1257 years\nBP2 (1): 1257 × 0.0078\nBP3 (1): 9.8 days ≈ 10 days\n(f) BP1 (1): 365.2425 − 365.2422 = 0.0003 days per year\nBP2 (1): 1 ÷ 0.0003 ≈ 3333 years\n(g) BP1 (1): In 1000 years the drift is about 0.3 days\nBP2 (1): Less than one day, so no urgent reform is needed",
+  "commandTerms": [
+   "Calculate",
+   "Comment",
+   "Show that"
+  ],
+  "criterion": "D",
+  "criteria": {
+   "D": 14,
+   "C": 2
+  },
+  "calculator": true,
+  "format": "D-REALLIFE",
+  "tags": [
+   "pp",
+   "D-REALLIFE",
+   "gc:orientation in space and time"
+  ]
+ },
+ {
+  "id": "EXT-PP-006",
+  "subject": "Extended Mathematics",
+  "topic": "Functions and graphs",
+  "subtopic": "D-REALLIFE",
+  "difficulty": "EASY",
+  "qType": "STRUCTURED",
+  "maxMarks": 16,
+  "title": "Functions and graphs: Archaeologists dating a bone from a Neolithic grave use radiocarbon. T",
+  "text": "Archaeologists dating a bone from a Neolithic grave use radiocarbon. The percentage of carbon-14 left halves every 5730 years (the half-life).\nAge (years) | 0 | 5730 | 11 460 | 17 190 | 22 920\nCarbon-14 left (%) | 100 | 50 | ? | ? | ?\n\n(a) Complete the three missing values in the table. [3]\n(b) A sample has 12.5% of its carbon-14 left. State its age. [1]\n(c) Use the formula P = 100 × 0.5^(t/5730) to find the percentage left after 2000 years, to 1 decimal place. [2]\n(d) The method is not reliable beyond about 50 000 years. Find the percentage left after 50 000 years, to 2 significant figures, and explain why this causes difficulty. [3]\n(e) A sample has 40% left. Use a straight line between (5730, 50) and (11 460, 25) to estimate its age to the nearest 10 years. [3]\n(f) The exact age is 7575 years. Find the percentage error of your estimate in part (e) (use your unrounded estimate 8022), to 1 decimal place. [2]\n(g) Explain why the straight-line estimate is too high. [2]",
+  "answer": "(a) 25, 12.5, 6.25\n(b) 17 190 years\n(c) 78.5%\n(d) 0.24%\n(e) 8020 years\n(f) 5.9%\n(g) Curve below line",
+  "markScheme": "(a) BP1 (1): 25\nBP2 (1): 12.5\nBP3 (1): 6.25\n(b) BP1 (1): 17 190 years\n(c) BP1 (1): 100 × 0.5^(2000/5730)\nBP2 (1): 78.5%\n(d) BP1 (1): 0.24% ≈ 0.24%\nBP2 (1): Very little carbon-14 remains\nBP3 (1): It is too small to measure accurately / contamination matters more\n(e) BP1 (1): 40 is 10 below 50 on a fall of 25\nBP2 (1): 5730 + (10/25) × 5730\nBP3 (1): 8020 years\n(f) BP1 (1): (8022 − 7575) ÷ 7575\nBP2 (1): 5.9%\n(g) BP1 (1): The true graph is a curve that bends below the straight line\nBP2 (1): The percentage falls more quickly at first, so 40% is reached sooner than the line suggests",
+  "commandTerms": [
+   "Calculate",
+   "Complete",
+   "Estimate",
+   "Explain",
+   "State"
+  ],
+  "criterion": "D",
+  "criteria": {
+   "D": 11,
+   "C": 5
+  },
+  "calculator": true,
+  "format": "D-REALLIFE",
+  "tags": [
+   "pp",
+   "D-REALLIFE",
+   "gc:orientation in space and time"
+  ]
+ },
+ {
+  "id": "EXT-PP-007",
+  "subject": "Extended Mathematics",
+  "topic": "Number",
+  "subtopic": "D-REALLIFE",
+  "difficulty": "EASY",
+  "qType": "STRUCTURED",
+  "maxMarks": 15,
+  "title": "Number: An Earth-observation satellite orbits 540 km above the surface in a ci",
+  "text": "An Earth-observation satellite orbits 540 km above the surface in a circular path. Earth's radius is 6371 km. The satellite completes one orbit in 95.5 minutes.\n\n(a) Show that the radius of the satellite's orbit is 6911 km. [2]\n(b) Calculate the length of one orbit, to 3 significant figures. [2]\n(c) Calculate the satellite's speed in kilometres per minute, to 1 decimal place. [2]\n(d) Write the speed in kilometres per hour in standard form to 3 significant figures. [2]\n(e) Find the number of complete orbits in one day. [2]\n(f) During one orbit the Earth rotates beneath the satellite. Find the angle, to 1 decimal place, that the Earth turns through in 95.5 minutes. [3]\n(g) Suggest why the satellite does not photograph the same strip of ground on each orbit. [2]",
+  "answer": "(a) 6911 km\n(b) 43400 km\n(c) 454.7 km/min\n(d) 2.73 × 10⁴ km/h\n(e) 15\n(f) 23.9°\n(g) Earth rotates",
+  "markScheme": "(a) BP1 (1): Orbit radius = Earth radius + altitude\nBP2 (1): 6371 + 540 = 6911 km\n(b) BP1 (1): 2 × π × 6911\nBP2 (1): 43400 km\n(c) BP1 (1): 43423 ÷ 95.5\nBP2 (1): 454.7 km/min\n(d) BP1 (1): 454.7 × 60 = 27282\nBP2 (1): 2.73 × 10⁴ km/h\n(e) BP1 (1): 1440 ÷ 95.5 = 15.08\nBP2 (1): 15 complete orbits\n(f) BP1 (1): Earth turns 360° in 1440 minutes\nBP2 (1): 360 × 95.5 ÷ 1440\nBP3 (1): 23.9°\n(g) BP1 (1): Earth rotates about 23.9° between orbits\nBP2 (1): So the satellite passes over a different strip each time",
+  "commandTerms": [
+   "Calculate",
+   "Show that",
+   "Suggest",
+   "Write"
+  ],
+  "criterion": "D",
+  "criteria": {
+   "D": 13,
+   "C": 2
+  },
+  "calculator": true,
+  "format": "D-REALLIFE",
+  "tags": [
+   "pp",
+   "D-REALLIFE",
+   "gc:orientation in space and time"
+  ]
+ },
+ {
+  "id": "EXT-PP-008",
+  "subject": "Extended Mathematics",
+  "topic": "Number",
+  "subtopic": "D-REALLIFE",
+  "difficulty": "EASY",
+  "qType": "STRUCTURED",
+  "maxMarks": 15,
+  "title": "Number: A historian studies a market town in Tuscany using tax records. The re",
+  "text": "A historian studies a market town in Tuscany using tax records. The recorded population was 14 200 in 1348, 8946 in 1350 after an outbreak of plague, and 10 100 in 1400.\n\n(a) Calculate the percentage decrease in population from 1348 to 1350, to 1 decimal place. [2]\n(b) Calculate the percentage increase from 1350 to 1400, to 1 decimal place. [2]\n(c) Find the percentage by which the 1400 population is below the 1348 population, to 1 decimal place. [2]\n(d) Find the mean yearly increase in population between 1350 and 1400. [2]\n(e) Assuming the same yearly increase continues, estimate the year in which the population returns to 14 200. [3]\n(f) Comment on whether a constant yearly increase is a sensible assumption for a population. [2]\n(g) Suggest two reasons why historical tax records may give an unreliable population figure. [2]",
+  "answer": "(a) 37.0%\n(b) 12.9%\n(c) 28.9%\n(d) 23.08 per year\n(e) 1578\n(f) Not realistic\n(g) Missing people; households",
+  "markScheme": "(a) BP1 (1): (14200−8946) ÷ 14200\nBP2 (1): 37.0%\n(b) BP1 (1): (10100−8946) ÷ 8946\nBP2 (1): 12.9%\n(c) BP1 (1): (14200−10100) ÷ 14200\nBP2 (1): 28.9%\n(d) BP1 (1): (10100−8946) ÷ 50\nBP2 (1): 23.08 people per year\n(e) BP1 (1): (14200−10100) ÷ 23.08\nBP2 (1): 177.6 years\nBP3 (1): Year 1578\n(f) BP1 (1): Populations usually change by a percentage, not a fixed number\nBP2 (1): Growth depends on births, migration and disease, which vary\n(g) BP1 (1): Some people were not recorded / avoided tax\nBP2 (1): Records were incomplete, lost or counted households not people",
+  "commandTerms": [
+   "Calculate",
+   "Comment",
+   "Estimate",
+   "Suggest"
+  ],
+  "criterion": "D",
+  "criteria": {
+   "D": 11,
+   "C": 4
+  },
+  "calculator": true,
+  "format": "D-REALLIFE",
+  "tags": [
+   "pp",
+   "D-REALLIFE",
+   "gc:orientation in space and time"
+  ]
+ },
+ {
+  "id": "EXT-PP-009",
+  "subject": "Extended Mathematics",
+  "topic": "Geometry and trigonometry",
+  "subtopic": "D-REALLIFE",
+  "difficulty": "EASY",
+  "qType": "STRUCTURED",
+  "maxMarks": 15,
+  "title": "Geometry and trigonometry: A city planner designs a pocket park in a dense district of Lisbon. On",
+  "text": "A city planner designs a pocket park in a dense district of Lisbon. On the plan (scale 1 : 500) the park is a trapezium with parallel sides of 8 cm and 12 cm and a distance of 6 cm between them.\n\n(a) Find the lengths of the two parallel sides and the width of the park in metres. [2]\n(b) Find the area of the park on the plan. [1]\n(c) Calculate the real area of the park in m². [3]\n(d) Paving covers 40% of the park at 38 euros per m². Find the paving cost. [3]\n(e) One tree is planted for every 75 m² of the remaining area. Find the number of trees. [2]\n(f) A rule says at least 25% of the park must be shaded. Each tree shades a circle of radius 3 m. Justify whether the design meets the rule. [4]",
+  "answer": "(a) 40 m, 60 m, 30 m\n(b) 60 cm²\n(c) 1500 m²\n(d) 22 800 euros\n(e) 12\n(f) Not met (22.6%)",
+  "markScheme": "(a) BP1 (1): 8 cm → 40 m and 12 cm → 60 m\nBP2 (1): 6 cm → 30 m\n(b) BP1 (1): ½ (8 + 12) × 6 = 60 cm²\n(c) BP1 (1): ½ (40 + 60) × 30\nBP2 (1): = 1500 m²\nBP3 (1): Check: 60 × 500² = 1.5 × 10⁷ cm² = 1500 m²\n(d) BP1 (1): 40% of 1500 = 600 m²\nBP2 (1): 600 × 38\nBP3 (1): 22 800 euros\n(e) BP1 (1): Remaining area 900 m²\nBP2 (1): 900 ÷ 75 = 12 trees\n(f) BP1 (1): Shade per tree = π × 3² = 28.27 m²\nBP2 (1): 12 trees: 339.3 m²\nBP3 (1): 22.6% of 1500\nBP4 (1): Less than 25% so the rule is not met",
+  "commandTerms": [
+   "Calculate",
+   "Justify"
+  ],
+  "criterion": "D",
+  "criteria": {
+   "D": 11,
+   "C": 4
+  },
+  "calculator": true,
+  "format": "D-REALLIFE",
+  "tags": [
+   "pp",
+   "D-REALLIFE",
+   "gc:orientation in space and time"
+  ]
+ },
+ {
+  "id": "EXT-PP-010",
+  "subject": "Extended Mathematics",
+  "topic": "Statistics and probability",
+  "subtopic": "D-REALLIFE",
+  "difficulty": "EASY",
+  "qType": "STRUCTURED",
+  "maxMarks": 15,
+  "title": "Statistics and probability: Rangers fit GPS collars to 50 wildebeest in the Serengeti-Mara migrati",
+  "text": "Rangers fit GPS collars to 50 wildebeest in the Serengeti-Mara migration. The distance d km moved by each animal in one day is recorded.\nDistance d (km) | 0 ≤ d < 10 | 10 ≤ d < 20 | 20 ≤ d < 30 | 30 ≤ d < 40 | 40 ≤ d < 50\nNumber of animals | 4 | 9 | 18 | 12 | 7\n\n(a) State the modal class and its frequency. [2]\n(b) Calculate an estimate of the mean daily distance. [3]\n(c) Write the cumulative frequencies for the five classes. [2]\n(d) State the class containing the median. [1]\n(e) A collared animal is chosen at random. Find the probability that it moved at least 30 km. [2]\n(f) A herd has 1 200 000 animals. Estimate how many moved at least 30 km that day. [2]\n(g) Comment on how reliable it is to use these 50 collared animals to describe the whole herd. [3]",
+  "answer": "(a) 20 ≤ d < 30; 18\n(b) 26.8 km\n(c) 4, 13, 31, 43, 50\n(d) 20 ≤ d < 30\n(e) 0.38\n(f) 456 000\n(g) Rough only",
+  "markScheme": "(a) BP1 (1): 20 ≤ d < 30\nBP2 (1): 18\n(b) BP1 (1): Midpoints 5, 15, 25, 35, 45\nBP2 (1): Σfx = 1340\nBP3 (1): 1340 ÷ 50 = 26.8 km\n(c) BP1 (1): 4, 13, 31\nBP2 (1): 43, 50\n(d) BP1 (1): 25th and 26th values lie in 20 ≤ d < 30\n(e) BP1 (1): 12 + 7 = 19\nBP2 (1): 19/50 = 0.38\n(f) BP1 (1): 0.38 × 1 200 000\nBP2 (1): 456 000\n(g) BP1 (1): Sample is tiny compared with 1.2 million\nBP2 (1): Collared animals may not be chosen at random / may be from one area\nBP3 (1): Estimate is a rough guide only; a larger, random sample would be better",
+  "commandTerms": [
+   "Calculate",
+   "Comment",
+   "Complete",
+   "Estimate",
+   "State"
+  ],
+  "criterion": "D",
+  "criteria": {
+   "D": 12,
+   "C": 3
+  },
+  "calculator": true,
+  "format": "D-REALLIFE",
+  "tags": [
+   "pp",
+   "D-REALLIFE",
+   "gc:orientation in space and time"
+  ]
+ },
+ {
+  "id": "EXT-PP-011",
+  "subject": "Extended Mathematics",
+  "topic": "Geometry and trigonometry",
+  "subtopic": "D-REALLIFE",
+  "difficulty": "EASY",
+  "qType": "STRUCTURED",
+  "maxMarks": 15,
+  "title": "Geometry and trigonometry: A research ship leaves port and sails 36 km on a bearing of 090°. It t",
+  "text": "A research ship leaves port and sails 36 km on a bearing of 090°. It then turns and sails 27 km on a bearing of 180° to reach a survey point. The ship burns 2.4 litres of fuel per kilometre and carries 130 litres of reserve fuel for the return to port.\n\n(a) Show that the straight-line distance from the port to the survey point is 45 km. [3]\n(b) Calculate the angle at the port between the 090° direction and the straight line to the survey point, to 1 decimal place. [2]\n(c) Find the bearing of the survey point from the port, to the nearest degree. [1]\n(d) Find the bearing of the port from the survey point, to the nearest degree. [2]\n(e) The ship returns directly to the port at 18 km/h. Find the time in hours and minutes. [2]\n(f) Justify whether the reserve fuel is enough for the direct return, and whether it would be enough to retrace the two original legs. [3]\n(g) Suggest two reasons why the real fuel use on the return trip might be higher than 2.4 litres per kilometre. [2]",
+  "answer": "(a) 45 km\n(b) 36.9°\n(c) 127°\n(d) 307°\n(e) 2 h 30 min\n(f) Direct only\n(g) Weather; speed",
+  "markScheme": "(a) BP1 (1): The two legs meet at a right angle\nBP2 (1): 36² + 27² = 2025\nBP3 (1): √2025 = 45 km\n(b) BP1 (1): tan θ = 27 ÷ 36\nBP2 (1): θ = 36.9°\n(c) BP1 (1): 90° + 36.9° = 127°\n(d) BP1 (1): Back bearing = bearing + 180° or − 180°\nBP2 (1): 307°\n(e) BP1 (1): 45 ÷ 18 = 2.5 h\nBP2 (1): 2 hours 30 minutes\n(f) BP1 (1): Direct: 45 × 2.4 = 108 litres ≤ 130, enough\nBP2 (1): Retracing: 63 × 2.4 = 151.2 litres > 130, not enough\nBP3 (1): So the ship must return directly\n(g) BP1 (1): Headwind, current or rough seas increase drag\nBP2 (1): Higher speed or a heavier load increases consumption",
+  "commandTerms": [
+   "Calculate",
+   "Justify",
+   "Show that",
+   "Suggest"
+  ],
+  "criterion": "D",
+  "criteria": {
+   "D": 10,
+   "C": 5
+  },
+  "calculator": true,
+  "format": "D-REALLIFE",
+  "tags": [
+   "pp",
+   "D-REALLIFE",
+   "gc:orientation in space and time"
+  ]
+ },
+ {
+  "id": "EXT-PP-012",
+  "subject": "Extended Mathematics",
+  "topic": "Geometry and trigonometry",
+  "subtopic": "D-REALLIFE",
+  "difficulty": "EASY",
+  "qType": "STRUCTURED",
+  "maxMarks": 15,
+  "title": "Geometry and trigonometry: At the temple of Karnak a surveyor measures the shadow of a stone obel",
+  "text": "At the temple of Karnak a surveyor measures the shadow of a stone obelisk on level ground. When the Sun's angle of elevation is 38°, the shadow is 9.6 m long. The surveyor later repeats the measurement at other times of day.\n\n(a) Calculate the height of the obelisk, to 3 significant figures. [3]\n(b) Later the shadow is 4.0 m long. Find the Sun's angle of elevation, to 1 decimal place. [3]\n(c) Find the shadow length when the elevation is 20°, to 1 decimal place. [2]\n(d) Explain why the shadow is exactly as long as the obelisk is tall when the elevation is 45°. [2]\n(e) Eratosthenes found that the Sun's angle differed by 7.2° between two Egyptian cities 800 km apart along a north-south line. Use this to calculate Earth's circumference. [3]\n(f) State one assumption in the method used in part (e). [2]",
+  "answer": "(a) 7.50 m\n(b) 61.9°\n(c) 20.6 m\n(d) tan 45° = 1\n(e) 40 000 km\n(f) Sphere; parallel rays",
+  "markScheme": "(a) BP1 (1): tan 38° = height ÷ 9.6\nBP2 (1): height = 9.6 × tan 38°\nBP3 (1): 7.50 m\n(b) BP1 (1): tan θ = 7.50 ÷ 4.0\nBP2 (1): θ = tan⁻¹(1.875)\nBP3 (1): 61.9°\n(c) BP1 (1): 7.50 ÷ tan 20°\nBP2 (1): 20.6 m\n(d) BP1 (1): tan 45° = 1\nBP2 (1): So height ÷ shadow = 1 and the two are equal\n(e) BP1 (1): 7.2° is 1/50 of a full turn\nBP2 (1): 800 × 360 ÷ 7.2\nBP3 (1): 40 000 km\n(f) BP1 (1): Earth is a sphere\nBP2 (1): Sun's rays are parallel / the cities are on the same meridian",
+  "commandTerms": [
+   "Calculate",
+   "Explain",
+   "State"
+  ],
+  "criterion": "D",
+  "criteria": {
+   "D": 11,
+   "C": 4
+  },
+  "calculator": true,
+  "format": "D-REALLIFE",
+  "tags": [
+   "pp",
+   "D-REALLIFE",
+   "gc:orientation in space and time"
+  ]
+ },
+ {
+  "id": "EXT-PP-013",
+  "subject": "Extended Mathematics",
+  "topic": "Algebra",
+  "subtopic": "D-REALLIFE",
+  "difficulty": "EASY",
+  "qType": "STRUCTURED",
+  "maxMarks": 15,
+  "title": "Algebra: An international train runs from Vienna to Budapest via Győr. It leave",
+  "text": "An international train runs from Vienna to Budapest via Győr. It leaves Vienna at 08:10 and arrives in Győr at 09:25. After a 15-minute stop it leaves Győr at 09:40 and arrives in Budapest at 10:55. Vienna to Győr is 120 km and Győr to Budapest is 125 km.\n\n(a) Find the time of the first leg in hours as a decimal. [2]\n(b) Find the mean speed on the first leg. [2]\n(c) Find the mean speed on the second leg. [2]\n(d) Find the mean speed for the whole journey including the stop, to 1 decimal place. [3]\n(e) Explain why this speed is less than the mean of 96 and 100. [2]\n(f) The train leaves Győr 12 minutes late at 09:52 but must still arrive at 10:55. Find the speed it needs on the second leg. [3]\n(g) The line's speed limit is 110 km/h. Justify whether the train can still arrive on time. [1]",
+  "answer": "(a) 1.25 h\n(b) 96 km/h\n(c) 100 km/h\n(d) 89.1 km/h\n(e) Stop included\n(f) 119.0 km/h\n(g) No",
+  "markScheme": "(a) BP1 (1): 75 minutes\nBP2 (1): 1.25 hours\n(b) BP1 (1): 120 ÷ 1.25\nBP2 (1): 96 km/h\n(c) BP1 (1): 125 ÷ 1.25\nBP2 (1): 100 km/h\n(d) BP1 (1): Total distance 245 km\nBP2 (1): Total time 2.75 h\nBP3 (1): 89.1 km/h\n(e) BP1 (1): The time stopped is included\nBP2 (1): No distance is covered during the stop\n(f) BP1 (1): Time available 63 min = 1.05 h\nBP2 (1): 125 ÷ 1.05\nBP3 (1): 119.0 km/h\n(g) BP1 (1): 119.0 > 110, so it cannot arrive on time",
+  "commandTerms": [
+   "Calculate",
+   "Explain",
+   "Justify"
+  ],
+  "criterion": "D",
+  "criteria": {
+   "D": 12,
+   "C": 3
+  },
+  "calculator": true,
+  "format": "D-REALLIFE",
+  "tags": [
+   "pp",
+   "D-REALLIFE",
+   "gc:orientation in space and time"
+  ]
+ },
+ {
+  "id": "EXT-PP-014",
+  "subject": "Extended Mathematics",
+  "topic": "Algebra",
+  "subtopic": "D-REALLIFE",
+  "difficulty": "EASY",
+  "qType": "STRUCTURED",
+  "maxMarks": 15,
+  "title": "Algebra: Biologists track a chinook salmon swimming upstream in the Columbia Ri",
+  "text": "Biologists track a chinook salmon swimming upstream in the Columbia River. Its distance d km from the river mouth is recorded t days after tagging.\nt (days) | 0 | 2 | 3 | 4 | 6 | 7 | 8\nd (km) | 15 | 71 | ? | 127 | 183 | ? | 239\nThe data follow the model d = 28t + 15.\n\n(a) State what the numbers 28 and 15 mean in this situation. [2]\n(b) Find the two missing distances in the table. [2]\n(c) Find d when t = 10. [1]\n(d) The spawning ground is 520 km from the river mouth. Find the day on which the salmon first reaches it. [3]\n(e) A second salmon follows d = 22t + 40. Find when the two salmon are at the same distance, and that distance. [3]\n(f) Suggest why the linear model may not be valid for the entire journey. [2]\n(g) State what the 40 in the second salmon's model tells you and which salmon is slower. [2]",
+  "answer": "(a) 28 km/day; 15 km start\n(b) 99 and 211\n(c) 295 km\n(d) Day 19\n(e) t = 4.17, d = 131.7 km\n(f) Speed varies\n(g) 40 km start; second slower",
+  "markScheme": "(a) BP1 (1): 28 is the km travelled per day\nBP2 (1): 15 is the distance from the river mouth at tagging\n(b) BP1 (1): t = 3: 99\nBP2 (1): t = 7: 211\n(c) BP1 (1): 295 km\n(d) BP1 (1): 28t + 15 = 520\nBP2 (1): t = 18.04\nBP3 (1): Day 19\n(e) BP1 (1): 28t + 15 = 22t + 40\nBP2 (1): t = 4.17 days\nBP3 (1): d = 131.7 km\n(f) BP1 (1): Salmon rest, and river flow and temperature vary\nBP2 (1): So the speed is not constant\n(g) BP1 (1): It was tagged 40 km from the river mouth\nBP2 (1): The second salmon is slower (22 km/day < 28 km/day)",
+  "commandTerms": [
+   "Calculate",
+   "Complete",
+   "Interpret",
+   "State",
+   "Suggest"
+  ],
+  "criterion": "D",
+  "criteria": {
+   "D": 13,
+   "C": 2
+  },
+  "calculator": true,
+  "format": "D-REALLIFE",
+  "tags": [
+   "pp",
+   "D-REALLIFE",
+   "gc:orientation in space and time"
+  ]
+ },
+ {
+  "id": "EXT-PP-015",
+  "subject": "Extended Mathematics",
+  "topic": "Functions and graphs",
+  "subtopic": "D-REALLIFE",
+  "difficulty": "EASY",
+  "qType": "STRUCTURED",
+  "maxMarks": 15,
+  "title": "Functions and graphs: Sailors estimate how far they can see to the horizon with the formula ",
+  "text": "Sailors estimate how far they can see to the horizon with the formula d = 3.57√h, where d is the distance in kilometres and h is the height of the observer's eyes above sea level in metres. A lighthouse keeper's eye is 25 m above the sea, and a ship's lookout's eye is 9 m above the sea.\n\n(a) Calculate the distance to the horizon for the keeper, to 2 decimal places. [2]\n(b) Calculate the distance to the horizon for the lookout. [2]\n(c) The keeper and lookout can see each other if the distance between them is at most the sum of their horizon distances. Find this maximum distance. [2]\n(d) A ship is 27 km from the lighthouse. Justify whether the keeper and the lookout can see each other. [2]\n(e) A new tower must let the keeper see a horizon 30 km away. Find the height needed, to 3 significant figures. [3]\n(f) Explain why doubling the height does not double the distance to the horizon. [2]\n(g) State what happens to the graph of d against h as h increases. [2]",
+  "answer": "(a) 17.85 km\n(b) 10.71 km\n(c) 28.56 km\n(d) Yes\n(e) 70.6 m\n(f) Square root\n(g) Increasing, flattening",
+  "markScheme": "(a) BP1 (1): 3.57 × √25\nBP2 (1): 17.85 km\n(b) BP1 (1): 3.57 × √9\nBP2 (1): 10.71 km\n(c) BP1 (1): 17.85 + 10.71\nBP2 (1): 28.56 km\n(d) BP1 (1): 27 < 28.56\nBP2 (1): So they can see each other\n(e) BP1 (1): 30 = 3.57√h\nBP2 (1): h = (30 ÷ 3.57)²\nBP3 (1): 70.6 m\n(f) BP1 (1): The distance depends on the square root of h, not on h\nBP2 (1): Doubling h multiplies d by √2 ≈ 1.41 only\n(g) BP1 (1): d increases\nBP2 (1): but more and more slowly (the graph curves and flattens)",
+  "commandTerms": [
+   "Calculate",
+   "Explain",
+   "Justify",
+   "State"
+  ],
+  "criterion": "D",
+  "criteria": {
+   "D": 9,
+   "C": 6
+  },
+  "calculator": true,
+  "format": "D-REALLIFE",
+  "tags": [
+   "pp",
+   "D-REALLIFE",
+   "gc:orientation in space and time"
+  ]
+ },
+ {
+  "id": "EXT-PP-016",
+  "subject": "Extended Mathematics",
+  "topic": "Functions and graphs",
+  "subtopic": "D-REALLIFE",
+  "difficulty": "MEDIUM",
+  "qType": "STRUCTURED",
+  "maxMarks": 15,
+  "title": "Functions and graphs: At the port of Saint-Malo the depth h metres of water above the harbou",
+  "text": "At the port of Saint-Malo the depth h metres of water above the harbour sill is modelled by h = 4.5 + 2.8 cos(29t)°, where t is the time in hours after a high tide. Angles are in degrees.\n\n(a) State the greatest and least depth predicted by the model. [2]\n(b) Find the period of the model in hours, to 2 decimal places. [2]\n(c) Find the depth 3 hours after high tide, to 2 decimal places. [2]\n(d) Find the depth 6.2 hours after high tide and explain why it is almost the minimum depth. [3]\n(e) Find the first time after high tide when the depth is 5 m. Give your answer in hours and minutes. [3]\n(f) Comment on one reason why the real depth may differ from the model on a given day. [3]",
+  "answer": "(a) 7.3 m and 1.7 m\n(b) 12.41 h\n(c) 4.65 m\n(d) 1.70 m\n(e) 2 h 45 min\n(f) Moon, weather",
+  "markScheme": "(a) BP1 (1): 4.5 + 2.8 = 7.3 m\nBP2 (1): 4.5 − 2.8 = 1.7 m\n(b) BP1 (1): 360 ÷ 29\nBP2 (1): 12.41 hours\n(c) BP1 (1): 4.5 + 2.8 cos 87°\nBP2 (1): 4.65 m\n(d) BP1 (1): 29 × 6.2 = 179.8°\nBP2 (1): h = 1.70 m\nBP3 (1): 6.2 h is about half a period, so the tide is near low water\n(e) BP1 (1): 2.8 cos(29t) = 0.5\nBP2 (1): 29t = 79.71°, t = 2.749 h\nBP3 (1): 2 hours 45 minutes\n(f) BP1 (1): Tide height depends on the Moon's position (spring and neap tides)\nBP2 (1): Wind and air pressure change sea level\nBP3 (1): So the model's fixed maximum and period are only an approximation",
+  "commandTerms": [
+   "Calculate",
+   "Comment",
+   "State"
+  ],
+  "criterion": "D",
+  "criteria": {
+   "D": 12,
+   "C": 3
+  },
+  "calculator": true,
+  "format": "D-REALLIFE",
+  "tags": [
+   "pp",
+   "D-REALLIFE",
+   "gc:orientation in space and time"
+  ]
+ },
+ {
+  "id": "EXT-PP-017",
+  "subject": "Extended Mathematics",
+  "topic": "Functions and graphs",
+  "subtopic": "D-REALLIFE",
+  "difficulty": "MEDIUM",
+  "qType": "STRUCTURED",
+  "maxMarks": 15,
+  "title": "Functions and graphs: A historian proposes the model P = 8000 × 1.011^t for the population o",
+  "text": "A historian proposes the model P = 8000 × 1.011^t for the population of a trading port on the Swahili coast, where t is the number of years after 1200. Archaeological house counts suggest the population in 1300 was about 20 000.\n\n(a) State the population in 1200 and the yearly percentage growth rate in the model. [2]\n(b) Calculate the model's population in 1250, to the nearest hundred. [2]\n(c) Calculate the model's population in 1300, to the nearest hundred. [2]\n(d) Find the number of years the model takes for the population to double. Give your answer to 1 decimal place. [3]\n(e) Find the percentage difference between the model and the archaeological estimate in 1300, relative to the estimate, to 1 decimal place. [2]\n(f) Evaluate whether the model is reasonable for this port over 200 years. [4]",
+  "answer": "(a) 8000; 1.1%\n(b) 13,800\n(c) 23,900\n(d) 63.4 years\n(e) 19.4%\n(f) Short term only",
+  "markScheme": "(a) BP1 (1): 8000\nBP2 (1): 1.1%\n(b) BP1 (1): 8000 × 1.011^50\nBP2 (1): 13,800\n(c) BP1 (1): 8000 × 1.011^100\nBP2 (1): 23,900\n(d) BP1 (1): 8000 × 1.011^t = 16 000, so 1.011^t = 2\nBP2 (1): t = ln 2 ÷ ln 1.011\nBP3 (1): 63.4 years\n(e) BP1 (1): (23889 − 20 000) ÷ 20 000\nBP2 (1): 19.4%\n(f) BP1 (1): Model is within about 5% of the 1300 estimate\nBP2 (1): Population cannot grow by the same percentage for ever (food, space, disease)\nBP3 (1): By 1400 the model gives about 71 000, which may be unrealistic for the port's size\nBP4 (1): Conclusion: reasonable for a short time only",
+  "commandTerms": [
+   "Calculate",
+   "Evaluate",
+   "State"
+  ],
+  "criterion": "D",
+  "criteria": {
+   "D": 11,
+   "C": 4
+  },
+  "calculator": true,
+  "format": "D-REALLIFE",
+  "tags": [
+   "pp",
+   "D-REALLIFE",
+   "gc:orientation in space and time"
+  ]
+ },
+ {
+  "id": "EXT-PP-018",
+  "subject": "Extended Mathematics",
+  "topic": "Statistics and probability",
+  "subtopic": "D-REALLIFE",
+  "difficulty": "MEDIUM",
+  "qType": "STRUCTURED",
+  "maxMarks": 15,
+  "title": "Statistics and probability: A conservator dates a pine roof beam in a Norwegian stave church by de",
+  "text": "A conservator dates a pine roof beam in a Norwegian stave church by dendrochronology (counting and matching tree rings). The first ten rings measured from the centre have widths in mm: 2.4, 1.8, 2.9, 1.2, 0.9, 2.1, 2.6, 1.5, 3.0, 1.8. The core from bark to centre is 15.0 cm long and the mean ring width over the whole core is 1.9 mm.\n\n(a) Calculate the mean width of the ten rings. [1]\n(b) Find the median and the range of the ten widths. [2]\n(c) Estimate the number of rings in the whole core, to the nearest whole number. [3]\n(d) The outer ring is matched with the year 1473. Find the year of the innermost ring. [2]\n(e) The narrowest ring (0.9 mm) is a drought year. Find the percentage by which it is below the mean of the ten rings, to 1 decimal place. [2]\n(f) Evaluate the conservator's use of a whole-core mean ring width to estimate the age of the beam. [3]\n(g) Suggest why a beam may be felled several years after the tree's last ring was formed or trimmed. [2]",
+  "answer": "(a) 2.02 mm\n(b) 1.9500000000000002 mm; 2.1 mm\n(c) 79 rings\n(d) 1395\n(e) 55.4%\n(f) Counting is better\n(g) Sapwood removed",
+  "markScheme": "(a) BP1 (1): 2.02 mm\n(b) BP1 (1): Median = 1.9500000000000002 mm\nBP2 (1): Range = 2.1 mm\n(c) BP1 (1): 150 mm ÷ 1.9 mm\nBP2 (1): 78.9\nBP3 (1): 79 rings\n(d) BP1 (1): Number of rings used 79\nBP2 (1): 1473 − 79 + 1 = 1395\n(e) BP1 (1): (2.02 − 0.9) ÷ 2.02\nBP2 (1): 55.4%\n(f) BP1 (1): Ring widths vary from year to year\nBP2 (1): Young trees grow faster, so inner rings are wider than outer ones\nBP3 (1): Counting actual rings and matching them to a reference chronology is more reliable than a mean estimate\n(g) BP1 (1): Outer sapwood rings may be removed when the beam is shaped\nBP2 (1): So the last measured ring is earlier than the felling date",
+  "commandTerms": [
+   "Calculate",
+   "Evaluate",
+   "Suggest"
+  ],
+  "criterion": "D",
+  "criteria": {
+   "D": 10,
+   "C": 5
+  },
+  "calculator": true,
+  "format": "D-REALLIFE",
+  "tags": [
+   "pp",
+   "D-REALLIFE",
+   "gc:orientation in space and time"
+  ]
+ },
+ {
+  "id": "EXT-PP-019",
+  "subject": "Extended Mathematics",
+  "topic": "Geometry and trigonometry",
+  "subtopic": "D-REALLIFE",
+  "difficulty": "MEDIUM",
+  "qType": "STRUCTURED",
+  "maxMarks": 17,
+  "title": "Geometry and trigonometry: A light aircraft flies between three airstrips in the Pacific. From ai",
+  "text": "A light aircraft flies between three airstrips in the Pacific. From airstrip A it flies 340 km on a bearing of 060° to airstrip B. At B it turns and flies 275 km on a bearing of 130° to airstrip C. It cruises at 220 km/h and uses 38 litres of fuel per hour.\n\n(a) Show that angle ABC is 110°. [2]\n(b) Calculate the direct distance AC, to the nearest kilometre. [3]\n(c) Calculate angle BAC, to 1 decimal place. [3]\n(d) Find the bearing of C from A, to the nearest degree. [2]\n(e) The pilot flies directly from C back to A. Find the bearing of A from C, to the nearest degree. [2]\n(f) Find the fuel saved, in litres to 1 decimal place, by flying A to C directly instead of via B. [3]\n(g) The only fuel stop is at B, and the aircraft carries 120 litres. Justify whether the direct route is safe if a headwind slows the aircraft to 180 km/h. [2]",
+  "answer": "(a) 110°\n(b) 505 km\n(c) 30.8°\n(d) 091°\n(e) 271°\n(f) 19.0 litres\n(g) Safe",
+  "markScheme": "(a) BP1 (1): Bearing of A from B is 240°\nBP2 (1): 240° − 130° = 110°\n(b) BP1 (1): AC² = 340² + 275² − 2 × 340 × 275 × cos 110°\nBP2 (1): AC² = 255183\nBP3 (1): AC = 505 km\n(c) BP1 (1): sin A ÷ 275 = sin 110° ÷ AC\nBP2 (1): sin A = 0.5116\nBP3 (1): A = 30.8°\n(d) BP1 (1): 060° + 30.8°\nBP2 (1): 091°\n(e) BP1 (1): Back bearing = bearing + 180° or − 180°\nBP2 (1): 271° (accept 3 s.f. consistent with part (d))\n(f) BP1 (1): Via B: 615 km; direct 505 km; difference 110 km\nBP2 (1): Time saved 0.50 h\nBP3 (1): Fuel saved 19.0 litres\n(g) BP1 (1): Time 2.81 h, fuel 106.6 litres\nBP2 (1): This is less than 120 litres, so the direct route is safe (accept method with reasoning)",
+  "commandTerms": [
+   "Calculate",
+   "Justify",
+   "Show that"
+  ],
+  "criterion": "D",
+  "criteria": {
+   "D": 15,
+   "C": 2
+  },
+  "calculator": true,
+  "format": "D-REALLIFE",
+  "tags": [
+   "pp",
+   "D-REALLIFE",
+   "gc:orientation in space and time"
+  ]
+ },
+ {
+  "id": "EXT-PP-020",
+  "subject": "Extended Mathematics",
+  "topic": "Geometry and trigonometry",
+  "subtopic": "D-REALLIFE",
+  "difficulty": "MEDIUM",
+  "qType": "STRUCTURED",
+  "maxMarks": 15,
+  "title": "Geometry and trigonometry: A navigator plans a sea route along the 60° N line of latitude between",
+  "text": "A navigator plans a sea route along the 60° N line of latitude between two harbours whose longitudes differ by 50°. Earth is modelled as a sphere of radius 6371 km. A circle of latitude at angle θ has radius 6371 × cos θ.\n\n(a) Find the radius of the 60° N circle of latitude. [2]\n(b) Calculate the length of the whole 60° N circle, to 3 significant figures. [2]\n(c) Calculate the distance along the 60° N circle between the two harbours, to the nearest 10 km. [3]\n(d) Find the distance along the equator for the same 50° difference in longitude, to the nearest 10 km. [2]\n(e) Explain, using your answers, why a degree of longitude covers a shorter distance at higher latitudes. [2]\n(f) A straight tunnel through the Earth between the two harbours has length 2 × r × sin 25°, with r the radius of the 60° N circle. Find the tunnel length and say by what percentage the sea route is longer. [4]",
+  "answer": "(a) 3185.5 km\n(b) 20000 km\n(c) 2780 km\n(d) 5560 km\n(e) Circles shrink\n(f) 2693 km; 3.2%",
+  "markScheme": "(a) BP1 (1): 6371 × cos 60°\nBP2 (1): 3185.5 km\n(b) BP1 (1): 2π × 3185.5\nBP2 (1): 20000 km\n(c) BP1 (1): 50 ÷ 360 of the circle\nBP2 (1): 2780 km\nBP3 (1): 2780 km\n(d) BP1 (1): 50 ÷ 360 × 2π × 6371\nBP2 (1): 5560 km\n(e) BP1 (1): Circles of latitude get smaller towards the poles\nBP2 (1): At 60° the radius is half the equatorial radius, so the distance is half\n(f) BP1 (1): Chord = 2 × 3185.5 × sin 25° = 2693 km\nBP2 (1): Sea route 2780 km\nBP3 (1): (2780 − 2693) ÷ 2693\nBP4 (1): 3.2% longer",
+  "commandTerms": [
+   "Calculate",
+   "Explain"
+  ],
+  "criterion": "D",
+  "criteria": {
+   "D": 9,
+   "C": 6
+  },
+  "calculator": true,
+  "format": "D-REALLIFE",
+  "tags": [
+   "pp",
+   "D-REALLIFE",
+   "gc:orientation in space and time"
+  ]
+ },
+ {
+  "id": "EXT-PP-021",
+  "subject": "Extended Mathematics",
+  "topic": "Geometry and trigonometry",
+  "subtopic": "D-REALLIFE",
+  "difficulty": "MEDIUM",
+  "qType": "STRUCTURED",
+  "maxMarks": 16,
+  "title": "Geometry and trigonometry: Two coastguard radio stations A and B are 12 km apart on a straight sh",
+  "text": "Two coastguard radio stations A and B are 12 km apart on a straight shoreline. A stranded kayaker H sends a distress signal. Station A finds that angle BAH is 52° and station B finds that angle ABH is 71°. The kayaker is out at sea.\n\n(a) Find angle AHB. [1]\n(b) Calculate the distance AH, to 1 decimal place. [3]\n(c) Calculate the distance BH, to 1 decimal place. [3]\n(d) Find the shortest distance from the kayaker to the shoreline, to 1 decimal place. [2]\n(e) A lifeboat at B travels at 30 km/h. Find the time to reach the kayaker, in minutes to the nearest minute. [2]\n(f) Calculate the area of triangle ABH, to 1 decimal place. [2]\n(g) Station A's angle could be wrong by 2° either way. Justify whether the lifeboat should wait for a more accurate bearing before leaving. [3]",
+  "answer": "(a) 57°\n(b) 13.5 km\n(c) 11.3 km\n(d) 10.7 km\n(e) 23 min\n(f) 64.0 km²\n(g) Leave now",
+  "markScheme": "(a) BP1 (1): 180 − 52 − 71 = 57°\n(b) BP1 (1): AH ÷ sin 71° = 12 ÷ sin 57°\nBP2 (1): AH = 12 × sin 71° ÷ sin 57°\nBP3 (1): 13.5 km\n(c) BP1 (1): BH ÷ sin 52° = 12 ÷ sin 57°\nBP2 (1): BH = 12 × sin 52° ÷ sin 57°\nBP3 (1): 11.3 km\n(d) BP1 (1): AH × sin 52°\nBP2 (1): 10.7 km\n(e) BP1 (1): 11.28 ÷ 30\nBP2 (1): 23 minutes\n(f) BP1 (1): ½ × AH × BH × sin 57°\nBP2 (1): 64.0 km²\n(g) BP1 (1): Small angle errors change the distance by only a few kilometres\nBP2 (1): Delay in a rescue is dangerous\nBP3 (1): The lifeboat should leave now and update its course as new readings arrive",
+  "commandTerms": [
+   "Calculate",
+   "Justify"
+  ],
+  "criterion": "D",
+  "criteria": {
+   "D": 13,
+   "C": 3
+  },
+  "calculator": true,
+  "format": "D-REALLIFE",
+  "tags": [
+   "pp",
+   "D-REALLIFE",
+   "gc:orientation in space and time"
+  ]
+ },
+ {
+  "id": "EXT-PP-022",
+  "subject": "Extended Mathematics",
+  "topic": "Functions and graphs",
+  "subtopic": "D-REALLIFE",
+  "difficulty": "MEDIUM",
+  "qType": "STRUCTURED",
+  "maxMarks": 15,
+  "title": "Functions and graphs: Kepler's third law says that for satellites orbiting Earth the square ",
+  "text": "Kepler's third law says that for satellites orbiting Earth the square of the orbital period T (hours) is proportional to the cube of the orbital radius a (km): T² = k a³. A geostationary satellite has a = 42 164 km and T = 23.934 hours. Radius is measured from the centre of the Earth, whose own radius is 6371 km.\n\n(a) Find k and write it in standard form to 3 significant figures. [2]\n(b) A navigation satellite has orbital radius 26 560 km. Find its period in hours, to 2 decimal places. [3]\n(c) Find how many orbits this satellite completes in one sidereal day (23.934 hours), to 1 decimal place. [2]\n(d) A weather satellite needs a period of 6.0 hours. Find its orbital radius and its altitude above the surface, to the nearest 100 km. [4]\n(e) Show that halving the orbital radius changes the period by a factor of about 0.35. [3]\n(f) Explain why satellites in lower orbits must travel faster than those in higher orbits. [1]",
+  "answer": "(a) 7.64 × 10⁻¹²\n(b) 11.97 h\n(c) 2.0\n(d) altitude about 10400 km\n(e) 0.354\n(f) Stronger gravity",
+  "markScheme": "(a) BP1 (1): k = 23.934² ÷ 42 164³\nBP2 (1): 7.64e-12 → 7.64 × 10⁻¹²\n(b) BP1 (1): T² = k × 26 560³\nBP2 (1): T² = 143.2\nBP3 (1): T = 11.97 h\n(c) BP1 (1): 23.934 ÷ 11.97\nBP2 (1): 2.0 orbits\n(d) BP1 (1): a³ = 36 ÷ k\nBP2 (1): a = 16764 km\nBP3 (1): Altitude = 16764 − 6371\nBP4 (1): 10400 km\n(e) BP1 (1): T² ∝ a³ so T ∝ a^1.5\nBP2 (1): (1/2)^1.5\nBP3 (1): = 0.354 ≈ 0.35\n(f) BP1 (1): Gravity is stronger at lower radius, so a higher speed is needed to stay in orbit / shorter period over a smaller path",
+  "commandTerms": [
+   "Calculate",
+   "Explain",
+   "Show that"
+  ],
+  "criterion": "D",
+  "criteria": {
+   "D": 11,
+   "C": 4
+  },
+  "calculator": true,
+  "format": "D-REALLIFE",
+  "tags": [
+   "pp",
+   "D-REALLIFE",
+   "gc:orientation in space and time"
+  ]
+ },
+ {
+  "id": "EXT-PP-023",
+  "subject": "Extended Mathematics",
+  "topic": "Sequences and series",
+  "subtopic": "D-REALLIFE",
+  "difficulty": "MEDIUM",
+  "qType": "STRUCTURED",
+  "maxMarks": 17,
+  "title": "Sequences and series: Planners of a new capital city design concentric circular ring roads a",
+  "text": "Planners of a new capital city design concentric circular ring roads around a central plaza. The innermost ring road has radius 500 m and each further ring road has a radius 350 m larger than the previous one. The city boundary has radius 6 km.\n\n(a) Write an expression for the radius of the n-th ring road. [2]\n(b) Calculate the length of the 5th ring road, to the nearest metre. [3]\n(c) Find the number of ring roads that fit inside the 6 km boundary. [3]\n(d) Find the sum of the radii of the first 10 rings and hence the total length of these 10 ring roads in kilometres to 1 decimal place. [4]\n(e) The area between the 3rd and 4th ring roads is to be a park. Find its area in km², to 2 decimal places. [3]\n(f) Comment on why the area between consecutive rings gets larger even though the radii increase by the same amount each time. [2]",
+  "answer": "(a) 350n + 150\n(b) 11938 m\n(c) 16\n(d) 130.4 km\n(e) 3.02 km²\n(f) Depends on r",
+  "markScheme": "(a) BP1 (1): First term 500, common difference 350\nBP2 (1): r = 500 + 350(n − 1) = 350n + 150\n(b) BP1 (1): r₅ = 1900 m\nBP2 (1): 2π × 1900\nBP3 (1): 11938 m\n(c) BP1 (1): 500 + 350(n − 1) ≤ 6000\nBP2 (1): n ≤ 16.7\nBP3 (1): 16 ring roads\n(d) BP1 (1): S₁₀ = 10/2 × (500 + 1 × r₁₀) with r₁₀ = 3650\nBP2 (1): S₁₀ = 20750\nBP3 (1): 2π × 20750\nBP4 (1): 130.4 km\n(e) BP1 (1): r₃ = 1200, r₄ = 1550\nBP2 (1): π(r₄² − r₃²)\nBP3 (1): 3.02 km²\n(f) BP1 (1): Area of a ring is π(r + 350)² − πr²\nBP2 (1): = π(700r + 350²), which grows with r",
+  "commandTerms": [
+   "Calculate",
+   "Comment",
+   "Write"
+  ],
+  "criterion": "D",
+  "criteria": {
+   "D": 15,
+   "C": 2
+  },
+  "calculator": true,
+  "format": "D-REALLIFE",
+  "tags": [
+   "pp",
+   "D-REALLIFE",
+   "gc:orientation in space and time"
+  ]
+ },
+ {
+  "id": "EXT-PP-024",
+  "subject": "Extended Mathematics",
+  "topic": "Statistics and probability",
+  "subtopic": "D-REALLIFE",
+  "difficulty": "MEDIUM",
+  "qType": "STRUCTURED",
+  "maxMarks": 15,
+  "title": "Statistics and probability: Ornithologists in northern Scotland record the arrival day of 80 swall",
+  "text": "Ornithologists in northern Scotland record the arrival day of 80 swallows after 1 April. The cumulative frequency table shows the number of birds that had arrived by the end of each day.\nDay | 10 | 20 | 30 | 40 | 50 | 60\nBirds arrived | 5 | 21 | 48 | 69 | 78 | 80\n\n(a) Find how many swallows arrived between day 30 (excluded) and day 40 (included). [1]\n(b) Use linear interpolation to estimate the median arrival day, to 1 decimal place. [3]\n(c) Estimate the lower quartile and the upper quartile. [3]\n(d) Calculate the interquartile range. [1]\n(e) Find the percentage of the swallows that had arrived by the end of day 30. [2]\n(f) Next year the median arrival is 5 days earlier. Explain what the change suggests, and suggest one possible cause. [3]\n(g) Comment on one reason why estimates from a cumulative frequency table are not exact. [2]",
+  "answer": "(a) 21\n(b) 27.0\n(c) Q1 19.4; Q3 35.7\n(d) 16.3 days\n(e) 60%\n(f) Earlier arrival; warming\n(g) Grouped data",
+  "markScheme": "(a) BP1 (1): 69 − 48 = 21\n(b) BP1 (1): 40th bird lies between days 20 and 30\nBP2 (1): 20 + (40 − 21) ÷ (48 − 21) × 10\nBP3 (1): 27.0\n(c) BP1 (1): 20th and 60th birds\nBP2 (1): Q1 ≈ 19.4\nBP3 (1): Q3 ≈ 35.7\n(d) BP1 (1): 35.7 − 19.4 = 16.3 days\n(e) BP1 (1): 48 ÷ 80\nBP2 (1): 60%\n(f) BP1 (1): Birds are arriving earlier overall\nBP2 (1): Warmer spring temperatures\nBP3 (1): Insects emerge earlier so birds migrate earlier (accept other sensible cause)\n(g) BP1 (1): Data is grouped into 10-day classes\nBP2 (1): Interpolation assumes birds arrive evenly within each class",
+  "commandTerms": [
+   "Calculate",
+   "Comment",
+   "Estimate",
+   "Interpret"
+  ],
+  "criterion": "D",
+  "criteria": {
+   "D": 10,
+   "C": 5
+  },
+  "calculator": true,
+  "format": "D-REALLIFE",
+  "tags": [
+   "pp",
+   "D-REALLIFE",
+   "gc:orientation in space and time"
+  ]
+ },
+ {
+  "id": "EXT-PP-025",
+  "subject": "Extended Mathematics",
+  "topic": "Number",
+  "subtopic": "D-REALLIFE",
+  "difficulty": "MEDIUM",
+  "qType": "STRUCTURED",
+  "maxMarks": 15,
+  "title": "Number: The Maya used two calendars together. The Tzolk'in has a cycle of 260 ",
+  "text": "The Maya used two calendars together. The Tzolk'in has a cycle of 260 days and the Haab' has a cycle of 365 days. A date in the Calendar Round is a pair (Tzolk'in position, Haab' position). Take day 1 as position 1 in both cycles.\n\n(a) Write 260 and 365 as products of prime factors. [2]\n(b) Find the lowest common multiple of 260 and 365. [2]\n(c) Express your answer to part (b) in Haab' years of 365 days and in Tzolk'in cycles. [2]\n(d) A date has position 1 in both cycles. Find the positions in both cycles 1000 days later. [3]\n(e) There are 260 × 365 = 94 900 possible pairs. Find what fraction of them actually occur and explain why not all do. [3]\n(f) A scribe claims a date pair (Tzolk'in 1, Haab' 6) can occur. Using the common factor 5, justify whether he is right. [3]",
+  "answer": "(a) 2²×5×13; 5×73\n(b) 18 980\n(c) 52 and 73\n(d) 221 and 271\n(e) 1/5; HCF is 5\n(f) Yes: both ≡ 1 mod 5",
+  "markScheme": "(a) BP1 (1): 260 = 2² × 5 × 13\nBP2 (1): 365 = 5 × 73\n(b) BP1 (1): 2² × 5 × 13 × 73\nBP2 (1): 18 980\n(c) BP1 (1): 18 980 ÷ 365 = 52\nBP2 (1): 18 980 ÷ 260 = 73\n(d) BP1 (1): 1000 mod 260 = 220, so Tzolk'in position 221\nBP2 (1): 1000 mod 365 = 270, so Haab' position 271\nBP3 (1): Both positions start at 1 so add 1\n(e) BP1 (1): Only 18 980 combinations occur\nBP2 (1): 18 980 ÷ 94 900 = 1/5\nBP3 (1): Common factor 5 links the two cycles\n(f) BP1 (1): Positions 1 and 6 differ by 5, a multiple of 5\nBP2 (1): Both are consistent modulo 5\nBP3 (1): So the pair can occur (yes)",
+  "commandTerms": [
+   "Calculate",
+   "Justify",
+   "Write"
+  ],
+  "criterion": "D",
+  "criteria": {
+   "D": 9,
+   "C": 6
+  },
+  "calculator": true,
+  "format": "D-REALLIFE",
+  "tags": [
+   "pp",
+   "D-REALLIFE",
+   "gc:orientation in space and time"
+  ]
+ },
+ {
+  "id": "EXT-PP-026",
+  "subject": "Extended Mathematics",
+  "topic": "Algebra",
+  "subtopic": "D-REALLIFE",
+  "difficulty": "MEDIUM",
+  "qType": "STRUCTURED",
+  "maxMarks": 16,
+  "title": "Algebra: Archaeologists excavating a Roman fort ditch model the cross-section o",
+  "text": "Archaeologists excavating a Roman fort ditch model the cross-section of the ditch by y = 0.4x² − 2.4x, where x is the horizontal distance in metres from the left edge and y is the height in metres relative to ground level (negative y is below ground).\n\n(a) Find the two values of x where the ditch meets ground level and hence the width of the ditch. [3]\n(b) Find the depth of the ditch at x = 1. [2]\n(c) Write y in the form y = 0.4(x − p)² + q and state the greatest depth of the ditch. [3]\n(d) Find the values of x at which the depth is 2.5 m, to 2 decimal places. [3]\n(e) The cross-sectional area of a parabola is two thirds of (width × depth). Find the area and the volume of soil removed for a 40 m length of ditch. [3]\n(f) Suggest one reason why the real ditch volume may differ from your answer. [2]",
+  "answer": "(a) 6 m\n(b) 2 m\n(c) 0.4(x−3)² − 3.6; 3.6 m\n(d) 1.34, 4.66\n(e) 14.4 m²; 576 m³\n(f) Irregular",
+  "markScheme": "(a) BP1 (1): 0.4x(x − 6) = 0\nBP2 (1): x = 0 and x = 6\nBP3 (1): Width 6 m\n(b) BP1 (1): 0.4 − 2.4\nBP2 (1): −2 m, so depth 2 m\n(c) BP1 (2): y = 0.4(x − 3)² − 3.6\nBP2 (1): Greatest depth 3.6 m\n(d) BP1 (1): 0.4x² − 2.4x + 2.5 = 0\nBP2 (1): Quadratic formula with discriminant 1.76\nBP3 (1): x = 1.34 and 4.66\n(e) BP1 (1): ⅔ × 6 × 3.6 = 14.4 m²\nBP2 (1): 14.4 × 40\nBP3 (1): 576 m³\n(f) BP1 (1): Ditch sides are not a perfect parabola / erosion and silting\nBP2 (1): Depth and width change along its length",
+  "commandTerms": [
+   "Calculate",
+   "Suggest"
+  ],
+  "criterion": "D",
+  "criteria": {
+   "D": 14,
+   "C": 2
+  },
+  "calculator": true,
+  "format": "D-REALLIFE",
+  "tags": [
+   "pp",
+   "D-REALLIFE",
+   "gc:orientation in space and time"
+  ]
+ },
+ {
+  "id": "EXT-PP-027",
+  "subject": "Extended Mathematics",
+  "topic": "Algebra",
+  "subtopic": "D-REALLIFE",
+  "difficulty": "MEDIUM",
+  "qType": "STRUCTURED",
+  "maxMarks": 15,
+  "title": "Algebra: A regional airline flies between two island airports 1260 km apart. Wi",
+  "text": "A regional airline flies between two island airports 1260 km apart. With the wind blowing along the route, the outward flight takes 3 hours 30 minutes. The return flight, against the same wind, takes 4 hours 12 minutes. Let the aircraft's speed in still air be v km/h and the wind speed be w km/h.\n\n(a) Find the ground speed of the outward flight in km/h. [2]\n(b) Find the ground speed of the return flight in km/h. [2]\n(c) Write two equations connecting v and w. [2]\n(d) Solve the equations to find v and w. [3]\n(e) The airline adds a third island 840 km from the first, with the same wind blowing along that route. Find the flight time in each direction in hours and minutes. [3]\n(f) Explain why the total time for the round trip is longer than 2 × 1260 ÷ 330 hours. [3]",
+  "answer": "(a) 360 km/h\n(b) 300 km/h\n(c) v + w = 360; v − w = 300\n(d) v = 330, w = 30\n(e) 2 h 20 min; 2 h 48 min\n(f) 7.7 > 7.64",
+  "markScheme": "(a) BP1 (1): 3 h 30 min = 3.5 h\nBP2 (1): 1260 ÷ 3.5 = 360 km/h\n(b) BP1 (1): 4 h 12 min = 4.2 h\nBP2 (1): 1260 ÷ 4.2 = 300 km/h\n(c) BP1 (1): v + w = 360\nBP2 (1): v − w = 300\n(d) BP1 (1): Adding: 2v = 660\nBP2 (1): v = 330 km/h\nBP3 (1): w = 30 km/h\n(e) BP1 (1): With wind: 840 ÷ 360 = 2 h 20 min\nBP2 (1): Against: 840 ÷ 300 = 2.8 h\nBP3 (1): = 2 h 48 min\n(f) BP1 (1): No-wind round trip: 2520 ÷ 330 = 7.64 h\nBP2 (1): Actual: 3.5 + 4.2 = 7.7 h\nBP3 (1): More time is spent flying against the wind than helped by it (slower leg lasts longer)",
+  "commandTerms": [
+   "Calculate",
+   "Explain",
+   "Formulate",
+   "Solve"
+  ],
+  "criterion": "D",
+  "criteria": {
+   "D": 12,
+   "C": 3
+  },
+  "calculator": true,
+  "format": "D-REALLIFE",
+  "tags": [
+   "pp",
+   "D-REALLIFE",
+   "gc:orientation in space and time"
+  ]
+ },
+ {
+  "id": "EXT-PP-028",
+  "subject": "Extended Mathematics",
+  "topic": "Statistics and probability",
+  "subtopic": "D-REALLIFE",
+  "difficulty": "MEDIUM",
+  "qType": "STRUCTURED",
+  "maxMarks": 15,
+  "title": "Statistics and probability: A humpback whale carries a satellite tag during its southward migratio",
+  "text": "A humpback whale carries a satellite tag during its southward migration. The distance y km travelled from its starting point is logged at the end of each day x.\nDay x | 1 | 2 | 3 | 4 | 5 | 6 | 7\nDistance y (km) | 95 | 210 | 290 | 420 | 505 | 610 | 690\n\n(a) Describe the correlation between x and y and say what it means for the whale. [2]\n(b) The line of best fit is y = 100.0x + 2.9. Write down the mean daily distance travelled, as shown by the gradient, to the nearest km. [2]\n(c) State what the intercept 2.9 suggests and comment on whether it is sensible. [2]\n(d) Use the line to predict the distance travelled by day 10, to the nearest 10 km. [2]\n(e) The feeding ground is 3200 km from the starting point. Use the model to estimate the day it arrives, to the nearest whole day. [3]\n(f) Evaluate the reliability of the prediction in part (e). [4]",
+  "answer": "(a) Strong positive\n(b) 100 km/day\n(c) About 0, sensible\n(d) 1000 km\n(e) Day 32\n(f) Approximate only",
+  "markScheme": "(a) BP1 (1): Strong positive correlation\nBP2 (1): The further the days pass, the greater the distance travelled\n(b) BP1 (1): Gradient is the daily distance\nBP2 (1): 100 km per day\n(c) BP1 (1): It predicts a distance of 2.9 km at day 0\nBP2 (1): Sensible: this is very close to 0, the whale's true starting distance\n(d) BP1 (1): 100.00 × 10 + 2.86\nBP2 (1): 1000 km\n(e) BP1 (1): 100.0x + 2.9 = 3200\nBP2 (1): x = 32.0\nBP3 (1): Day 32\n(f) BP1 (1): Data cover 7 days; part (e) extrapolates far beyond them\nBP2 (1): The whale may rest, feed or change speed\nBP3 (1): Correlation is strong (r ≈ 0.999) so a short-term estimate is reasonable\nBP4 (1): Long-range estimate is only approximate",
+  "commandTerms": [
+   "Calculate",
+   "Describe",
+   "Evaluate",
+   "Interpret"
+  ],
+  "criterion": "D",
+  "criteria": {
+   "D": 9,
+   "C": 6
+  },
+  "calculator": true,
+  "format": "D-REALLIFE",
+  "tags": [
+   "pp",
+   "D-REALLIFE",
+   "gc:orientation in space and time"
+  ]
+ },
+ {
+  "id": "EXT-PP-029",
+  "subject": "Extended Mathematics",
+  "topic": "Number",
+  "subtopic": "D-REALLIFE",
+  "difficulty": "MEDIUM",
+  "qType": "STRUCTURED",
+  "maxMarks": 15,
+  "title": "Number: The Islamic (Hijri) calendar is based on the Moon's phases. One lunar ",
+  "text": "The Islamic (Hijri) calendar is based on the Moon's phases. One lunar month lasts about 29.53 days and a Hijri year has 12 lunar months. A Gregorian year has 365.2422 days on average. In 2025 the month of Ramadan began on 1 March.\n\n(a) Calculate the length of a Hijri year in days. [1]\n(b) Find how many days shorter than the Gregorian year it is, to 2 decimal places. [2]\n(c) Estimate the date on which Ramadan began in 2026 (not a leap year). [2]\n(d) Find how many Gregorian years it takes for the start of Ramadan to return to the same season, to 1 decimal place. [3]\n(e) Explain why Ramadan does not always occur in the same season. [2]\n(f) Express the Hijri year as a percentage of the Gregorian year, to 1 decimal place. [2]\n(g) A farmer says the Hijri calendar is unsuitable for planning planting dates. Justify whether this is reasonable. [3]",
+  "answer": "(a) 354.36 days\n(b) 10.88 days\n(c) 18/19 Feb\n(d) 33.6 years\n(e) Drift\n(f) 97.0%\n(g) Reasonable",
+  "markScheme": "(a) BP1 (1): 12 × 29.53 = 354.36 days\n(b) BP1 (1): 365.2422 − 354.36\nBP2 (1): 10.88 days\n(c) BP1 (1): Starts about 10 or 11 days earlier\nBP2 (1): About 18 or 19 February\n(d) BP1 (1): Drift per year is about 10.88 days\nBP2 (1): 365.2422 ÷ 10.88\nBP3 (1): 33.6 years\n(e) BP1 (1): Hijri year is about 11 days shorter than the solar year\nBP2 (1): So its months drift earlier through the seasons\n(f) BP1 (1): 354.36 ÷ 365.2422\nBP2 (1): 97.0%\n(g) BP1 (1): Planting depends on seasons, which follow the solar year\nBP2 (1): Hijri dates shift by about 11 days each year\nBP3 (1): So the claim is reasonable: farmers use a solar or seasonal calendar",
+  "commandTerms": [
+   "Calculate",
+   "Estimate",
+   "Explain",
+   "Justify"
+  ],
+  "criterion": "D",
+  "criteria": {
+   "D": 10,
+   "C": 5
+  },
+  "calculator": true,
+  "format": "D-REALLIFE",
+  "tags": [
+   "pp",
+   "D-REALLIFE",
+   "gc:orientation in space and time"
+  ]
+ },
+ {
+  "id": "EXT-PP-030",
+  "subject": "Extended Mathematics",
+  "topic": "Sequences and series",
+  "subtopic": "D-REALLIFE",
+  "difficulty": "MEDIUM",
+  "qType": "STRUCTURED",
+  "maxMarks": 15,
+  "title": "Sequences and series: A pilgrim walks the 790 km Camino route across northern Spain. On day ",
+  "text": "A pilgrim walks the 790 km Camino route across northern Spain. On day 1 she walks 15 km. Because she is getting fitter, she walks 1.2 km further each day than the day before, until she arrives.\n\n(a) Find the distance she walks on day 10. [2]\n(b) Write a formula for the distance walked on day n. [1]\n(c) Find the total distance walked after 14 days. [3]\n(d) Show that the total distance after n days is 0.6n² + 14.4n. [2]\n(e) Find the number of days she needs to complete the 790 km. [3]\n(f) Evaluate whether this model is realistic for the full walk. [4]",
+  "answer": "(a) 25.8 km\n(b) 15 + 1.2(n − 1)\n(c) 319.2 km\n(d) 0.6n² + 14.4n\n(e) 27 days\n(f) Not fully realistic",
+  "markScheme": "(a) BP1 (1): 15 + 9 × 1.2\nBP2 (1): 25.8 km\n(b) BP1 (1): uₙ = 15 + 1.2(n − 1)\n(c) BP1 (1): S = 14/2 × (2 × 15 + 13 × 1.2)\nBP2 (1): = 7 × 45.6\nBP3 (1): 319.2 km\n(d) BP1 (1): S = n/2 × (30 + 1.2(n − 1))\nBP2 (1): = 0.6n² + 14.4n\n(e) BP1 (1): 0.6n² + 14.4n ≥ 790\nBP2 (1): n = 26.22\nBP3 (1): 27 days\n(f) BP1 (1): Distance on the final day is 46.2 km\nBP2 (1): Walkers cannot keep increasing daily distance without limit\nBP3 (1): Rest days, hills and fatigue change daily distance\nBP4 (1): Model is reasonable only for part of the route",
+  "commandTerms": [
+   "Calculate",
+   "Evaluate",
+   "Show that",
+   "Write"
+  ],
+  "criterion": "D",
+  "criteria": {
+   "D": 11,
+   "C": 4
+  },
+  "calculator": true,
+  "format": "D-REALLIFE",
+  "tags": [
+   "pp",
+   "D-REALLIFE",
+   "gc:orientation in space and time"
+  ]
+ },
+ {
+  "id": "EXT-PP-031",
+  "subject": "Extended Mathematics",
+  "topic": "Functions and graphs",
+  "subtopic": "D-REALLIFE",
+  "difficulty": "HARD",
+  "qType": "STRUCTURED",
+  "maxMarks": 17,
+  "title": "Functions and graphs: A bulk carrier must dock at a Dutch estuary terminal where the water d",
+  "text": "A bulk carrier must dock at a Dutch estuary terminal where the water depth h metres at the berth is modelled by h = 5.2 + 3.4 cos(29t)°, with t the hours after a high tide. The carrier needs a depth of at least 3.5 m to move safely. High tide today is at 02:10.\n\n(a) Show that the carrier can move safely when cos(29t)° ≥ −0.5. [2]\n(b) Hence find the first time after high tide when the depth falls to 3.5 m. Give t to 2 decimal places. [3]\n(c) The period is 12.41 hours. Using symmetry, find the clock times between which the carrier cannot move safely, in the first cycle after 02:10. [4]\n(d) Find the length of the unsafe period in hours and minutes. [2]\n(e) A fully loaded ship needs a depth of at least 4.5 m. Find the length of its continuous safe period centred on high tide, in hours to 2 decimal places. [3]\n(f) Loading needs 6 continuous hours at the berth with depth at least 4.5 m. Justify whether the ship can load without interruption around high tide. [3]",
+  "answer": "(a) cos ≥ −0.5\n(b) t = 4.14\n(c) 06:18 to 10:27\n(d) 4 h 8 min\n(e) 7.03 h\n(f) Yes",
+  "markScheme": "(a) BP1 (1): 5.2 + 3.4 cos(29t) ≥ 3.5\nBP2 (1): cos(29t) ≥ −1.7 ÷ 3.4 = −0.5\n(b) BP1 (1): 29t = 120°\nBP2 (1): t = 4.14 hours\nBP3 (1): 06:18 approx\n(c) BP1 (1): Unsafe from t = 4.14\nBP2 (1): to t = 12.41 − 4.14 = 8.28\nBP3 (1): Start 06:18\nBP4 (1): End 10:27\n(d) BP1 (1): 12.41 − 2 × 4.14\nBP2 (1): 4.14 h ≈ 4 h 8 min\n(e) BP1 (1): cos(29t) ≥ (4.5 − 5.2) ÷ 3.4 = −0.2059\nBP2 (1): t ≤ 3.51 h\nBP3 (1): Safe period = 2 × 3.51 = 7.03 h\n(f) BP1 (1): Safe period 7.03 h\nBP2 (1): This is more than 6 hours\nBP3 (1): So yes, if loading starts within 1.03 h of -2:39 (accept equivalent)",
+  "commandTerms": [
+   "Calculate",
+   "Justify",
+   "Show that"
+  ],
+  "criterion": "D",
+  "criteria": {
+   "D": 14,
+   "C": 3
+  },
+  "calculator": true,
+  "format": "D-REALLIFE",
+  "tags": [
+   "pp",
+   "D-REALLIFE",
+   "gc:orientation in space and time"
+  ]
+ },
+ {
+  "id": "EXT-PP-032",
+  "subject": "Extended Mathematics",
+  "topic": "Functions and graphs",
+  "subtopic": "D-REALLIFE",
+  "difficulty": "HARD",
+  "qType": "STRUCTURED",
+  "maxMarks": 17,
+  "title": "Functions and graphs: A tourist office in Tromsø, Norway, models the number of daylight hour",
+  "text": "A tourist office in Tromsø, Norway, models the number of daylight hours on day d of the year (d = 1 on 1 January, non-leap year) by L = 12 + 8 cos(0.9863(d − 172))°. The factor 0.9863 is 360 ÷ 365. Tour operators run 'long light' evening boat trips when daylight is at least 16 hours.\n\n(a) State the greatest and least number of daylight hours predicted, and the day number of the greatest. [3]\n(b) Find the predicted daylight hours on day 74, to 1 decimal place. [2]\n(c) Show that the trips can run when cos(0.9863(d − 172)) ≥ 0.5. [2]\n(d) Solve this inequality to find the first and last day numbers on which trips can run. [4]\n(e) Find the number of days on which trips can run and the calendar dates of the first and last day. [3]\n(f) At Tromsø the Sun does not set at all for several weeks around midsummer. Evaluate the model's accuracy at this time of year. [3]",
+  "answer": "(a) 20 h, 4 h, day 172\n(b) 11.1 h\n(c) cos ≥ 0.5\n(d) days 112 to 232\n(e) 121 days; 22 April to 20 August\n(f) Underestimates at midsummer",
+  "markScheme": "(a) BP1 (1): Greatest 20 hours\nBP2 (1): Least 4 hours\nBP3 (1): Day 172\n(b) BP1 (1): 12 + 8 cos(0.9863 × (74 − 172))\nBP2 (1): 11.1 hours\n(c) BP1 (1): 12 + 8cos(...) ≥ 16\nBP2 (1): 8cos(...) ≥ 4, cos(...) ≥ 0.5\n(d) BP1 (1): 0.9863|d − 172| ≤ 60°\nBP2 (1): |d − 172| ≤ 60.83\nBP3 (1): First day 112\nBP4 (1): Last day 232\n(e) BP1 (1): 232 − 112 + 1 = 121 days\nBP2 (1): Day 112 is 22 April\nBP3 (1): Day 232 is 20 August\n(f) BP1 (1): Model gives a maximum of 20 hours, never 24\nBP2 (1): So it underestimates daylight in midsummer and misses the midnight sun period\nBP3 (1): Model is a reasonable approximation at other times but the amplitude is too small / needs adjusting",
+  "commandTerms": [
+   "Calculate",
+   "Evaluate",
+   "Solve",
+   "State"
+  ],
+  "criterion": "D",
+  "criteria": {
+   "D": 14,
+   "C": 3
+  },
+  "calculator": true,
+  "format": "D-REALLIFE",
+  "tags": [
+   "pp",
+   "D-REALLIFE",
+   "gc:orientation in space and time"
+  ]
+ },
+ {
+  "id": "EXT-PP-033",
+  "subject": "Extended Mathematics",
+  "topic": "Functions and graphs",
+  "subtopic": "D-REALLIFE",
+  "difficulty": "HARD",
+  "qType": "STRUCTURED",
+  "maxMarks": 18,
+  "title": "Functions and graphs: Archaeologists in Mesoamerica date obsidian tools by measuring the thi",
+  "text": "Archaeologists in Mesoamerica date obsidian tools by measuring the thickness x micrometres (µm) of the hydration rim that grows on a cut surface. They model x = k√t, where t is the age in years. A reference tool known to be 1800 years old has a rim of 2.9 µm.\n\n(a) Find k to 3 significant figures. [2]\n(b) Find the rim thickness predicted for a tool 3000 years old, to 2 decimal places. [2]\n(c) A tool has a rim of 4.6 µm. Find its age to the nearest 10 years. [3]\n(d) Show that the graph of x² against t is a straight line through the origin and state its gradient. [3]\n(e) Show that when the age of a tool doubles, the rim increases by about 41%. [3]\n(f) The rim for the 4.6 µm tool is measured with an error of ±0.2 µm. Find the range of possible ages, to the nearest 10 years. [3]\n(g) Evaluate the assumption that the same value of k applies to tools found at different sites. [2]",
+  "answer": "(a) k = 0.0684\n(b) 3.74 µm\n(c) 4530 years\n(d) gradient 0.00467\n(e) 41.4%\n(f) 4140 to 4930\n(g) Site-specific",
+  "markScheme": "(a) BP1 (1): 2.9 = k√1800\nBP2 (1): k = 0.0684\n(b) BP1 (1): 0.0684 × √3000\nBP2 (1): 3.74 µm\n(c) BP1 (1): √t = 4.6 ÷ k\nBP2 (1): t = (4.6 ÷ 0.0684)² = 4529\nBP3 (1): 4530 years\n(d) BP1 (1): x² = k²t\nBP2 (1): Linear in t with no constant term, so passes through the origin\nBP3 (1): Gradient k² = 0.00467\n(e) BP1 (1): x₂ = k√(2t) = √2 × x₁\nBP2 (1): √2 = 1.414\nBP3 (1): 41.4% increase\n(f) BP1 (1): Lower: (4.4 ÷ 0.0684)² = 4144\nBP2 (1): Upper: (4.8 ÷ 0.0684)² = 4931\nBP3 (1): 4140 to 4930 years\n(g) BP1 (1): Rim growth depends on temperature and humidity of burial site\nBP2 (1): k should be calibrated for each site, so ages may be unreliable otherwise",
+  "commandTerms": [
+   "Calculate",
+   "Evaluate",
+   "Show that"
+  ],
+  "criterion": "D",
+  "criteria": {
+   "D": 13,
+   "C": 5
+  },
+  "calculator": true,
+  "format": "D-REALLIFE",
+  "tags": [
+   "pp",
+   "D-REALLIFE",
+   "gc:orientation in space and time"
+  ]
+ },
+ {
+  "id": "EXT-PP-034",
+  "subject": "Extended Mathematics",
+  "topic": "Geometry and trigonometry",
+  "subtopic": "D-REALLIFE",
+  "difficulty": "HARD",
+  "qType": "STRUCTURED",
+  "maxMarks": 16,
+  "title": "Geometry and trigonometry: An airline plans a great-circle route from Lisbon (38.7° N, 9.1° W) to",
+  "text": "An airline plans a great-circle route from Lisbon (38.7° N, 9.1° W) to New York (40.7° N, 74.0° W). The angle θ at Earth's centre between two points satisfies cos θ = sin φ₁ sin φ₂ + cos φ₁ cos φ₂ cos Δλ, where φ is latitude and Δλ is the difference in longitude. Earth's radius is 6371 km. Positions are approximate.\n\n(a) Find Δλ. [1]\n(b) Find cos θ and hence θ, to 1 decimal place. [3]\n(c) Calculate the great-circle distance in km, to 3 significant figures. [2]\n(d) An aircraft cruises at 880 km/h. Find the flight time in hours and minutes. [2]\n(e) A map approximation treats 1° of latitude as 111.2 km and 1° of longitude as 111.2 × cos(mean latitude) km. Use Pythagoras to estimate the distance. [3]\n(f) Find the percentage by which the map approximation differs from the great-circle distance and comment on its use for flight planning. [3]\n(g) Suggest two reasons why the aircraft's actual flight path differs from the great-circle route. [2]",
+  "answer": "(a) 64.9°\n(b) θ = 48.8°\n(c) 5430 km\n(d) 6 h 10 min\n(e) 5557 km\n(f) 2.4%\n(g) Winds; airspace",
+  "markScheme": "(a) BP1 (1): 74.0 − 9.1 = 64.9°\n(b) BP1 (1): sin 38.7° sin 40.7° + cos 38.7° cos 40.7° cos 64.9°\nBP2 (1): cos θ = 0.6587\nBP3 (1): θ = 48.8°\n(c) BP1 (1): arc = 48.80/360 × 2π × 6371\nBP2 (1): 5430 km\n(d) BP1 (1): 5426 ÷ 880 = 6.17 h\nBP2 (1): 6 h 10 min\n(e) BP1 (1): North-south: 222.4 km\nBP2 (1): East-west: 5553 km\nBP3 (1): 5557 km\n(f) BP1 (1): (5426 − 5557) ÷ 5426\nBP2 (1): 2.4%\nBP3 (1): Error is small for a short comparison but grows over long distances and high latitudes, so use the great-circle formula for planning\n(g) BP1 (1): Jet stream winds: routes are adjusted to use tailwinds\nBP2 (1): Restricted airspace, weather or safety diversions",
+  "commandTerms": [
+   "Calculate",
+   "Estimate",
+   "Evaluate",
+   "Suggest"
+  ],
+  "criterion": "D",
+  "criteria": {
+   "D": 11,
+   "C": 5
+  },
+  "calculator": true,
+  "format": "D-REALLIFE",
+  "tags": [
+   "pp",
+   "D-REALLIFE",
+   "gc:orientation in space and time"
+  ]
+ },
+ {
+  "id": "EXT-PP-035",
+  "subject": "Extended Mathematics",
+  "topic": "Algebra",
+  "subtopic": "D-REALLIFE",
+  "difficulty": "HARD",
+  "qType": "STRUCTURED",
+  "maxMarks": 17,
+  "title": "Algebra: On an archaeological survey grid of Roman Britain (1 unit = 1 km) a st",
+  "text": "On an archaeological survey grid of Roman Britain (1 unit = 1 km) a straight road R₁ passes through the milestones A(2, 5) and B(10, 9). A second straight road R₂ is perpendicular to R₁ and passes through a fort at C(8, 1). Roman mile posts are placed every 1.48 km.\n\n(a) Find the gradient of R₁ and write its equation in the form y = mx + c. [3]\n(b) Find the equation of R₂. [3]\n(c) Find the coordinates of the junction J where the two roads meet. [3]\n(d) Find the distance from the fort to the junction, to 2 decimal places. [2]\n(e) Find the length of the road from A to B and the number of complete Roman mile posts between them. [3]\n(f) A surveyor suggests the midpoint of AB is on R₂. Justify whether she is correct. [3]",
+  "answer": "(a) y = 0.5x + 4\n(b) y = −2x + 17\n(c) (5.2, 6.6)\n(d) 6.26 km\n(e) 8.94 km; 6\n(f) Not on R₂",
+  "markScheme": "(a) BP1 (1): Gradient (9 − 5) ÷ (10 − 2) = 0.5\nBP2 (1): 5 = 0.5 × 2 + c\nBP3 (1): y = 0.5x + 4\n(b) BP1 (1): Perpendicular gradient −2\nBP2 (1): 1 = −2 × 8 + c\nBP3 (1): y = −2x + 17\n(c) BP1 (1): 0.5x + 4 = −2x + 17\nBP2 (1): x = 5.2\nBP3 (1): y = 6.6, J(5.2, 6.6)\n(d) BP1 (1): √((8 − 5.2)² + (1 − 6.6)²)\nBP2 (1): 6.26 km\n(e) BP1 (1): √(8² + 4²) = 8.94 km\nBP2 (1): 8.94 ÷ 1.48 = 6.04\nBP3 (1): 6 complete mile posts\n(f) BP1 (1): Midpoint (6, 7)\nBP2 (1): R₂ at x = 6 gives y = 5\nBP3 (1): 7 ≠ 5 so the midpoint is not on R₂",
+  "commandTerms": [
+   "Calculate",
+   "Justify"
+  ],
+  "criterion": "D",
+  "criteria": {
+   "D": 14,
+   "C": 3
+  },
+  "calculator": true,
+  "format": "D-REALLIFE",
+  "tags": [
+   "pp",
+   "D-REALLIFE",
+   "gc:orientation in space and time"
+  ]
+ },
+ {
+  "id": "EXT-PP-036",
+  "subject": "Extended Mathematics",
+  "topic": "Algebra",
+  "subtopic": "D-REALLIFE",
+  "difficulty": "HARD",
+  "qType": "STRUCTURED",
+  "maxMarks": 17,
+  "title": "Algebra: A city planner designs a rectangular market square beside a canal in U",
+  "text": "A city planner designs a rectangular market square beside a canal in Utrecht. Railings are placed on the three sides not next to the canal, and 240 m of railing is available. Let x metres be the length of each of the two sides perpendicular to the canal. No railing is needed along the canal.\n\n(a) Write the length of the side parallel to the canal in terms of x. [1]\n(b) Show that the area A of the square is A = 240x − 2x². [2]\n(c) Write A in the form A = −2(x − p)² + q. [3]\n(d) State the maximum area and the dimensions of the square when this occurs. [3]\n(e) Planning rules limit the square to a width x of at most 45 m. Find the greatest area now possible. [3]\n(f) Railings cost 85 euros per metre. Find the cost of the railing used and the cost per square metre of the area in part (e), to the nearest cent. [3]\n(g) A councillor argues that the width limit costs the city only a small fraction of the possible area. Justify whether this is correct. [2]",
+  "answer": "(a) 240 − 2x\n(b) A = 240x − 2x²\n(c) −2(x − 60)² + 7200\n(d) 7200 m²; 60 × 120\n(e) 6750 m²\n(f) 20 400 euros; 3.02 per m²\n(g) Correct",
+  "markScheme": "(a) BP1 (1): 240 − 2x\n(b) BP1 (1): A = x(240 − 2x)\nBP2 (1): = 240x − 2x²\n(c) BP1 (1): −2(x² − 120x)\nBP2 (2): −2(x − 60)² + 7200\n(d) BP1 (1): Maximum 7200 m²\nBP2 (1): x = 60 m\nBP3 (1): Parallel side 120 m\n(e) BP1 (1): Vertex x = 60 is not allowed, so use x = 45\nBP2 (1): Parallel side 150 m\nBP3 (1): Area 6750 m²\n(f) BP1 (1): 240 × 85 = 20 400 euros\nBP2 (1): 20 400 ÷ 6750\nBP3 (1): 3.02 euros per m²\n(g) BP1 (1): Loss 450 m² of 7200\nBP2 (1): That is 6.2%, so the claim is correct",
+  "commandTerms": [
+   "Calculate",
+   "Justify",
+   "Show that",
+   "State",
+   "Write"
+  ],
+  "criterion": "D",
+  "criteria": {
+   "D": 15,
+   "C": 2
+  },
+  "calculator": true,
+  "format": "D-REALLIFE",
+  "tags": [
+   "pp",
+   "D-REALLIFE",
+   "gc:orientation in space and time"
+  ]
+ },
+ {
+  "id": "EXT-PP-037",
+  "subject": "Extended Mathematics",
+  "topic": "Sequences and series",
+  "subtopic": "D-REALLIFE",
+  "difficulty": "HARD",
+  "qType": "STRUCTURED",
+  "maxMarks": 17,
+  "title": "Sequences and series: A remote-sensing satellite completes one orbit every 96 minutes. On ea",
+  "text": "A remote-sensing satellite completes one orbit every 96 minutes. On each orbit it crosses the equator heading north. Earth turns eastward 360° every 1440 minutes, so each successive crossing is further west. On orbit 1 the satellite crosses the equator at longitude 40° E. A longitude west of 0° counts as negative, and 360° is a full turn.\n\n(a) Show that the crossing point moves 24° west on each orbit. [2]\n(b) Write an expression for the longitude of the crossing on orbit n, as an arithmetic sequence. [2]\n(c) Find the longitude of the crossing on orbit 8, using E or W. [2]\n(d) Show that the crossing on orbit 16 is at the same longitude as on orbit 1. [3]\n(e) Find the number of days after which the pattern of crossings repeats exactly. [2]\n(f) The satellite's camera covers a swath 1600 km wide at the equator. One degree of longitude on the equator is 111.3 km. Find the width of the swath in degrees and the percentage of the equator imaged during the repeat cycle, to 1 decimal place. [4]\n(g) The agency wants to image the whole equator in the 15-orbit cycle. Justify the minimum swath width, in km to the nearest 10 km, that is needed. [2]",
+  "answer": "(a) 24°\n(b) 40 − 24(n − 1)\n(c) 128° W\n(d) 40° E\n(e) 1 day\n(f) 14.4°, 59.9%\n(g) 2670 km",
+  "markScheme": "(a) BP1 (1): 360 × 96 ÷ 1440\nBP2 (1): = 24°\n(b) BP1 (1): u₁ = 40, d = −24\nBP2 (1): uₙ = 40 − 24(n − 1)\n(c) BP1 (1): 40 − 24 × 7 = -128°\nBP2 (1): 128° W\n(d) BP1 (1): u₁₆ = 40 − 24 × 15 = -320°\nBP2 (1): −320° + 360°\nBP3 (1): = 40° E\n(e) BP1 (1): 15 orbits × 96 minutes = 1440 minutes\nBP2 (1): 1 day\n(f) BP1 (1): 1600 ÷ 111.3 = 14.4°\nBP2 (1): Crossings are 24° apart\nBP3 (1): Fraction 14.4 ÷ 24\nBP4 (1): 59.9%\n(g) BP1 (1): Swath must at least equal the 24° gap\nBP2 (1): 24 × 111.3 = 2671 ≈ 2670 km",
+  "commandTerms": [
+   "Calculate",
+   "Justify",
+   "Show that",
+   "Write"
+  ],
+  "criterion": "D",
+  "criteria": {
+   "D": 11,
+   "C": 6
+  },
+  "calculator": true,
+  "format": "D-REALLIFE",
+  "tags": [
+   "pp",
+   "D-REALLIFE",
+   "gc:orientation in space and time"
+  ]
+ },
+ {
+  "id": "EXT-PP-038",
+  "subject": "Extended Mathematics",
+  "topic": "Sequences and series",
+  "subtopic": "D-REALLIFE",
+  "difficulty": "HARD",
+  "qType": "STRUCTURED",
+  "maxMarks": 18,
+  "title": "Sequences and series: Monarch butterflies migrate south in relay: each generation flies a le",
+  "text": "Monarch butterflies migrate south in relay: each generation flies a leg and then stops to breed. In a model, the first leg is 800 km and every later leg is 0.85 times as long as the leg before. The overwintering site is 4200 km from the start.\n\n(a) Find the length of the 3rd leg. [2]\n(b) Find the total distance covered after 8 legs, to the nearest km. [3]\n(c) Find the greatest total distance the model allows, however many legs are flown. [2]\n(d) Find the number of legs needed to reach the overwintering site. [4]\n(e) Find the percentage of the maximum possible distance reached after 5 legs, to 1 decimal place. [2]\n(f) A drought reduces the ratio between legs to 0.80. Justify whether the butterflies can still reach the site. [3]\n(g) Evaluate one weakness of modelling the legs as a geometric sequence. [2]",
+  "answer": "(a) 578 km\n(b) 3880 km\n(c) 5333 km\n(d) 10 legs\n(e) 55.6%\n(f) No\n(g) Weather varies",
+  "markScheme": "(a) BP1 (1): 800 × 0.85²\nBP2 (1): 578 km\n(b) BP1 (1): S₈ = 800(1 − 0.85⁸) ÷ (1 − 0.85)\nBP2 (1): 0.85⁸ = 0.2725\nBP3 (1): 3880 km\n(c) BP1 (1): S∞ = 800 ÷ (1 − 0.85)\nBP2 (1): 5333 km\n(d) BP1 (1): 800(1 − 0.85ⁿ) ÷ 0.15 ≥ 4200\nBP2 (1): 0.85ⁿ ≤ 0.2125\nBP3 (1): n ≥ ln 0.2125 ÷ ln 0.85 = 9.53\nBP4 (1): 10 legs\n(e) BP1 (1): S₅ = 2967 km\nBP2 (1): 55.6%\n(f) BP1 (1): S∞ = 800 ÷ 0.2 = 4000 km\nBP2 (1): 4000 < 4200\nBP3 (1): They can never reach the site under this model\n(g) BP1 (1): Real legs depend on weather, wind and food\nBP2 (1): A perfectly constant ratio is unlikely",
+  "commandTerms": [
+   "Calculate",
+   "Evaluate",
+   "Justify"
+  ],
+  "criterion": "D",
+  "criteria": {
+   "D": 13,
+   "C": 5
+  },
+  "calculator": true,
+  "format": "D-REALLIFE",
+  "tags": [
+   "pp",
+   "D-REALLIFE",
+   "gc:orientation in space and time"
+  ]
+ },
+ {
+  "id": "EXT-PP-039",
+  "subject": "Extended Mathematics",
+  "topic": "Statistics and probability",
+  "subtopic": "D-REALLIFE",
+  "difficulty": "HARD",
+  "qType": "STRUCTURED",
+  "maxMarks": 16,
+  "title": "Statistics and probability: Tracked seabirds leaving a colony first rest on island A with probabil",
+  "text": "Tracked seabirds leaving a colony first rest on island A with probability 0.6 or island B with probability 0.4. From island A a bird reaches the feeding ground F with probability 0.8, and from island B it reaches F with probability 0.55. Otherwise it returns to the colony. Birds act independently.\n\n(a) Write the probability that a bird goes via A and does not reach F, and the probability that it goes via B and does not reach F. [2]\n(b) Find the probability that a bird reaches F. [3]\n(c) A bird is seen at F. Find the probability that it went via island A, to 3 significant figures. [3]\n(d) Two birds set out. Find the probability that both reach F. [2]\n(e) Three birds set out. Find the probability that at least one reaches F, to 3 significant figures. [3]\n(f) A conservation team can protect only one island. Justify which island it should protect to help the most birds reach F. [3]",
+  "answer": "(a) 0.12; 0.18\n(b) 0.70\n(c) 0.686\n(d) 0.49\n(e) 0.973\n(f) Island A",
+  "markScheme": "(a) BP1 (1): 0.6 × 0.2 = 0.12\nBP2 (1): 0.4 × 0.45 = 0.18\n(b) BP1 (1): 0.6 × 0.8 = 0.48\nBP2 (1): 0.4 × 0.55 = 0.22\nBP3 (1): 0.70\n(c) BP1 (1): P(A ∩ F) ÷ P(F)\nBP2 (1): 0.48 ÷ 0.70\nBP3 (1): 0.686\n(d) BP1 (1): 0.7 × 0.7\nBP2 (1): 0.49\n(e) BP1 (1): 1 − P(none reach)\nBP2 (1): 1 − 0.3³\nBP3 (1): 0.973\n(f) BP1 (1): Birds reaching F via A: 0.48\nBP2 (1): Birds reaching F via B: 0.22\nBP3 (1): Protect A since more than twice as many successful birds pass through it",
+  "commandTerms": [
+   "Calculate",
+   "Complete",
+   "Justify"
+  ],
+  "criterion": "D",
+  "criteria": {
+   "D": 13,
+   "C": 3
+  },
+  "calculator": true,
+  "format": "D-REALLIFE",
+  "tags": [
+   "pp",
+   "D-REALLIFE",
+   "gc:orientation in space and time"
+  ]
+ },
+ {
+  "id": "EXT-PP-040",
+  "subject": "Extended Mathematics",
+  "topic": "Geometry and trigonometry",
+  "subtopic": "D-REALLIFE",
+  "difficulty": "HARD",
+  "qType": "STRUCTURED",
+  "maxMarks": 16,
+  "title": "Geometry and trigonometry: Archaeologists in the Aegean reconstruct a storage jar from fragments.",
+  "text": "Archaeologists in the Aegean reconstruct a storage jar from fragments. The interior is modelled as a cylinder of radius 18 cm and height 40 cm, topped by a hemisphere of the same radius. A museum plans a replica at scale 1 : 4. The jar once held olive oil.\n\n(a) Calculate the volume of the cylindrical part, to the nearest cm³. [2]\n(b) Calculate the volume of the hemisphere, to the nearest cm³. [2]\n(c) Find the capacity of the jar in litres, to 1 decimal place. [2]\n(d) A trader needs to carry 1000 litres of oil. Find the smallest number of full jars needed. [2]\n(e) Find the capacity of the 1 : 4 replica in litres, to 2 decimal places. [3]\n(f) The outside of the full-size jar (curved cylinder wall, hemisphere and flat base) is painted. Find the painted area in m² to 2 decimal places. [3]\n(g) Evaluate why the real jar's capacity may be smaller than your answer to part (c). [2]",
+  "answer": "(a) 40715 cm³\n(b) 12215 cm³\n(c) 52.9 L\n(d) 19\n(e) 0.83 L\n(f) 0.76 m²\n(g) Walls, shape",
+  "markScheme": "(a) BP1 (1): π × 18² × 40\nBP2 (1): 40715 cm³\n(b) BP1 (1): ⅔ × π × 18³\nBP2 (1): 12215 cm³\n(c) BP1 (1): 40715 + 12215 = 52930 cm³\nBP2 (1): 52.9 litres\n(d) BP1 (1): 1000 ÷ 52.9 = 18.89\nBP2 (1): 19 jars\n(e) BP1 (1): Volume scale factor (1/4)³ = 1/64\nBP2 (1): 52.9 ÷ 64\nBP3 (1): 0.83 litres\n(f) BP1 (1): Cylinder wall 2π × 18 × 40, hemisphere 2π × 18², base π × 18²\nBP2 (1): Total 7578 cm²\nBP3 (1): 0.76 m²\n(g) BP1 (1): Wall thickness reduces the interior and the shape is not an exact cylinder-hemisphere\nBP2 (1): Jar may be filled below the rim / reconstructed from fragments with error",
+  "commandTerms": [
+   "Calculate",
+   "Evaluate"
+  ],
+  "criterion": "D",
+  "criteria": {
+   "D": 14,
+   "C": 2
+  },
+  "calculator": true,
+  "format": "D-REALLIFE",
+  "tags": [
+   "pp",
+   "D-REALLIFE",
+   "gc:orientation in space and time"
+  ]
+ },
+ {
+  "id": "EXT-PP-041",
+  "subject": "Extended Mathematics",
+  "topic": "Geometry and trigonometry",
+  "subtopic": "D-REALLIFE",
+  "difficulty": "HARD",
+  "qType": "STRUCTURED",
+  "maxMarks": 15,
+  "title": "Geometry and trigonometry: A ferry sails from a harbour H to an island 60 km due north. Using eas",
+  "text": "A ferry sails from a harbour H to an island 60 km due north. Using east and north as the axes, a steady current moves the water with velocity (4, −2) km/h. The ferry can travel through the water at 20 km/h. The crossing takes 3 hours. Positions are written as column vectors in km, with the harbour as the origin.\n\n(a) Find the displacement caused by the current in 3 hours. [1]\n(b) The captain steers directly towards the island at 20 km/h (due north) and ignores the current. Find the ferry's position after 3 hours. [2]\n(c) Find how far the ferry is from the island after 3 hours, to 1 decimal place. [2]\n(d) Find the vector through the water the ferry must travel in 3 hours to arrive exactly at the island. [3]\n(e) Find the speed through the water needed, to 1 decimal place. [2]\n(f) Find the bearing the ferry must steer, to the nearest degree. [3]\n(g) Justify whether the ferry can reach the island in 3 hours. [2]",
+  "answer": "(a) (12, −6)\n(b) (12, 54)\n(c) 13.4 km\n(d) (−12, 66)\n(e) 22.4 km/h\n(f) 350°\n(g) No",
+  "markScheme": "(a) BP1 (1): 3 × (4, −2) = (12, −6)\n(b) BP1 (1): Steering vector (0, 60)\nBP2 (1): (0, 60) + (12, −6) = (12, 54)\n(c) BP1 (1): Island (0, 60), ferry (12, 54)\nBP2 (1): √(12² + 6²) = 13.4 km\n(d) BP1 (1): Needed (0, 60) = steering + (12, −6)\nBP2 (1): Steering = (−12, 66)\nBP3 (1): Per hour (−4, 22)\n(e) BP1 (1): √((−4)² + 22²)\nBP2 (1): 22.4 km/h\n(f) BP1 (1): Angle west of north tan⁻¹(4 ÷ 22)\nBP2 (1): 10.3°\nBP3 (1): Bearing 350°\n(g) BP1 (1): Needs 22.4 km/h, which is more than 20 km/h\nBP2 (1): So it cannot reach in 3 hours; it needs a longer time",
+  "commandTerms": [
+   "Calculate",
+   "Justify"
+  ],
+  "criterion": "D",
+  "criteria": {
+   "D": 13,
+   "C": 2
+  },
+  "calculator": true,
+  "format": "D-REALLIFE",
+  "tags": [
+   "pp",
+   "D-REALLIFE",
+   "gc:orientation in space and time"
+  ]
+ },
+ {
+  "id": "EXT-PP-042",
+  "subject": "Extended Mathematics",
+  "topic": "Sequences and series",
+  "subtopic": "D-REALLIFE",
+  "difficulty": "HARD",
+  "qType": "STRUCTURED",
+  "maxMarks": 15,
+  "title": "Sequences and series: Traditional navigators in Polynesia use rising stars as a night clock.",
+  "text": "Traditional navigators in Polynesia use rising stars as a night clock. A bright star rises at 21:00 on night 1. Because a sidereal day is 3 minutes 56 seconds shorter than a solar day of 24 hours, the star rises 3 minutes 56 seconds earlier on each following night.\n\n(a) Show that 3 minutes 56 seconds is 236 seconds. [1]\n(b) Write an expression, in seconds after midnight, for the rising time on night n. [2]\n(c) Find the rising time on night 11, to the nearest second. [2]\n(d) Find the first night on which the star rises at or before 18:00. [3]\n(e) Find the number of nights needed for the rising time to move a full 24 hours earlier, to 1 decimal place. [2]\n(f) Explain how your answer to part (e) links to the length of the year. [3]\n(g) A navigator uses the star's rising to estimate the time. Justify why the navigator must know the date. [2]",
+  "answer": "(a) 236 s\n(b) 75 600 − 236(n − 1)\n(c) 20:20:40\n(d) night 47\n(e) 366.1\n(f) One extra rotation\n(g) Date needed",
+  "markScheme": "(a) BP1 (1): 3 × 60 + 56 = 236\n(b) BP1 (1): u₁ = 75 600 (21:00 in seconds), d = −236\nBP2 (1): uₙ = 75 600 − 236(n − 1)\n(c) BP1 (1): 75 600 − 236 × 10 = 73240\nBP2 (1): 20:20:40\n(d) BP1 (1): 236(n − 1) ≥ 10 800\nBP2 (1): n − 1 ≥ 45.76\nBP3 (1): Night 47\n(e) BP1 (1): 86 400 ÷ 236\nBP2 (1): 366.1 nights\n(f) BP1 (1): Almost 366 nights, close to a year\nBP2 (1): After about a year the star rises at the same clock time again\nBP3 (1): Earth makes one more rotation relative to the stars than solar days in a year\n(g) BP1 (1): Rising time shifts nearly 4 minutes a night, about 2 hours in a month\nBP2 (1): Without the date the clock time cannot be found",
+  "commandTerms": [
+   "Calculate",
+   "Explain",
+   "Justify",
+   "Show that",
+   "Write"
+  ],
+  "criterion": "D",
+  "criteria": {
+   "D": 10,
+   "C": 5
+  },
+  "calculator": true,
+  "format": "D-REALLIFE",
+  "tags": [
+   "pp",
+   "D-REALLIFE",
+   "gc:orientation in space and time"
+  ]
+ },
+ {
+  "id": "EXT-PP-043",
+  "subject": "Extended Mathematics",
+  "topic": "Sequences and series",
+  "subtopic": "D-REALLIFE",
+  "difficulty": "HARD",
+  "qType": "STRUCTURED",
+  "maxMarks": 15,
+  "title": "Sequences and series: Glaciologists drilling an ice core in Antarctica count annual layers. ",
+  "text": "Glaciologists drilling an ice core in Antarctica count annual layers. In a model the top layer (year 1) is 0.25 m thick and each older layer is 0.998 times as thick as the layer above it, because ice thins as it is compressed. Depth is measured from the surface.\n\n(a) Find the thickness of the layer for year 100, to 3 significant figures. [2]\n(b) Find the depth of the bottom of year 300, to 1 decimal place. [3]\n(c) Find the greatest depth that can be reached by counting layers in this model. [2]\n(d) Find the number of years represented by the top 80 m of ice. [4]\n(e) A team claims to have dated ice at a depth of 130 m by counting annual layers. Justify whether this is consistent with the model. [2]\n(f) Evaluate one weakness of the model for very deep ice. [2]",
+  "answer": "(a) 0.205 m\n(b) 56.4 m\n(c) 125 m\n(d) 511 years\n(e) Not consistent\n(f) Flow and folding",
+  "markScheme": "(a) BP1 (1): 0.25 × 0.998⁹⁹\nBP2 (1): 0.205 m\n(b) BP1 (1): S₃₀₀ = 0.25(1 − 0.998³⁰⁰) ÷ (1 − 0.998)\nBP2 (1): 0.998³⁰⁰ = 0.5485\nBP3 (1): 56.4 m\n(c) BP1 (1): S∞ = 0.25 ÷ 0.002\nBP2 (1): 125 m\n(d) BP1 (1): 125(1 − 0.998ⁿ) = 80\nBP2 (1): 0.998ⁿ = 0.36\nBP3 (1): n = ln 0.36 ÷ ln 0.998 = 510.3\nBP4 (1): 511 years\n(e) BP1 (1): Maximum depth is 125 m\nBP2 (1): 130 m exceeds it, so not consistent (the model would need a different thinning ratio)\n(f) BP1 (1): Real thinning depends on flow and pressure, not a constant ratio\nBP2 (1): Layers near bedrock are folded and cannot be counted",
+  "commandTerms": [
+   "Calculate",
+   "Evaluate",
+   "Justify"
+  ],
+  "criterion": "D",
+  "criteria": {
+   "D": 11,
+   "C": 4
+  },
+  "calculator": true,
+  "format": "D-REALLIFE",
+  "tags": [
+   "pp",
+   "D-REALLIFE",
+   "gc:orientation in space and time"
+  ]
+ },
+ {
+  "id": "EXT-PP-044",
+  "subject": "Extended Mathematics",
+  "topic": "Algebra",
+  "subtopic": "D-REALLIFE",
+  "difficulty": "HARD",
+  "qType": "STRUCTURED",
+  "maxMarks": 16,
+  "title": "Algebra: A regional airline schedules x short-haul flights and y long-haul flig",
+  "text": "A regional airline schedules x short-haul flights and y long-haul flights each week. A short-haul flight uses 3 crew units and a long-haul flight uses 7 crew units. In total there are at most 88 crew units available, at most 20 aircraft slots, and the airline must run at least 4 long-haul flights to keep a route licence. Each short-haul flight earns a profit of 3100 dollars and each long-haul flight earns 5200 dollars.\n\n(a) Write three inequalities (besides x ≥ 0) for the crew units, aircraft slots and licence requirement. [3]\n(b) Show that the lines 3x + 7y = 88 and x + y = 20 intersect at (13, 7). [3]\n(c) The feasible region has corners at (0, 4), (16, 4), (13, 7) and (0, 12.57). Show that (16, 4) satisfies all constraints and find the profit at (0, 4), (16, 4) and (13, 7). [4]\n(d) At (0, 12.57) only whole flights are possible. Find the profit for 12 long-haul flights and no short-haul flights, and state the best of all the schedules. [3]\n(e) State what x = 13 and y = 7 mean for the airline. [1]\n(f) Crew units fall to 80 while all else stays the same. Justify whether (13, 7) is still possible. [2]",
+  "answer": "(a) 3x + 7y ≤ 88; x + y ≤ 20; y ≥ 4\n(b) (13, 7)\n(c) 20800, 70400, 76700\n(d) best (13, 7): 76700\n(e) 13 and 7\n(f) Not possible",
+  "markScheme": "(a) BP1 (1): 3x + 7y ≤ 88\nBP2 (1): x + y ≤ 20\nBP3 (1): y ≥ 4\n(b) BP1 (1): Substitute x = 20 − y: 60 − 3y + 7y = 88\nBP2 (1): y = 7\nBP3 (1): x = 13\n(c) BP1 (1): (16, 4): 48 + 28 = 76 ≤ 88 and 20 ≤ 20\nBP2 (1): (0, 4): 20800\nBP3 (1): (16, 4): 70400\nBP4 (1): (13, 7): 76700\n(d) BP1 (1): y = 12: 3(0) + 84 = 84 ≤ 88\nBP2 (1): Profit 62400\nBP3 (1): Best is (13, 7) with 76700 dollars\n(e) BP1 (1): 13 short-haul and 7 long-haul flights per week\n(f) BP1 (1): 3 × 13 + 7 × 7 = 88\nBP2 (1): 88 > 80, so it is not possible",
+  "commandTerms": [
+   "Calculate",
+   "Formulate",
+   "Interpret",
+   "Justify",
+   "Show that"
+  ],
+  "criterion": "D",
+  "criteria": {
+   "D": 14,
+   "C": 2
+  },
+  "calculator": true,
+  "format": "D-REALLIFE",
+  "tags": [
+   "pp",
+   "D-REALLIFE",
+   "gc:orientation in space and time"
+  ]
+ },
+ {
+  "id": "EXT-PP-045",
+  "subject": "Extended Mathematics",
+  "topic": "Geometry and trigonometry",
+  "subtopic": "D-REALLIFE",
+  "difficulty": "HARD",
+  "qType": "STRUCTURED",
+  "maxMarks": 15,
+  "title": "Geometry and trigonometry: A city council builds a model of a covered market hall for a planning ",
+  "text": "A city council builds a model of a covered market hall for a planning exhibition. The real roof covers 13 500 m² and the roof of the model has area 540 cm². The model hall holds 480 cm³ of water. The model's tallest point is 1.2 cm above its base.\n\n(a) Show that the area scale factor is 250 000 and hence that the length scale is 1 : 500. [3]\n(b) Find the real height of the tallest point in metres. [2]\n(c) Find the real internal volume in m³. [3]\n(d) Show that the mean internal height of the hall is about 4.4 m. [2]\n(e) The model has windows of total area 90 cm². Find the real window area in m². [2]\n(f) For a public display, a 1 : 200 model is proposed on a square board of side 60 cm. Justify whether the roof area fits on the board. [3]",
+  "answer": "(a) 1 : 500\n(b) 6 m\n(c) 60 000 m³\n(d) 4.44 m\n(e) 2250 m²\n(f) Area fits (3375 < 3600)",
+  "markScheme": "(a) BP1 (1): 13 500 m² = 1.35 × 10⁸ cm²\nBP2 (1): 1.35 × 10⁸ ÷ 540 = 250 000\nBP3 (1): √250 000 = 500, so 1 : 500\n(b) BP1 (1): 1.2 × 500 = 600 cm\nBP2 (1): 6 m\n(c) BP1 (1): Volume scale factor 500³ = 1.25 × 10⁸\nBP2 (1): 480 × 1.25 × 10⁸ = 6 × 10¹⁰ cm³\nBP3 (1): 60 000 m³\n(d) BP1 (1): Mean height = volume ÷ floor area = 60 000 ÷ 13 500\nBP2 (1): 4.44 m\n(e) BP1 (1): 90 × 250 000 = 2.25 × 10⁷ cm²\nBP2 (1): 2250 m²\n(f) BP1 (1): Area scale factor 200² = 40 000\nBP2 (1): 1.35 × 10⁸ ÷ 40 000 = 3375 cm²\nBP3 (1): Board area 3600 cm² > 3375 cm², so it can fit if the roof shape allows",
+  "commandTerms": [
+   "Calculate",
+   "Justify",
+   "Show that"
+  ],
+  "criterion": "D",
+  "criteria": {
+   "D": 12,
+   "C": 3
+  },
+  "calculator": true,
+  "format": "D-REALLIFE",
+  "tags": [
+   "pp",
+   "D-REALLIFE",
+   "gc:orientation in space and time"
+  ]
+ }
+]

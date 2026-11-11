@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Atlas · Midnight Current concept</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter+Tight:wght@300;400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/atlas-ui.css">
+<link rel="stylesheet" href="assets/atlas-lux.css">
+<script>
+window.ATLAS = {
+  portal: "landing", label: "Atlas", home: "home",
+  nav: [ { label: "Concepts", page: "home" }, { label: "Landing", href: "landing.html" }, { label: "Student", href: "student.html" }, { label: "Teacher", href: "teacher.html" }, { label: "School", href: "institution.html" }, { label: "Admin", href: "admin.html" } ]
+};
+</script>
+<style>.pal{display:grid;grid-template-columns:repeat(5,1fr);gap:10px}.pal i{display:block;aspect-ratio:1;border-radius:18px;position:relative}.pal i b{position:absolute;left:10px;bottom:8px;font:500 .62rem var(--mono);letter-spacing:.08em;text-transform:uppercase}</style>
+</head>
+<body>
+<main class="app"><div class="wrap">
+<section class="page" data-page="home" data-title="Midnight Current">
+  <div class="head"><div><span class="eyebrow">UI concept · draft 1</span><h1 class="words">Midnight <em>Current.</em></h1><p>A full redesign of Atlas drawn from your three reference videos: fluted-glass light beams, a light serif voice with one italic word, mono captions, particle-orb Pip, big flat stat blocks. The live app is untouched.</p></div></div>
+
+  <div class="grid g3" style="margin-bottom:16px">
+    <a href="landing.html" class="card lift rv"><span class="badge b">Public</span><h3 style="margin:14px 0 6px">Landing &amp; auth</h3><p class="muted">Home, trial, pricing, about, sign in, sign up, 3-step onboarding, terms, privacy.</p><span class="btn plain sm" style="padding:0;margin-top:12px">Open <span class="arr">→</span></span></a>
+    <a href="student.html" class="card lift rv"><span class="badge p">Portal</span><h3 style="margin:14px 0 6px">Student</h3><p class="muted">19 pages: today, subjects, question bank, practice test, flashcards, Pip, coursework, personal project, plan, profile…</p><span class="btn plain sm" style="padding:0;margin-top:12px">Open <span class="arr">→</span></span></a>
+    <a href="teacher.html" class="card lift rv"><span class="badge o">Portal</span><h3 style="margin:14px 0 6px">Teacher</h3><p class="muted">Dashboard, classrooms with students, assignments, gradebook, attendance, schedule; library, coursework, results, analytics.</p><span class="btn plain sm" style="padding:0;margin-top:12px">Open <span class="arr">→</span></span></a>
+    <a href="institution.html" class="card lift rv"><span class="badge g">Portal</span><h3 style="margin:14px 0 6px">School</h3><p class="muted">Overview, students, teachers, classrooms, reports, billing.</p><span class="btn plain sm" style="padding:0;margin-top:12px">Open <span class="arr">→</span></span></a>
+    <a href="admin.html" class="card lift rv"><span class="badge b">Portal</span><h3 style="margin:14px 0 6px">Admin</h3><p class="muted">Overview, users, institutions, subjects, questions, exemplars, media, subscriptions, paywall, analytics, consultancy, settings.</p><span class="btn plain sm" style="padding:0;margin-top:12px">Open <span class="arr">→</span></span></a>
+    <div class="card fill-orange rv" style="display:flex;flex-direction:column;justify-content:space-between"><span class="eyebrow">Try this</span><p style="font-weight:500;font-size:1.05rem">Hover the nav pill, press <kbd style="color:inherit">Ctrl K</kbd> in a portal, flip a flashcard, and toggle the palette with the sun icon.</p></div>
+  </div>
+
+  <div class="sec" style="padding-bottom:30px"><div class="sec-head rv"><span class="eyebrow">Palette decision</span><h2>Two options, <em>one pick.</em></h2></div>
+    <div class="grid g2">
+      <div class="card glow rv"><div class="row" style="justify-content:space-between"><h3>A · Midnight, blue, pink</h3><span class="badge g">Picked</span></div>
+        <div class="pal" style="margin:16px 0"><i style="background:#02070a;border:1px solid var(--line-2)"><b style="color:#fff">#02070A</b></i><i style="background:#0297de"><b style="color:#fff">#0297DE</b></i><i style="background:#d83995"><b style="color:#fff">#D83995</b></i><i style="background:#ff7a3d"><b style="color:#1a0a02">#FF7A3D</b></i><i style="background:#eaf4fa"><b style="color:#02070a">#EAF4FA</b></i></div>
+        <p class="muted">Light has somewhere to <em style="font-style:normal;color:var(--ink)">come from</em>. The beams, orb and glass in your references only work on a dark floor, and blue and pink glow instead of just filling. Orange lands as a spark on a single bar or number. Easier on the eyes for long revision sessions, and the pink-to-blue gradient gives Atlas its own recognisable edge.</p></div>
+      <div class="card rv"><div class="row" style="justify-content:space-between"><h3>B · White, blue, pink</h3><span class="badge b">Included as a toggle</span></div>
+        <div class="pal" style="margin:16px 0"><i style="background:#f3f8fc;border:1px solid var(--line-2)"><b style="color:#04101a">#F3F8FC</b></i><i style="background:#0a86d6"><b style="color:#fff">#0A86D6</b></i><i style="background:#d83995"><b style="color:#fff">#D83995</b></i><i style="background:#ff7a3d"><b style="color:#1a0a02">#FF7A3D</b></i><i style="background:#04101a"><b style="color:#fff">#04101A</b></i></div>
+        <p class="muted">Closer to the Pelmatech reference: bright, clean, friendly, and better in a sunny classroom or when printing. The cost: glow effects flatten and pink gets loud on white. It works well as a daytime mode, so I kept it one tap away rather than choosing it as the default.</p></div>
+    </div>
+  </div>
+
+  <div class="sec" style="padding-top:30px"><div class="sec-head rv"><span class="eyebrow">What came from where</span><h2>Taken from the <em>videos.</em></h2></div>
+    <div class="grid g3">
+      <div class="card rv"><span class="mono">Reference 1 · FluxEdit / Pelmatech</span><ul class="list" style="margin-top:8px"><li>Fluted-glass beams rising from the floor</li><li>Floating glass nav pill</li><li>Serif headline with one italic word</li></ul></div>
+      <div class="card rv"><span class="mono">Reference 2 · Vesper</span><ul class="list" style="margin-top:8px"><li>Particle orb, now Pip himself</li><li>Mono micro-captions</li><li>Scroll-told, one idea per screen</li></ul></div>
+      <div class="card rv"><span class="mono">Reference 3 · Motion reel</span><ul class="list" style="margin-top:8px"><li>Kinetic outline-type marquees</li><li>Big flat blue, pink and orange blocks</li><li>Huge stats with orange bars</li></ul></div>
+    </div>
+  </div>
+  <p class="tiny">All names, numbers and results are illustrative. Fonts load from Google Fonts, so open with an internet connection.</p>
+</section>
+</div></main>
+<script src="assets/atlas-ui.js"></script>
+<script src="assets/atlas-lux.js"></script>
+</body>
+</html>

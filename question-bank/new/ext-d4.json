@@ -1,0 +1,1374 @@
+[
+ {
+  "id": "EXT-PP-001",
+  "subject": "Extended Mathematics",
+  "topic": "Number",
+  "subtopic": "D-REALLIFE",
+  "difficulty": "EASY",
+  "qType": "STRUCTURED",
+  "maxMarks": 16,
+  "title": "Number: A cooperative in Brazil ships 320 bags of green coffee, each of mass 6",
+  "text": "A cooperative in Brazil ships 320 bags of green coffee, each of mass 60 kg, in a single container from the port of Santos to Rotterdam. The ship travels 9 800 km at an average speed of 20 km/h. Shipping the container costs 4 350 US dollars (USD). The importer pays 6.40 USD per kilogram of coffee, of which the farmers receive 1.85 USD.\n\n(a) Calculate the total mass of coffee in the container, in kilograms. [1]\n(b) Write your answer to part (a) in standard form. [1]\n(c) Calculate the time taken for the voyage, in hours. [2]\n(d) Convert your answer to part (c) to days, correct to 1 decimal place. [1]\n(e) Calculate the shipping cost per kilogram of coffee, in cents, correct to 2 significant figures. [2]\n(f) Calculate the percentage of the 6.40 USD price that the farmers receive, correct to 1 decimal place. [2]\n(g) The ship produces 12 g of CO₂ for every tonne of cargo carried for 1 km. Calculate the CO₂ produced by this container's journey. Give your answer in grams in standard form, correct to 3 significant figures. [3]\n(h) A trader claims, \"Shipping costs are the main reason farmers receive such a small share of the price.\" Justify whether the data supports this claim. [4]",
+  "answer": "(a) 19200 kg\n(b) 1.92 × 10⁴ kg\n(c) 490 h\n(d) 20.4 days\n(e) 23 cents\n(f) 28.9%\n(g) 2.26 × 10⁶ g\n(h) Claim not supported",
+  "markScheme": "(a) BP1 (1): 320 × 60 = 19200 kg\n(b) BP1 (1): 1.92 × 10⁴ kg\n(c) BP1 (1): time = distance ÷ speed = 9 800 ÷ 20\nBP2 (1): 490 hours\n(d) BP1 (1): 490 ÷ 24 = 20.4 days\n(e) BP1 (1): 4 350 ÷ 19200 = 0.2266 USD\nBP2 (1): 22.66 cents ≈ 23 cents\n(f) BP1 (1): 1.85 ÷ 6.40 × 100\nBP2 (1): 28.9%\n(g) BP1 (1): Mass = 19.2 tonnes\nBP2 (1): 19.2 × 9 800 × 12 = 2,257,920 g\nBP3 (1): 2.26 × 10⁶ g\n(h) BP1 (1): Money not going to farmers = 6.40 − 1.85 = 4.55 USD per kg\nBP2 (1): Shipping is about 0.23 USD per kg\nBP3 (1): Shipping is only about 5% of the gap\nBP4 (1): Conclusion: claim not supported; other costs/profits (roasting, retail, margins) account for most of the gap",
+  "commandTerms": [
+   "Calculate",
+   "Justify",
+   "Write"
+  ],
+  "criterion": "D",
+  "criteria": {
+   "D": 12,
+   "C": 4
+  },
+  "calculator": true,
+  "format": "D-REALLIFE",
+  "tags": [
+   "pp",
+   "D-REALLIFE",
+   "gc:globalization and sustainability"
+  ]
+ },
+ {
+  "id": "EXT-PP-002",
+  "subject": "Extended Mathematics",
+  "topic": "Number",
+  "subtopic": "D-REALLIFE",
+  "difficulty": "EASY",
+  "qType": "STRUCTURED",
+  "maxMarks": 15,
+  "title": "Number: In 2023 the residents of the town of Tamarin used 400 tonnes of alumin",
+  "text": "In 2023 the residents of the town of Tamarin used 400 tonnes of aluminium cans, and 62% of this metal was collected for recycling. Making one tonne of new aluminium takes 14 000 kWh of energy, but making one tonne from recycled cans uses only 5% of that energy. The council wants to raise the recycling rate to 80%.\n\n(a) Calculate the mass of aluminium recycled in 2023. [2]\n(b) Calculate the energy needed to make this mass of aluminium from new material. Give your answer in standard form. [2]\n(c) Calculate the energy saved by recycling this mass of aluminium rather than making it new. [2]\n(d) A household uses 3 600 kWh of electricity per year. Find how many households could be supplied for a year with the energy in part (c), to the nearest whole number. [2]\n(e) Calculate how many extra tonnes must be recycled each year to reach the 80% target. [2]\n(f) The council predicts the recycling rate will rise by 3 percentage points each year after 2023. Find the number of years needed to reach at least 80%. [3]\n(g) Explain why the council's model 62 + 3n cannot be used for many years into the future. [2]",
+  "answer": "(a) 248 tonnes\n(b) 3.472 × 10⁶ kWh\n(c) 3,298,400 kWh\n(d) 916\n(e) 72 tonnes\n(f) 6 years\n(g) Exceeds 100%",
+  "markScheme": "(a) BP1 (1): 0.62 × 400\nBP2 (1): 248 tonnes\n(b) BP1 (1): 248 × 14 000 = 3,472,000 kWh\nBP2 (1): 3.472 × 10⁶ kWh\n(c) BP1 (1): Saving is 95% of the energy\nBP2 (1): 0.95 × 3,472,000 = 3,298,400 kWh\n(d) BP1 (1): 3,298,400 ÷ 3 600\nBP2 (1): 916 households\n(e) BP1 (1): 0.8 × 400 = 320 tonnes\nBP2 (1): 320 − 248 = 72 tonnes\n(f) BP1 (1): 62 + 3n ≥ 80\nBP2 (1): n ≥ 6\nBP3 (1): 6 years\n(g) BP1 (1): For n = 13 the model gives 101%\nBP2 (1): A rate cannot exceed 100%, so the model is only valid up to n = 12",
+  "commandTerms": [
+   "Calculate",
+   "Explain"
+  ],
+  "criterion": "D",
+  "criteria": {
+   "D": 13,
+   "C": 2
+  },
+  "calculator": true,
+  "format": "D-REALLIFE",
+  "tags": [
+   "pp",
+   "D-REALLIFE",
+   "gc:globalization and sustainability"
+  ]
+ },
+ {
+  "id": "EXT-PP-003",
+  "subject": "Extended Mathematics",
+  "topic": "Statistics and probability",
+  "subtopic": "D-REALLIFE",
+  "difficulty": "EASY",
+  "qType": "STRUCTURED",
+  "maxMarks": 15,
+  "title": "Statistics and probability: A garment factory in Dhaka employs 11 workers on one production line. ",
+  "text": "A garment factory in Dhaka employs 11 workers on one production line. Their monthly wages, in US dollars (USD), are: 118, 125, 130, 130, 135, 140, 142, 150, 155, 160, 390. The highest wage belongs to the line supervisor. A local charity says a living wage in Dhaka is 200 USD per month.\n\n(a) Write down the modal wage. [1]\n(b) Find the median wage. [1]\n(c) Calculate the mean wage, correct to 1 decimal place. [2]\n(d) Find the range of the wages. [1]\n(e) Calculate the percentage of the workers who earn less than the living wage, correct to 1 decimal place. [2]\n(f) The factory owner advertises the mean wage. Justify whether the mean or the median gives a fairer picture of what a typical worker earns. [3]\n(g) The union asks for a flat rise of 20 USD for everyone. Show that this is a larger percentage rise for the worker on 118 USD than for the worker on 160 USD. [3]\n(h) Suggest one reason why a flat rise may be fairer to low-paid workers than a rise of 10% for everyone. [2]",
+  "answer": "(a) 130\n(b) 140\n(c) 161.4\n(d) 272\n(e) 90.9%\n(f) Median\n(g) 16.9% > 12.5%\n(h) Flat rise helps low-paid more",
+  "markScheme": "(a) BP1 (1): 130 USD\n(b) BP1 (1): 140 USD\n(c) BP1 (1): Sum = 1775\nBP2 (1): 1775 ÷ 11 = 161.4 USD\n(d) BP1 (1): 390 − 118 = 272 USD\n(e) BP1 (1): 10 of 11 workers\nBP2 (1): 90.9%\n(f) BP1 (1): Mean is pulled up by the supervisor's 390 USD (outlier)\nBP2 (1): Mean 161.4 is higher than 10 of the 11 workers' wages\nBP3 (1): Median 140 is more typical, so the median is fairer\n(g) BP1 (1): 20 ÷ 118 × 100 = 16.9%\nBP2 (1): 20 ÷ 160 × 100 = 12.5%\nBP3 (1): 16.9% > 12.5%\n(h) BP1 (1): 10% of a low wage gives a small amount\nBP2 (1): A flat rise gives all workers the same extra money, narrowing the gap",
+  "commandTerms": [
+   "Calculate",
+   "Justify",
+   "Show that",
+   "State",
+   "Suggest"
+  ],
+  "criterion": "D",
+  "criteria": {
+   "D": 10,
+   "C": 5
+  },
+  "calculator": true,
+  "format": "D-REALLIFE",
+  "tags": [
+   "pp",
+   "D-REALLIFE",
+   "gc:fairness and development"
+  ]
+ },
+ {
+  "id": "EXT-PP-004",
+  "subject": "Extended Mathematics",
+  "topic": "Algebra",
+  "subtopic": "D-REALLIFE",
+  "difficulty": "EASY",
+  "qType": "STRUCTURED",
+  "maxMarks": 16,
+  "title": "Algebra: In a settlement outside Kisumu, households can buy water from a commun",
+  "text": "In a settlement outside Kisumu, households can buy water from a community kiosk or from a vendor carrying jerrycans. The kiosk charges a fixed monthly fee of 4 USD plus 0.50 USD for every 100 litres. The vendor charges 1.20 USD for every 100 litres with no fixed fee. Let x be the volume of water used in a month, measured in units of 100 litres.\n\n(a) Calculate the monthly cost at the kiosk and with the vendor for 12 units (1 200 litres). [2]\n(b) Write expressions for the monthly cost, K at the kiosk and V with the vendor, in terms of x. [2]\n(c) Solve 4 + 0.5x = 1.2x and interpret your solution in litres, correct to the nearest 10 litres. [3]\n(d) State what the gradient 0.5 means in the kiosk cost model. [1]\n(e) A household of 6 people uses 25 litres per person per day for 30 days. Calculate the monthly saving from using the kiosk instead of the vendor. [3]\n(f) The council's guideline says that water should cost no more than 3% of household income. A household earns 90 USD per month and uses the kiosk for 4 500 litres. Justify whether the guideline is met. [3]\n(g) Suggest one way the council could make kiosk water more affordable for low-income households. [2]",
+  "answer": "(a) 10 USD; 14.40 USD\n(b) K = 4 + 0.5x; V = 1.2x\n(c) About 570 litres\n(d) 0.50 USD per 100 L\n(e) 27.5 USD\n(f) Not met\n(g) Subsidy / lower fee",
+  "markScheme": "(a) BP1 (1): Kiosk: 4 + 0.5 × 12 = 10 USD\nBP2 (1): Vendor: 1.2 × 12 = 14.4 USD\n(b) BP1 (1): K = 4 + 0.5x\nBP2 (1): V = 1.2x\n(c) BP1 (1): 0.7x = 4\nBP2 (1): x = 5.71\nBP3 (1): About 570 litres: above this the kiosk is cheaper\n(d) BP1 (1): Cost in USD of each extra 100 litres\n(e) BP1 (1): Use = 4 500 L = 45 units\nBP2 (1): Kiosk 26.5 USD, vendor 54 USD\nBP3 (1): Saving 27.5 USD\n(f) BP1 (1): 3% of 90 = 2.70 USD\nBP2 (1): Kiosk cost 26.5 USD is 29.4% of income\nBP3 (1): Guideline not met because 29.4% is far above 3%\n(g) BP1 (1): A practical measure, e.g. subsidised first block of water / lower fixed fee\nBP2 (1): Linked to reducing the cost as a share of income",
+  "commandTerms": [
+   "Calculate",
+   "Explain",
+   "Justify",
+   "Suggest",
+   "Write"
+  ],
+  "criterion": "D",
+  "criteria": {
+   "D": 11,
+   "C": 5
+  },
+  "calculator": true,
+  "format": "D-REALLIFE",
+  "tags": [
+   "pp",
+   "D-REALLIFE",
+   "gc:fairness and development"
+  ]
+ },
+ {
+  "id": "EXT-PP-005",
+  "subject": "Extended Mathematics",
+  "topic": "Number",
+  "subtopic": "D-REALLIFE",
+  "difficulty": "EASY",
+  "qType": "STRUCTURED",
+  "maxMarks": 15,
+  "title": "Number: Rahul works in an office 18 km from his home and travels to work 5 day",
+  "text": "Rahul works in an office 18 km from his home and travels to work 5 days a week for 46 weeks each year, making a return journey every working day. A transport agency (illustrative figures) gives the carbon emissions per passenger for each kilometre: car 170 g, bus 68 g, train 41 g. A single tree absorbs about 21 kg of CO₂ per year. A return day ticket costs 3.10 USD by bus and 6.40 USD by train.\n\n(a) Calculate the distance Rahul travels to work and back in one year. [2]\n(b) Calculate the CO₂ produced in one year if he drives, in kilograms. [2]\n(c) Write the amount of CO₂ in part (b) in grams in standard form. [1]\n(d) Calculate how much CO₂ Rahul would save in a year by taking the bus instead of driving. [2]\n(e) Express the saving in part (d) as a percentage of the car emissions. [2]\n(f) Find the least number of trees needed to absorb the CO₂ saved in part (d) in one year. [2]\n(g) Rahul says, \"The train costs more, so the bus is the better choice for the environment per dollar.\" Justify whether this is correct, using the cost of each extra kilogram of CO₂ saved by the train compared with the bus (230 working days). [4]",
+  "answer": "(a) 8280 km\n(b) 1407.6 kg\n(c) 1.4076 × 10⁶ g\n(d) 844.56 kg\n(e) 60%\n(f) 41\n(g) Judgement with figures",
+  "markScheme": "(a) BP1 (1): 18 × 2 × 5 × 46\nBP2 (1): 8280 km\n(b) BP1 (1): 8280 × 170 = 1,407,600 g\nBP2 (1): 1407.6 kg\n(c) BP1 (1): 1.4076 × 10⁶ g\n(d) BP1 (1): Bus: 563.04 kg\nBP2 (1): Saving = 1407.6 − 563.04 = 844.56 kg\n(e) BP1 (1): 844.56 ÷ 1407.6 × 100\nBP2 (1): 60%\n(f) BP1 (1): 844.56 ÷ 21 = 40.2\nBP2 (1): 41 trees\n(g) BP1 (1): Train emissions 339.48 kg, so extra saving over bus 223.56 kg\nBP2 (1): Extra ticket cost (6.40 − 3.10) × 230 = 759 USD\nBP3 (1): 759 ÷ 223.56 = 3.40 USD per extra kg\nBP4 (1): A valid judgement using the figure, e.g. bus gives large saving at no extra cost, train adds saving at a high cost per kg; accept either choice if justified",
+  "commandTerms": [
+   "Calculate",
+   "Justify",
+   "Write"
+  ],
+  "criterion": "D",
+  "criteria": {
+   "D": 11,
+   "C": 4
+  },
+  "calculator": true,
+  "format": "D-REALLIFE",
+  "tags": [
+   "pp",
+   "D-REALLIFE",
+   "gc:globalization and sustainability"
+  ]
+ },
+ {
+  "id": "EXT-PP-006",
+  "subject": "Extended Mathematics",
+  "topic": "Statistics and probability",
+  "subtopic": "D-REALLIFE",
+  "difficulty": "EASY",
+  "qType": "STRUCTURED",
+  "maxMarks": 15,
+  "title": "Statistics and probability: A school canteen in Nairobi weighs the food left on plates at the end ",
+  "text": "A school canteen in Nairobi weighs the food left on plates at the end of each school day. The waste for one week was: Monday 42 kg, Tuesday 35 kg, Wednesday 28 kg, Thursday 31 kg, Friday 54 kg. The canteen prepares 400 meals each day. Disposing of waste costs 1.35 USD per kilogram.\n\n(a) Calculate the total mass of food waste for the week. [1]\n(b) Calculate the mean daily waste. [1]\n(c) Calculate Friday's waste as a percentage of the week's total, correct to 1 decimal place. [2]\n(d) Calculate the mean mass of waste per meal on Monday, in grams. [2]\n(e) The canteen aims to cut weekly waste by 15%. Calculate the target mass of waste for a week. [2]\n(f) Assuming every week of the 38-week school year is like this one, calculate the yearly disposal cost. [2]\n(g) A pie chart shows each day's share of the week's waste. Calculate the angle for Friday, correct to the nearest degree. [2]\n(h) Suggest a reason, linked to the data, for the high waste on Friday, and one action the canteen could take. [3]",
+  "answer": "(a) 190\n(b) 38\n(c) 28.4%\n(d) 105 g\n(e) 161.5 kg\n(f) 9747.00 USD\n(g) 102°\n(h) Reason and action",
+  "markScheme": "(a) BP1 (1): 190 kg\n(b) BP1 (1): 38 kg\n(c) BP1 (1): 54 ÷ 190 × 100\nBP2 (1): 28.4%\n(d) BP1 (1): 42 000 ÷ 400\nBP2 (1): 105 g\n(e) BP1 (1): 0.85 × 190\nBP2 (1): 161.5 kg\n(f) BP1 (1): 190 × 1.35 = 256.50 USD per week\nBP2 (1): 9747.00 USD\n(g) BP1 (1): 54 ÷ 190 × 360\nBP2 (1): 102°\n(h) BP1 (1): Friday is 54 kg, well above the daily mean of 38 kg\nBP2 (1): A plausible reason, e.g. students prefer the menu less / end-of-week appetite / too large portions\nBP3 (1): A realistic action that targets that cause",
+  "commandTerms": [
+   "Calculate",
+   "Suggest"
+  ],
+  "criterion": "D",
+  "criteria": {
+   "D": 12,
+   "C": 3
+  },
+  "calculator": true,
+  "format": "D-REALLIFE",
+  "tags": [
+   "pp",
+   "D-REALLIFE",
+   "gc:globalization and sustainability"
+  ]
+ },
+ {
+  "id": "EXT-PP-007",
+  "subject": "Extended Mathematics",
+  "topic": "Number",
+  "subtopic": "D-REALLIFE",
+  "difficulty": "EASY",
+  "qType": "STRUCTURED",
+  "maxMarks": 16,
+  "title": "Number: Amina lives in a village in Bangladesh. She borrows 24 000 taka from a",
+  "text": "Amina lives in a village in Bangladesh. She borrows 24 000 taka from a microfinance group to buy a sewing machine. The group charges simple interest at 18% per year, and the loan and interest are repaid in equal weekly payments over 52 weeks. A second lender offers the same loan with compound interest at 1.4% per month for 12 months. With the machine, Amina expects to earn an extra 640 taka each week.\n\n(a) Calculate the interest Amina pays on the group loan. [2]\n(b) Calculate the amount of each weekly repayment, to the nearest taka. [2]\n(c) Calculate the total repaid on the second lender's loan after 12 months, to the nearest taka. [3]\n(d) Select which loan is cheaper: A the group loan, B the second lender's loan, C they cost exactly the same. Justify your choice. [2]\n(e) Calculate Amina's extra income per week after paying her weekly repayment to the group. [2]\n(f) Find the number of weeks Amina's extra income takes to equal the price of the machine. [2]\n(g) Amina's neighbour says, \"Borrowing for the machine is not worth the interest.\" Justify whether Amina should take the loan. [3]",
+  "answer": "(a) 4320 taka\n(b) 545 taka\n(c) 28357 taka\n(d) Compare totals\n(e) 95.38 taka\n(f) 38 weeks\n(g) Worthwhile",
+  "markScheme": "(a) BP1 (1): 24 000 × 0.18 × 1\nBP2 (1): 4320 taka\n(b) BP1 (1): Total 28320 taka\nBP2 (1): 28320 ÷ 52 = 544.62 ≈ 545 taka\n(c) BP1 (1): 24 000 × 1.014¹²\nBP2 (1): 28357.42\nBP3 (1): 28357 taka\n(d) BP1 (1): A. 28320 < 28357\nBP2 (1): Reference to the two totals compared\n(e) BP1 (1): 640 − 544.62\nBP2 (1): 95.38 taka\n(f) BP1 (1): 24 000 ÷ 640 = 37.5\nBP2 (1): 38 weeks\n(g) BP1 (1): Extra income covers repayments with 95 taka left each week\nBP2 (1): Machine pays for itself in under a year\nBP3 (1): Conclusion with a risk noted, e.g. income may not be as high as expected",
+  "commandTerms": [
+   "Calculate",
+   "Justify",
+   "Select"
+  ],
+  "criterion": "D",
+  "criteria": {
+   "D": 11,
+   "C": 5
+  },
+  "calculator": true,
+  "format": "D-REALLIFE",
+  "tags": [
+   "pp",
+   "D-REALLIFE",
+   "gc:fairness and development"
+  ]
+ },
+ {
+  "id": "EXT-PP-008",
+  "subject": "Extended Mathematics",
+  "topic": "Geometry and trigonometry",
+  "subtopic": "D-REALLIFE",
+  "difficulty": "EASY",
+  "qType": "STRUCTURED",
+  "maxMarks": 15,
+  "title": "Geometry and trigonometry: A school in Chennai plans to collect rainwater from a rectangular roof",
+  "text": "A school in Chennai plans to collect rainwater from a rectangular roof 25 m long and 12 m wide. The yearly rainfall is 640 mm and 80% of the rain falling on the roof can be collected. The water is stored in cylindrical tanks of radius 1.5 m and height 2.2 m. The school's 900 pupils each flush a toilet 3 times a day, using 6 litres per flush.\n\n(a) Calculate the area of the roof. [1]\n(b) Calculate the volume of rain falling on the roof in a year, in cubic metres. [2]\n(c) Calculate the volume of water that can be collected in a year. [1]\n(d) Calculate the volume of one tank, correct to 3 significant figures. [2]\n(e) Find the least number of tanks needed to store the whole year's collected water. [2]\n(f) Calculate the volume of water used for flushing in one day, in litres, and the number of days one full tank lasts, correct to 1 decimal place. [3]\n(g) Justify whether the collected water could supply the flushing for 190 school days, and suggest one change that would help. [4]",
+  "answer": "(a) 300 m²\n(b) 192 m³\n(c) 153.6 m³\n(d) 15.6 m³\n(e) 10\n(f) 16200 L; 1.0 days\n(g) Not enough",
+  "markScheme": "(a) BP1 (1): 25 × 12 = 300 m²\n(b) BP1 (1): 0.64 m of rain\nBP2 (1): 300 × 0.64 = 192 m³\n(c) BP1 (1): 0.8 × 192 = 153.6 m³\n(d) BP1 (1): V = πr²h = π × 1.5² × 2.2\nBP2 (1): 15.6 m³ = 15.6 m³\n(e) BP1 (1): 153.6 ÷ 15.55 = 9.88\nBP2 (1): 10 tanks\n(f) BP1 (1): 900 × 3 × 6 = 16200 litres\nBP2 (1): Tank holds 15551 litres\nBP3 (1): 1.0 days\n(g) BP1 (1): Needed: 16200 × 190 = 3,078,000 L = 3078 m³\nBP2 (1): Collected 153.6 m³ is much less than needed\nBP3 (1): Supplies only about 5% of the flushing, so another source is needed\nBP4 (1): A sensible suggestion, e.g. reuse greywater or fit low-flush cisterns",
+  "commandTerms": [
+   "Calculate",
+   "Justify"
+  ],
+  "criterion": "D",
+  "criteria": {
+   "D": 11,
+   "C": 4
+  },
+  "calculator": true,
+  "format": "D-REALLIFE",
+  "tags": [
+   "pp",
+   "D-REALLIFE",
+   "gc:globalization and sustainability"
+  ]
+ },
+ {
+  "id": "EXT-PP-009",
+  "subject": "Extended Mathematics",
+  "topic": "Number",
+  "subtopic": "D-REALLIFE",
+  "difficulty": "EASY",
+  "qType": "STRUCTURED",
+  "maxMarks": 15,
+  "title": "Number: A city in Colombia runs a bus rapid transit system. A single trip cost",
+  "text": "A city in Colombia runs a bus rapid transit system. A single trip costs 1.60 USD. A monthly pass costs 38 USD for unlimited trips. An annual pass costs the same as 11 monthly passes. Students receive 35% off the monthly pass. Last year the system carried 52 000 passengers per day and this year it carries 58 760.\n\n(a) Calculate the cost of 30 single trips in one month. [1]\n(b) Show that a monthly pass is cheaper than single trips only when a passenger makes 24 or more trips in a month. [2]\n(c) Calculate the cost of an annual pass and the percentage saved compared with paying for 12 monthly passes, correct to 1 decimal place. [3]\n(d) Calculate the price of a student monthly pass. [2]\n(e) Write an inequality, in terms of n trips, which shows when a monthly pass is cheaper than single trips, and solve it. [2]\n(f) Calculate the percentage increase in the number of passengers per day. [2]\n(g) Suggest and justify one fare policy that would encourage more commuters to leave their cars at home. [3]",
+  "answer": "(a) 48 USD\n(b) 24 trips\n(c) 418 USD; 8.3%\n(d) 24.70 USD\n(e) n > 23.75\n(f) 13%\n(g) Policy with reason",
+  "markScheme": "(a) BP1 (1): 30 × 1.60 = 48 USD\n(b) BP1 (1): 38 ÷ 1.60 = 23.75\nBP2 (1): 23 trips cost 36.80 and 24 trips cost 38.40, so 24 or more trips\n(c) BP1 (1): 11 × 38 = 418 USD\nBP2 (1): 12 × 38 = 456 USD, saving 38 USD\nBP3 (1): 38 ÷ 456 × 100 = 8.3%\n(d) BP1 (1): 0.65 × 38\nBP2 (1): 24.70 USD\n(e) BP1 (1): 38 < 1.6n\nBP2 (1): n > 23.75\n(f) BP1 (1): (58 760 − 52 000) ÷ 52 000 × 100\nBP2 (1): 13%\n(g) BP1 (1): States a specific policy (e.g. cheaper pass, free transfers)\nBP2 (1): Links to cost for a typical commuter using a figure from the stem\nBP3 (1): Explains how it reduces car use or congestion/emissions",
+  "commandTerms": [
+   "Calculate",
+   "Justify",
+   "Show that",
+   "Write"
+  ],
+  "criterion": "D",
+  "criteria": {
+   "D": 12,
+   "C": 3
+  },
+  "calculator": true,
+  "format": "D-REALLIFE",
+  "tags": [
+   "pp",
+   "D-REALLIFE",
+   "gc:globalization and sustainability"
+  ]
+ },
+ {
+  "id": "EXT-PP-010",
+  "subject": "Extended Mathematics",
+  "topic": "Statistics and probability",
+  "subtopic": "D-REALLIFE",
+  "difficulty": "EASY",
+  "qType": "STRUCTURED",
+  "maxMarks": 15,
+  "title": "Statistics and probability: A ministry of education in a Nepalese province records the number of s",
+  "text": "A ministry of education in a Nepalese province records the number of school-age children (aged 6 to 15) and the number enrolled in school in four districts.\nDistrict | A | B | C | D\nSchool-age children | 12 400 | 8 500 | 15 200 | 4 800\nEnrolled | 9 920 | 5 950 | 13 224 | 2 880\nThe ministry wants every district to reach at least 90% enrolment.\n\n(a) Calculate the percentage of school-age children enrolled in district B. [1]\n(b) Write the fraction of children enrolled in district D in its simplest form. [1]\n(c) Calculate the overall percentage enrolled across all four districts, correct to 1 decimal place. [3]\n(d) A child is chosen at random from all school-age children in the four districts. Find the probability that the child is not enrolled, correct to 3 significant figures. [2]\n(e) Calculate how many more children must enrol in district D to reach 90%. [2]\n(f) Each new classroom holds 45 pupils. Find the number of classrooms needed for the extra children in part (e). [2]\n(g) A planner says, \"District C needs the most help because it has the most children out of school.\" Comment on this claim using the table, and state which district should be given priority with your reason. [4]",
+  "answer": "(a) 70%\n(b) 3/5\n(c) 78.2%\n(d) 0.218\n(e) 1 440\n(f) 32\n(g) Claim false",
+  "markScheme": "(a) BP1 (1): 5 950 ÷ 8 500 × 100 = 70%\n(b) BP1 (1): 2 880 ÷ 4 800 = 3/5\n(c) BP1 (1): Total school-age 40900\nBP2 (1): Total enrolled 31974\nBP3 (1): 78.2%\n(d) BP1 (1): 8926 ÷ 40900\nBP2 (1): 0.218\n(e) BP1 (1): 0.9 × 4 800 = 4 320\nBP2 (1): 4 320 − 2 880 = 1 440\n(f) BP1 (1): 1 440 ÷ 45 = 32\nBP2 (1): 32 classrooms\n(g) BP1 (1): Not enrolled: C 1976, A 2480\nBP2 (1): A has more children out of school than C\nBP3 (1): Claim not supported; district D has the lowest enrolment rate of 60%, so rate and number should both be considered\nBP4 (1): A priority district stated with a reason from the data",
+  "commandTerms": [
+   "Calculate",
+   "Comment",
+   "Write"
+  ],
+  "criterion": "D",
+  "criteria": {
+   "D": 11,
+   "C": 4
+  },
+  "calculator": true,
+  "format": "D-REALLIFE",
+  "tags": [
+   "pp",
+   "D-REALLIFE",
+   "gc:fairness and development"
+  ]
+ },
+ {
+  "id": "EXT-PP-011",
+  "subject": "Extended Mathematics",
+  "topic": "Algebra",
+  "subtopic": "D-REALLIFE",
+  "difficulty": "EASY",
+  "qType": "STRUCTURED",
+  "maxMarks": 15,
+  "title": "Algebra: In a village in northern Uganda, families light their homes with keros",
+  "text": "In a village in northern Uganda, families light their homes with kerosene lamps. A lamp burns 0.04 litres of kerosene each night and kerosene costs 1.30 USD per litre. A solar lantern costs 18 USD to buy, has no running costs and lasts 3 years. Burning 1 litre of kerosene produces about 2.5 kg of CO₂. The village has 320 homes and one quarter of them use kerosene lamps.\n\n(a) Calculate the cost of kerosene for one family in a year of 365 nights. [2]\n(b) Write an expression for the total kerosene cost K after d nights and solve K = 18 to find after how many nights the solar lantern becomes cheaper. [3]\n(c) Calculate how much a family saves over the 3-year life of the lantern. [2]\n(d) Calculate the CO₂ produced by one lamp in a year, in kilograms. [2]\n(e) Calculate the CO₂ per year avoided if all kerosene homes in the village switch to solar lanterns. Give your answer in tonnes. [2]\n(f) A family earns 2 USD per day. Justify whether they can easily afford the lantern, and suggest a way to help them. [4]",
+  "answer": "(a) 18.98 USD\n(b) 347 nights\n(c) 38.94 USD\n(d) 36.5 kg\n(e) 2.92 tonnes\n(f) Upfront cost barrier",
+  "markScheme": "(a) BP1 (1): 0.04 × 365 × 1.30\nBP2 (1): 18.98 USD\n(b) BP1 (1): K = 0.052d\nBP2 (1): d = 18 ÷ 0.052 = 346.2\nBP3 (1): 347 nights\n(c) BP1 (1): 3 × 18.98 = 56.94 USD\nBP2 (1): 38.94 USD\n(d) BP1 (1): 14.6 litres per year\nBP2 (1): 36.5 kg\n(e) BP1 (1): 320 ÷ 4 = 80 homes\nBP2 (1): 80 × 36.5 = 2920 kg = 2.92 tonnes\n(f) BP1 (1): Lantern costs 9 days of income\nBP2 (1): Pays for itself within a year, but 18 USD upfront is hard to find at once\nBP3 (1): A realistic scheme, e.g. weekly instalments or a microloan\nBP4 (1): Explains how the scheme overcomes the upfront cost",
+  "commandTerms": [
+   "Calculate",
+   "Justify",
+   "Write"
+  ],
+  "criterion": "D",
+  "criteria": {
+   "D": 11,
+   "C": 4
+  },
+  "calculator": true,
+  "format": "D-REALLIFE",
+  "tags": [
+   "pp",
+   "D-REALLIFE",
+   "gc:fairness and development"
+  ]
+ },
+ {
+  "id": "EXT-PP-012",
+  "subject": "Extended Mathematics",
+  "topic": "Algebra",
+  "subtopic": "D-REALLIFE",
+  "difficulty": "EASY",
+  "qType": "STRUCTURED",
+  "maxMarks": 15,
+  "title": "Algebra: A recycling plant in Prato, Italy sorts used clothing into reusable an",
+  "text": "A recycling plant in Prato, Italy sorts used clothing into reusable and recyclable fabric. Each month its fixed costs are 5 600 euros and sorting costs a further 35 euros per tonne. The sorted fabric is sold for 110 euros per tonne. The plant can sort at most 150 tonnes per month. Let t be the number of tonnes sorted and sold in a month.\n\n(a) Write an expression for the total monthly cost C and for the monthly revenue R. [2]\n(b) Calculate the profit in a month when 80 tonnes are sorted. [3]\n(c) Show that the profit is P = 75t − 5 600 and find the least whole number of tonnes needed to avoid a loss. [3]\n(d) Explain what the number 35 means in this context. [1]\n(e) Find the maximum possible monthly profit. [2]\n(f) A fall in clothing donations means only 60 tonnes arrive. Justify whether the plant should stay open, using the profit model and one non-financial factor. [4]",
+  "answer": "(a) C = 5600 + 35t; R = 110t\n(b) 400 euros\n(c) 75 tonnes\n(d) Variable cost per tonne\n(e) 5650 euros\n(f) Loss of 1 100",
+  "markScheme": "(a) BP1 (1): C = 5 600 + 35t\nBP2 (1): R = 110t\n(b) BP1 (1): C = 8 400 and R = 8 800\nBP2 (1): Profit = R − C\nBP3 (1): 400 euros\n(c) BP1 (1): 110t − (5 600 + 35t) = 75t − 5 600\nBP2 (1): 75t ≥ 5 600, t ≥ 74.67\nBP3 (1): 75 tonnes\n(d) BP1 (1): The cost in euros of sorting each extra tonne\n(e) BP1 (1): t = 150\nBP2 (1): 75 × 150 − 5 600 = 5650 euros\n(f) BP1 (1): P(60) = -1100 euros\nBP2 (1): This is a loss\nBP3 (1): Conclusion: not sustainable unless costs fall or donations rise; accept a valid argument weighing social/environmental benefit\nBP4 (1): One non-financial factor identified, e.g. jobs or landfill avoided",
+  "commandTerms": [
+   "Calculate",
+   "Explain",
+   "Justify",
+   "Write"
+  ],
+  "criterion": "D",
+  "criteria": {
+   "D": 11,
+   "C": 4
+  },
+  "calculator": true,
+  "format": "D-REALLIFE",
+  "tags": [
+   "pp",
+   "D-REALLIFE",
+   "gc:globalization and sustainability"
+  ]
+ },
+ {
+  "id": "EXT-PP-013",
+  "subject": "Extended Mathematics",
+  "topic": "Number",
+  "subtopic": "D-REALLIFE",
+  "difficulty": "EASY",
+  "qType": "STRUCTURED",
+  "maxMarks": 16,
+  "title": "Number: A 1 kg pack of bananas sells in a supermarket for 1.80 euros. The pric",
+  "text": "A 1 kg pack of bananas sells in a supermarket for 1.80 euros. The price is shared between the grower, the shipping company, the ripening depot and the supermarket in the ratio 3 : 2 : 3 : 10. A fair-trade scheme proposes to raise the grower's payment to 0.42 euros per pack, with the supermarket's share reduced so that the shelf price stays the same.\n\n(a) Calculate the total number of parts in the ratio and the value of one part. [2]\n(b) Calculate the amount the grower receives under the current ratio. [1]\n(c) Calculate the amount the supermarket currently receives. [1]\n(d) Calculate the percentage increase in the grower's payment under the fair-trade scheme. [2]\n(e) Calculate the supermarket's new amount and the percentage decrease in its share. [3]\n(f) Write the new ratio of grower : supermarket in its simplest form. [2]\n(g) The cooperative sells 90 000 kg of bananas a year. Calculate its extra income under the scheme. [2]\n(h) A supermarket manager says the scheme is unfair because it takes money from the supermarket. Justify a response using the figures. [3]",
+  "answer": "(a) 18 parts; 0.10 euros\n(b) 0.30 euros\n(c) 1.00 euros\n(d) 40%\n(e) 0.88 euros; 12%\n(f) 21 : 44\n(g) 10 800 euros\n(h) Fair",
+  "markScheme": "(a) BP1 (1): 3 + 2 + 3 + 10 = 18 parts\nBP2 (1): 1.80 ÷ 18 = 0.10 euros\n(b) BP1 (1): 3 × 0.10 = 0.30 euros\n(c) BP1 (1): 10 × 0.10 = 1.00 euros\n(d) BP1 (1): (0.42 − 0.30) ÷ 0.30 × 100\nBP2 (1): 40%\n(e) BP1 (1): Supermarket new = 1.00 − 0.12 = 0.88 euros\nBP2 (1): 0.12 ÷ 1.00 × 100\nBP3 (1): 12%\n(f) BP1 (1): 0.42 : 0.88 = 42 : 88\nBP2 (1): 21 : 44\n(g) BP1 (1): 90 000 × 0.12\nBP2 (1): 10 800 euros\n(h) BP1 (1): Supermarket still receives the largest share, 0.88 of 1.80 euros\nBP2 (1): Grower's gain of 0.12 euros is a 40% rise while supermarket's loss is 12%\nBP3 (1): Conclusion linked to fairness/development, e.g. grower's income is raised substantially at small cost to the retailer",
+  "commandTerms": [
+   "Calculate",
+   "Justify",
+   "Write"
+  ],
+  "criterion": "D",
+  "criteria": {
+   "D": 13,
+   "C": 3
+  },
+  "calculator": true,
+  "format": "D-REALLIFE",
+  "tags": [
+   "pp",
+   "D-REALLIFE",
+   "gc:fairness and development"
+  ]
+ },
+ {
+  "id": "EXT-PP-014",
+  "subject": "Extended Mathematics",
+  "topic": "Statistics and probability",
+  "subtopic": "D-REALLIFE",
+  "difficulty": "EASY",
+  "qType": "STRUCTURED",
+  "maxMarks": 15,
+  "title": "Statistics and probability: A researcher compares the mean number of years of schooling (x) with t",
+  "text": "A researcher compares the mean number of years of schooling (x) with the yearly income per person in thousands of US dollars (y) for eight regions. (Invented data.)\nRegion | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8\nYears of schooling x | 4.2 | 5.6 | 6.8 | 7.5 | 8.9 | 9.6 | 10.4 | 12.1\nIncome y (thousand USD) | 2.1 | 3.0 | 3.9 | 4.2 | 5.8 | 6.1 | 7.4 | 9.2\nThe line of best fit is y = 0.9x − 2.09.\n\n(a) Describe the type and strength of the correlation between x and y. [2]\n(b) Calculate the mean of x and the mean of y. [2]\n(c) Use the line of best fit to estimate the income when x = 11. [2]\n(d) Interpret the gradient of the line in this context. [2]\n(e) Region 4 has income 4.2. Find the difference between its actual income and the income predicted by the line. [2]\n(f) Explain why it would be unreliable to use the line to estimate income for x = 20. [2]\n(g) A student says, \"The data proves that building more schools makes a region richer.\" Comment on this claim. [3]",
+  "answer": "(a) Strong positive\n(b) 8.137; 5.213\n(c) 7.81\n(d) Income per extra year\n(e) 0.46\n(f) Extrapolation\n(g) Not proven",
+  "markScheme": "(a) BP1 (1): Positive correlation\nBP2 (1): Strong (points close to a line)\n(b) BP1 (1): x̄ = 8.137\nBP2 (1): ȳ = 5.213\n(c) BP1 (1): 0.9 × 11 − 2.09\nBP2 (1): 7.81 thousand USD\n(d) BP1 (1): Gradient 0.9\nBP2 (1): Each extra year of schooling is associated with about this many thousand USD more income\n(e) BP1 (1): Predicted = 4.66\nBP2 (1): Difference = 0.46 thousand USD\n(f) BP1 (1): 20 is far outside the data range 4.2 to 12.1 (extrapolation)\nBP2 (1): The relationship may not stay linear\n(g) BP1 (1): Correlation does not prove causation\nBP2 (1): Other factors, e.g. income may enable schooling, health, trade\nBP3 (1): Data from only 8 regions is a small sample",
+  "commandTerms": [
+   "Calculate",
+   "Comment",
+   "Describe",
+   "Explain"
+  ],
+  "criterion": "D",
+  "criteria": {
+   "D": 10,
+   "C": 5
+  },
+  "calculator": true,
+  "format": "D-REALLIFE",
+  "tags": [
+   "pp",
+   "D-REALLIFE",
+   "gc:fairness and development"
+  ]
+ },
+ {
+  "id": "EXT-PP-015",
+  "subject": "Extended Mathematics",
+  "topic": "Algebra",
+  "subtopic": "D-REALLIFE",
+  "difficulty": "EASY",
+  "qType": "STRUCTURED",
+  "maxMarks": 15,
+  "title": "Algebra: A city in the Netherlands offers two bike-share plans. Plan A charges ",
+  "text": "A city in the Netherlands offers two bike-share plans. Plan A charges 1 euro to unlock a bike and 0.15 euros per minute. Plan B charges 12 euros per month and 0.05 euros per minute with no unlock fee. Every ride a commuter makes lasts 10 minutes and replaces a 4 km car journey that would produce 170 g of CO₂ per kilometre. Let r be the number of rides in one month.\n\n(a) Calculate the cost of one 10-minute ride on Plan A. [1]\n(b) Write expressions in terms of r for the monthly cost of Plan A and of Plan B. [2]\n(c) A commuter makes 40 rides in a month. Calculate the cost on each plan. [2]\n(d) Solve 2.5r > 12 + 0.5r and state the smallest number of rides for which Plan B is cheaper, checking your answer by substitution. [4]\n(e) Calculate the CO₂ avoided in a month by a commuter making 40 such rides instead of car journeys. Give your answer in kg. [2]\n(f) A tourist expects to make 5 rides in a month. Justify which plan she should choose and state one other factor she might consider. [4]",
+  "answer": "(a) 2.50 euros\n(b) A = 2.5r; B = 12 + 0.5r\n(c) 100; 32\n(d) 7 rides\n(e) 27.2 kg\n(f) Plan A",
+  "markScheme": "(a) BP1 (1): 1 + 0.15 × 10 = 2.50 euros\n(b) BP1 (1): A = 2.5r\nBP2 (1): B = 12 + 0.5r\n(c) BP1 (1): A: 100 euros\nBP2 (1): B: 32 euros\n(d) BP1 (1): 2r > 12\nBP2 (1): r > 6\nBP3 (1): 7 rides\nBP4 (1): Check: r = 7 gives A = 17.5 and B = 15.5 euros, so B is cheaper\n(e) BP1 (1): 40 × 4 × 170 = 27 200 g\nBP2 (1): 27.2 kg\n(f) BP1 (1): Plan A: 12.5 euros\nBP2 (1): Plan B: 14.5 euros\nBP3 (1): Plan A is cheaper for 5 rides\nBP4 (1): Another factor, e.g. convenience of a monthly commitment, bike availability",
+  "commandTerms": [
+   "Calculate",
+   "Justify",
+   "Solve",
+   "Write"
+  ],
+  "criterion": "D",
+  "criteria": {
+   "D": 11,
+   "C": 4
+  },
+  "calculator": true,
+  "format": "D-REALLIFE",
+  "tags": [
+   "pp",
+   "D-REALLIFE",
+   "gc:globalization and sustainability"
+  ]
+ },
+ {
+  "id": "EXT-PP-016",
+  "subject": "Extended Mathematics",
+  "topic": "Functions and graphs",
+  "subtopic": "D-REALLIFE",
+  "difficulty": "MEDIUM",
+  "qType": "STRUCTURED",
+  "maxMarks": 16,
+  "title": "Functions and graphs: The container port of Mombasa handled 1.4 million twenty-foot containe",
+  "text": "The container port of Mombasa handled 1.4 million twenty-foot containers (TEU) in 2020. Port managers model the yearly throughput T million TEU, n years after 2020, by T = 1.4 × 1.045ⁿ. The port's quay can handle at most 2.2 million TEU a year, and building a new terminal takes 3 years.\n\n(a) Use the model to estimate the throughput in 2021 and in 2026, correct to 3 significant figures. [3]\n(b) State what the numbers 1.4 and 1.045 represent in the model. [2]\n(c) Calculate the percentage increase in throughput between 2020 and 2026, correct to 1 decimal place. [2]\n(d) Use trial and improvement (a table of values) to find the first year in which the throughput exceeds 2.0 million TEU. [3]\n(e) Find the first year in which the model predicts the throughput exceeds the quay capacity of 2.2 million TEU. [2]\n(f) The managers must decide on the new terminal early enough for it to be ready before capacity is exceeded. Justify the latest year in which the decision can be made, given the 3-year build time. [2]\n(g) Suggest one reason why throughput might not follow this model beyond 2030. [2]",
+  "answer": "(a) 1.46; 1.82\n(b) Initial value; 4.5% growth\n(c) 30.2%\n(d) 2029\n(e) 2031\n(f) 2028\n(g) Model limits",
+  "markScheme": "(a) BP1 (1): 2021: 1.4 × 1.045 = 1.463 ≈ 1.46\nBP2 (1): n = 6\nBP3 (1): 2026: 1.82 million TEU\n(b) BP1 (1): 1.4 is the throughput in 2020 in million TEU\nBP2 (1): 1.045 means throughput increases by 4.5% each year\n(c) BP1 (1): (1.8232 − 1.4) ÷ 1.4 × 100\nBP2 (1): 30.2%\n(d) BP1 (1): n = 8: T = 1.991, below 2.0\nBP2 (1): n = 9: T = 2.081, above 2.0\nBP3 (1): Year 2029\n(e) BP1 (1): n = 10: 2.174; n = 11: 2.272\nBP2 (1): 2031\n(f) BP1 (1): Capacity is exceeded in 2031; building takes 3 years\nBP2 (1): So the decision must be made by 2028\n(g) BP1 (1): Growth may slow due to economic downturn / competition from other ports / trade disruption\nBP2 (1): Exponential growth cannot continue without limit because of capacity",
+  "commandTerms": [
+   "Calculate",
+   "Explain",
+   "Justify",
+   "Suggest"
+  ],
+  "criterion": "D",
+  "criteria": {
+   "D": 12,
+   "C": 4
+  },
+  "calculator": true,
+  "format": "D-REALLIFE",
+  "tags": [
+   "pp",
+   "D-REALLIFE",
+   "gc:globalization and sustainability"
+  ]
+ },
+ {
+  "id": "EXT-PP-017",
+  "subject": "Extended Mathematics",
+  "topic": "Sequences and series",
+  "subtopic": "D-REALLIFE",
+  "difficulty": "MEDIUM",
+  "qType": "STRUCTURED",
+  "maxMarks": 15,
+  "title": "Sequences and series: A reforestation project in Costa Rica plants 1 200 trees in its first ",
+  "text": "A reforestation project in Costa Rica plants 1 200 trees in its first year. Each following year it plants 150 more trees than the year before. Only 80% of planted trees survive to maturity, and a mature tree absorbs about 22 kg of CO₂ each year. The project aims to have 20 000 trees planted in total.\n\n(a) Write down the number of trees planted in years 2 and 3. [1]\n(b) Find an expression for the number of trees planted in year n. [2]\n(c) Calculate the number of trees planted in year 12. [1]\n(d) Calculate the total number of trees planted in the first 10 years. [2]\n(e) Calculate the CO₂ absorbed per year by the trees from part (d) that survive, in tonnes. [3]\n(f) Find the first year in which the project's cumulative planting reaches 20 000 trees. [3]\n(g) Suggest two reasons why the number of trees that survive might be lower than 80%, and one way the project could improve survival. [3]",
+  "answer": "(a) 1350; 1500\n(b) 1050 + 150n\n(c) 2850\n(d) 18750\n(e) 330.00 tonnes\n(f) Year 11\n(g) Reasons and improvement",
+  "markScheme": "(a) BP1 (1): 1 350 and 1 500\n(b) BP1 (1): Arithmetic sequence, a = 1 200, d = 150\nBP2 (1): uₙ = 1 200 + 150(n − 1) = 1 050 + 150n\n(c) BP1 (1): 2850\n(d) BP1 (1): S₁₀ = 10/2 (2 × 1 200 + 9 × 150)\nBP2 (1): 18750 trees\n(e) BP1 (1): 80% survive: 15000 trees\nBP2 (1): 15000 × 22 = 330000 kg\nBP3 (1): 330.00 tonnes\n(f) BP1 (1): n/2 (2400 + 150(n − 1)) ≥ 20 000\nBP2 (1): n = 10 gives 18750, n = 11 gives 21450\nBP3 (1): Year 11\n(g) BP1 (1): A valid reason, e.g. drought/pests\nBP2 (1): A second valid reason, e.g. grazing / poor soil\nBP3 (1): A practical improvement, e.g. watering, local species, fencing",
+  "commandTerms": [
+   "Calculate",
+   "Suggest",
+   "Write"
+  ],
+  "criterion": "D",
+  "criteria": {
+   "D": 12,
+   "C": 3
+  },
+  "calculator": true,
+  "format": "D-REALLIFE",
+  "tags": [
+   "pp",
+   "D-REALLIFE",
+   "gc:globalization and sustainability"
+  ]
+ },
+ {
+  "id": "EXT-PP-018",
+  "subject": "Extended Mathematics",
+  "topic": "Functions and graphs",
+  "subtopic": "D-REALLIFE",
+  "difficulty": "MEDIUM",
+  "qType": "STRUCTURED",
+  "maxMarks": 15,
+  "title": "Functions and graphs: A women's cooperative in Guatemala weaves cloth bags to sell at fair-t",
+  "text": "A women's cooperative in Guatemala weaves cloth bags to sell at fair-trade fairs. The weekly profit P, in US dollars, when the cooperative makes x bags is modelled by P = −2x² + 60x − 300, for 0 ≤ x ≤ 30. Their loom space limits them to 30 bags a week.\n\n(a) Calculate the profit when x = 10. [1]\n(b) Explain what P(0) = −300 means in this situation. [2]\n(c) Solve −2x² + 60x − 300 = 0, giving your answers correct to 1 decimal place. [3]\n(d) Hence state the range of whole numbers of bags for which the cooperative makes a profit. [2]\n(e) Find the number of bags that gives the maximum profit and the value of the maximum profit. [3]\n(f) A buyer offers to purchase all 30 bags each week. Justify whether the cooperative should accept, and state what price change would make the offer worthwhile. [4]",
+  "answer": "(a) 100 USD\n(b) Fixed costs\n(c) 6.3; 23.7\n(d) 7 to 23\n(e) 15 bags; 150 USD\n(f) Reject: loss of 300",
+  "markScheme": "(a) BP1 (1): −200 + 600 − 300 = 100 USD\n(b) BP1 (1): Making no bags gives a loss of 300 USD\nBP2 (1): Fixed costs such as rent and loom upkeep must still be paid\n(c) BP1 (1): x² − 30x + 150 = 0\nBP2 (1): x = 15 ± √75\nBP3 (1): x = 6.3 and x = 23.7\n(d) BP1 (1): Profit between the roots 6.34 and 23.66\nBP2 (1): 7 to 23 bags\n(e) BP1 (1): Axis of symmetry x = −60 ÷ (2 × −2) = 15\nBP2 (1): P(15) = 150\nBP3 (1): 15 bags and 150 USD\n(f) BP1 (1): P(30) = -300 USD\nBP2 (1): This is a loss\nBP3 (1): Reject, unless the price rises; making fewer bags gives a higher profit\nBP4 (1): A sensible condition, e.g. a higher price per bag or lower cost per bag",
+  "commandTerms": [
+   "Calculate",
+   "Explain",
+   "Interpret",
+   "Justify"
+  ],
+  "criterion": "D",
+  "criteria": {
+   "D": 11,
+   "C": 4
+  },
+  "calculator": true,
+  "format": "D-REALLIFE",
+  "tags": [
+   "pp",
+   "D-REALLIFE",
+   "gc:fairness and development"
+  ]
+ },
+ {
+  "id": "EXT-PP-019",
+  "subject": "Extended Mathematics",
+  "topic": "Statistics and probability",
+  "subtopic": "D-REALLIFE",
+  "difficulty": "MEDIUM",
+  "qType": "STRUCTURED",
+  "maxMarks": 15,
+  "title": "Statistics and probability: A survey of 200 households in a town records monthly income m in US do",
+  "text": "A survey of 200 households in a town records monthly income m in US dollars (USD).\nIncome m (USD) | 0 ≤ m < 200 | 200 ≤ m < 400 | 400 ≤ m < 600 | 600 ≤ m < 800 | 800 ≤ m < 1200\nNumber of households | 18 | 46 | 70 | 40 | 26\nThe national poverty line is 400 USD per month for a household. A government report says that \"fewer than 10% of households in this town are poor\".\n\n(a) Complete the cumulative frequency for each class: 18, __, __, __, __. [2]\n(b) Calculate an estimate of the mean monthly income. [3]\n(c) Use linear interpolation within the median class to estimate the median income, correct to the nearest USD. [3]\n(d) Calculate the percentage of households below the poverty line. [2]\n(e) Comment on the government report using your answer to part (d). [2]\n(f) The upper class has the widest interval. Justify whether the mean or the median better describes a typical household here. [3]",
+  "answer": "(a) 64, 134, 174, 200\n(b) 523 USD\n(c) 503 USD\n(d) 32%\n(e) Report not supported\n(f) Median",
+  "markScheme": "(a) BP1 (1): 64 and 134\nBP2 (1): 174 and 200\n(b) BP1 (1): Midpoints 100, 300, 500, 700, 1 000\nBP2 (1): Σfm = 104600\nBP3 (1): 523 USD\n(c) BP1 (1): Median is the 100th household, in 400 ≤ m < 600\nBP2 (1): 400 + (100 − 64) ÷ 70 × 200\nBP3 (1): 503 USD\n(d) BP1 (1): 64 households have m < 400\nBP2 (1): 32%\n(e) BP1 (1): 32% is far more than 10%\nBP2 (1): So the report is not supported by the survey data\n(f) BP1 (1): Mean uses midpoint 1 000, which is only an estimate for the wide top class\nBP2 (1): Large incomes in the top class raise the mean above the median\nBP3 (1): Median is more representative of the typical household; the median 503 is below the mean 523",
+  "commandTerms": [
+   "Calculate",
+   "Comment",
+   "Complete",
+   "Justify"
+  ],
+  "criterion": "D",
+  "criteria": {
+   "D": 10,
+   "C": 5
+  },
+  "calculator": true,
+  "format": "D-REALLIFE",
+  "tags": [
+   "pp",
+   "D-REALLIFE",
+   "gc:fairness and development"
+  ]
+ },
+ {
+  "id": "EXT-PP-020",
+  "subject": "Extended Mathematics",
+  "topic": "Algebra",
+  "subtopic": "D-REALLIFE",
+  "difficulty": "MEDIUM",
+  "qType": "STRUCTURED",
+  "maxMarks": 16,
+  "title": "Algebra: A fair-trade roaster in Hamburg buys washed coffee beans from Ethiopia",
+  "text": "A fair-trade roaster in Hamburg buys washed coffee beans from Ethiopia at 4.20 euros per kg and natural beans from a Rwandan cooperative at 3.60 euros per kg. To make one 50 kg batch of house blend she pays 198 euros for the beans. Let x be the mass of washed beans in kg and y the mass of natural beans in kg in one batch.\n\n(a) Write two equations for x and y. [2]\n(b) Solve your equations to find x and y. [3]\n(c) The blend sells at 6.80 euros per kg. Calculate the profit on one batch before other costs. [2]\n(d) Next season, the price of washed beans rises by 5% (the natural beans' price is unchanged). Calculate the cost of the same batch. [3]\n(e) Find the greatest mass of washed beans she can use in a 50 kg batch if the batch must cost no more than 198 euros at the new prices. [3]\n(f) The roaster wants to keep paying farmers fair prices. Justify whether she should raise the shelf price or change the blend. [3]",
+  "answer": "(a) x + y = 50; 4.2x + 3.6y = 198\n(b) x = 30, y = 20\n(c) 142 euros\n(d) 204.30 euros\n(e) 22.2 kg\n(f) Raise the price, with reasons",
+  "markScheme": "(a) BP1 (1): x + y = 50\nBP2 (1): 4.2x + 3.6y = 198\n(b) BP1 (1): Eliminates one variable, e.g. 0.6x = 18\nBP2 (1): x = 30\nBP3 (1): y = 20\n(c) BP1 (1): 50 × 6.80 = 340 euros\nBP2 (1): 340 − 198 = 142 euros\n(d) BP1 (1): New price 4.41 euros\nBP2 (1): 30 × 4.41 = 132.30\nBP3 (1): 132.30 + 72 = 204.30 euros\n(e) BP1 (1): 4.41x + 3.6(50 − x) ≤ 198\nBP2 (1): 0.81x ≤ 18\nBP3 (1): x ≤ 22.2 kg\n(f) BP1 (1): States a choice\nBP2 (1): Supports it with figures, e.g. price rise of 6.30 euros per batch is about 0.13 euros/kg\nBP3 (1): Considers the effect on farmers, e.g. using less washed coffee cuts the Ethiopian cooperative's sales",
+  "commandTerms": [
+   "Calculate",
+   "Justify",
+   "Solve",
+   "Write"
+  ],
+  "criterion": "D",
+  "criteria": {
+   "D": 13,
+   "C": 3
+  },
+  "calculator": true,
+  "format": "D-REALLIFE",
+  "tags": [
+   "pp",
+   "D-REALLIFE",
+   "gc:fairness and development"
+  ]
+ },
+ {
+  "id": "EXT-PP-021",
+  "subject": "Extended Mathematics",
+  "topic": "Geometry and trigonometry",
+  "subtopic": "D-REALLIFE",
+  "difficulty": "MEDIUM",
+  "qType": "STRUCTURED",
+  "maxMarks": 17,
+  "title": "Geometry and trigonometry: A wind farm in Patagonia has turbines with a vertical tower of height ",
+  "text": "A wind farm in Patagonia has turbines with a vertical tower of height 80 m. The hub is at the top of the tower and each blade has length 45 m. A surveyor stands on level ground 120 m from the base of one tower, in line with the tower. The turbine rotates 15 times per minute.\n\n(a) Calculate the angle of elevation of the hub from the surveyor, correct to 1 decimal place. [2]\n(b) Calculate the distance from the surveyor to the hub, correct to 3 significant figures. [2]\n(c) When a blade points straight up, its tip is 125 m above the ground. Calculate the angle of elevation of the tip from the surveyor. [2]\n(d) Calculate the distance travelled by a blade tip in one rotation, correct to 3 significant figures. [2]\n(e) Calculate the speed of a blade tip in metres per second, correct to 3 significant figures. [3]\n(f) Each turbine produces 2.4 GWh a year (1 GWh = 1 000 MWh). A town of 3 000 homes uses 4.8 MWh per home each year. Find the least number of turbines needed to supply the town. [3]\n(g) A safety rule states that homes must be at least 3 times the maximum tip height from a turbine. A home is 350 m from the tower base. Justify whether it meets the rule. [3]",
+  "answer": "(a) 33.7°\n(b) 144 m\n(c) 46.2°\n(d) 283 m\n(e) 70.7 m/s\n(f) 6\n(g) Does not meet",
+  "markScheme": "(a) BP1 (1): tan θ = 80 ÷ 120\nBP2 (1): θ = 33.7°\n(b) BP1 (1): √(80² + 120²)\nBP2 (1): 144.2 = 144 m\n(c) BP1 (1): tan θ = 125 ÷ 120\nBP2 (1): 46.2°\n(d) BP1 (1): 2π × 45\nBP2 (1): 282.7 = 283 m\n(e) BP1 (1): 282.7 × 15 = 4241 m per minute\nBP2 (1): ÷ 60 for seconds\nBP3 (1): 70.7 m/s\n(f) BP1 (1): 3 000 × 4.8 = 14 400 MWh\nBP2 (1): 2.4 GWh = 2 400 MWh\nBP3 (1): 14 400 ÷ 2 400 = 6 turbines\n(g) BP1 (1): Max tip height 125 m, so minimum distance 375 m\nBP2 (1): 350 m < 375 m\nBP3 (1): The home does not meet the rule",
+  "commandTerms": [
+   "Calculate",
+   "Justify"
+  ],
+  "criterion": "D",
+  "criteria": {
+   "D": 14,
+   "C": 3
+  },
+  "calculator": true,
+  "format": "D-REALLIFE",
+  "tags": [
+   "pp",
+   "D-REALLIFE",
+   "gc:globalization and sustainability"
+  ]
+ },
+ {
+  "id": "EXT-PP-022",
+  "subject": "Extended Mathematics",
+  "topic": "Statistics and probability",
+  "subtopic": "D-REALLIFE",
+  "difficulty": "MEDIUM",
+  "qType": "STRUCTURED",
+  "maxMarks": 15,
+  "title": "Statistics and probability: A recycling plant in Rotterdam uses an optical machine to sort plastic",
+  "text": "A recycling plant in Rotterdam uses an optical machine to sort plastic items. 60% of the items arriving are PET (type 1). If an item is PET, the machine flags it as PET with probability 0.92. If an item is not PET, the machine wrongly flags it as PET with probability 0.05. The plant sells bales only if at least 98% of the items flagged as PET really are PET.\n\n(a) Draw or describe a tree diagram: state the probability that an item is not PET, and the probability that a non-PET item is not flagged as PET. [2]\n(b) Calculate the probability that an item is PET and is flagged as PET. [2]\n(c) Show that the probability that a randomly chosen item is flagged as PET is 0.572. [2]\n(d) Given that an item is flagged as PET, find the probability that it is actually PET, correct to 3 significant figures. [3]\n(e) Two items are chosen at random. Calculate the probability that both are flagged as PET, correct to 3 significant figures. [2]\n(f) Justify whether the plant may sell a bale of the flagged items. [3]\n(g) Suggest one change that could raise the purity of the flagged items. [1]",
+  "answer": "(a) 0.4; 0.95\n(b) 0.552\n(c) 0.572\n(d) 0.965\n(e) 0.327\n(f) 96.5% < 98%\n(g) Reduce false flags",
+  "markScheme": "(a) BP1 (1): 0.4\nBP2 (1): 0.95\n(b) BP1 (1): 0.6 × 0.92\nBP2 (1): 0.552\n(c) BP1 (1): 0.4 × 0.05 = 0.02\nBP2 (1): 0.552 + 0.02 = 0.572\n(d) BP1 (1): 0.552 ÷ 0.572\nBP2 (1): = 0.9650\nBP3 (1): 0.965\n(e) BP1 (1): 0.572²\nBP2 (1): 0.327\n(f) BP1 (1): Purity 96.5%\nBP2 (1): Required 98%\nBP3 (1): Not enough, so the bale cannot be sold as it stands; flagged items need a second sort\n(g) BP1 (1): Reduce false flags (e.g. recalibrate the machine, second pass, manual check)",
+  "commandTerms": [
+   "Calculate",
+   "Complete",
+   "Justify",
+   "Suggest"
+  ],
+  "criterion": "D",
+  "criteria": {
+   "D": 11,
+   "C": 4
+  },
+  "calculator": true,
+  "format": "D-REALLIFE",
+  "tags": [
+   "pp",
+   "D-REALLIFE",
+   "gc:globalization and sustainability"
+  ]
+ },
+ {
+  "id": "EXT-PP-023",
+  "subject": "Extended Mathematics",
+  "topic": "Functions and graphs",
+  "subtopic": "D-REALLIFE",
+  "difficulty": "MEDIUM",
+  "qType": "STRUCTURED",
+  "maxMarks": 16,
+  "title": "Functions and graphs: Scientists monitoring a coastal bay in the Philippines find 24 micropl",
+  "text": "Scientists monitoring a coastal bay in the Philippines find 24 microplastic particles per cubic metre of water. They model the concentration C particles per m³ after n years with no action by C = 24 × 1.06ⁿ. A health agency says the concentration must stay below 40 particles per m³.\n\n(a) Calculate the predicted concentration after 5 years, correct to 3 significant figures. [2]\n(b) Use a table of values to find the number of whole years after which the concentration first exceeds 40 particles per m³. [3]\n(c) A clean-up programme could cut the concentration by 12% each year from a starting level of 48 particles per m³. Write a model for D after n years of clean-up. [2]\n(d) Find the first year in which D is below 10 particles per m³. [3]\n(e) Calculate the percentage by which the concentration with no action after 10 years exceeds the concentration with the clean-up after 10 years (to the nearest 10%). [3]\n(f) Evaluate the validity of the model D = 48 × 0.88ⁿ for long periods of time. [3]",
+  "answer": "(a) 32.1\n(b) 9 years\n(c) D = 48 × 0.88ⁿ\n(d) 13 years\n(e) 220%\n(f) Limited validity",
+  "markScheme": "(a) BP1 (1): 24 × 1.06⁵\nBP2 (1): 32.1\n(b) BP1 (1): n = 8: 38.25\nBP2 (1): n = 9: 40.55\nBP3 (1): 9 years\n(c) BP1 (1): Decay factor 1 − 0.12 = 0.88\nBP2 (1): D = 48 × 0.88ⁿ\n(d) BP1 (1): n = 12: 10.35\nBP2 (1): n = 13: 9.11\nBP3 (1): 13 years\n(e) BP1 (1): No action: 42.98; clean-up: 13.37\nBP2 (1): Difference/clean-up: (42.98 − 13.37) ÷ 13.37\nBP3 (1): About 220%\n(f) BP1 (1): Concentration never reaches zero in the model\nBP2 (1): Real plastic keeps arriving from rivers / ships, so the 12% cut may not hold\nBP3 (1): The model is only useful as a short-term estimate",
+  "commandTerms": [
+   "Calculate",
+   "Evaluate",
+   "Write"
+  ],
+  "criterion": "D",
+  "criteria": {
+   "D": 13,
+   "C": 3
+  },
+  "calculator": true,
+  "format": "D-REALLIFE",
+  "tags": [
+   "pp",
+   "D-REALLIFE",
+   "gc:globalization and sustainability"
+  ]
+ },
+ {
+  "id": "EXT-PP-024",
+  "subject": "Extended Mathematics",
+  "topic": "Number",
+  "subtopic": "D-REALLIFE",
+  "difficulty": "MEDIUM",
+  "qType": "STRUCTURED",
+  "maxMarks": 15,
+  "title": "Number: A country has a population of 8 million and a total yearly national in",
+  "text": "A country has a population of 8 million and a total yearly national income of 240 billion US dollars (USD). Official statistics (invented for this question) show that the richest 10% of people receive 45% of the national income, while the poorest 50% receive 14%. A new tax plan would move 2% of the national income from the richest 10% to the poorest 50%.\n\n(a) Calculate the mean income per person for the whole country. [2]\n(b) Calculate the mean income of a person in the richest 10%. [3]\n(c) Calculate the mean income of a person in the poorest 50%. [2]\n(d) Express the ratio (mean income in richest 10%) : (mean income in poorest 50%) in the form n : 1, correct to the nearest whole number. [2]\n(e) Calculate the new mean income in the richest 10% and the poorest 50% after the tax plan, and the new ratio in the form n : 1 to 1 decimal place. [3]\n(f) A politician says that the plan \"makes everyone equally rich\". Justify whether this claim is correct. [3]",
+  "answer": "(a) 30 000 USD\n(b) 135 000 USD\n(c) 8 400 USD\n(d) 16 : 1\n(e) 13.4 : 1\n(f) Incorrect",
+  "markScheme": "(a) BP1 (1): 240 × 10⁹ ÷ 8 × 10⁶\nBP2 (1): 30 000 USD\n(b) BP1 (1): 0.1 × 8 000 000 = 800 000 people\nBP2 (1): 0.45 × 240 × 10⁹ = 1.08 × 10¹¹ USD\nBP3 (1): 135 000 USD\n(c) BP1 (1): 0.14 × 240 × 10⁹ ÷ 4 000 000\nBP2 (1): 8 400 USD\n(d) BP1 (1): 135 000 ÷ 8 400\nBP2 (1): 16 : 1\n(e) BP1 (1): Richest: 43% → 129 000 USD\nBP2 (1): Poorest: 16% → 9 600 USD\nBP3 (1): Ratio 13.4 : 1\n(f) BP1 (1): Ratio only falls from 16 : 1 to 13.4 : 1\nBP2 (1): Richest still receive more than 13 times as much per person\nBP3 (1): Claim is incorrect; inequality falls but is not removed",
+  "commandTerms": [
+   "Calculate",
+   "Justify"
+  ],
+  "criterion": "D",
+  "criteria": {
+   "D": 12,
+   "C": 3
+  },
+  "calculator": true,
+  "format": "D-REALLIFE",
+  "tags": [
+   "pp",
+   "D-REALLIFE",
+   "gc:fairness and development"
+  ]
+ },
+ {
+  "id": "EXT-PP-025",
+  "subject": "Extended Mathematics",
+  "topic": "Sequences and series",
+  "subtopic": "D-REALLIFE",
+  "difficulty": "MEDIUM",
+  "qType": "STRUCTURED",
+  "maxMarks": 15,
+  "title": "Sequences and series: A water charity installs household tap connections in a rural district",
+  "text": "A water charity installs household tap connections in a rural district of Malawi. In year 1 it installs 1 800 connections. Because of increasing funding, the number installed each year is 8% more than in the previous year. The district has 15 000 households without a tap.\n\n(a) Calculate the number of connections installed in year 2 and in year 3, correct to the nearest whole number. [2]\n(b) Write down the common ratio and an expression for the number installed in year n. [2]\n(c) Calculate the number installed in year 8, correct to the nearest whole number. [2]\n(d) Show that the total number of connections installed in the first 6 years is about 13 200, to 3 significant figures. [3]\n(e) Find the first year in which the cumulative total reaches 15 000 connections. [3]\n(f) A donor says, \"After year 6 the charity will have given taps to 88% of households, so the project can stop.\" Justify whether stopping is fair to the remaining households. [3]",
+  "answer": "(a) 1944; 2100\n(b) 1.08; 1800 × 1.08^(n−1)\n(c) 3085\n(d) 13205\n(e) Year 7\n(f) Continue",
+  "markScheme": "(a) BP1 (1): Year 2: 1 944\nBP2 (1): Year 3: 2100\n(b) BP1 (1): r = 1.08\nBP2 (1): uₙ = 1 800 × 1.08ⁿ⁻¹\n(c) BP1 (1): 1 800 × 1.08⁷\nBP2 (1): 3085\n(d) BP1 (1): Sₙ = a(rⁿ − 1)/(r − 1)\nBP2 (1): 1 800 × (1.08⁶ − 1) ÷ 0.08\nBP3 (1): 13205 ≈ 13 200\n(e) BP1 (1): S6 = 13205\nBP2 (1): S7 = 16061\nBP3 (1): Year 7\n(f) BP1 (1): 88% of 15 000\nBP2 (1): About 1795 households remain without a tap\nBP3 (1): Justified judgement, e.g. these may be the hardest-to-reach/poorest, so the project should continue",
+  "commandTerms": [
+   "Calculate",
+   "Justify",
+   "Write"
+  ],
+  "criterion": "D",
+  "criteria": {
+   "D": 12,
+   "C": 3
+  },
+  "calculator": true,
+  "format": "D-REALLIFE",
+  "tags": [
+   "pp",
+   "D-REALLIFE",
+   "gc:fairness and development"
+  ]
+ },
+ {
+  "id": "EXT-PP-026",
+  "subject": "Extended Mathematics",
+  "topic": "Algebra",
+  "subtopic": "D-REALLIFE",
+  "difficulty": "MEDIUM",
+  "qType": "STRUCTURED",
+  "maxMarks": 15,
+  "title": "Algebra: The carbon emission per passenger for each kilometre, E grams, is give",
+  "text": "The carbon emission per passenger for each kilometre, E grams, is given by E = c ÷ n, where c is the vehicle's emission in grams per kilometre and n is the number of passengers on board. A city bus produces c = 1 100 g per kilometre. A petrol car produces c = 180 g per kilometre. (Illustrative figures.)\n\n(a) Calculate E for a car carrying 1.5 passengers on average. [2]\n(b) Rearrange E = c ÷ n to make n the subject. [1]\n(c) Find the number of passengers a bus needs for its emission per passenger to equal that of the car in part (a). [2]\n(d) A bus carries 35 passengers on a 14 km journey. Calculate the total emission of the bus for the journey in kilograms, and the saving compared with the same 35 people travelling in cars with 1.5 passengers each (to 3 s.f.). [4]\n(e) The city plans to bring the bus emission per passenger to below 20 g. Find the minimum number of passengers per bus. [3]\n(f) A bus holds at most 80 passengers. Justify whether the goal in part (e) is realistic on a route where buses are on average 40% full. [3]",
+  "answer": "(a) 120 g\n(b) n = c/E\n(c) 10\n(d) 45.1 kg\n(e) 56\n(f) Not realistic",
+  "markScheme": "(a) BP1 (1): 180 ÷ 1.5\nBP2 (1): 120 g per passenger-km\n(b) BP1 (1): n = c ÷ E\n(c) BP1 (1): n = 1 100 ÷ 120\nBP2 (1): 9.17, so at least 10 passengers\n(d) BP1 (1): Bus total = 1 100 × 14 = 15.4 kg\nBP2 (1): Cars needed: 35 ÷ 1.5 = 23.3, so 24 cars\nBP3 (1): 24 × 180 × 14 = 60.48 kg\nBP4 (1): Saving 45.1 kg\n(e) BP1 (1): 1 100 ÷ n < 20\nBP2 (1): n > 55\nBP3 (1): 56 passengers\n(f) BP1 (1): 40% of 80 = 32 passengers\nBP2 (1): E = 1 100 ÷ 32 = 34.4 g, above 20 g\nBP3 (1): Not realistic without raising occupancy to at least 56 (70% full)",
+  "commandTerms": [
+   "Calculate",
+   "Justify",
+   "Rearrange",
+   "Solve"
+  ],
+  "criterion": "D",
+  "criteria": {
+   "D": 12,
+   "C": 3
+  },
+  "calculator": true,
+  "format": "D-REALLIFE",
+  "tags": [
+   "pp",
+   "D-REALLIFE",
+   "gc:globalization and sustainability"
+  ]
+ },
+ {
+  "id": "EXT-PP-027",
+  "subject": "Extended Mathematics",
+  "topic": "Statistics and probability",
+  "subtopic": "D-REALLIFE",
+  "difficulty": "MEDIUM",
+  "qType": "STRUCTURED",
+  "maxMarks": 16,
+  "title": "Statistics and probability: A study of access to secondary education records the one-way travel ti",
+  "text": "A study of access to secondary education records the one-way travel time to school, in minutes, of students in a rural region and in a city.\nFive-number summary (minutes) | Minimum | Lower quartile | Median | Upper quartile | Maximum\nRural region | 12 | 25 | 40 | 62 | 95\nCity | 5 | 10 | 18 | 30 | 55\nA travel time over 60 minutes is described by the education ministry as a barrier to attendance.\n\n(a) Calculate the range and interquartile range for the rural region. [3]\n(b) Calculate the interquartile range for the city, and compare the two spreads. [3]\n(c) Show that the maximum rural time of 95 minutes is not an outlier by the rule 'above Q3 + 1.5 × IQR'. [3]\n(d) Compare the median travel times of the two groups. [2]\n(e) Estimate the proportion of rural students facing the barrier and comment on this value. [3]\n(f) Justify one action the ministry could take to improve access for rural students, referring to the data. [2]",
+  "answer": "(a) 83; 37\n(b) IQR 20; rural more spread\n(c) 117.5\n(d) 22 minutes longer\n(e) About 25%\n(f) Action",
+  "markScheme": "(a) BP1 (1): Range 95 − 12 = 83\nBP2 (1): IQR 62 − 25\nBP3 (1): 37 minutes\n(b) BP1 (1): IQR 20\nBP2 (1): Rural IQR 37 is about twice the city IQR 20\nBP3 (1): Rural travel times vary much more\n(c) BP1 (1): Q3 + 1.5 × IQR = 62 + 1.5 × 37\nBP2 (1): = 117.5\nBP3 (1): 95 < 117.5, so not an outlier\n(d) BP1 (1): Rural median 40 is more than double the city median 18\nBP2 (1): Typical rural student travels 22 minutes longer each way\n(e) BP1 (1): Q3 = 62, so a little more than 25% travel over 60 minutes\nBP2 (1): Roughly a quarter\nBP3 (1): Linked comment, e.g. a significant fraction of rural students may be disadvantaged\n(f) BP1 (1): A suitable action, e.g. school buses or new schools\nBP2 (1): Linked to reducing times above 60 minutes",
+  "commandTerms": [
+   "Calculate",
+   "Comment",
+   "Compare",
+   "Justify",
+   "Show that"
+  ],
+  "criterion": "C",
+  "criteria": {
+   "D": 6,
+   "C": 10
+  },
+  "calculator": true,
+  "format": "D-REALLIFE",
+  "tags": [
+   "pp",
+   "D-REALLIFE",
+   "gc:fairness and development"
+  ]
+ },
+ {
+  "id": "EXT-PP-028",
+  "subject": "Extended Mathematics",
+  "topic": "Algebra",
+  "subtopic": "D-REALLIFE",
+  "difficulty": "MEDIUM",
+  "qType": "STRUCTURED",
+  "maxMarks": 16,
+  "title": "Algebra: A foundation has 48 000 US dollars to give scholarships in a region wh",
+  "text": "A foundation has 48 000 US dollars to give scholarships in a region where many girls leave school early. A primary scholarship costs 400 USD and a secondary scholarship costs 800 USD. Let x be the number of primary scholarships and y be the number of secondary scholarships. The foundation must give at least 20 secondary scholarships, and it wants at least as many primary scholarships as secondary ones.\n\n(a) Write inequalities for the three conditions: the budget, the minimum secondary scholarships, and primary at least equal to secondary. [3]\n(b) Determine which of these combinations meet all three conditions: A (x = 60, y = 30)  B (x = 70, y = 25)  C (x = 90, y = 20)  D (x = 50, y = 35). Justify. [3]\n(c) Solve x + 2y = 120 and x = y simultaneously. [2]\n(d) Find the greatest total number of scholarships that can be given and the values of x and y that give it. [3]\n(e) Find the greatest number of secondary scholarships possible. [2]\n(f) The foundation's aim is to keep girls in school until age 18. Justify which combination from parts (d) and (e) it should choose. [3]",
+  "answer": "(a) x + 2y ≤ 120; y ≥ 20; x ≥ y\n(b) A, B, D valid; C invalid\n(c) x = y = 40\n(d) 100\n(e) 40\n(f) Reasoned choice",
+  "markScheme": "(a) BP1 (1): 400x + 800y ≤ 48 000, i.e. x + 2y ≤ 120\nBP2 (1): y ≥ 20\nBP3 (1): x ≥ y\n(b) BP1 (1): A: 60 + 60 = 120 ≤ 120 and 30 ≥ 20, 60 ≥ 30: valid\nBP2 (1): B: 70 + 50 = 120 valid; C: 90 + 40 = 130 > 120 invalid; D: 50 + 70 = 120 valid\nBP3 (1): Combinations A, B and D all valid; C breaks the budget\n(c) BP1 (1): 3y = 120\nBP2 (1): x = y = 40\n(d) BP1 (1): Maximise x + y; use y = 20\nBP2 (1): x + 40 = 120, x = 80\nBP3 (1): Total 100 (80 primary, 20 secondary)\n(e) BP1 (1): Uses x = y = 40\nBP2 (1): 40 secondary scholarships\n(f) BP1 (1): Compares 100 scholarships (80 + 20) with 80 (40 + 40)\nBP2 (1): Secondary scholarships target the age at which students leave\nBP3 (1): A supported choice (accept either with a reason)",
+  "commandTerms": [
+   "Calculate",
+   "Determine",
+   "Justify",
+   "Write"
+  ],
+  "criterion": "D",
+  "criteria": {
+   "D": 13,
+   "C": 3
+  },
+  "calculator": true,
+  "format": "D-REALLIFE",
+  "tags": [
+   "pp",
+   "D-REALLIFE",
+   "gc:fairness and development"
+  ]
+ },
+ {
+  "id": "EXT-PP-029",
+  "subject": "Extended Mathematics",
+  "topic": "Geometry and trigonometry",
+  "subtopic": "D-REALLIFE",
+  "difficulty": "MEDIUM",
+  "qType": "STRUCTURED",
+  "maxMarks": 16,
+  "title": "Geometry and trigonometry: A social enterprise in Surabaya exports refurbished mobile phones in c",
+  "text": "A social enterprise in Surabaya exports refurbished mobile phones in cardboard boxes. Each box is a cuboid measuring 0.6 m by 0.4 m by 0.3 m. The boxes are packed into a shipping container whose inside is a cuboid 12.0 m long, 2.35 m wide and 2.39 m high. Hiring the container costs 3 200 US dollars.\n\n(a) Calculate the volume of one box and the inside volume of the container, correct to 3 significant figures. [3]\n(b) Calculate the greatest number of boxes that could fit if there were no wasted space. [2]\n(c) The boxes are placed with the 0.6 m side along the 12 m length, the 0.4 m side across the 2.35 m width and the 0.3 m side along the 2.39 m height. Calculate how many boxes fit, and explain why the answer is less than your answer to part (b). [4]\n(d) Calculate the percentage of the container volume filled by 700 boxes, correct to 1 decimal place. [2]\n(e) Calculate the shipping cost per box when 700 boxes are packed, correct to the nearest cent. [2]\n(f) Another student suggests packing with the 0.4 m side along the length. Justify whether this gives more boxes than 700, by calculating at least one other arrangement. [3]",
+  "answer": "(a) 0.072 m³; 67.4 m³\n(b) 936\n(c) 700\n(d) 74.8%\n(e) 4.57 USD\n(f) No: 630 < 700",
+  "markScheme": "(a) BP1 (1): 0.6 × 0.4 × 0.3 = 0.072 m³\nBP2 (1): 12 × 2.35 × 2.39\nBP3 (1): 67.4 m³\n(b) BP1 (1): 67.40 ÷ 0.072\nBP2 (1): 936 boxes\n(c) BP1 (1): 12 ÷ 0.6 = 20\nBP2 (1): 2.35 ÷ 0.4 = 5.875, so 5\nBP3 (1): 2.39 ÷ 0.3 = 7.97, so 7; 20 × 5 × 7 = 700\nBP4 (1): Only whole boxes fit, so there is wasted space\n(d) BP1 (1): 700 × 0.072 = 50.4 m³\nBP2 (1): 74.8%\n(e) BP1 (1): 3 200 ÷ 700\nBP2 (1): 4.57 USD\n(f) BP1 (1): 12 ÷ 0.4 = 30, 2.35 ÷ 0.6 = 3, 2.39 ÷ 0.3 = 7: 630 boxes\nBP2 (1): Another arrangement, e.g. 12 ÷ 0.3 = 40, 2.35 ÷ 0.4 = 5, 2.39 ÷ 0.6 = 3: 600\nBP3 (1): Neither exceeds 700; the 700-box arrangement is the best checked",
+  "commandTerms": [
+   "Calculate",
+   "Justify"
+  ],
+  "criterion": "D",
+  "criteria": {
+   "D": 13,
+   "C": 3
+  },
+  "calculator": true,
+  "format": "D-REALLIFE",
+  "tags": [
+   "pp",
+   "D-REALLIFE",
+   "gc:globalization and sustainability"
+  ]
+ },
+ {
+  "id": "EXT-PP-030",
+  "subject": "Extended Mathematics",
+  "topic": "Functions and graphs",
+  "subtopic": "D-REALLIFE",
+  "difficulty": "MEDIUM",
+  "qType": "STRUCTURED",
+  "maxMarks": 16,
+  "title": "Functions and graphs: After a flood in Mozambique, a relief team uses identical pumps to fil",
+  "text": "After a flood in Mozambique, a relief team uses identical pumps to fill a storage tank with clean water for a camp. Three pumps working together fill the tank in 8 hours. The time T hours to fill the tank is inversely proportional to the number of pumps p. Each pump uses 1.80 US dollars of fuel for every hour it runs.\n\n(a) Show that T = 24 ÷ p. [2]\n(b) Calculate the time taken by 5 pumps, as hours and minutes. [2]\n(c) Find the least number of pumps needed to fill the tank in no more than 2.5 hours. [2]\n(d) Show that the total fuel cost to fill the tank is 43.20 USD whatever the number of pumps used. [3]\n(e) Describe the shape of the graph of T against p, and what happens to T as p becomes very large. [2]\n(f) The camp needs the tank filled within 3 hours, and only 8 pumps are available. Justify whether this is possible and which number of pumps to use. [3]\n(g) Evaluate one limitation of the model T = 24 ÷ p. [2]",
+  "answer": "(a) T = 24/p\n(b) 4 h 48 min\n(c) 10\n(d) 43.20 USD\n(e) Reciprocal curve\n(f) 8 pumps\n(g) Limitation",
+  "markScheme": "(a) BP1 (1): T = k ÷ p, with T = 8 when p = 3\nBP2 (1): k = 24\n(b) BP1 (1): 24 ÷ 5 = 4.8 h\nBP2 (1): 4 hours 48 minutes\n(c) BP1 (1): 24 ÷ p ≤ 2.5, p ≥ 9.6\nBP2 (1): 10 pumps\n(d) BP1 (1): Cost = 1.80 × p × T\nBP2 (1): 1.80 × p × 24 ÷ p\nBP3 (1): = 43.20 USD, independent of p\n(e) BP1 (1): Decreasing curve (reciprocal / hyperbola)\nBP2 (1): T approaches 0 but never reaches it\n(f) BP1 (1): 8 pumps take 3 hours exactly\nBP2 (1): Meets the requirement\nBP3 (1): Fuel cost is the same for any number of pumps, so using all 8 pumps is best\n(g) BP1 (1): Assumes pumps do not interfere / the water supply or pipe can deliver enough for many pumps\nBP2 (1): In practice there is a limit to the flow, so very high p will not shorten T proportionally",
+  "commandTerms": [
+   "Calculate",
+   "Describe",
+   "Evaluate",
+   "Justify",
+   "Show that"
+  ],
+  "criterion": "D",
+  "criteria": {
+   "D": 11,
+   "C": 5
+  },
+  "calculator": true,
+  "format": "D-REALLIFE",
+  "tags": [
+   "pp",
+   "D-REALLIFE",
+   "gc:fairness and development"
+  ]
+ },
+ {
+  "id": "EXT-PP-031",
+  "subject": "Extended Mathematics",
+  "topic": "Functions and graphs",
+  "subtopic": "D-REALLIFE",
+  "difficulty": "HARD",
+  "qType": "STRUCTURED",
+  "maxMarks": 17,
+  "title": "Functions and graphs: A constructed wetland in Peru is used to clean river water polluted by",
+  "text": "A constructed wetland in Peru is used to clean river water polluted by small-scale gold mining. The concentration of a pollutant, C micrograms per litre (µg/L), t days after the water enters the wetland is modelled by C = 80 × (0.5)^(t/9). The safe limit for drinking water is 10 µg/L. A second wetland uses a different plant species and is modelled by C = 80 × 0.92ᵗ.\n\n(a) Find the concentration after 9 days and after 27 days. [2]\n(b) Explain what the number 9 represents in the first model. [1]\n(c) Show that the concentration first reaches the safe limit of 10 µg/L after exactly 27 days. [2]\n(d) Use logarithms to find the time for the concentration to fall to 5 µg/L, correct to 1 decimal place. [3]\n(e) Calculate the percentage by which the concentration falls each day in the first model, correct to 2 significant figures. [3]\n(f) Use logarithms to find the time taken for the second wetland to reach 10 µg/L, correct to 1 decimal place. [3]\n(g) Justify which wetland is more suitable for a village that needs safe water as quickly as possible, and state one other factor the village should consider. [3]",
+  "answer": "(a) 40; 10\n(b) Half-life 9 days\n(c) t = 27\n(d) 36 days\n(e) 7.4%\n(f) 24.9 days\n(g) Second wetland",
+  "markScheme": "(a) BP1 (1): After 9 days: 40 µg/L\nBP2 (1): After 27 days: 80 × 0.5³ = 10 µg/L\n(b) BP1 (1): The half-life: time in days for the concentration to halve\n(c) BP1 (1): 0.5^(t/9) = 1/8 = 0.5³\nBP2 (1): t/9 = 3, t = 27\n(d) BP1 (1): 0.5^(t/9) = 1/16\nBP2 (1): t/9 = log(16) ÷ log(2) = 4\nBP3 (1): t = 36 days\n(e) BP1 (1): Daily factor 0.5^(1/9)\nBP2 (1): = 0.9259\nBP3 (1): Decrease 7.4% ≈ 7.4% per day\n(f) BP1 (1): 80 × 0.92ᵗ = 10, 0.92ᵗ = 0.125\nBP2 (1): t = log 0.125 ÷ log 0.92\nBP3 (1): 24.9 days\n(g) BP1 (1): First wetland reaches 10 µg/L at 27 days; second needs 24.9 days\nBP2 (1): Second wetland is faster by about 2 days\nBP3 (1): Another factor e.g. cost, space, upkeep, species suited to the climate",
+  "commandTerms": [
+   "Calculate",
+   "Explain",
+   "Justify"
+  ],
+  "criterion": "D",
+  "criteria": {
+   "D": 14,
+   "C": 3
+  },
+  "calculator": true,
+  "format": "D-REALLIFE",
+  "tags": [
+   "pp",
+   "D-REALLIFE",
+   "gc:globalization and sustainability"
+  ]
+ },
+ {
+  "id": "EXT-PP-032",
+  "subject": "Extended Mathematics",
+  "topic": "Algebra",
+  "subtopic": "D-REALLIFE",
+  "difficulty": "HARD",
+  "qType": "STRUCTURED",
+  "maxMarks": 17,
+  "title": "Algebra: A city bus network in Quito wants to set the fare f (in US dollars) fo",
+  "text": "A city bus network in Quito wants to set the fare f (in US dollars) for a single trip. Studies suggest that the number of passengers per day is n = 12 000 − 2 400f. The daily revenue is R = f × n. The daily cost of running the buses is 9 000 USD. The city also wants to carry at least 8 000 passengers a day to reduce car use.\n\n(a) Find the number of passengers per day and the daily revenue when the fare is 1.50 USD. [3]\n(b) Show that R = 12 000f − 2 400f². [1]\n(c) Find the fare that gives maximum revenue and calculate this revenue. [3]\n(d) Solve 12 000f − 2 400f² = 9 000 to find the fares at which revenue equals cost, correct to 2 decimal places. [3]\n(e) Find the highest fare that still carries at least 8 000 passengers a day. [2]\n(f) Justify the range of fares the city should consider if the buses must cover their costs and carry at least 8 000 passengers per day. [3]\n(g) Evaluate one limitation of this linear model of passenger numbers. [2]",
+  "answer": "(a) 8 400; 12 600 USD\n(b) Shown\n(c) 2.50 USD; 15 000 USD\n(d) 0.92; 4.08\n(e) 1.67 USD\n(f) 0.92 to 1.67 USD\n(g) Limitation",
+  "markScheme": "(a) BP1 (1): n = 12 000 − 3 600 = 8 400\nBP2 (1): R = 1.5 × 8 400\nBP3 (1): 12 600 USD\n(b) BP1 (1): R = f(12 000 − 2 400f) = 12 000f − 2 400f²\n(c) BP1 (1): f = 12 000 ÷ (2 × 2 400)\nBP2 (1): f = 2.50 USD\nBP3 (1): R = 15000 USD\n(d) BP1 (1): 2 400f² − 12 000f + 9 000 = 0, i.e. f² − 5f + 3.75 = 0\nBP2 (1): f = (5 ± √10) ÷ 2\nBP3 (1): f = 0.92 and f = 4.08\n(e) BP1 (1): 12 000 − 2 400f ≥ 8 000\nBP2 (1): f ≤ 1.67 USD\n(f) BP1 (1): Cover costs: 0.92 ≤ f ≤ 4.08\nBP2 (1): Ridership: f ≤ 1.67\nBP3 (1): So the fare should be between 0.92 and 1.67 USD\n(g) BP1 (1): n becomes negative for large fares (f > 5) and the model cannot predict zero use accurately\nBP2 (1): Passenger numbers also depend on other factors, e.g. fuel price, weather, income",
+  "commandTerms": [
+   "Calculate",
+   "Evaluate",
+   "Justify",
+   "Show that"
+  ],
+  "criterion": "D",
+  "criteria": {
+   "D": 12,
+   "C": 5
+  },
+  "calculator": true,
+  "format": "D-REALLIFE",
+  "tags": [
+   "pp",
+   "D-REALLIFE",
+   "gc:globalization and sustainability"
+  ]
+ },
+ {
+  "id": "EXT-PP-033",
+  "subject": "Extended Mathematics",
+  "topic": "Calculus",
+  "subtopic": "D-REALLIFE",
+  "difficulty": "HARD",
+  "qType": "STRUCTURED",
+  "maxMarks": 16,
+  "title": "Calculus: A landfill site near Lagos has been receiving waste since it opened. T",
+  "text": "A landfill site near Lagos has been receiving waste since it opened. The mass of waste W, in thousand tonnes, t years after opening is modelled by W = −0.04t³ + 1.2t² + 30t, for 0 ≤ t ≤ 25. The landfill capacity is 800 thousand tonnes.\n\n(a) Calculate the mass of waste in the landfill after 20 years. [2]\n(b) Find dW/dt. [2]\n(c) Calculate the rate at which waste is arriving when t = 5, and state its units. [2]\n(d) Find the value of t at which the rate of waste arriving is greatest, and the greatest rate. [3]\n(e) Use trial and improvement to find in which year the landfill first reaches its capacity of 800 thousand tonnes. [3]\n(f) The city introduces a recycling scheme that reduces the rate of arriving waste by 25% for all years after t = 10. Justify whether the landfill will still reach capacity before t = 25. [4]",
+  "answer": "(a) 760\n(b) −0.12t² + 2.4t + 30\n(c) 39 thousand tonnes/year\n(d) t = 10; 42\n(e) Year 22\n(f) Not reached: 751.25",
+  "markScheme": "(a) BP1 (1): −0.04 × 8 000 + 1.2 × 400 + 600\nBP2 (1): 760 thousand tonnes\n(b) BP1 (1): −0.12t²\nBP2 (1): + 2.4t + 30\n(c) BP1 (1): 39\nBP2 (1): thousand tonnes per year\n(d) BP1 (1): d²W/dt² = −0.24t + 2.4 = 0\nBP2 (1): t = 10\nBP3 (1): Rate = 42 thousand tonnes per year\n(e) BP1 (1): W(21) = 788.8 < 800\nBP2 (1): W(22) = 814.9 > 800\nBP3 (1): During year 22\n(f) BP1 (1): Waste at t = 10: W(10) = 380\nBP2 (1): Original W(25) = 875, so waste added in years 10 to 25 = 495\nBP3 (1): New W(25) = 380 + 0.75 × 495 = 751.25\nBP4 (1): 751.25 < 800, so capacity is not reached before t = 25",
+  "commandTerms": [
+   "Calculate",
+   "Find",
+   "Justify"
+  ],
+  "criterion": "D",
+  "criteria": {
+   "D": 12,
+   "C": 4
+  },
+  "calculator": true,
+  "format": "D-REALLIFE",
+  "tags": [
+   "pp",
+   "D-REALLIFE",
+   "gc:globalization and sustainability"
+  ]
+ },
+ {
+  "id": "EXT-PP-034",
+  "subject": "Extended Mathematics",
+  "topic": "Geometry and trigonometry",
+  "subtopic": "D-REALLIFE",
+  "difficulty": "HARD",
+  "qType": "STRUCTURED",
+  "maxMarks": 15,
+  "title": "Geometry and trigonometry: A cargo ship sails from port A to port B, a distance of 420 km on a be",
+  "text": "A cargo ship sails from port A to port B, a distance of 420 km on a bearing of 070°. It then sails from B to port C, a distance of 310 km on a bearing of 150°. Port B is where half of the cargo is unloaded. The ship burns fuel that produces 0.35 tonnes of CO₂ for every kilometre travelled.\n\n(a) Show that angle ABC = 100°. [2]\n(b) Calculate the direct distance AC, correct to 3 significant figures. [3]\n(c) Calculate angle BAC, correct to 1 decimal place. [2]\n(d) Hence find the bearing of C from A, correct to the nearest degree. [2]\n(e) Calculate the CO₂ saved by sailing directly from A to C instead of via B. [3]\n(f) A shipping manager suggests the ship should skip port B to save CO₂. Justify whether this is a good decision, considering the sustainability and fairness of trade. [3]",
+  "answer": "(a) 100°\n(b) 564 km\n(c) 32.8°\n(d) 103°\n(e) 58 tonnes\n(f) Balanced judgement",
+  "markScheme": "(a) BP1 (1): Bearing of A from B = 070° + 180° = 250°\nBP2 (1): 250° − 150° = 100°\n(b) BP1 (1): AC² = 420² + 310² − 2 × 420 × 310 × cos 100°\nBP2 (1): AC² = 317718\nBP3 (1): AC = 564 = 564 km\n(c) BP1 (1): sin A ÷ 310 = sin 100° ÷ AC\nBP2 (1): A = 32.8°\n(d) BP1 (1): 070° + 32.8°\nBP2 (1): 103°\n(e) BP1 (1): Via B: 730 km\nBP2 (1): Direct: 564 km, saving 166 km\nBP3 (1): 58 tonnes\n(f) BP1 (1): Saving is about the amount calculated, a large reduction\nBP2 (1): B's businesses lose trade and port workers lose jobs / cargo for B would not be delivered\nBP3 (1): A balanced judgement, e.g. keep B for the half-load and look for fuel-saving alternatives",
+  "commandTerms": [
+   "Calculate",
+   "Justify",
+   "Show that"
+  ],
+  "criterion": "D",
+  "criteria": {
+   "D": 12,
+   "C": 3
+  },
+  "calculator": true,
+  "format": "D-REALLIFE",
+  "tags": [
+   "pp",
+   "D-REALLIFE",
+   "gc:globalization and sustainability"
+  ]
+ },
+ {
+  "id": "EXT-PP-035",
+  "subject": "Extended Mathematics",
+  "topic": "Sequences and series",
+  "subtopic": "D-REALLIFE",
+  "difficulty": "HARD",
+  "qType": "STRUCTURED",
+  "maxMarks": 16,
+  "title": "Sequences and series: A microfinance bank lends a farmer in Peru 20 000 soles. Interest of 2",
+  "text": "A microfinance bank lends a farmer in Peru 20 000 soles. Interest of 2% is added to the outstanding balance at the end of each month, and then the farmer makes a repayment of 1 200 soles. Let Bₙ be the balance owed after n monthly repayments, so B₀ = 20 000.\n\n(a) Calculate B₁ and B₂. [2]\n(b) Write a recurrence relation for Bₙ in terms of Bₙ₋₁. [1]\n(c) The solution of the recurrence is Bₙ = 60 000 − 40 000 × 1.02ⁿ. Show that this formula gives B₂ = 18 384. [2]\n(d) Use logarithms to find the smallest number of repayments needed to clear the debt. [3]\n(e) The final repayment is smaller than 1 200 soles. Calculate its value, correct to the nearest sol. [3]\n(f) Calculate the total amount repaid and the total interest paid, to the nearest sol. [2]\n(g) The bank advertises \"only 2% interest\". Justify whether this description is fair to borrowers, using the equivalent yearly interest rate. [3]",
+  "answer": "(a) 19 200; 18 384\n(b) Bₙ = 1.02Bₙ₋₁ − 1200\n(c) 18 384\n(d) 21\n(e) 573 soles\n(f) 24573; 4573\n(g) 26.8% per year",
+  "markScheme": "(a) BP1 (1): B₁ = 20 000 × 1.02 − 1 200 = 19 200\nBP2 (1): B₂ = 19 200 × 1.02 − 1 200 = 18 384\n(b) BP1 (1): Bₙ = 1.02Bₙ₋₁ − 1 200\n(c) BP1 (1): 1.02² = 1.0404\nBP2 (1): 60 000 − 40 000 × 1.0404 = 18 384\n(d) BP1 (1): 60 000 − 40 000 × 1.02ⁿ ≤ 0, 1.02ⁿ ≥ 1.5\nBP2 (1): n ≥ log 1.5 ÷ log 1.02 = 20.5\nBP3 (1): 21 repayments\n(e) BP1 (1): B₂₀ = 562.10\nBP2 (1): Interest added: × 1.02 = 573.35\nBP3 (1): 573 soles\n(f) BP1 (1): Total = 20 × 1 200 + 573 = 24573 soles\nBP2 (1): Interest = 4573 soles\n(g) BP1 (1): 1.02¹² = 1.2682\nBP2 (1): Equivalent yearly rate about 26.8%\nBP3 (1): 2% is per month, so the advert can mislead; a fairer description states the annual rate",
+  "commandTerms": [
+   "Calculate",
+   "Justify",
+   "Show that",
+   "Write"
+  ],
+  "criterion": "D",
+  "criteria": {
+   "D": 13,
+   "C": 3
+  },
+  "calculator": true,
+  "format": "D-REALLIFE",
+  "tags": [
+   "pp",
+   "D-REALLIFE",
+   "gc:fairness and development"
+  ]
+ },
+ {
+  "id": "EXT-PP-036",
+  "subject": "Extended Mathematics",
+  "topic": "Statistics and probability",
+  "subtopic": "D-REALLIFE",
+  "difficulty": "HARD",
+  "qType": "STRUCTURED",
+  "maxMarks": 16,
+  "title": "Statistics and probability: A charity surveyed 80 families in a city district about two forms of s",
+  "text": "A charity surveyed 80 families in a city district about two forms of support. 48 families use the food bank (F). 35 families receive free school meals (S). 20 families use both.\n\n(a) Complete a Venn diagram by stating the number of families in each region: both, food bank only, school meals only, neither. [3]\n(b) A family is chosen at random. Find the probability that it uses the food bank but does not receive free school meals. [2]\n(c) Find the probability that a family uses the food bank, given that it receives free school meals. [2]\n(d) Show that using the food bank and receiving school meals are not independent events. [3]\n(e) Three of the 35 families receiving school meals are chosen at random without replacement. Find the probability that all three use the food bank, correct to 3 significant figures. [3]\n(f) The charity can only phone one group to offer a new support programme. Justify whether it should contact families who receive school meals or those who do not, using probabilities. [3]",
+  "answer": "(a) 20, 28, 15, 17\n(b) 0.35\n(c) 0.571\n(d) Not independent\n(e) 0.174\n(f) Reasoned choice",
+  "markScheme": "(a) BP1 (1): Both 20\nBP2 (1): F only 28, S only 15\nBP3 (1): Neither 80 − 63 = 17\n(b) BP1 (1): 28 ÷ 80\nBP2 (1): 0.35\n(c) BP1 (1): P(F | S) = 20 ÷ 35\nBP2 (1): 4/7 = 0.571\n(d) BP1 (1): P(F) = 0.6 and P(S) = 0.4375\nBP2 (1): P(F) × P(S) = 0.2625\nBP3 (1): P(F ∩ S) = 0.25 ≠ 0.2625, so not independent\n(e) BP1 (1): 20/35 × 19/34 × 18/33\nBP2 (1): = 6 840 ÷ 39 270\nBP3 (1): 0.174\n(f) BP1 (1): P(F | S) = 0.571 and P(F | not S) = 28 ÷ 45 = 0.622\nBP2 (1): Families without school meals use the food bank at a higher rate\nBP3 (1): A justified choice linked to need, noting school-meal families may need different support",
+  "commandTerms": [
+   "Calculate",
+   "Complete",
+   "Justify",
+   "Show that"
+  ],
+  "criterion": "D",
+  "criteria": {
+   "D": 13,
+   "C": 3
+  },
+  "calculator": true,
+  "format": "D-REALLIFE",
+  "tags": [
+   "pp",
+   "D-REALLIFE",
+   "gc:fairness and development"
+  ]
+ },
+ {
+  "id": "EXT-PP-037",
+  "subject": "Extended Mathematics",
+  "topic": "Number",
+  "subtopic": "D-REALLIFE",
+  "difficulty": "HARD",
+  "qType": "STRUCTURED",
+  "maxMarks": 17,
+  "title": "Number: A worker in Qatar sends 500 US dollars (USD) home each month to her fa",
+  "text": "A worker in Qatar sends 500 US dollars (USD) home each month to her family in the Philippines. The mid-market exchange rate is 1 USD = 56.60 Philippine pesos (PHP). Three services are available.\nService | Fee | Exchange rate used\nA | 8 USD taken from the 500 USD | 1 USD = 56.10 PHP\nB | 2.5% of 500 USD taken before exchange | 1 USD = 56.40 PHP\nC | no fee | 1 USD = 55.40 PHP\n\n(a) Calculate the pesos received using each service. [4]\n(b) Calculate how many pesos she would receive at the mid-market rate, and the percentage lost to service A, correct to 2 decimal places. [3]\n(c) Select the service which gives her family the most pesos: A, B or C. Justify your choice. [2]\n(d) Calculate how many extra pesos her family receives in one year using the best service rather than B. [2]\n(e) The family saves 10% of the amount they receive each month in an account earning 3.2% interest per year, compounded annually. Calculate the value of one month's savings, using the best service, after 5 years, to the nearest peso. [3]\n(f) Comment on why the best service in this situation might not be the cheapest-looking one, and on the fairness of such costs for low-income migrant workers. [3]",
+  "answer": "(a) A 27 601.2; B 27 495; C 27 700\n(b) 2.47%\n(c) C\n(d) 2 460 PHP\n(e) 3 242 PHP\n(f) Hidden costs",
+  "markScheme": "(a) BP1 (1): A: 492 × 56.10 = 27 601.2 PHP\nBP2 (1): B: fee 12.50  so 487.50 × 56.40 = 27 495 PHP\nBP3 (1): C: 500 × 55.40 = 27 700 PHP\nBP4 (1): All three amounts calculated correctly\n(b) BP1 (1): 500 × 56.60 = 28 300 PHP\nBP2 (1): Loss 698.8 PHP\nBP3 (1): 2.47%\n(c) BP1 (1): C\nBP2 (1): Gives the greatest amount, 27 700 PHP\n(d) BP1 (1): Extra per month 205\nBP2 (1): × 12 = 2 460 PHP\n(e) BP1 (1): 10% of 27 700 = 2 770 PHP\nBP2 (1): × 1.032⁵\nBP3 (1): 3 242 PHP\n(f) BP1 (1): Service C advertises 'no fee' but loses money through the exchange rate\nBP2 (1): Costs are hidden in the rate, so comparison needs the final amount received\nBP3 (1): These costs reduce the income of families depending on remittances, and fall hardest on low earners",
+  "commandTerms": [
+   "Calculate",
+   "Comment",
+   "Select"
+  ],
+  "criterion": "D",
+  "criteria": {
+   "D": 12,
+   "C": 5
+  },
+  "calculator": true,
+  "format": "D-REALLIFE",
+  "tags": [
+   "pp",
+   "D-REALLIFE",
+   "gc:fairness and development"
+  ]
+ },
+ {
+  "id": "EXT-PP-038",
+  "subject": "Extended Mathematics",
+  "topic": "Algebra",
+  "subtopic": "D-REALLIFE",
+  "difficulty": "HARD",
+  "qType": "STRUCTURED",
+  "maxMarks": 15,
+  "title": "Algebra: A rural water board in Tamil Nadu compares two ways to supply a villag",
+  "text": "A rural water board in Tamil Nadu compares two ways to supply a village. A borehole system costs C₁ = 0.002x² + 0.5x + 20 US dollars per month for x cubic metres of water. Buying from a pipeline costs C₂ = 1.3x + 5 US dollars per month. The village uses between 0 and 500 cubic metres per month.\n\n(a) Calculate the cost of each system for 100 cubic metres in a month. [2]\n(b) Show that C₁ = C₂ leads to x² − 400x + 7 500 = 0. [2]\n(c) Solve x² − 400x + 7 500 = 0, giving your answers correct to 1 decimal place. [3]\n(d) Hence state the range of x for which the borehole is cheaper than the pipeline. [2]\n(e) Find the volume at which the monthly saving from the borehole is greatest and the value of the saving. [3]\n(f) The village uses 150 cubic metres in a normal month but 450 cubic metres in a dry month when the borehole yield is low. Justify which system the board should choose for the village and one other factor to consider. [3]",
+  "answer": "(a) 90; 135\n(b) Shown\n(c) 19.7; 380.3\n(d) 19.7 < x < 380.3\n(e) 200 m³; 65 USD\n(f) Mixed / reasoned",
+  "markScheme": "(a) BP1 (1): C₁ = 20 + 50 + 20 = 90 USD\nBP2 (1): C₂ = 130 + 5 = 135 USD\n(b) BP1 (1): 0.002x² + 0.5x + 20 = 1.3x + 5\nBP2 (1): 0.002x² − 0.8x + 15 = 0, × 500 gives x² − 400x + 7 500 = 0\n(c) BP1 (1): Uses formula or completing the square\nBP2 (1): x = (400 ± √130000) ÷ 2\nBP3 (1): x = 19.7 and x = 380.3\n(d) BP1 (1): Test a value between the roots, e.g. x = 100 gives C₁ < C₂\nBP2 (1): 19.7 < x < 380.3\n(e) BP1 (1): Saving S = C₂ − C₁ = −0.002x² + 0.8x − 15\nBP2 (1): x = 0.8 ÷ 0.004 = 200\nBP3 (1): S = 65 USD\n(f) BP1 (1): At 150 m³ the borehole is cheaper\nBP2 (1): At 450 m³ the pipeline is cheaper\nBP3 (1): A decision that considers variability and another factor, e.g. reliability, ownership, upfront cost",
+  "commandTerms": [
+   "Calculate",
+   "Determine",
+   "Justify",
+   "Show that",
+   "Solve"
+  ],
+  "criterion": "D",
+  "criteria": {
+   "D": 12,
+   "C": 3
+  },
+  "calculator": true,
+  "format": "D-REALLIFE",
+  "tags": [
+   "pp",
+   "D-REALLIFE",
+   "gc:fairness and development"
+  ]
+ },
+ {
+  "id": "EXT-PP-039",
+  "subject": "Extended Mathematics",
+  "topic": "Functions and graphs",
+  "subtopic": "D-REALLIFE",
+  "difficulty": "HARD",
+  "qType": "STRUCTURED",
+  "maxMarks": 18,
+  "title": "Functions and graphs: A solar mini-grid in a village in Rajasthan powers a health clinic and",
+  "text": "A solar mini-grid in a village in Rajasthan powers a health clinic and a school. Between 06:00 and 18:00 the power output P kilowatts (kW) is modelled by P = 4.8 sin(15(t − 6))°, where t is the time in hours after midnight (so 06:00 is t = 6). The clinic needs at least 3 kW to run its vaccine fridge and equipment.\n\n(a) Calculate the power output at 09:00, correct to 3 significant figures. [2]\n(b) State the maximum output and the time at which it occurs. [2]\n(c) Solve 4.8 sin(15(t − 6))° = 3 to find the first time after 06:00 at which the output reaches 3 kW. Give your answer in hours and minutes to the nearest minute. [3]\n(d) Using the symmetry of the graph about noon, find the time at which output falls below 3 kW, and the total hours in the day that output is at least 3 kW (1 decimal place). [3]\n(e) Use the trapezium rule with strips of width 3 hours (outputs at t = 6, 9, 12, 15, 18) to estimate the total energy produced in kWh. [3]\n(f) The exact energy is 36.7 kWh. Calculate the percentage error of your estimate and say whether it is an over- or under-estimate. [2]\n(g) The clinic uses 2.2 kW all day for 12 hours but the grid only produces power when the sun shines. Justify why the village needs battery storage, using the model. [3]",
+  "answer": "(a) 3.39 kW\n(b) 4.8 kW at 12:00\n(c) 8:35\n(d) 6.8 hours\n(e) 34.8 kWh\n(f) 5.2% under\n(g) Batteries needed",
+  "markScheme": "(a) BP1 (1): 4.8 sin 45°\nBP2 (1): 3.39 kW\n(b) BP1 (1): 4.8 kW\nBP2 (1): 12:00 (t = 12)\n(c) BP1 (1): sin(15(t − 6))° = 0.625\nBP2 (1): 15(t − 6) = 38.68, t = 8.58\nBP3 (1): 8:35\n(d) BP1 (1): t = 18 − (8.58 − 6) = 15.42\nBP2 (1): 15:25\nBP3 (1): 6.8 hours\n(e) BP1 (1): Outputs 0, 3.39, 4.8, 3.39, 0\nBP2 (1): 1.5 × (0 + 2(3.394 + 4.8 + 3.394) + 0)\nBP3 (1): 34.8 kWh\n(f) BP1 (1): (36.7 − 34.8) ÷ 36.7 × 100 = 5.2%\nBP2 (1): Under-estimate because chords lie below the concave curve\n(g) BP1 (1): Clinic needs 26.4 kWh in the 12 hours\nBP2 (1): Output is below 2.2 kW early and late in the day\nBP3 (1): So batteries are needed to supply the fridge outside the peak hours and at night",
+  "commandTerms": [
+   "Calculate",
+   "Evaluate",
+   "Justify",
+   "State"
+  ],
+  "criterion": "D",
+  "criteria": {
+   "D": 13,
+   "C": 5
+  },
+  "calculator": true,
+  "format": "D-REALLIFE",
+  "tags": [
+   "pp",
+   "D-REALLIFE",
+   "gc:fairness and development"
+  ]
+ },
+ {
+  "id": "EXT-PP-040",
+  "subject": "Extended Mathematics",
+  "topic": "Statistics and probability",
+  "subtopic": "D-REALLIFE",
+  "difficulty": "HARD",
+  "qType": "STRUCTURED",
+  "maxMarks": 15,
+  "title": "Statistics and probability: A government introduces a minimum monthly wage of 120 US dollars (USD)",
+  "text": "A government introduces a minimum monthly wage of 120 US dollars (USD) for textile workers. A researcher records the wages of 8 workers in a factory before and after the change. Before: 95, 102, 110, 118, 120, 131, 140, 164. After: workers earning less than 120 USD are raised to exactly 120 USD and everyone else's wage is unchanged.\n\n(a) Write down the 8 wages after the change. [1]\n(b) Calculate the mean wage before and after the change, correct to 2 decimal places. [2]\n(c) Use your calculator (population standard deviation σ) to find the standard deviation of the wages before and after the change, correct to 3 significant figures. [3]\n(d) Compare the two sets of wages using the mean and the standard deviation. [3]\n(e) Calculate the percentage increase in the total monthly wage bill the factory must pay for these 8 workers. [2]\n(f) A factory owner argues that the minimum wage unfairly helps only four workers, while the others receive nothing extra. Justify whether the change is fair, using the data. [4]",
+  "answer": "(a) 120 ×5, 131, 140, 164\n(b) 122.50; 129.38\n(c) 20.8; 14.8\n(d) Mean up, SD down\n(e) 5.6%\n(f) Reasoned judgement",
+  "markScheme": "(a) BP1 (1): 120, 120, 120, 120, 120, 131, 140, 164\n(b) BP1 (1): Before: 980 ÷ 8 = 122.50 USD\nBP2 (1): After: 1035 ÷ 8 = 129.38 USD\n(c) BP1 (2): Before: 20.8 USD\nBP2 (1): After: 14.8 USD\n(d) BP1 (1): The mean has risen\nBP2 (1): The standard deviation has fallen, so the wages are less spread out\nBP3 (1): The change reduces the gap between the lowest-paid and others\n(e) BP1 (1): After − before = 55 USD\nBP2 (1): 5.6%\n(f) BP1 (1): Wage bill rise is only 5.6%\nBP2 (1): Workers just above 120 USD, such as the 131 USD worker, now earn little more than the lowest-paid\nBP3 (1): A reasoned judgement, e.g. helps those below the living threshold but may compress pay differences/jobs risk\nBP4 (1): Links the judgement to the standard deviation result, i.e. wages are now less spread",
+  "commandTerms": [
+   "Calculate",
+   "Compare",
+   "Justify",
+   "Write"
+  ],
+  "criterion": "D",
+  "criteria": {
+   "D": 8,
+   "C": 7
+  },
+  "calculator": true,
+  "format": "D-REALLIFE",
+  "tags": [
+   "pp",
+   "D-REALLIFE",
+   "gc:fairness and development"
+  ]
+ },
+ {
+  "id": "EXT-PP-041",
+  "subject": "Extended Mathematics",
+  "topic": "Calculus",
+  "subtopic": "D-REALLIFE",
+  "difficulty": "HARD",
+  "qType": "STRUCTURED",
+  "maxMarks": 15,
+  "title": "Calculus: A reservoir supplies drinking water to a town in northern Kenya. After",
+  "text": "A reservoir supplies drinking water to a town in northern Kenya. After the rains stop, the water depth h metres at the pump intake, t weeks later, is modelled by h = 0.01t³ − 0.36t² + 3.6t + 10, for 0 ≤ t ≤ 24. The pump cannot work if the depth falls below 17 metres.\n\n(a) Calculate the depth when t = 0 and when t = 10. [2]\n(b) Find dh/dt. [2]\n(c) Calculate the rate of change of depth when t = 10, and interpret your answer. [3]\n(d) Solve dh/dt = 0 to find the values of t at which the depth is stationary, correct to 2 decimal places. [3]\n(e) Calculate the depth at t = 12 + √24 and state whether it is a maximum or minimum. [2]\n(f) Justify whether the pump can work throughout the 24 weeks, and suggest one action the town could take. [3]",
+  "answer": "(a) 10; 20.0\n(b) 0.03t² − 0.72t + 3.6\n(c) −0.6 m per week\n(d) 7.10; 16.90\n(e) 16.29 m; minimum\n(f) Pump fails",
+  "markScheme": "(a) BP1 (1): h(0) = 10\nBP2 (1): h(10) = 20.0 m\n(b) BP1 (1): 0.03t²\nBP2 (1): − 0.72t + 3.6\n(c) BP1 (1): dh/dt = 3 − 7.2 + 3.6 = -0.6\nBP2 (1): Units: metres per week\nBP3 (1): The depth is falling by 0.6 m per week at that time\n(d) BP1 (1): t² − 24t + 120 = 0\nBP2 (1): t = 12 ± √24\nBP3 (1): t = 7.10 and t = 16.90\n(e) BP1 (1): h(16.90) = 16.29 m\nBP2 (1): Minimum (the gradient changes from negative to positive)\n(f) BP1 (1): Lowest depth is 16.29 m, which is below 17 m\nBP2 (1): So the pump fails for part of the period (accept times when h < 17)\nBP3 (1): A sensible action, e.g. deepen the intake / ration water / alternate supply",
+  "commandTerms": [
+   "Calculate",
+   "Find",
+   "Justify"
+  ],
+  "criterion": "D",
+  "criteria": {
+   "D": 12,
+   "C": 3
+  },
+  "calculator": true,
+  "format": "D-REALLIFE",
+  "tags": [
+   "pp",
+   "D-REALLIFE",
+   "gc:fairness and development"
+  ]
+ },
+ {
+  "id": "EXT-PP-042",
+  "subject": "Extended Mathematics",
+  "topic": "Geometry and trigonometry",
+  "subtopic": "D-REALLIFE",
+  "difficulty": "HARD",
+  "qType": "STRUCTURED",
+  "maxMarks": 17,
+  "title": "Geometry and trigonometry: An engineer builds a scale model of a cylindrical seawater storage tan",
+  "text": "An engineer builds a scale model of a cylindrical seawater storage tank for a desalination plant in Cape Verde. The model holds 25 000 cm³ and the real tank holds 1 600 m³. The model tank is 20 cm high. The real tank is to be painted inside with a protective coating, and one litre of coating covers 6 m².\n\n(a) Show that the volume scale factor from the model to the real tank is 64 000. [3]\n(b) Hence find the length scale factor k, and the height of the real tank. [3]\n(c) The model has an inside curved surface of area 2 507 cm² (excluding the top and base). Calculate the area of the real tank's curved inside surface, in m², correct to 3 significant figures. [3]\n(d) Calculate the volume of coating, in litres, needed for the curved surface, and the number of 5-litre tins to buy. [3]\n(e) Calculate the radius of the real tank's base, correct to 3 significant figures, given that its volume is 1 600 m³ and its height is 8 m. [3]\n(f) Suggest why the plant's designers use a scale model before building, and give one limitation of testing a model. [2]",
+  "answer": "(a) 64 000\n(b) k = 40; 8 m\n(c) 401 m²\n(d) 66.9 L; 14 tins\n(e) 7.98 m\n(f) Reason and limitation",
+  "markScheme": "(a) BP1 (1): 1 600 m³ = 1.6 × 10⁹ cm³\nBP2 (1): 1.6 × 10⁹ ÷ 25 000\nBP3 (1): = 64 000\n(b) BP1 (1): k³ = 64 000\nBP2 (1): k = 40\nBP3 (1): Height 20 × 40 = 800 cm = 8 m\n(c) BP1 (1): Area scale factor 40² = 1 600\nBP2 (1): 2 507 × 1 600 = 4 011 200 cm²\nBP3 (1): 401 m²\n(d) BP1 (1): 401.12 ÷ 6 = 66.9 litres\nBP2 (1): 66.9 ÷ 5 = 13.4\nBP3 (1): 14 tins\n(e) BP1 (1): V = πr²h, r² = 1 600 ÷ (8π)\nBP2 (1): r² = 63.66\nBP3 (1): r = 7.98 m\n(f) BP1 (1): Tests design or flow cheaply before costly construction\nBP2 (1): Limitation, e.g. forces/pressure/material behaviour do not scale in the same way",
+  "commandTerms": [
+   "Calculate",
+   "Suggest"
+  ],
+  "criterion": "D",
+  "criteria": {
+   "D": 15,
+   "C": 2
+  },
+  "calculator": true,
+  "format": "D-REALLIFE",
+  "tags": [
+   "pp",
+   "D-REALLIFE",
+   "gc:globalization and sustainability"
+  ]
+ },
+ {
+  "id": "EXT-PP-043",
+  "subject": "Extended Mathematics",
+  "topic": "Sequences and series",
+  "subtopic": "D-REALLIFE",
+  "difficulty": "HARD",
+  "qType": "STRUCTURED",
+  "maxMarks": 18,
+  "title": "Sequences and series: A country emitted 80 million tonnes (Mt) of carbon dioxide in 2025. It",
+  "text": "A country emitted 80 million tonnes (Mt) of carbon dioxide in 2025. Its government promises to cut emissions by 3% each year, so each year's emissions are 97% of the previous year's. Scientists say the country has a remaining carbon budget of 1 500 Mt of CO₂ in total starting from 2025 (the emissions of 2025 count towards the budget).\n\n(a) Calculate the country's emissions in 2026 and in 2030, correct to 3 significant figures. [3]\n(b) Write down the first term and the common ratio of this geometric sequence. [1]\n(c) Calculate the total emissions from 2025 to 2034 inclusive (10 years), correct to 3 significant figures. [3]\n(d) Use logarithms to find the number of years of emissions after which the total first exceeds the 1 500 Mt budget. [4]\n(e) Show that the sum to infinity of this sequence is more than the budget. [2]\n(f) Find the smallest yearly percentage cut, p, for which the sum to infinity does not exceed 1 500 Mt. Give p to 2 decimal places. [2]\n(g) A minister says that the 3% yearly cut is enough because \"emissions keep falling every year\". Justify whether this statement is correct. [3]",
+  "answer": "(a) 77.6; 68.7\n(b) 80; 0.97\n(c) 700 Mt\n(d) 28 years\n(e) 2 667 Mt\n(f) 5.33%\n(g) Not enough",
+  "markScheme": "(a) BP1 (1): 2026: 80 × 0.97 = 77.6 Mt\nBP2 (1): 2030: n = 5, 80 × 0.97⁵\nBP3 (1): 68.7 Mt\n(b) BP1 (1): a = 80, r = 0.97\n(c) BP1 (1): S₁₀ = 80(1 − 0.97¹⁰) ÷ (1 − 0.97)\nBP2 (1): 1 − 0.97¹⁰ = 0.2626\nBP3 (1): 700 Mt\n(d) BP1 (1): 80(1 − 0.97ⁿ) ÷ 0.03 > 1 500\nBP2 (1): 0.97ⁿ < 0.4375\nBP3 (1): n > log 0.4375 ÷ log 0.97 = 27.1\nBP4 (1): 28 years, i.e. during 2052\n(e) BP1 (1): S∞ = 80 ÷ (1 − 0.97)\nBP2 (1): = 2 667 Mt > 1 500 Mt\n(f) BP1 (1): 80 ÷ p ≤ 1 500, with r = 1 − p/100\nBP2 (1): p ≥ 5.33%\n(g) BP1 (1): Emissions do fall each year\nBP2 (1): But total emissions still exceed the budget around the stated year\nBP3 (1): So falling emissions are not enough; the cut must be at least 5.33% or reach net zero",
+  "commandTerms": [
+   "Calculate",
+   "Justify",
+   "Write"
+  ],
+  "criterion": "D",
+  "criteria": {
+   "D": 15,
+   "C": 3
+  },
+  "calculator": true,
+  "format": "D-REALLIFE",
+  "tags": [
+   "pp",
+   "D-REALLIFE",
+   "gc:globalization and sustainability"
+  ]
+ },
+ {
+  "id": "EXT-PP-044",
+  "subject": "Extended Mathematics",
+  "topic": "Functions and graphs",
+  "subtopic": "D-REALLIFE",
+  "difficulty": "HARD",
+  "qType": "STRUCTURED",
+  "maxMarks": 16,
+  "title": "Functions and graphs: A country uses a progressive income tax on yearly income x US dollars.",
+  "text": "A country uses a progressive income tax on yearly income x US dollars. Nothing is paid on the first 5 000 USD. The next part of income, from 5 000 USD to 20 000 USD, is taxed at 10%. Any income above 20 000 USD is taxed at 25%. A political party proposes replacing this with a flat tax of 12% on all income.\n\n(a) Calculate the tax paid by a person earning 14 000 USD. [2]\n(b) Calculate the tax paid by a person earning 30 000 USD, and the percentage of income this represents, correct to 1 decimal place. [3]\n(c) Show that for x > 20 000 the tax is T = 0.25x − 3 500. [2]\n(d) A person pays 6 500 USD in tax. Find their income. [2]\n(e) Find the income at which the progressive tax and the flat 12% tax are equal, correct to the nearest dollar. [3]\n(f) Justify whether the flat tax proposal would benefit a person earning 10 000 USD and a person earning 100 000 USD, and comment on its fairness. [4]",
+  "answer": "(a) 900 USD\n(b) 4 000 USD; 13.3%\n(c) Shown\n(d) 40 000 USD\n(e) 26923 USD\n(f) Flat tax favours high earners",
+  "markScheme": "(a) BP1 (1): 10% of (14 000 − 5 000)\nBP2 (1): 900 USD\n(b) BP1 (1): 10% of 15 000 = 1 500\nBP2 (1): 25% of 10 000 = 2 500, total 4 000 USD\nBP3 (1): 13.3%\n(c) BP1 (1): T = 1 500 + 0.25(x − 20 000)\nBP2 (1): = 1 500 + 0.25x − 5 000 = 0.25x − 3 500\n(d) BP1 (1): 0.25x − 3 500 = 6 500\nBP2 (1): x = 40 000 USD\n(e) BP1 (1): 0.25x − 3 500 = 0.12x\nBP2 (1): 0.13x = 3 500\nBP3 (1): x = 26923 USD\n(f) BP1 (1): At 10 000: progressive tax 500 USD, flat 1200 USD, so the low earner pays more under the flat tax\nBP2 (1): At 100 000: progressive 21500 USD, flat 12000 USD, so the high earner pays far less\nBP3 (1): The flat tax benefits high earners and hurts low earners\nBP4 (1): Fairness comment, e.g. progressive tax links payment to ability to pay; flat tax is simpler but increases inequality",
+  "commandTerms": [
+   "Calculate",
+   "Justify",
+   "Show that"
+  ],
+  "criterion": "D",
+  "criteria": {
+   "D": 12,
+   "C": 4
+  },
+  "calculator": true,
+  "format": "D-REALLIFE",
+  "tags": [
+   "pp",
+   "D-REALLIFE",
+   "gc:fairness and development"
+  ]
+ },
+ {
+  "id": "EXT-PP-045",
+  "subject": "Extended Mathematics",
+  "topic": "Functions and graphs",
+  "subtopic": "D-REALLIFE",
+  "difficulty": "HARD",
+  "qType": "STRUCTURED",
+  "maxMarks": 16,
+  "title": "Functions and graphs: A food-rescue charity in Johannesburg collects unsold food from superm",
+  "text": "A food-rescue charity in Johannesburg collects unsold food from supermarkets and turns it into meals. Each day its fixed costs for the kitchen are 600 rand and each meal costs a further 0.90 rand in ingredients and packaging. The cost per meal is C = (600 + 0.9n) ÷ n, where n is the number of meals prepared in a day. The kitchen can prepare up to 1 500 meals a day.\n\n(a) Calculate the cost per meal when n = 100 and when n = 400. [2]\n(b) Show that C = 600 ÷ n + 0.9. [1]\n(c) Describe what happens to C as n becomes very large and state the equation of the horizontal asymptote. [2]\n(d) The charity wants a cost of no more than 1.20 rand per meal. Find the least number of meals needed. [3]\n(e) Find the lowest cost per meal that the charity can achieve using its kitchen capacity, and the percentage by which it is more than the 0.90 rand variable cost. [3]\n(f) Justify whether the target in part (d) can be met and suggest a change that would help. [3]\n(g) Comment on the idea that a meal costing 1.30 rand to produce is good value compared with food that would otherwise be thrown away. [2]",
+  "answer": "(a) 6.9; 2.4\n(b) Shown\n(c) C → 0.9\n(d) 2 000\n(e) 1.3 rand; 44.4%\n(f) Cannot be met\n(g) Good value",
+  "markScheme": "(a) BP1 (1): n = 100: 6.9 rand\nBP2 (1): n = 400: 2.4 rand\n(b) BP1 (1): Dividing each term by n\n(c) BP1 (1): C approaches 0.9 rand\nBP2 (1): y = 0.9\n(d) BP1 (1): 600 ÷ n + 0.9 ≤ 1.2\nBP2 (1): 600 ÷ n ≤ 0.3\nBP3 (1): n ≥ 2 000\n(e) BP1 (1): C(1 500) = 1.3 rand\nBP2 (1): (1.3 − 0.9) ÷ 0.9\nBP3 (1): 44.4%\n(f) BP1 (1): Target needs 2 000 meals; capacity is 1 500\nBP2 (1): So the target cannot be met with the present kitchen\nBP3 (1): A sensible change, e.g. second kitchen / extend capacity / reduce fixed costs by sharing premises\n(g) BP1 (1): Rescued food would have been wasted so cost saved in disposal / emissions avoided\nBP2 (1): Judgement comparing the price with the value to hungry families",
+  "commandTerms": [
+   "Calculate",
+   "Comment",
+   "Describe",
+   "Justify",
+   "Show that",
+   "Solve"
+  ],
+  "criterion": "D",
+  "criteria": {
+   "D": 11,
+   "C": 5
+  },
+  "calculator": true,
+  "format": "D-REALLIFE",
+  "tags": [
+   "pp",
+   "D-REALLIFE",
+   "gc:globalization and sustainability"
+  ]
+ }
+]

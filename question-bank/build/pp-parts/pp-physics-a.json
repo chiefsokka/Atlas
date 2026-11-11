@@ -1,0 +1,1039 @@
+[
+ {
+  "id": "PHY-PP-001",
+  "subject": "Physics",
+  "topic": "Forces and motion",
+  "subtopic": "A-CONTEXT",
+  "difficulty": "EASY",
+  "qType": "STRUCTURED",
+  "maxMarks": 8,
+  "title": "Forces and motion: A safety engineer crash-tests a family car of mass 1200 kg. The car tr",
+  "text": "A safety engineer crash-tests a family car of mass 1200 kg. The car travels at a constant 15 m/s towards a solid concrete wall and comes to rest 0.15 s after its front bumper first touches the wall. The front of the car is built as a crumple zone, a section designed to collapse during a crash.\n\n(a) Select the statement that describes the motion of the car during the 0.15 s impact. A It moves at constant speed. B It speeds up. C It decelerates. D It moves backwards at constant speed. [1]\n(b) Calculate the average deceleration of the car. Use a = (v − u) ÷ t. [2]\n(c) Calculate the average resultant force on the car during the impact. Use F = ma. [2]\n(d) Explain how a crumple zone reduces the risk of injury to the passengers. [3]",
+  "answer": "(a) C\n(b) 100 m/s²\n(c) 120000 N\n(d) Longer stopping time, smaller deceleration, smaller force on passengers",
+  "markScheme": "(a) BP1 (1): C (decelerates, speed falls from 15 m/s to 0 m/s)\n(b) BP1 (1): Change in speed 15 m/s divided by 0.15 s\nBP2 (1): a = 100 m/s² (accept −100; ECF for wrong substitution)\n(c) BP1 (1): F = 1200 × 100\nBP2 (1): F = 120000 N (accept 1.2 × 10^5 N; ECF from (b))\n(d) BP1 (1): Crumple zone collapses so the car takes longer to stop / impact time increased\nBP2 (1): So the deceleration (rate of change of momentum) is smaller\nBP3 (1): So the average force on the passengers is smaller (F = ma or F = change in momentum ÷ time)",
+  "commandTerms": [
+   "Calculate",
+   "Explain",
+   "Select"
+  ],
+  "criterion": "A",
+  "criteria": {
+   "A": 8
+  },
+  "calculator": true,
+  "format": "A-CONTEXT",
+  "tags": [
+   "pp",
+   "A-CONTEXT"
+  ]
+ },
+ {
+  "id": "PHY-PP-002",
+  "subject": "Physics",
+  "topic": "Forces and motion",
+  "subtopic": "A-CONTEXT",
+  "difficulty": "MEDIUM",
+  "qType": "STRUCTURED",
+  "maxMarks": 11,
+  "title": "Forces and motion: A skier of mass 65 kg starts from rest at the top of a straight, stead",
+  "text": "A skier of mass 65 kg starts from rest at the top of a straight, steady slope. Diagram: the skier is drawn as a dot on a slope that falls to the right. The component of the skier's weight acting down the slope is 190 N. Friction and air resistance together act against the motion. Take g = 9.8 N/kg.\n\n(a) Calculate the weight of the skier. Use W = mg. [2]\n(b) Describe where on the diagram an arrow for the friction and air resistance should be drawn, its direction and how its length compares with the 190 N arrow. [2]\n(c) The friction and air resistance together equal 70 N. Calculate the resultant force on the skier along the slope. [1]\n(d) Calculate the acceleration of the skier. Give your answer to 2 significant figures. [2]\n(e) Calculate the skier's speed after 6.0 s, assuming the acceleration stays constant. Give your answer to 2 significant figures. [2]\n(f) In practice the acceleration of a skier becomes smaller as the skier gains speed. Suggest why. [2]",
+  "answer": "(a) 637 N\n(b) From dot, up the slope, shorter arrow\n(c) 120 N\n(d) 1.8 m/s²\n(e) 11 m/s\n(f) Drag grows with speed so resultant force falls",
+  "markScheme": "(a) BP1 (1): W = 65 × 9.8\nBP2 (1): W = 637 N (accept 640 N)\n(b) BP1 (1): Starts at the dot (skier) and points up the slope (opposite to the motion)\nBP2 (1): Shorter than the 190 N arrow (70 N < 190 N)\n(c) BP1 (1): 190 − 70 = 120 N down the slope\n(d) BP1 (1): a = F ÷ m = 120 ÷ 65\nBP2 (1): a = 1.8 m/s²\n(e) BP1 (1): v = at = 1.846 × 6.0\nBP2 (1): v = 11 m/s (accept 11; ECF)\n(f) BP1 (1): Air resistance (drag) increases as speed increases\nBP2 (1): So the resultant force (and therefore the acceleration) decreases",
+  "commandTerms": [
+   "Annotate",
+   "Calculate",
+   "Suggest"
+  ],
+  "criterion": "A",
+  "criteria": {
+   "A": 11
+  },
+  "calculator": true,
+  "format": "A-CONTEXT",
+  "tags": [
+   "pp",
+   "A-CONTEXT"
+  ]
+ },
+ {
+  "id": "PHY-PP-003",
+  "subject": "Physics",
+  "topic": "Forces and motion",
+  "subtopic": "A-CONTEXT",
+  "difficulty": "HARD",
+  "qType": "STRUCTURED",
+  "maxMarks": 12,
+  "title": "Forces and motion: A space probe of mass 320 kg is released from an orbiter and falls thr",
+  "text": "A space probe of mass 320 kg is released from an orbiter and falls through the atmosphere of Saturn's moon Titan, where the gravitational field strength is 1.35 N/kg. At 80 m/s the probe opens a large parachute. It then slows down and finally falls at a steady (terminal) speed of 4.0 m/s until it lands.\n\n(a) Calculate the weight of the probe on Titan. [2]\n(b) Select the speed–time graph that best shows the motion after the parachute opens. A A straight line that rises steadily from 0 to 80 m/s. B A curve that starts at 80 m/s, falls steeply at first and then levels off at 4.0 m/s. C A horizontal line at 80 m/s. D A curve that rises from 0 and levels off at 80 m/s. [1]\n(c) Justify your choice in part (b) using the forces on the probe. [2]\n(d) State the size of the drag force on the probe when it falls at 4.0 m/s. [1]\n(e) Calculate the kinetic energy of the probe as it lands at 4.0 m/s. Use KE = ½mv² and give your answer to 2 significant figures. [2]\n(f) A student says that if the same probe landed on Earth its mass would be 320 kg but its weight would be different. Suggest whether the student is correct, with a value for the weight on Earth (g = 9.8 N/kg). [2]\n(g) Suggest and explain how a smaller parachute would change the terminal speed of the probe. [2]",
+  "answer": "(a) 432 N\n(b) B\n(c) Drag > weight then balanced\n(d) 432 N\n(e) 2600 J\n(f) Correct; weight on Earth 3136 N\n(g) Higher terminal speed",
+  "markScheme": "(a) BP1 (1): W = mg = 320 × 1.35\nBP2 (1): W = 432 N\n(b) BP1 (1): B\n(c) BP1 (1): When the parachute opens the drag is greater than the weight, so there is a resultant upward force and the probe decelerates\nBP2 (1): As speed falls the drag decreases until it equals the weight; the forces balance and the speed becomes constant\n(d) BP1 (1): 432 N (equal to the weight, ECF from (a))\n(e) BP1 (1): KE = ½ × 320 × 4.0²\nBP2 (1): KE = 2600 J\n(f) BP1 (1): Correct: mass is unchanged because it is the amount of matter\nBP2 (1): Weight on Earth = 320 × 9.8 = 3136 N, larger than on Titan\n(g) BP1 (1): Smaller area gives less drag at any given speed\nBP2 (1): So a higher speed is needed before drag equals the weight: terminal speed is higher",
+  "commandTerms": [
+   "Calculate",
+   "Justify",
+   "Select",
+   "State",
+   "Suggest"
+  ],
+  "criterion": "A",
+  "criteria": {
+   "A": 12
+  },
+  "calculator": true,
+  "format": "A-CONTEXT",
+  "tags": [
+   "pp",
+   "A-CONTEXT"
+  ]
+ },
+ {
+  "id": "PHY-PP-004",
+  "subject": "Physics",
+  "topic": "Forces and motion",
+  "subtopic": "A-CONTEXT",
+  "difficulty": "EASY",
+  "qType": "STRUCTURED",
+  "maxMarks": 8,
+  "title": "Forces and motion: A garage uses a hydraulic lift to raise cars. Diagram: a narrow cylind",
+  "text": "A garage uses a hydraulic lift to raise cars. Diagram: a narrow cylinder with a small piston of area 0.0020 m² is joined by a pipe to a wide cylinder with a large piston of area 0.080 m². Both cylinders and the pipe are filled with oil. A car of mass 1500 kg stands on the large piston. Take g = 9.8 N/kg.\n\n(a) State the SI unit of pressure. [1]\n(b) Calculate the smallest force that must be applied to the small piston to lift the car. Use p = F ÷ A. Give your answer to 2 significant figures. [3]\n(c) Explain why oil is used in the cylinders rather than a gas. [2]\n(d) The small piston is pushed down 0.40 m. Calculate how far the large piston rises. The volume of oil moved is the same on both sides. [2]",
+  "answer": "(a) pascal\n(b) 370 N\n(c) Liquids incompressible\n(d) 0.010 m",
+  "markScheme": "(a) BP1 (1): pascal (Pa) (accept N/m²)\n(b) BP1 (1): Weight of car = 1500 × 9.8 = 14700 N and pressure = 14700 ÷ 0.080 = 183750 Pa\nBP2 (1): F = pressure × area = 183750 × 0.0020\nBP3 (1): F = 370 N\n(c) BP1 (1): A liquid cannot be compressed\nBP2 (1): So the pressure is transmitted straight to the large piston and the push is not wasted compressing the fluid\n(d) BP1 (1): Volume moved = 0.0020 × 0.40 = 0.00080 m³\nBP2 (1): Rise = 0.00080 ÷ 0.080 = 0.010 m",
+  "commandTerms": [
+   "Calculate",
+   "Explain",
+   "State"
+  ],
+  "criterion": "A",
+  "criteria": {
+   "A": 8
+  },
+  "calculator": true,
+  "format": "A-CONTEXT",
+  "tags": [
+   "pp",
+   "A-CONTEXT"
+  ]
+ },
+ {
+  "id": "PHY-PP-005",
+  "subject": "Physics",
+  "topic": "Forces and motion",
+  "subtopic": "A-CONTEXT",
+  "difficulty": "MEDIUM",
+  "qType": "STRUCTURED",
+  "maxMarks": 10,
+  "title": "Forces and motion: A cyclist riding at a constant 8.0 m/s sees a fallen branch on a strai",
+  "text": "A cyclist riding at a constant 8.0 m/s sees a fallen branch on a straight road. The cyclist's reaction time is 0.60 s. After reacting, the brakes slow the bicycle at a constant 4.0 m/s² on a dry road. Stopping distance is the sum of thinking distance and braking distance.\n\n(a) State what is meant by thinking distance. [1]\n(b) Calculate the thinking distance. [2]\n(c) Calculate the braking distance. Use v² = u² + 2as with a final speed v of 0 m/s (a = −4.0 m/s²). [2]\n(d) Calculate the total stopping distance on the dry road. Give your answer to 2 significant figures. [1]\n(e) Explain two factors that would increase the stopping distance of the cyclist. [2]\n(f) The branch is 14 m ahead and the road is wet, so the deceleration is only 2.5 m/s². Determine whether the cyclist can stop before reaching the branch. [2]",
+  "answer": "(a) Distance in reaction time\n(b) 4.8 m\n(c) 8.0 m\n(d) 13 m\n(e) Reaction time; reduced friction\n(f) No, stopping distance 17.6 m > 14 m",
+  "markScheme": "(a) BP1 (1): Distance travelled during the reaction time before the brakes start to act\n(b) BP1 (1): d = speed × time = 8.0 × 0.60\nBP2 (1): d = 4.8 m\n(c) BP1 (1): 0 = 8.0² + 2 × (−4.0) × s, so s = 64 ÷ 8.0\nBP2 (1): s = 8.0 m\n(d) BP1 (1): 4.8 + 8.0 = 13 m (ECF)\n(e) BP1 (1): Tired, distracted or higher speed increases reaction time or speed, so thinking distance increases\nBP2 (1): Wet or icy road (or worn brakes) reduces friction so the deceleration is smaller and braking distance increases\n(f) BP1 (1): Braking distance = 64 ÷ 5.0 = 12.8 m; total = 17.6 m\nBP2 (1): 17.6 m is greater than 14 m, so the cyclist cannot stop in time",
+  "commandTerms": [
+   "Calculate",
+   "Evaluate",
+   "Explain",
+   "State"
+  ],
+  "criterion": "A",
+  "criteria": {
+   "A": 10
+  },
+  "calculator": true,
+  "format": "A-CONTEXT",
+  "tags": [
+   "pp",
+   "A-CONTEXT"
+  ]
+ },
+ {
+  "id": "PHY-PP-006",
+  "subject": "Physics",
+  "topic": "Forces and motion",
+  "subtopic": "A-CONTEXT",
+  "difficulty": "HARD",
+  "qType": "STRUCTURED",
+  "maxMarks": 10,
+  "title": "Forces and motion: In a railway shunting yard a goods wagon A of mass 12 000 kg rolls at ",
+  "text": "In a railway shunting yard a goods wagon A of mass 12 000 kg rolls at 1.5 m/s along a straight, level track towards a stationary wagon B of mass 8 000 kg. When they meet, the couplings lock and the two wagons move off together. Friction with the track can be ignored.\n\n(a) State the principle of conservation of momentum. [1]\n(b) Calculate the momentum of wagon A before the collision. Use p = mv. [2]\n(c) Calculate the speed of the two wagons together after the collision. [2]\n(d) Calculate the kinetic energy lost in the collision. Use KE = ½mv². [3]\n(e) Explain where the lost kinetic energy has gone. [2]",
+  "answer": "(a) Total momentum conserved\n(b) 18000 kg m/s\n(c) 0.90 m/s\n(d) 5400 J\n(e) Heat, sound, deformation",
+  "markScheme": "(a) BP1 (1): In a closed system (no external forces) the total momentum before a collision equals the total momentum after\n(b) BP1 (1): p = 12 000 × 1.5\nBP2 (1): p = 18000 kg m/s\n(c) BP1 (1): Total momentum after = 18000 = (12 000 + 8 000) × v\nBP2 (1): v = 0.90 m/s\n(d) BP1 (1): KE before = ½ × 12 000 × 1.5² = 13500 J\nBP2 (1): KE after = ½ × 20 000 × 0.90² = 8100 J\nBP3 (1): Energy lost = 5400 J\n(e) BP1 (1): Transferred to thermal energy (heating of the couplings and buffers) and to deformation of the metal\nBP2 (1): Also transferred to the surroundings as sound (the clang)",
+  "commandTerms": [
+   "Calculate",
+   "Explain",
+   "State"
+  ],
+  "criterion": "A",
+  "criteria": {
+   "A": 10
+  },
+  "calculator": true,
+  "format": "A-CONTEXT",
+  "tags": [
+   "pp",
+   "A-CONTEXT"
+  ]
+ },
+ {
+  "id": "PHY-PP-007",
+  "subject": "Physics",
+  "topic": "Energy and work",
+  "subtopic": "A-CONTEXT",
+  "difficulty": "EASY",
+  "qType": "STRUCTURED",
+  "maxMarks": 10,
+  "title": "Energy and work: A wind turbine on a hill farm turns in a steady wind. Every second, 45",
+  "text": "A wind turbine on a hill farm turns in a steady wind. Every second, 4500 kg of air moving at 8.0 m/s passes through the blades. The generator connected to the blades delivers 36 kW of electrical power to the grid.\n\n(a) State the energy store that the moving air has. [1]\n(b) Describe the energy transfers that take place from the moving air to the electricity grid, including the wasted energy. [3]\n(c) Calculate the kinetic energy of the air passing through the blades each second. Use KE = ½mv². [2]\n(d) Calculate the efficiency of the turbine. Use efficiency = useful power out ÷ power in × 100%. [2]\n(e) Suggest one advantage and one disadvantage of generating electricity from wind. [2]",
+  "answer": "(a) Kinetic\n(b) Kinetic to kinetic to electrical, with waste\n(c) 144000 J\n(d) 25%\n(e) Renewable but unreliable",
+  "markScheme": "(a) BP1 (1): Kinetic energy\n(b) BP1 (1): Kinetic energy of the wind to kinetic energy of the rotating blades\nBP2 (1): Generator transfers this to electrical energy\nBP3 (1): Some energy is wasted as thermal energy and sound (friction in the bearings, resistance in wires)\n(c) BP1 (1): KE = ½ × 4500 × 8.0²\nBP2 (1): KE = 144000 J (accept 1.4 × 10^5 J)\n(d) BP1 (1): Power in = 144000 W; efficiency = 36 000 ÷ 144000\nBP2 (1): Efficiency = 25%\n(e) BP1 (1): Advantage: renewable / no carbon dioxide emitted while generating / no fuel cost\nBP2 (1): Disadvantage: depends on the wind (unreliable) / visual and noise impact / low power per turbine",
+  "commandTerms": [
+   "Calculate",
+   "Describe",
+   "State",
+   "Suggest"
+  ],
+  "criterion": "A",
+  "criteria": {
+   "A": 10
+  },
+  "calculator": true,
+  "format": "A-CONTEXT",
+  "tags": [
+   "pp",
+   "A-CONTEXT"
+  ]
+ },
+ {
+  "id": "PHY-PP-008",
+  "subject": "Physics",
+  "topic": "Energy and work",
+  "subtopic": "A-CONTEXT",
+  "difficulty": "MEDIUM",
+  "qType": "STRUCTURED",
+  "maxMarks": 11,
+  "title": "Energy and work: A solar farm in a desert region has solar panels with a total area of ",
+  "text": "A solar farm in a desert region has solar panels with a total area of 2.0 × 10⁴ m². On a clear day the sunlight reaching the panels has an intensity of 800 W/m² for 5.0 hours. The panels are 18% efficient. An average home in the region uses 12 kWh of electrical energy per day.\n\n(a) Select the type of energy resource that sunlight is. A non-renewable B renewable C fossil fuel D nuclear [1]\n(b) Calculate the power of the sunlight falling on the panels. Use power = intensity × area. [2]\n(c) Calculate the useful electrical power output of the farm in megawatts (MW). [2]\n(d) Calculate the electrical energy generated in the 5.0 hours, in kilowatt-hours. Use energy = power × time and give your answer to 2 significant figures. [2]\n(e) Calculate the number of homes whose daily electricity use this energy could supply. [2]\n(f) Suggest why the farm cannot supply these homes at night and suggest one way to overcome this. [2]",
+  "answer": "(a) B\n(b) 1.6 × 10^7 W\n(c) 2.9 MW\n(d) 1.4 × 10^4 kWh\n(e) 1200 homes\n(f) No sunlight; use storage",
+  "markScheme": "(a) BP1 (1): B (renewable)\n(b) BP1 (1): P = 800 × 2.0 × 10⁴\nBP2 (1): P = 1.6 × 10^7 W\n(c) BP1 (1): Useful power = 0.18 × 1.60e+07 W\nBP2 (1): = 2.9 MW (accept 2.9 MW; ECF)\n(d) BP1 (1): Power = 2880 kW; E = 2880 × 5.0\nBP2 (1): E = 1.4 × 10^4 kWh\n(e) BP1 (1): Homes = total energy ÷ energy per home = 14 400 ÷ 12\nBP2 (1): = 1200 homes (ECF)\n(f) BP1 (1): No sunlight at night so no electricity is generated\nBP2 (1): Store surplus energy in batteries (or pumped storage) / connect to another source via the grid",
+  "commandTerms": [
+   "Calculate",
+   "Select",
+   "Suggest"
+  ],
+  "criterion": "A",
+  "criteria": {
+   "A": 11
+  },
+  "calculator": true,
+  "format": "A-CONTEXT",
+  "tags": [
+   "pp",
+   "A-CONTEXT"
+  ]
+ },
+ {
+  "id": "PHY-PP-009",
+  "subject": "Physics",
+  "topic": "Energy and work",
+  "subtopic": "A-CONTEXT",
+  "difficulty": "HARD",
+  "qType": "STRUCTURED",
+  "maxMarks": 11,
+  "title": "Energy and work: A roller-coaster car and its passengers have a total mass of 450 kg. A",
+  "text": "A roller-coaster car and its passengers have a total mass of 450 kg. A motor pulls the car to the top of the first hill, which is 32 m above the ground, and the car is then released from rest. A speed sensor shows that at the bottom of the hill, at ground level, the car travels at 22 m/s. Take g = 9.8 N/kg.\n\n(a) Calculate the gravitational potential energy gained by the car at the top of the hill. Use GPE = mgh and give your answer to 2 significant figures. [2]\n(b) State the main energy transfer as the car runs down the hill. [1]\n(c) Calculate the speed the car would have at the bottom if no energy were wasted. [3]\n(d) Calculate the actual kinetic energy of the car at the bottom, using the measured speed of 22 m/s. Give your answer to 2 significant figures. [2]\n(e) Calculate the energy wasted on the way down. Give your answer to 2 significant figures. [1]\n(f) Suggest what happens to the wasted energy and suggest one way the designer could reduce it. [2]",
+  "answer": "(a) 1.4 × 10^5 J\n(b) GPE to KE\n(c) 25 m/s\n(d) 1.1 × 10^5 J\n(e) 3.2 × 10^4 J\n(f) Heat and sound; lubricate or streamline",
+  "markScheme": "(a) BP1 (1): GPE = 450 × 9.8 × 32\nBP2 (1): GPE = 1.4 × 10^5 J\n(b) BP1 (1): Gravitational potential energy to kinetic energy\n(c) BP1 (1): Equate: ½mv² = mgh\nBP2 (1): v = √(2gh) = √(2 × 9.8 × 32)\nBP3 (1): v = 25 m/s\n(d) BP1 (1): KE = ½ × 450 × 22²\nBP2 (1): KE = 1.1 × 10^5 J\n(e) BP1 (1): 141120 − 108900 = 3.2 × 10^4 J (ECF from earlier parts)\n(f) BP1 (1): Transferred as thermal energy and sound to the track, wheels and air by friction and air resistance\nBP2 (1): Reduce by lubricating wheels or making the car more streamlined",
+  "commandTerms": [
+   "Calculate",
+   "State",
+   "Suggest"
+  ],
+  "criterion": "A",
+  "criteria": {
+   "A": 11
+  },
+  "calculator": true,
+  "format": "A-CONTEXT",
+  "tags": [
+   "pp",
+   "A-CONTEXT"
+  ]
+ },
+ {
+  "id": "PHY-PP-010",
+  "subject": "Physics",
+  "topic": "Energy and work",
+  "subtopic": "A-CONTEXT",
+  "difficulty": "HARD",
+  "qType": "STRUCTURED",
+  "maxMarks": 11,
+  "title": "Energy and work: A pumped-storage station has an upper reservoir 120 m above its turbin",
+  "text": "A pumped-storage station has an upper reservoir 120 m above its turbines. At times of high demand water flows down through the turbines at 1800 kg every second and the generators deliver 1.70 MW of electrical power. At night, using surplus electricity, pumps raise the same 1800 kg every second back up the 120 m while drawing 2.80 MW. Take g = 9.8 N/kg.\n\n(a) State the form of energy that is stored in the water in the upper reservoir. [1]\n(b) Calculate the power available from the falling water. Use power = mgh ÷ t with m ÷ t = 1800 kg/s. [2]\n(c) Calculate the efficiency of the generating stage. [2]\n(d) Calculate the efficiency of the pumping stage. [2]\n(e) Hence calculate the overall efficiency of storing electricity (electricity drawn by pumps compared with electricity delivered by the generators for the same mass of water). [2]\n(f) Justify why operators use pumped storage even though more energy is used than is returned. [2]",
+  "answer": "(a) GPE\n(b) 2.1 × 10^6 W\n(c) 80%\n(d) 76%\n(e) 61%\n(f) Uses surplus; meets peak demand",
+  "markScheme": "(a) BP1 (1): Gravitational potential energy\n(b) BP1 (1): P = 1800 × 9.8 × 120\nBP2 (1): P = 2.1 × 10^6 W (accept 2.1 MW)\n(c) BP1 (1): Efficiency = useful power out ÷ power in = 1.70 × 10⁶ ÷ 2.117e+06\nBP2 (1): = 80%\n(d) BP1 (1): Useful power = 2.117e+06 W; efficiency = 2.117e+06 ÷ 2.80 × 10⁶\nBP2 (1): = 76%\n(e) BP1 (1): Overall = 1.70 × 10⁶ ÷ 2.80 × 10⁶\nBP2 (1): = 61% (accept product of the two efficiencies)\n(f) BP1 (1): Surplus electricity (e.g. from wind or solar at night) would otherwise be wasted / cheap\nBP2 (1): Water can be released quickly to meet peak demand when it is most needed",
+  "commandTerms": [
+   "Calculate",
+   "Justify",
+   "State"
+  ],
+  "criterion": "A",
+  "criteria": {
+   "A": 11
+  },
+  "calculator": true,
+  "format": "A-CONTEXT",
+  "tags": [
+   "pp",
+   "A-CONTEXT"
+  ]
+ },
+ {
+  "id": "PHY-PP-011",
+  "subject": "Physics",
+  "topic": "Energy and work",
+  "subtopic": "A-CONTEXT",
+  "difficulty": "EASY",
+  "qType": "STRUCTURED",
+  "maxMarks": 8,
+  "title": "Energy and work: A delivery rider uses an electric bike. The battery stores 0.50 kWh of",
+  "text": "A delivery rider uses an electric bike. The battery stores 0.50 kWh of energy when fully charged. While the rider cruises, the motor takes electrical power at the rate of 250 W and the bike travels at a steady 20 km/h. Electricity costs $0.30 per kWh.\n\n(a) State the quantity that is measured in kilowatt-hours. [1]\n(b) Calculate how long a full battery will run the motor at 250 W. Use time = energy ÷ power. [2]\n(c) Calculate the distance the bike can travel on a full battery. [1]\n(d) Calculate the cost of fully recharging the battery. [2]\n(e) Convert 0.50 kWh to joules. [2]",
+  "answer": "(a) Energy\n(b) 2.0 h\n(c) 40 km\n(d) $0.15\n(e) 1.8 × 10^6 J",
+  "markScheme": "(a) BP1 (1): Energy\n(b) BP1 (1): Energy 500 Wh (or 0.50 kWh) and power 250 W (0.25 kW); t = 500 ÷ 250\nBP2 (1): t = 2.0 hours\n(c) BP1 (1): d = 20 × 2.0 = 40 km (ECF)\n(d) BP1 (1): Cost = 0.50 × 0.30\nBP2 (1): $0.15\n(e) BP1 (1): 0.50 kWh = 500 W × 3600 s\nBP2 (1): = 1.8 × 10^6 J",
+  "commandTerms": [
+   "Calculate",
+   "State"
+  ],
+  "criterion": "A",
+  "criteria": {
+   "A": 8
+  },
+  "calculator": true,
+  "format": "A-CONTEXT",
+  "tags": [
+   "pp",
+   "A-CONTEXT"
+  ]
+ },
+ {
+  "id": "PHY-PP-012",
+  "subject": "Physics",
+  "topic": "Energy and work",
+  "subtopic": "A-CONTEXT",
+  "difficulty": "MEDIUM",
+  "qType": "STRUCTURED",
+  "maxMarks": 10,
+  "title": "Energy and work: A tower crane on a building site lifts a steel beam of mass 800 kg thr",
+  "text": "A tower crane on a building site lifts a steel beam of mass 800 kg through a height of 25 m in 40 s at a steady speed. The crane's electric motor takes in 7000 W of electrical power while it is lifting. Take g = 9.8 N/kg.\n\n(a) State what is meant by work done. [1]\n(b) Calculate the upward force the crane cable must exert to lift the beam at a steady speed. [2]\n(c) Calculate the work done on the beam. Use W = Fd and give your answer to 2 significant figures. [2]\n(d) Calculate the useful power of the crane. [2]\n(e) Calculate the efficiency of the crane. [2]\n(f) Describe where the remaining energy from the motor goes. [1]",
+  "answer": "(a) Energy transferred by a force\n(b) 7840 N\n(c) 2.0 × 10^5 J\n(d) 4900 W\n(e) 70%\n(f) Heat and sound",
+  "markScheme": "(a) BP1 (1): The energy transferred when a force moves an object (force × distance moved in the direction of the force)\n(b) BP1 (1): Force equals the weight: F = mg = 800 × 9.8\nBP2 (1): F = 7840 N\n(c) BP1 (1): W = 7840 × 25\nBP2 (1): W = 2.0 × 10^5 J\n(d) BP1 (1): P = W ÷ t = 196 000 ÷ 40\nBP2 (1): P = 4900 W\n(e) BP1 (1): Efficiency = useful power ÷ input power = 4900 ÷ 7000\nBP2 (1): = 70%\n(f) BP1 (1): Wasted as thermal energy and sound (friction in the motor and cable pulleys, resistance in wires)",
+  "commandTerms": [
+   "Calculate",
+   "Describe",
+   "State"
+  ],
+  "criterion": "A",
+  "criteria": {
+   "A": 10
+  },
+  "calculator": true,
+  "format": "A-CONTEXT",
+  "tags": [
+   "pp",
+   "A-CONTEXT"
+  ]
+ },
+ {
+  "id": "PHY-PP-013",
+  "subject": "Physics",
+  "topic": "Thermal physics",
+  "subtopic": "A-CONTEXT",
+  "difficulty": "EASY",
+  "qType": "STRUCTURED",
+  "maxMarks": 9,
+  "title": "Thermal physics: An electric kettle has a power rating of 2000 W. It is filled with 1.5",
+  "text": "An electric kettle has a power rating of 2000 W. It is filled with 1.5 kg of water at 20 °C. The specific heat capacity of water is 4200 J/kg°C. In a test the water takes 290 s to reach 100 °C.\n\n(a) State the energy store of the water that increases as it is heated. [1]\n(b) Calculate the energy needed to heat the water from 20 °C to 100 °C. Use Q = mcΔT. [2]\n(c) Calculate the time the kettle would take if all of the 2000 W went into the water. [2]\n(d) Calculate the efficiency of the kettle in the test. [2]\n(e) Suggest two ways in which energy is lost from the kettle in the test. [2]",
+  "answer": "(a) Thermal energy\n(b) 504000 J\n(c) 252 s\n(d) 87%\n(e) Heating kettle; loss to air",
+  "markScheme": "(a) BP1 (1): Thermal (internal) energy\n(b) BP1 (1): Q = 1.5 × 4200 × 80\nBP2 (1): Q = 504000 J (accept 5.0 × 10⁵ J)\n(c) BP1 (1): t = E ÷ P = 504000 ÷ 2000\nBP2 (1): t = 252 s\n(d) BP1 (1): Energy supplied = 2000 × 290 = 580 000 J; efficiency = 504000 ÷ 580 000\nBP2 (1): = 87%\n(e) BP1 (1): Heating the kettle body / element itself\nBP2 (1): Thermal energy lost to the surroundings by conduction, convection or radiation, and as evaporated steam",
+  "commandTerms": [
+   "Calculate",
+   "State",
+   "Suggest"
+  ],
+  "criterion": "A",
+  "criteria": {
+   "A": 9
+  },
+  "calculator": true,
+  "format": "A-CONTEXT",
+  "tags": [
+   "pp",
+   "A-CONTEXT"
+  ]
+ },
+ {
+  "id": "PHY-PP-014",
+  "subject": "Physics",
+  "topic": "Thermal physics",
+  "subtopic": "A-CONTEXT",
+  "difficulty": "MEDIUM",
+  "qType": "STRUCTURED",
+  "maxMarks": 9,
+  "title": "Thermal physics: A housing company tests three types of window of equal area on a cold ",
+  "text": "A housing company tests three types of window of equal area on a cold day. Table: Window | Heat lost per hour (kJ) | Single glass pane | 540 | Double glazing, air between panes | 210 | Double glazing, argon gas between panes | 180. In the double-glazed windows the two panes are 12 mm apart.\n\n(a) Calculate the percentage reduction in heat loss when single glazing is replaced by double glazing with air. Give your answer to 2 significant figures. [2]\n(b) Select the best reason why the gap between the panes reduces heat loss. A Air is a good conductor of heat. B Trapped air is a poor conductor and the gap is too thin for convection currents. C Air reflects all infrared radiation. D The panes are heated by the air. [1]\n(c) Explain, using particles, how thermal energy passes through a single pane of glass. [2]\n(d) Explain why the manufacturer does not make the gap between the panes much wider than 12 mm. [2]\n(e) The argon-filled window costs more. Justify whether homeowners in a very cold region should choose it. [2]",
+  "answer": "(a) 61%\n(b) B\n(c) Conduction by vibrating particles\n(d) Convection in wide gap\n(e) Reasoned choice using data",
+  "markScheme": "(a) BP1 (1): (540 − 210) ÷ 540 × 100\nBP2 (1): = 61%\n(b) BP1 (1): B\n(c) BP1 (1): Particles on the warm side vibrate more strongly\nBP2 (1): They pass energy to neighbouring particles by collisions, so energy is conducted through the glass\n(d) BP1 (1): A wide gap allows convection currents to form in the gas\nBP2 (1): These carry thermal energy across the gap, so heat loss increases\n(e) BP1 (1): Argon window loses 30 kJ less each hour than air-filled (a further 14% reduction)\nBP2 (1): In a very cold region heating bills are high so the saving over time may justify the cost (accept a reasoned opposite conclusion with cost data)",
+  "commandTerms": [
+   "Calculate",
+   "Explain",
+   "Justify",
+   "Select"
+  ],
+  "criterion": "A",
+  "criteria": {
+   "A": 9
+  },
+  "calculator": true,
+  "format": "A-CONTEXT",
+  "tags": [
+   "pp",
+   "A-CONTEXT"
+  ]
+ },
+ {
+  "id": "PHY-PP-015",
+  "subject": "Physics",
+  "topic": "Thermal physics",
+  "subtopic": "A-CONTEXT",
+  "difficulty": "EASY",
+  "qType": "STRUCTURED",
+  "maxMarks": 9,
+  "title": "Thermal physics: A vacuum flask keeps drinks hot. Diagram: a double-walled glass bottle",
+  "text": "A vacuum flask keeps drinks hot. Diagram: a double-walled glass bottle with a vacuum between the walls. The inner surfaces facing the vacuum are coated with shiny silver. The bottle is held in a plastic case and closed by a tight plastic stopper. A flask holding 0.40 kg of tea at 85 °C is left for 3.0 hours and the tea cools to 79 °C. The specific heat capacity of tea is 4200 J/kg°C.\n\n(a) Select the process that can still transfer thermal energy across a vacuum. A conduction B convection C radiation D evaporation [1]\n(b) Explain why the glass walls are coated with shiny silver. [2]\n(c) Explain why the stopper is made of plastic and fits tightly. [2]\n(d) Calculate the thermal energy lost by the tea in 3.0 hours. Give your answer to 2 significant figures. [2]\n(e) Calculate the average rate of energy loss in watts. Give your answer to 2 significant figures. [2]",
+  "answer": "(a) C\n(b) Reflect infrared\n(c) Insulator; stops convection\n(d) 1.0 × 10^4 J\n(e) 0.93 W",
+  "markScheme": "(a) BP1 (1): C (radiation)\n(b) BP1 (1): Shiny surfaces are poor emitters and good reflectors of infrared radiation\nBP2 (1): So radiation is reflected back into the tea and heat loss by radiation is reduced\n(c) BP1 (1): Plastic is a poor conductor (insulator), reducing conduction\nBP2 (1): A tight fit stops convection and evaporation losses through the top\n(d) BP1 (1): Q = 0.40 × 4200 × 6\nBP2 (1): Q = 1.0 × 10^4 J\n(e) BP1 (1): P = E ÷ t = 10 080 ÷ (3.0 × 3600)\nBP2 (1): P = 0.93 W (ECF)",
+  "commandTerms": [
+   "Calculate",
+   "Explain",
+   "Select"
+  ],
+  "criterion": "A",
+  "criteria": {
+   "A": 9
+  },
+  "calculator": true,
+  "format": "A-CONTEXT",
+  "tags": [
+   "pp",
+   "A-CONTEXT"
+  ]
+ },
+ {
+  "id": "PHY-PP-016",
+  "subject": "Physics",
+  "topic": "Thermal physics",
+  "subtopic": "A-CONTEXT",
+  "difficulty": "HARD",
+  "qType": "STRUCTURED",
+  "maxMarks": 12,
+  "title": "Thermal physics: A scuba diver breathes air from a 12 litre cylinder filled to a pressu",
+  "text": "A scuba diver breathes air from a 12 litre cylinder filled to a pressure of 2.0 × 10⁷ Pa. Atmospheric pressure at the surface is 1.0 × 10⁵ Pa. Seawater has a density of 1000 kg/m³ and g = 9.8 N/kg. Assume the temperature of the gas stays constant. A small air bubble of volume 2.0 cm³ is released by the diver at a depth of 30 m.\n\n(a) Calculate the total pressure on the diver at a depth of 30 m. Use p = ρgh for the water and add the atmospheric pressure. [3]\n(b) Calculate the volume of the bubble when it reaches the surface. Use p₁V₁ = p₂V₂ and give your answer to 2 significant figures. [2]\n(c) Select the graph that shows how the pressure of a fixed mass of gas at constant temperature changes with volume. A A straight line through the origin. B A curve that falls steeply and then flattens, never touching either axis. C A horizontal line. D A straight line sloping upwards that does not pass through the origin. [1]\n(d) Explain, using the particle model, why the pressure of a gas rises when it is squeezed into a smaller volume at constant temperature. [2]\n(e) Divers are taught never to hold their breath while swimming up to the surface. Explain why. [2]\n(f) Calculate the volume that the air in the full cylinder would occupy at atmospheric pressure. Give your answer in litres to 2 significant figures. [2]",
+  "answer": "(a) 3.9 × 10^5 Pa\n(b) 7.9 cm³\n(c) B\n(d) More frequent collisions\n(e) Gas expands as pressure falls\n(f) 2.4 × 10^3 litres",
+  "markScheme": "(a) BP1 (1): Water pressure p = 1000 × 9.8 × 30\nBP2 (1): = 294000 Pa\nBP3 (1): Total = 294000 + 100 000 = 3.9 × 10^5 Pa\n(b) BP1 (1): V₂ = p₁V₁ ÷ p₂ = 394000 × 2.0 ÷ 100 000\nBP2 (1): V₂ = 7.9 cm³ (ECF)\n(c) BP1 (1): B\n(d) BP1 (1): Particles are closer together so they hit the walls more often\nBP2 (1): More collisions per second means a bigger average force per unit area, so higher pressure\n(e) BP1 (1): As the diver rises, the pressure outside falls\nBP2 (1): The air in the lungs expands (p₁V₁ = p₂V₂) and could damage the lungs\n(f) BP1 (1): V = p₁V₁ ÷ p₂ = 2.0 × 10⁷ × 12 ÷ 1.0 × 10⁵\nBP2 (1): V = 2.4 × 10^3 litres",
+  "commandTerms": [
+   "Calculate",
+   "Explain",
+   "Select"
+  ],
+  "criterion": "A",
+  "criteria": {
+   "A": 12
+  },
+  "calculator": true,
+  "format": "A-CONTEXT",
+  "tags": [
+   "pp",
+   "A-CONTEXT"
+  ]
+ },
+ {
+  "id": "PHY-PP-017",
+  "subject": "Physics",
+  "topic": "Thermal physics",
+  "subtopic": "A-CONTEXT",
+  "difficulty": "HARD",
+  "qType": "STRUCTURED",
+  "maxMarks": 11,
+  "title": "Thermal physics: A cool box holds 1.2 kg of drinks at 24 °C and a 0.50 kg ice pack at 0",
+  "text": "A cool box holds 1.2 kg of drinks at 24 °C and a 0.50 kg ice pack at 0 °C. Heat also leaks in through the walls at a constant 8.0 W. Assume the drinks cool to 4 °C, that the drink's specific heat capacity is 4200 J/kg°C and the specific latent heat of fusion of ice is 3.3 × 10⁵ J/kg.\n\n(a) Describe how the arrangement and movement of the particles change when the ice melts. [2]\n(b) Explain why the temperature of the ice pack stays at 0 °C while it is melting. [1]\n(c) Calculate the energy the ice pack absorbs when all 0.50 kg melts. Use Q = mL. [2]\n(d) Calculate the energy removed from the drinks when they cool from 24 °C to 4 °C. [2]\n(e) Hence calculate the mass of ice needed to cool the drinks. Give your answer to 2 significant figures. [2]\n(f) The rest of the melting energy absorbs the heat leaking in. Calculate for how many hours the box can stay at this temperature. Give your answer to 2 significant figures. [2]",
+  "answer": "(a) Ordered to random; free to flow\n(b) Energy breaks bonds\n(c) 165000 J\n(d) 100800 J\n(e) 0.31 kg\n(f) 2.2 hours",
+  "markScheme": "(a) BP1 (1): Particles in a regular fixed pattern change to a random, close-packed arrangement\nBP2 (1): Particles move from vibrating about fixed positions to being able to slide past each other\n(b) BP1 (1): The energy absorbed is used to break the bonds between particles (changing state) and not to raise their kinetic energy\n(c) BP1 (1): Q = 0.50 × 3.3 × 10⁵\nBP2 (1): Q = 165000 J\n(d) BP1 (1): Q = mcΔT = 1.2 × 4200 × 20\nBP2 (1): Q = 100800 J\n(e) BP1 (1): m = Q ÷ L = 100800 ÷ 3.3 × 10⁵\nBP2 (1): m = 0.31 kg\n(f) BP1 (1): Spare energy = 165000 − 100800 = 64200 J; t = 64200 ÷ 8.0 = 8025 s\nBP2 (1): t = 2.2 hours",
+  "commandTerms": [
+   "Calculate",
+   "Describe",
+   "Explain"
+  ],
+  "criterion": "A",
+  "criteria": {
+   "A": 11
+  },
+  "calculator": true,
+  "format": "A-CONTEXT",
+  "tags": [
+   "pp",
+   "A-CONTEXT"
+  ]
+ },
+ {
+  "id": "PHY-PP-018",
+  "subject": "Physics",
+  "topic": "Thermal physics",
+  "subtopic": "A-CONTEXT",
+  "difficulty": "MEDIUM",
+  "qType": "STRUCTURED",
+  "maxMarks": 10,
+  "title": "Thermal physics: A rooftop solar water heater has a flat panel of area 2.5 m² containin",
+  "text": "A rooftop solar water heater has a flat panel of area 2.5 m² containing copper pipes through which water flows. Sunlight of intensity 700 W/m² falls on the panel and 60% of that energy is transferred to the water. The tank holds 80 kg of water at 15 °C. The specific heat capacity of water is 4200 J/kg°C.\n\n(a) Select the best surface for the panel. A shiny silver B matt white C matt black D shiny yellow [1]\n(b) Explain your choice in part (a). [2]\n(c) Describe how thermal energy passes from the panel to the water in the tank, naming the processes involved. [2]\n(d) Calculate the power transferred to the water. [2]\n(e) Calculate how many hours of full sunlight are needed to heat the water in the tank to 55 °C. Give your answer to 2 significant figures. [3]",
+  "answer": "(a) C\n(b) Best absorber\n(c) Conduction then convection\n(d) 1050 W\n(e) 3.6 hours",
+  "markScheme": "(a) BP1 (1): C (matt black)\n(b) BP1 (1): Matt black surfaces are the best absorbers of radiation\nBP2 (1): So more of the sunlight is absorbed and less is reflected, increasing the temperature rise\n(c) BP1 (1): Conduction through the copper pipe walls into the water\nBP2 (1): Convection: warmer, less dense water rises and circulates, carrying energy into the tank\n(d) BP1 (1): Power = 2.5 × 700 × 0.60\nBP2 (1): = 1050 W\n(e) BP1 (1): Q = mcΔT = 80 × 4200 × 40 = 13440000 J\nBP2 (1): t = Q ÷ P = 13440000 ÷ 1050 = 12800 s\nBP3 (1): t = 3.6 hours",
+  "commandTerms": [
+   "Calculate",
+   "Describe",
+   "Explain",
+   "Select"
+  ],
+  "criterion": "A",
+  "criteria": {
+   "A": 10
+  },
+  "calculator": true,
+  "format": "A-CONTEXT",
+  "tags": [
+   "pp",
+   "A-CONTEXT"
+  ]
+ },
+ {
+  "id": "PHY-PP-019",
+  "subject": "Physics",
+  "topic": "Waves, light and sound",
+  "subtopic": "A-CONTEXT",
+  "difficulty": "EASY",
+  "qType": "STRUCTURED",
+  "maxMarks": 9,
+  "title": "Waves, light and sound: A hearing aid picks up sound with a tiny microphone, amplifies it and ",
+  "text": "A hearing aid picks up sound with a tiny microphone, amplifies it and plays it into the ear. A graph from the microphone shows a sound wave with a time period of 0.0025 s. The wave drawn on the screen has 4 complete waves with peaks 2 cm high. The speed of sound in air is 340 m/s.\n\n(a) The hearing aid makes the sound louder without changing its pitch. Select the wave that the speaker would produce. A Peaks taller than 2 cm, still 4 complete waves on the screen. B Peaks 2 cm high, 8 complete waves. C Peaks lower than 2 cm, still 4 complete waves. D Peaks taller than 2 cm, only 2 complete waves. [1]\n(b) Justify your choice in part (a). [1]\n(c) Calculate the frequency of the sound wave. Use f = 1 ÷ T. [2]\n(d) Calculate the wavelength of the sound in air. Use v = fλ. [2]\n(e) Describe how a sound wave travels through the air from a loudspeaker to the ear. [2]\n(f) A person's hearing range is 20 Hz to 20 000 Hz. State whether a 25 kHz sound can be heard. [1]",
+  "answer": "(a) A\n(b) Amplitude up, frequency same\n(c) 400 Hz\n(d) 0.85 m\n(e) Longitudinal compressions and rarefactions\n(f) No",
+  "markScheme": "(a) BP1 (1): A\n(b) BP1 (1): Louder sound means larger amplitude (taller peaks); same pitch means the same frequency (same number of waves)\n(c) BP1 (1): f = 1 ÷ 0.0025\nBP2 (1): f = 400 Hz\n(d) BP1 (1): λ = v ÷ f = 340 ÷ 400\nBP2 (1): λ = 0.85 m\n(e) BP1 (1): The loudspeaker makes air particles vibrate backwards and forwards parallel to the direction of travel\nBP2 (1): This forms a pattern of compressions and rarefactions that carries energy along; the air itself does not travel\n(f) BP1 (1): No, it is above 20 000 Hz (ultrasound)",
+  "commandTerms": [
+   "Calculate",
+   "Describe",
+   "Justify",
+   "Select",
+   "State"
+  ],
+  "criterion": "A",
+  "criteria": {
+   "A": 9
+  },
+  "calculator": true,
+  "format": "A-CONTEXT",
+  "tags": [
+   "pp",
+   "A-CONTEXT"
+  ]
+ },
+ {
+  "id": "PHY-PP-020",
+  "subject": "Physics",
+  "topic": "Waves, light and sound",
+  "subtopic": "A-CONTEXT",
+  "difficulty": "MEDIUM",
+  "qType": "STRUCTURED",
+  "maxMarks": 11,
+  "title": "Waves, light and sound: During a pregnancy scan a probe placed on the abdomen sends short puls",
+  "text": "During a pregnancy scan a probe placed on the abdomen sends short pulses of ultrasound of frequency 3.5 MHz into the body. The probe also detects the reflected pulses. A pulse that reflects from the baby's skull returns 1.04 × 10⁻⁴ s after it was sent. The speed of ultrasound in soft tissue is 1540 m/s.\n\n(a) State what is meant by ultrasound. [1]\n(b) Describe how the reflected pulses allow the scanner to build up an image. [2]\n(c) Calculate the depth of the skull below the probe. Give your answer in centimetres to 2 significant figures. [3]\n(d) Calculate the wavelength of the ultrasound in the tissue, in millimetres. Use v = fλ. [2]\n(e) A gel is spread on the skin before the probe is placed on it. Suggest why. [2]\n(f) Suggest why ultrasound is used for scanning unborn babies instead of X-rays. [1]",
+  "answer": "(a) Frequency above 20 kHz\n(b) Reflections at boundaries timed\n(c) 8.0 cm\n(d) 0.44 mm\n(e) Removes air gap\n(f) Non-ionising",
+  "markScheme": "(a) BP1 (1): Sound with a frequency above 20 000 Hz (above the range of human hearing)\n(b) BP1 (1): Pulses are partly reflected at boundaries between different tissues\nBP2 (1): The time delay gives the depth of each boundary and the strength of the echo gives brightness, producing a picture\n(c) BP1 (1): The pulse travels to the skull and back, so use half the time\nBP2 (1): d = vt ÷ 2 = 1540 × 1.04 × 10⁻⁴ ÷ 2\nBP3 (1): d = 8.0 cm\n(d) BP1 (1): λ = 1540 ÷ 3.5 × 10⁶\nBP2 (1): λ = 0.44 mm\n(e) BP1 (1): Removes the air gap between the probe and skin\nBP2 (1): Air would reflect most of the ultrasound at the surface, so little would enter the body\n(f) BP1 (1): Ultrasound is non-ionising and does not damage cells; X-rays are ionising and can cause damage or mutations",
+  "commandTerms": [
+   "Calculate",
+   "Describe",
+   "State",
+   "Suggest"
+  ],
+  "criterion": "A",
+  "criteria": {
+   "A": 11
+  },
+  "calculator": true,
+  "format": "A-CONTEXT",
+  "tags": [
+   "pp",
+   "A-CONTEXT"
+  ]
+ },
+ {
+  "id": "PHY-PP-021",
+  "subject": "Physics",
+  "topic": "Waves, light and sound",
+  "subtopic": "A-CONTEXT",
+  "difficulty": "HARD",
+  "qType": "STRUCTURED",
+  "maxMarks": 11,
+  "title": "Waves, light and sound: An endoscope lets a doctor look inside the body through a bundle of th",
+  "text": "An endoscope lets a doctor look inside the body through a bundle of thin glass fibres. Each fibre has a glass core of refractive index 1.50 surrounded by a cladding of lower refractive index. Diagram: light enters the end of a straight fibre and zig-zags along it, striking the core–cladding boundary at an angle of incidence of 55° each time.\n\n(a) State two conditions needed for total internal reflection. [2]\n(b) Calculate the critical angle at a glass–air boundary for glass of refractive index 1.50. Use sin c = 1 ÷ n and give your answer to 3 significant figures. [2]\n(c) Justify whether light striking the boundary at 55° is totally internally reflected, assuming the cladding behaves like air. [2]\n(d) A ray in air strikes the flat end of the fibre at an angle of incidence of 30°. Calculate the angle of refraction in the glass. Use n = sin i ÷ sin r and give your answer to 3 significant figures. [2]\n(e) Describe where on the diagram the angle of incidence at the core–cladding boundary should be labelled. [1]\n(f) Suggest why a doctor needs thousands of thin fibres side by side, with their ends in the same arrangement at both ends, to see a clear picture. [2]",
+  "answer": "(a) Dense to less dense; i > critical\n(b) 41.8°\n(c) Yes, 55° > critical angle\n(d) 19.5°\n(e) Between ray and normal\n(f) Each fibre carries one image point",
+  "markScheme": "(a) BP1 (1): Light travels from a more optically dense to a less dense medium\nBP2 (1): The angle of incidence is greater than the critical angle\n(b) BP1 (1): sin c = 1 ÷ 1.50 = 0.667\nBP2 (1): c = 41.8°\n(c) BP1 (1): 55° is greater than the critical angle of 41.8°\nBP2 (1): So the light is totally internally reflected and stays in the fibre (ECF)\n(d) BP1 (1): sin r = sin 30° ÷ 1.50 = 0.333\nBP2 (1): r = 19.5°\n(e) BP1 (1): Between the incident ray and the normal (a line drawn at 90° to the boundary) at the point where the ray hits the boundary\n(f) BP1 (1): Each fibre carries light from one tiny part of the picture\nBP2 (1): Keeping the same arrangement at both ends reassembles the parts in the correct places to form the image",
+  "commandTerms": [
+   "Annotate",
+   "Calculate",
+   "Justify",
+   "State",
+   "Suggest"
+  ],
+  "criterion": "A",
+  "criteria": {
+   "A": 11
+  },
+  "calculator": true,
+  "format": "A-CONTEXT",
+  "tags": [
+   "pp",
+   "A-CONTEXT"
+  ]
+ },
+ {
+  "id": "PHY-PP-022",
+  "subject": "Physics",
+  "topic": "Waves, light and sound",
+  "subtopic": "A-CONTEXT",
+  "difficulty": "MEDIUM",
+  "qType": "STRUCTURED",
+  "maxMarks": 11,
+  "title": "Waves, light and sound: An earthquake sends out two types of seismic body wave. P waves travel",
+  "text": "An earthquake sends out two types of seismic body wave. P waves travel at 6.0 km/s and S waves at 3.5 km/s through the crust. A seismometer station records both waves. The station is 420 km from the earthquake's focus. Seismologists use the delay between the two waves to find the distance to the focus.\n\n(a) Select the wave that is longitudinal. A P waves B S waves C both D neither [1]\n(b) Describe how the particles of the rock move in an S wave compared with a P wave. [2]\n(c) Calculate the time taken by each wave to reach the station. Use time = distance ÷ speed. [2]\n(d) Hence calculate the time delay between the arrival of the two waves. [1]\n(e) At a second station the delay between the P and S waves is 80 s. Calculate the distance of this station from the focus. Give your answer to 3 significant figures. [3]\n(f) S waves are not detected on the opposite side of the Earth from an earthquake. Explain why. [2]",
+  "answer": "(a) A\n(b) S transverse; P longitudinal\n(c) P 70 s, S 120 s\n(d) 50 s\n(e) 672 km\n(f) Liquid outer core",
+  "markScheme": "(a) BP1 (1): A (P waves)\n(b) BP1 (1): In an S wave (transverse) particles move at right angles to the direction of travel\nBP2 (1): In a P wave (longitudinal) particles vibrate parallel to the direction of travel\n(c) BP1 (1): P: 420 ÷ 6.0 = 70 s\nBP2 (1): S: 420 ÷ 3.5 = 120 s\n(d) BP1 (1): 120 − 70 = 50 s (ECF)\n(e) BP1 (1): d ÷ 3.5 − d ÷ 6.0 = 80\nBP2 (1): d × (0.2857 − 0.1667) = 80\nBP3 (1): d = 672 km\n(f) BP1 (1): Part of the Earth's core is liquid\nBP2 (1): S waves cannot travel through liquids (transverse waves need a solid)",
+  "commandTerms": [
+   "Calculate",
+   "Describe",
+   "Explain",
+   "Select"
+  ],
+  "criterion": "A",
+  "criteria": {
+   "A": 11
+  },
+  "calculator": true,
+  "format": "A-CONTEXT",
+  "tags": [
+   "pp",
+   "A-CONTEXT"
+  ]
+ },
+ {
+  "id": "PHY-PP-023",
+  "subject": "Physics",
+  "topic": "Waves, light and sound",
+  "subtopic": "A-CONTEXT",
+  "difficulty": "EASY",
+  "qType": "STRUCTURED",
+  "maxMarks": 10,
+  "title": "Waves, light and sound: During a thunderstorm a hiker on a hillside sees a flash of lightning.",
+  "text": "During a thunderstorm a hiker on a hillside sees a flash of lightning. She counts 6.0 seconds before she hears the thunder. The speed of sound in air is 340 m/s and the speed of light is 3.0 × 10⁸ m/s. The hiker moves away from a tall tree and crouches low on the ground.\n\n(a) Explain why the flash is seen before the thunder is heard. [2]\n(b) Calculate the distance from the hiker to the lightning. Give your answer in kilometres to 2 significant figures. [2]\n(c) Calculate the time the light takes to reach the hiker. Give your answer in standard form to 2 significant figures. [2]\n(d) Suggest why tall buildings often have a metal lightning conductor fixed to the top and connected to the ground by a thick copper strip. [2]\n(e) Describe the energy transfers that take place in a lightning strike. [2]",
+  "answer": "(a) Light is faster than sound\n(b) 2.0 km\n(c) 6.8 × 10^-6 s\n(d) Safe path to earth\n(e) Electrical to light, sound, heat",
+  "markScheme": "(a) BP1 (1): Light travels at 3.0 × 10⁸ m/s, much faster than sound at 340 m/s\nBP2 (1): Both are produced at the same moment, so the light arrives almost instantly and the sound later\n(b) BP1 (1): d = vt = 340 × 6.0\nBP2 (1): d = 2.0 km\n(c) BP1 (1): t = d ÷ v = 2040 ÷ 3.0 × 10⁸\nBP2 (1): t = 6.8 × 10^-6 s\n(d) BP1 (1): Metal conducts, so the large current from a strike passes safely to earth\nBP2 (1): The charge does not pass through the building, avoiding fire or damage\n(e) BP1 (1): Electrical energy (from the built-up charge) is transferred to light and sound\nBP2 (1): Also to thermal energy, heating the air to a very high temperature",
+  "commandTerms": [
+   "Calculate",
+   "Describe",
+   "Explain",
+   "Suggest"
+  ],
+  "criterion": "A",
+  "criteria": {
+   "A": 10
+  },
+  "calculator": true,
+  "format": "A-CONTEXT",
+  "tags": [
+   "pp",
+   "A-CONTEXT"
+  ]
+ },
+ {
+  "id": "PHY-PP-024",
+  "subject": "Physics",
+  "topic": "Waves, light and sound",
+  "subtopic": "A-CONTEXT",
+  "difficulty": "HARD",
+  "qType": "STRUCTURED",
+  "maxMarks": 11,
+  "title": "Waves, light and sound: A home Wi-Fi router sends signals at 2.5 GHz and 5.0 GHz. These are mi",
+  "text": "A home Wi-Fi router sends signals at 2.5 GHz and 5.0 GHz. These are microwaves, part of the electromagnetic spectrum. A microwave oven in the kitchen operates at a similar frequency, and its door has a metal mesh with holes about 2 mm across. All electromagnetic waves travel through a vacuum at 3.0 × 10⁸ m/s.\n\n(a) Select the list that has the electromagnetic waves in order of increasing frequency. A radio, microwave, infrared, visible, ultraviolet, X-ray B microwave, radio, infrared, visible, X-ray, ultraviolet C X-ray, ultraviolet, visible, infrared, microwave, radio D visible, infrared, radio, ultraviolet, microwave, X-ray [1]\n(b) Calculate the wavelength of the 2.5 GHz signal. Use c = fλ and give your answer to 2 significant figures. [2]\n(c) Calculate the wavelength of the 5.0 GHz signal and state how it compares with the wavelength of the 2.5 GHz signal. [2]\n(d) The mesh holes are about 2 mm across. Explain why microwaves cannot escape through the door while you can still see the food through it. [2]\n(e) Describe how a microwave oven heats food. [2]\n(f) Suggest why exposure to microwaves from Wi-Fi is considered less harmful than exposure to X-rays. [2]",
+  "answer": "(a) A\n(b) 0.12 m\n(c) 0.060 m, half\n(d) Wavelength vs hole size\n(e) Absorbed by water\n(f) X-rays are ionising",
+  "markScheme": "(a) BP1 (1): A\n(b) BP1 (1): λ = 3.0 × 10⁸ ÷ 2.5 × 10⁹\nBP2 (1): λ = 0.12 m\n(c) BP1 (1): λ = 3.0 × 10⁸ ÷ 5.0 × 10⁹ = 0.060 m\nBP2 (1): It is half as long\n(d) BP1 (1): Microwave wavelength (about 0.12 m) is much larger than the holes, so the waves are reflected and do not pass through\nBP2 (1): Visible light wavelength (about 500 nm) is much smaller than the holes, so it passes through\n(e) BP1 (1): Microwaves are absorbed by water molecules (and fats) in the food\nBP2 (1): The molecules gain kinetic energy and vibrate faster, increasing the internal (thermal) energy of the food\n(f) BP1 (1): X-rays have a much higher frequency and carry more energy per photon\nBP2 (1): X-rays are ionising and can damage cells, whereas Wi-Fi microwaves are non-ionising",
+  "commandTerms": [
+   "Calculate",
+   "Describe",
+   "Explain",
+   "Select",
+   "Suggest"
+  ],
+  "criterion": "A",
+  "criteria": {
+   "A": 11
+  },
+  "calculator": true,
+  "format": "A-CONTEXT",
+  "tags": [
+   "pp",
+   "A-CONTEXT"
+  ]
+ },
+ {
+  "id": "PHY-PP-025",
+  "subject": "Physics",
+  "topic": "Electricity and magnetism",
+  "subtopic": "A-CONTEXT",
+  "difficulty": "HARD",
+  "qType": "STRUCTURED",
+  "maxMarks": 11,
+  "title": "Electricity and magnetism: A defibrillator is used on a person whose heart has stopped beating no",
+  "text": "A defibrillator is used on a person whose heart has stopped beating normally. When used on an adult, it delivers 200 J of electrical energy through two pads on the chest in a pulse lasting 8.0 ms. The potential difference across the pads is 1500 V. Before the shock the operator shouts \"Stand clear\", and gel is spread under the pads.\n\n(a) State the SI unit of electric charge. [1]\n(b) Calculate the power delivered during the pulse. Use P = E ÷ t. [2]\n(c) Calculate the current in the pulse. Use P = IV and give your answer to 2 significant figures. [2]\n(d) Calculate the charge that flows through the chest during the pulse. Use Q = It and give your answer to 2 significant figures. [2]\n(e) Calculate the electrical resistance of the path through the chest. Use V = IR and give your answer to 2 significant figures. [2]\n(f) Suggest why the operator shouts \"Stand clear\" and why gel is spread under the pads. [2]",
+  "answer": "(a) coulomb\n(b) 25000 W\n(c) 17 A\n(d) 0.13 C\n(e) 90 Ω\n(f) Safety; better contact",
+  "markScheme": "(a) BP1 (1): coulomb (C)\n(b) BP1 (1): P = 200 ÷ 8.0 × 10⁻³\nBP2 (1): P = 25000 W (accept 25 kW)\n(c) BP1 (1): I = P ÷ V = 25000 ÷ 1500\nBP2 (1): I = 17 A\n(d) BP1 (1): Q = 16.67 × 8.0 × 10⁻³\nBP2 (1): Q = 0.13 C (accept 0.14 C if rounded current used)\n(e) BP1 (1): R = V ÷ I = 1500 ÷ 16.7\nBP2 (1): R = 90 Ω (accept 88 Ω if I = 17 A used)\n(f) BP1 (1): Anyone touching the patient could receive a dangerous current/shock\nBP2 (1): Gel improves contact so resistance is lower and current passes into the chest, reducing burns",
+  "commandTerms": [
+   "Calculate",
+   "State",
+   "Suggest"
+  ],
+  "criterion": "A",
+  "criteria": {
+   "A": 11
+  },
+  "calculator": true,
+  "format": "A-CONTEXT",
+  "tags": [
+   "pp",
+   "A-CONTEXT"
+  ]
+ },
+ {
+  "id": "PHY-PP-026",
+  "subject": "Physics",
+  "topic": "Electricity and magnetism",
+  "subtopic": "A-CONTEXT",
+  "difficulty": "EASY",
+  "qType": "STRUCTURED",
+  "maxMarks": 9,
+  "title": "Electricity and magnetism: A hair dryer is rated at 1800 W and is connected to the 230 V mains su",
+  "text": "A hair dryer is rated at 1800 W and is connected to the 230 V mains supply by a plug with a fuse. The manufacturer can fit a 3 A, 5 A or 13 A fuse in the plug. Inside the dryer a heating element warms the air and a small motor turns a fan.\n\n(a) Calculate the current in the hair dryer when it is working normally. Use P = IV and give your answer to 2 significant figures. [2]\n(b) Select the fuse that should be fitted. A 3 A B 5 A C 13 A [1]\n(c) Justify your choice in part (b). [2]\n(d) Explain how a fuse protects the hair dryer and the user from a fault. [2]\n(e) Describe the useful energy transfers in the hair dryer. [2]",
+  "answer": "(a) 7.8 A\n(b) C\n(c) Just above working current\n(d) Wire melts, breaks circuit\n(e) Electrical to heat and kinetic",
+  "markScheme": "(a) BP1 (1): I = P ÷ V = 1800 ÷ 230\nBP2 (1): I = 7.8 A\n(b) BP1 (1): C (13 A)\n(c) BP1 (1): 3 A and 5 A are below the normal current of 7.8 A, so they would blow every time the dryer is used\nBP2 (1): 13 A is the smallest rating above the working current, so it will blow if a fault makes the current too large\n(d) BP1 (1): If the current is too large the wire in the fuse heats up and melts\nBP2 (1): This breaks the circuit and stops the current flowing, preventing overheating or fire\n(e) BP1 (1): Electrical energy to thermal energy in the heating element\nBP2 (1): Electrical energy to kinetic energy of the fan motor (some wasted as sound)",
+  "commandTerms": [
+   "Calculate",
+   "Describe",
+   "Explain",
+   "Justify",
+   "Select"
+  ],
+  "criterion": "A",
+  "criteria": {
+   "A": 9
+  },
+  "calculator": true,
+  "format": "A-CONTEXT",
+  "tags": [
+   "pp",
+   "A-CONTEXT"
+  ]
+ },
+ {
+  "id": "PHY-PP-027",
+  "subject": "Physics",
+  "topic": "Electricity and magnetism",
+  "subtopic": "A-CONTEXT",
+  "difficulty": "MEDIUM",
+  "qType": "STRUCTURED",
+  "maxMarks": 12,
+  "title": "Electricity and magnetism: An electrician tests part of a lighting circuit. Diagram: a 12 V suppl",
+  "text": "An electrician tests part of a lighting circuit. Diagram: a 12 V supply is connected in series with a 6.0 Ω resistor. The resistor is then connected in series to a parallel pair of lamps, one of resistance 12 Ω and one of resistance 4.0 Ω. An ammeter is placed next to the supply. The electrician then connects the complete circuit and records readings.\n\n(a) Select the correct statement about the current in a series circuit. A It is shared between the components. B It is the same at every point. C It is greater near the cell. D It is used up by the first component. [1]\n(b) Calculate the combined resistance of the two lamps in parallel. Use 1/R = 1/R₁ + 1/R₂. [2]\n(c) Calculate the total resistance of the circuit and the reading on the ammeter. Give the current to 2 significant figures. [3]\n(d) Calculate the potential difference across the parallel pair of lamps. [2]\n(e) Calculate the current in each lamp. Give your answers to 2 significant figures. [2]\n(f) Explain why household lamps are connected in parallel rather than in series. [2]",
+  "answer": "(a) B\n(b) 3.0 Ω\n(c) 9.0 Ω; 1.3 A\n(d) 4.0 V\n(e) 0.33 A and 1.0 A\n(f) Full voltage; independent",
+  "markScheme": "(a) BP1 (1): B\n(b) BP1 (1): 1/R = 1/12 + 1/4 = 1/3\nBP2 (1): R = 3.0 Ω\n(c) BP1 (1): Total R = 6.0 + 3.0 = 9.0 Ω\nBP2 (1): I = V ÷ R = 12 ÷ 9.0\nBP3 (1): I = 1.3 A\n(d) BP1 (1): V = IR = 1.33 × 3.0\nBP2 (1): V = 4.0 V (accept 12 − 8.0 = 4.0 V)\n(e) BP1 (1): 12 Ω lamp: 4.0 ÷ 12 = 0.33 A\nBP2 (1): 4.0 Ω lamp: 4.0 ÷ 4.0 = 1.0 A\n(f) BP1 (1): Each lamp gets the full mains potential difference\nBP2 (1): If one lamp fails, the others stay on and each can be switched separately",
+  "commandTerms": [
+   "Calculate",
+   "Explain",
+   "Select"
+  ],
+  "criterion": "A",
+  "criteria": {
+   "A": 12
+  },
+  "calculator": true,
+  "format": "A-CONTEXT",
+  "tags": [
+   "pp",
+   "A-CONTEXT"
+  ]
+ },
+ {
+  "id": "PHY-PP-028",
+  "subject": "Physics",
+  "topic": "Electricity and magnetism",
+  "subtopic": "A-CONTEXT",
+  "difficulty": "MEDIUM",
+  "qType": "STRUCTURED",
+  "maxMarks": 9,
+  "title": "Electricity and magnetism: A toy car is driven by a small d.c. motor. Diagram: a rectangular coil",
+  "text": "A toy car is driven by a small d.c. motor. Diagram: a rectangular coil lies between a north pole on the left and a south pole on the right. A split-ring commutator connects the coil to a 3.0 V battery through two carbon brushes. At the moment shown, current flows up the page in the near side of the coil.\n\n(a) Select the name of the effect that makes the coil turn. A electromagnetic induction B motor effect C thermal expansion D electrolysis [1]\n(b) Use Fleming's left-hand rule to state the direction of the force on the near side of the coil, given that the magnetic field points from left to right across the page and the current points up the page. [2]\n(c) Describe the job of the split-ring commutator. [2]\n(d) State two ways of making the motor turn faster. [2]\n(e) The motor takes a current of 0.50 A from the 3.0 V battery and gives out 0.90 W of useful kinetic power. Calculate the efficiency of the motor. [2]",
+  "answer": "(a) B\n(b) Into the page\n(c) Reverses current each half turn\n(d) More current, stronger field/turns\n(e) 60%",
+  "markScheme": "(a) BP1 (1): B (motor effect)\n(b) BP1 (1): First finger (field) points left to right and second finger (current) points up the page\nBP2 (1): Thumb (force) points into the page\n(c) BP1 (1): It reverses the direction of the current in the coil every half turn\nBP2 (1): So the force on each side of the coil keeps pushing in the same rotational direction and the coil keeps spinning\n(d) BP1 (1): Increase the current\nBP2 (1): Use stronger magnets or more turns on the coil\n(e) BP1 (1): Input power = IV = 0.50 × 3.0 = 1.5 W; efficiency = 0.90 ÷ 1.5\nBP2 (1): Efficiency = 60%",
+  "commandTerms": [
+   "Annotate",
+   "Calculate",
+   "Describe",
+   "Select",
+   "State"
+  ],
+  "criterion": "A",
+  "criteria": {
+   "A": 9
+  },
+  "calculator": true,
+  "format": "A-CONTEXT",
+  "tags": [
+   "pp",
+   "A-CONTEXT"
+  ]
+ },
+ {
+  "id": "PHY-PP-029",
+  "subject": "Physics",
+  "topic": "Electricity and magnetism",
+  "subtopic": "A-CONTEXT",
+  "difficulty": "HARD",
+  "qType": "STRUCTURED",
+  "maxMarks": 13,
+  "title": "Electricity and magnetism: A phone charger contains a transformer that changes the 230 V mains su",
+  "text": "A phone charger contains a transformer that changes the 230 V mains supply to 5.0 V. The primary coil has 4600 turns of wire wound on a soft iron core. The charger delivers a current of 2.0 A at 5.0 V to the phone. In practice the transformer is not perfectly efficient and the charger gets warm.\n\n(a) State the type of current that a transformer needs in its primary coil in order to work. [1]\n(b) Describe how a transformer produces an output potential difference. [3]\n(c) Calculate the number of turns on the secondary coil and state whether the transformer is step-up or step-down. Use Vp ÷ Vs = Np ÷ Ns. [2]\n(d) Assuming the transformer is 100% efficient, calculate the current in the primary coil. Give your answer to 2 significant figures. [3]\n(e) The real transformer is 80% efficient. Calculate the electrical power it takes from the mains. [2]\n(f) Explain why the real transformer warms up. [2]",
+  "answer": "(a) a.c.\n(b) Changing field induces voltage\n(c) 100 turns, step-down\n(d) 0.043 A\n(e) 12.5 W\n(f) Wire heating and eddy currents",
+  "markScheme": "(a) BP1 (1): Alternating current (a.c.)\n(b) BP1 (1): Alternating current in the primary coil produces a changing magnetic field in the iron core\nBP2 (1): The changing field passes through the secondary coil and induces an alternating potential difference in it\nBP3 (1): The size depends on the ratio of the number of turns on the two coils\n(c) BP1 (1): Ns = 4600 × 5.0 ÷ 230 = 100 turns\nBP2 (1): Step-down because Vs is less than Vp\n(d) BP1 (1): Output power = 5.0 × 2.0 = 10 W\nBP2 (1): Ip = P ÷ Vp = 10 ÷ 230\nBP3 (1): Ip = 0.043 A\n(e) BP1 (1): Input power = output power ÷ efficiency = 10 ÷ 0.80\nBP2 (1): Input power = 12.5 W\n(f) BP1 (1): The coils have resistance, so current heats the wire\nBP2 (1): Changing magnetic field causes eddy currents in the core, and some flux leaks (energy wasted as thermal energy)",
+  "commandTerms": [
+   "Calculate",
+   "Describe",
+   "Explain",
+   "State"
+  ],
+  "criterion": "A",
+  "criteria": {
+   "A": 13
+  },
+  "calculator": true,
+  "format": "A-CONTEXT",
+  "tags": [
+   "pp",
+   "A-CONTEXT"
+  ]
+ },
+ {
+  "id": "PHY-PP-030",
+  "subject": "Physics",
+  "topic": "Electricity and magnetism",
+  "subtopic": "A-CONTEXT",
+  "difficulty": "EASY",
+  "qType": "STRUCTURED",
+  "maxMarks": 9,
+  "title": "Electricity and magnetism: A petrol tanker delivers fuel to a filling station. As petrol rushes t",
+  "text": "A petrol tanker delivers fuel to a filling station. As petrol rushes through the pipes it rubs against the pipe walls and the tanker can build up a static charge. Before unloading, the driver attaches a thick metal wire from the tanker to the ground. Petrol vapour in the air can be ignited by a spark.\n\n(a) State the particles that move when an insulator becomes charged by friction. [1]\n(b) Explain how a plastic rod becomes negatively charged when it is rubbed with a cloth. [2]\n(c) Explain why the driver connects the tanker to the ground with a metal wire. [2]\n(d) A driver gets a small shock touching the metal door of a car after sliding across the plastic seat. Suggest why this happens. [2]\n(e) While the tanker is being filled, a current of 2.0 μA flows onto it for 30 s. Calculate the charge gained. Use Q = It. [2]",
+  "answer": "(a) Electrons\n(b) Gains electrons\n(c) Earthing prevents sparks\n(d) Charge flows to the door\n(e) 6.0 × 10^-5 C",
+  "markScheme": "(a) BP1 (1): Electrons\n(b) BP1 (1): Electrons are transferred from the cloth to the rod by friction\nBP2 (1): The rod gains extra electrons, so it has a net negative charge\n(c) BP1 (1): The metal wire conducts, letting charge flow safely to earth so the tanker cannot build up a high potential difference\nBP2 (1): This prevents a spark that could ignite the petrol vapour\n(d) BP1 (1): Friction charges the driver (electrons transfer)\nBP2 (1): Charge flows through the driver to the metal door when touched, giving a shock\n(e) BP1 (1): Q = 2.0 × 10⁻⁶ × 30\nBP2 (1): Q = 6.0 × 10^-5 C",
+  "commandTerms": [
+   "Calculate",
+   "Explain",
+   "State",
+   "Suggest"
+  ],
+  "criterion": "A",
+  "criteria": {
+   "A": 9
+  },
+  "calculator": true,
+  "format": "A-CONTEXT",
+  "tags": [
+   "pp",
+   "A-CONTEXT"
+  ]
+ },
+ {
+  "id": "PHY-PP-031",
+  "subject": "Physics",
+  "topic": "Atomic physics and space",
+  "subtopic": "A-CONTEXT",
+  "difficulty": "MEDIUM",
+  "qType": "STRUCTURED",
+  "maxMarks": 10,
+  "title": "Atomic physics and space: Radon-222 is a radioactive gas that seeps from the ground into basemen",
+  "text": "Radon-222 is a radioactive gas that seeps from the ground into basements. It has a half-life of 3.8 days and decays by emitting an alpha particle to form polonium. A sealed basement has a radon activity of 400 Bq per cubic metre at the start of a test, and the radon is not replaced. The nucleus of radon-222 has atomic number 86.\n\n(a) State what an alpha particle is. [1]\n(b) Determine the mass number and atomic number of the polonium nucleus formed in the decay of radon-222. [2]\n(c) Explain why radon is more dangerous when it is breathed in than when it is outside the body. [2]\n(d) Calculate the activity after 15.2 days. [2]\n(e) Calculate how long it takes for the activity to fall to 12.5 Bq per cubic metre. [2]\n(f) Suggest one way to reduce the radon concentration in a basement. [1]",
+  "answer": "(a) Helium nucleus\n(b) 218 and 84\n(c) Strong ionisation inside lungs\n(d) 25 Bq/m³\n(e) 19.0 days\n(f) Ventilation",
+  "markScheme": "(a) BP1 (1): A helium nucleus (2 protons and 2 neutrons)\n(b) BP1 (1): Mass number 222 − 4 = 218\nBP2 (1): Atomic number 86 − 2 = 84\n(c) BP1 (1): Alpha particles are strongly ionising\nBP2 (1): Outside, they are stopped by skin or a few cm of air; inside the lungs they hit living tissue directly and can damage cells\n(d) BP1 (1): 15.2 ÷ 3.8 = 4 half-lives\nBP2 (1): 400 ÷ 2⁴ = 25 Bq per cubic metre\n(e) BP1 (1): 400 → 200 → 100 → 50 → 25 → 12.5 gives 5 half-lives\nBP2 (1): t = 5 × 3.8 = 19.0 days\n(f) BP1 (1): Improve ventilation (air bricks, fans) / seal cracks in the floor",
+  "commandTerms": [
+   "Calculate",
+   "Determine",
+   "Explain",
+   "State",
+   "Suggest"
+  ],
+  "criterion": "A",
+  "criteria": {
+   "A": 10
+  },
+  "calculator": true,
+  "format": "A-CONTEXT",
+  "tags": [
+   "pp",
+   "A-CONTEXT"
+  ]
+ },
+ {
+  "id": "PHY-PP-032",
+  "subject": "Physics",
+  "topic": "Atomic physics and space",
+  "subtopic": "A-CONTEXT",
+  "difficulty": "EASY",
+  "qType": "STRUCTURED",
+  "maxMarks": 10,
+  "title": "Atomic physics and space: A smoke detector contains a tiny sample of americium-241, which has a ",
+  "text": "A smoke detector contains a tiny sample of americium-241, which has a half-life of 432 years. The source emits radiation that ionises the air in a small chamber so that a small current flows. If smoke enters the chamber the current changes and an alarm sounds.\n\n(a) Select the type of radiation emitted by the americium source. A alpha B beta C gamma D X-rays [1]\n(b) Justify why this type of radiation is suitable and safe for use in a smoke detector. [2]\n(c) Describe how the detector responds when smoke particles enter the chamber. [2]\n(d) Explain why a gamma source would be unsuitable. [1]\n(e) Explain why a half-life of 432 years is suitable for a smoke detector. [2]\n(f) Calculate the percentage of the original activity left after 10 years. Give your answer to 2 significant figures. [2]",
+  "answer": "(a) A\n(b) Strong ionisation; short range\n(c) Current falls\n(d) Weakly ionising\n(e) Long half-life\n(f) 98%",
+  "markScheme": "(a) BP1 (1): A (alpha)\n(b) BP1 (1): Alpha is strongly ionising, so it makes enough ions in the air to produce a current\nBP2 (1): It has a short range and is stopped by the case or a few cm of air, so it is safe for users\n(c) BP1 (1): Smoke particles absorb the alpha particles or attach to the ions\nBP2 (1): So fewer ions reach the electrodes, the current falls and the alarm is triggered\n(d) BP1 (1): Gamma is weakly ionising so would make too few ions and it would pass through the case and out of the detector, a hazard\n(e) BP1 (1): Half-life is very long compared to the detector's life (about 10 years)\nBP2 (1): So the activity stays almost constant and the detector keeps working without replacing the source\n(f) BP1 (1): Fraction = 0.5^(10 ÷ 432)\nBP2 (1): = 98%",
+  "commandTerms": [
+   "Calculate",
+   "Describe",
+   "Explain",
+   "Justify",
+   "Select"
+  ],
+  "criterion": "A",
+  "criteria": {
+   "A": 10
+  },
+  "calculator": true,
+  "format": "A-CONTEXT",
+  "tags": [
+   "pp",
+   "A-CONTEXT"
+  ]
+ },
+ {
+  "id": "PHY-PP-033",
+  "subject": "Physics",
+  "topic": "Atomic physics and space",
+  "subtopic": "A-CONTEXT",
+  "difficulty": "HARD",
+  "qType": "STRUCTURED",
+  "maxMarks": 11,
+  "title": "Atomic physics and space: Doctors inject a radioactive tracer into a patient and image the body ",
+  "text": "Doctors inject a radioactive tracer into a patient and image the body with a gamma camera. Table: Isotope | Radiation | Half-life | A Polonium-210 | alpha | 138 days | B Technetium-99m | gamma | 6.0 hours | C Strontium-90 | beta | 29 years | D Iodine-131 | beta and gamma | 8 days. A patient is injected with 600 MBq (megabecquerels) of the chosen isotope at 08:00.\n\n(a) State what is meant by half-life. [1]\n(b) Select the isotope in the table that is most suitable as a tracer for imaging. [1]\n(c) Justify your choice in part (b), including why one of the other isotopes is unsuitable. [2]\n(d) Calculate the activity remaining 18 hours after injection (at 02:00 the next day). [2]\n(e) Describe the shape of a graph of activity against time for this isotope. [2]\n(f) Calculate how long it takes for the activity to fall to 5% of its original value. Give your answer in hours to 2 significant figures. [3]",
+  "answer": "(a) Time to halve\n(b) B\n(c) Gamma, short half-life\n(d) 75 MBq\n(e) Exponential decay curve\n(f) 26 hours",
+  "markScheme": "(a) BP1 (1): Time for the activity (or number of undecayed nuclei) of a sample to fall to half its original value\n(b) BP1 (1): B (technetium-99m)\n(c) BP1 (1): Emits gamma, which passes out of the body to be detected, and short half-life 6.0 h means the activity (and dose) falls quickly\nBP2 (1): Any one: alpha cannot leave the body and is very damaging (A); beta long half-life (C or D) leaves the patient radioactive for years or days\n(d) BP1 (1): 18 ÷ 6.0 = 3 half-lives\nBP2 (1): 600 ÷ 2³ = 75 MBq\n(e) BP1 (1): A curve that falls from 600 MBq and gets less steep (exponential decay)\nBP2 (1): The activity halves in each equal time interval of 6.0 hours and approaches but never reaches zero\n(f) BP1 (1): Need fraction 0.05, i.e. 2ⁿ = 20\nBP2 (1): n = log 20 ÷ log 2 = 4.32 half-lives\nBP3 (1): t = 4.32 × 6.0 = 26 hours",
+  "commandTerms": [
+   "Calculate",
+   "Describe",
+   "Justify",
+   "Select",
+   "State"
+  ],
+  "criterion": "A",
+  "criteria": {
+   "A": 11
+  },
+  "calculator": true,
+  "format": "A-CONTEXT",
+  "tags": [
+   "pp",
+   "A-CONTEXT"
+  ]
+ },
+ {
+  "id": "PHY-PP-034",
+  "subject": "Physics",
+  "topic": "Atomic physics and space",
+  "subtopic": "A-CONTEXT",
+  "difficulty": "MEDIUM",
+  "qType": "STRUCTURED",
+  "maxMarks": 11,
+  "title": "Atomic physics and space: A space probe orbits Mars in a circular path of radius 3.8 × 10⁶ m mea",
+  "text": "A space probe orbits Mars in a circular path of radius 3.8 × 10⁶ m measured from the centre of the planet. It takes 7100 s to complete one orbit. The probe sends radio signals to Earth, which at this moment is 2.2 × 10¹¹ m away. Radio waves travel at 3.0 × 10⁸ m/s.\n\n(a) State the force that keeps the probe in orbit around Mars. [1]\n(b) Calculate the distance the probe travels in one orbit. Use circumference = 2πr and give your answer to 2 significant figures. [2]\n(c) Calculate the orbital speed of the probe in km/s to 2 significant figures. [2]\n(d) The probe orbits at constant speed but its velocity is changing. Explain why. [2]\n(e) A second probe orbits at a larger radius. Suggest whether its orbital period is longer or shorter and give two reasons. [2]\n(f) Calculate how long a radio signal takes to reach Earth. Give your answer in minutes to 2 significant figures. [2]",
+  "answer": "(a) Gravity\n(b) 2.4 × 10^7 m\n(c) 3.4 km/s\n(d) Direction changes\n(e) Longer period\n(f) 12 minutes",
+  "markScheme": "(a) BP1 (1): Gravitational attraction (force) of Mars on the probe\n(b) BP1 (1): 2 × π × 3.8 × 10⁶\nBP2 (1): = 2.4 × 10^7 m\n(c) BP1 (1): v = distance ÷ time = 2.388e+07 ÷ 7100\nBP2 (1): v = 3.4 km/s\n(d) BP1 (1): Velocity is a vector with direction as well as size\nBP2 (1): The direction of motion keeps changing as it goes round, so the velocity changes (it is accelerating towards the centre)\n(e) BP1 (1): Longer\nBP2 (1): Any two: weaker gravity so lower speed; longer circumference to travel; (1 for both reasons)\n(f) BP1 (1): t = d ÷ v = 2.2 × 10¹¹ ÷ 3.0 × 10⁸ = 733 s\nBP2 (1): t = 12 minutes",
+  "commandTerms": [
+   "Calculate",
+   "Explain",
+   "State",
+   "Suggest"
+  ],
+  "criterion": "A",
+  "criteria": {
+   "A": 11
+  },
+  "calculator": true,
+  "format": "A-CONTEXT",
+  "tags": [
+   "pp",
+   "A-CONTEXT"
+  ]
+ },
+ {
+  "id": "PHY-PP-035",
+  "subject": "Physics",
+  "topic": "Atomic physics and space",
+  "subtopic": "A-CONTEXT",
+  "difficulty": "EASY",
+  "qType": "STRUCTURED",
+  "maxMarks": 9,
+  "title": "Atomic physics and space: The Sun has been shining for about 4.6 billion years. Its energy comes",
+  "text": "The Sun has been shining for about 4.6 billion years. Its energy comes from nuclear reactions in its core where hydrogen is turned into helium. The nearest bright star, Sirius, is 8.6 light-years away. One light-year is 9.46 × 10¹⁵ m. The Earth is 1.5 × 10¹¹ m from the Sun and light travels at 3.0 × 10⁸ m/s.\n\n(a) Select the process that powers the Sun. A nuclear fission B nuclear fusion C burning of fuel D radioactive decay [1]\n(b) Describe what happens to the nuclei in nuclear fusion. [2]\n(c) Select the correct sequence for the future of the Sun. A main sequence, red giant, white dwarf B main sequence, supernova, black hole C red giant, main sequence, neutron star D white dwarf, red giant, main sequence [1]\n(d) State the property of a star that decides whether it ends as a white dwarf or as a neutron star or black hole. [1]\n(e) Calculate the distance to Sirius in metres. Give your answer to 2 significant figures. [2]\n(f) Calculate the time that light from the Sun takes to reach Earth, in minutes to 2 significant figures. [2]",
+  "answer": "(a) B\n(b) Nuclei join, releasing energy\n(c) A\n(d) Mass\n(e) 8.1 × 10^16 m\n(f) 8.3 minutes",
+  "markScheme": "(a) BP1 (1): B (nuclear fusion)\n(b) BP1 (1): Light nuclei (hydrogen) join together to form a heavier nucleus (helium)\nBP2 (1): Some mass is converted to a large amount of energy released\n(c) BP1 (1): A\n(d) BP1 (1): Its mass\n(e) BP1 (1): 8.6 × 9.46 × 10¹⁵\nBP2 (1): = 8.1 × 10^16 m\n(f) BP1 (1): t = d ÷ v = 1.5 × 10¹¹ ÷ 3.0 × 10⁸ = 500 s\nBP2 (1): t = 8.3 minutes",
+  "commandTerms": [
+   "Calculate",
+   "Describe",
+   "Select",
+   "State"
+  ],
+  "criterion": "A",
+  "criteria": {
+   "A": 9
+  },
+  "calculator": true,
+  "format": "A-CONTEXT",
+  "tags": [
+   "pp",
+   "A-CONTEXT"
+  ]
+ },
+ {
+  "id": "PHY-PP-036",
+  "subject": "Physics",
+  "topic": "Atomic physics and space",
+  "subtopic": "A-CONTEXT",
+  "difficulty": "HARD",
+  "qType": "STRUCTURED",
+  "maxMarks": 12,
+  "title": "Atomic physics and space: An astronomer studies the light from a distant galaxy. In the laborato",
+  "text": "An astronomer studies the light from a distant galaxy. In the laboratory a hydrogen line has a wavelength of 656 nm. In the spectrum of the galaxy the same line is at 667 nm. Diagram: two spectra are drawn one above the other, each a coloured band with one dark line. Use c = 3.0 × 10⁸ m/s. Hubble's constant is H₀ = 2.3 × 10⁻¹⁸ per second, in v = H₀d.\n\n(a) Select what the shift of the line to a longer wavelength shows about the galaxy. A It is moving towards us. B It is moving away from us. C It is at rest. D It is hotter than the Sun. [1]\n(b) Describe where on the diagram the dark line in the galaxy's spectrum appears compared with the laboratory spectrum. [2]\n(c) Calculate the red-shift z = (observed wavelength − laboratory wavelength) ÷ laboratory wavelength. Give your answer to 2 significant figures. [2]\n(d) Use v = cz to calculate the speed of the galaxy. Give your answer in m/s to 2 significant figures. [2]\n(e) Use v = H₀d to calculate the distance to the galaxy. Give your answer in metres to 2 significant figures. [2]\n(f) Explain how the observation that most galaxies are red-shifted, and more distant galaxies show larger red-shifts, supports the Big Bang theory. [3]",
+  "answer": "(a) B\n(b) Shifted towards red\n(c) 0.017\n(d) 5.0 × 10^6 m/s\n(e) 2.2 × 10^24 m\n(f) Expanding universe from a point",
+  "markScheme": "(a) BP1 (1): B\n(b) BP1 (1): Further towards the red end of the spectrum\nBP2 (1): Shifted to the right of the laboratory line if red is on the right\n(c) BP1 (1): z = (667 − 656) ÷ 656\nBP2 (1): z = 0.017\n(d) BP1 (1): v = 3.0 × 10⁸ × 0.0168\nBP2 (1): v = 5.0 × 10^6 m/s\n(e) BP1 (1): d = v ÷ H₀ = 5.030e+06 ÷ 2.3 × 10⁻¹⁸\nBP2 (1): d = 2.2 × 10^24 m\n(f) BP1 (1): Red-shift shows nearly all galaxies are moving away from us\nBP2 (1): Larger red-shift for more distant galaxies means the universe is expanding\nBP3 (1): So in the past everything was closer together and the universe began from a very small, hot, dense point",
+  "commandTerms": [
+   "Annotate",
+   "Calculate",
+   "Explain",
+   "Select"
+  ],
+  "criterion": "A",
+  "criteria": {
+   "A": 12
+  },
+  "calculator": true,
+  "format": "A-CONTEXT",
+  "tags": [
+   "pp",
+   "A-CONTEXT"
+  ]
+ }
+]

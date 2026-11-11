@@ -1,0 +1,1140 @@
+[
+ {
+  "id": "STD-PP-001",
+  "subject": "Standard Mathematics",
+  "topic": "Statistics and probability",
+  "subtopic": "D-REALLIFE",
+  "difficulty": "EASY",
+  "qType": "STRUCTURED",
+  "maxMarks": 15,
+  "title": "Statistics and probability: A school in Karachi surveys 40 students about how long their journey t",
+  "text": "A school in Karachi surveys 40 students about how long their journey to school takes. The results are grouped in the table below. The school bus company will add a new route only if more than 25% of students travel for 30 minutes or more.\nTime t (minutes) | Frequency\n0 ≤ t < 10 | 6\n10 ≤ t < 20 | 14\n20 ≤ t < 30 | 12\n30 ≤ t < 40 | 6\n40 ≤ t < 50 | 2\n\n(a) Write down the modal class. [1]\n(b) Write down the cumulative frequencies for the five classes, in order. [2]\n(c) Estimate the mean journey time. [3]\n(d) Decide whether the bus company should add the new route. Show your working. [3]\n(e) Use the cumulative frequencies to estimate the median journey time and comment on how it compares with the mean. [3]\n(f) Explain why the mean calculated in part (c) is only an estimate. [1]\n(g) A new housing estate adds 12 students whose journey times have a mean of 38 minutes. Estimate the new mean for all 52 students. [2]",
+  "answer": "(a) 10 ≤ t < 20\n(b) [6, 20, 32, 38, 40]\n(c) 21.0 minutes\n(d) No, 20% < 25%\n(e) Median about 20 min; mean slightly larger\n(f) Midpoints used\n(g) 24.9 minutes",
+  "markScheme": "(a) BP1 (1): 10 ≤ t < 20\n(b) BP1 (1): Correct first three values [6, 20, 32]\nBP2 (1): Correct last two values [38, 40]\n(c) BP1 (1): Uses midpoints 5, 15, 25, 35, 45\nBP2 (1): Σfm = 840\nBP3 (1): 840 ÷ 40 = 21.0 minutes\n(d) BP1 (1): 8 students travel 30 minutes or more\nBP2 (1): 20%\nBP3 (1): 20% is not more than 25%, so no new route (1) (accept ECF)\n(e) BP1 (1): Median at 20th value = 20 minutes (1) (accept 20 to 21)\nBP2 (1): Mean (21.0) is slightly greater than the median\nBP3 (1): A few long journeys pull the mean up / distribution slightly skewed to the right\n(f) BP1 (1): Exact times are unknown; midpoints of classes are used\n(g) BP1 (1): (840 + 12 × 38) ÷ 52\nBP2 (1): 24.9 minutes",
+  "commandTerms": [
+   "Calculate",
+   "Decide",
+   "Estimate",
+   "Explain",
+   "State",
+   "Write down"
+  ],
+  "criterion": "D",
+  "criteria": {
+   "D": 8,
+   "C": 6,
+   "A": 1
+  },
+  "calculator": true,
+  "format": "D-REALLIFE",
+  "tags": [
+   "pp",
+   "D-REALLIFE",
+   "gc:orientation in space and time"
+  ]
+ },
+ {
+  "id": "STD-PP-002",
+  "subject": "Standard Mathematics",
+  "topic": "Number",
+  "subtopic": "D-REALLIFE",
+  "difficulty": "EASY",
+  "qType": "STRUCTURED",
+  "maxMarks": 15,
+  "title": "Number: Amira is saving for a laptop that costs $1000. She deposits $800 in Ba",
+  "text": "Amira is saving for a laptop that costs $1000. She deposits $800 in Bank A, which pays 3.5% simple interest per year. Bank B offers 3% interest per year, compounded annually. She will not add any more money to the account.\n\n(a) Calculate the interest Amira earns in Bank A after 4 years. [2]\n(b) Write down the total amount in Bank A after 4 years. [1]\n(c) Find the smallest whole number of years after which Amira has enough money in Bank A to buy the laptop. [3]\n(d) Calculate the amount in Bank B after 4 years. [2]\n(e) Calculate the amount in each bank after 8 years and recommend which bank Amira should choose if she will wait 8 years. Justify your answer. [3]\n(f) Amira's friend says that 3.5% compound interest would give a much larger amount than 3.5% simple interest after 4 years. Calculate the difference between the two amounts and comment on her friend's claim. [2]\n(g) Suggest one reason why the calculations in this question might not give the amount Amira actually receives. [2]",
+  "answer": "(a) $112.00\n(b) $912.00\n(c) 8 years\n(d) $900.41\n(e) Bank A\n(f) Difference $6.02\n(g) Rates or prices may change",
+  "markScheme": "(a) BP1 (1): 800 × 0.035 × 4\nBP2 (1): $112.00\n(b) BP1 (1): $912.00 (ECF)\n(c) BP1 (1): Interest needed $200\nBP2 (1): Annual interest $28, so 200 ÷ 28 = 7.14...\nBP3 (1): 8 years\n(d) BP1 (1): 800 × 1.03⁴\nBP2 (1): $900.41\n(e) BP1 (1): Bank A: $1024.00\nBP2 (1): Bank B: $1013.42\nBP3 (1): Bank A is better because it gives more money after 8 years\n(f) BP1 (1): 800 × 1.035⁴ = $918.02, difference $6.02\nBP2 (1): The difference is small so the claim is not true for this time period\n(g) BP1 (1): Interest rate may change / bank may alter rate\nBP2 (1): Price of the laptop may change / tax on interest, so the amounts differ",
+  "commandTerms": [
+   "Calculate",
+   "Compare",
+   "State",
+   "Suggest"
+  ],
+  "criterion": "D",
+  "criteria": {
+   "D": 8,
+   "C": 7
+  },
+  "calculator": true,
+  "format": "D-REALLIFE",
+  "tags": [
+   "pp",
+   "D-REALLIFE",
+   "gc:fairness and development"
+  ]
+ },
+ {
+  "id": "STD-PP-003",
+  "subject": "Standard Mathematics",
+  "topic": "Number",
+  "subtopic": "D-REALLIFE",
+  "difficulty": "EASY",
+  "qType": "STRUCTURED",
+  "maxMarks": 16,
+  "title": "Number: A community kitchen prepares jollof rice for a cultural festival. The ",
+  "text": "A community kitchen prepares jollof rice for a cultural festival. The recipe for 6 portions uses: rice 450 g, tomatoes 300 g, cooking oil 90 ml and stock 1.2 litres. The kitchen must make 15 portions. Prices: rice $1.80 per kg, tomatoes $0.95 per 400 g tin, oil $6.40 per litre, stock $0.40 per litre.\n\n(a) Calculate the amount of rice, tomatoes and stock needed for 15 portions. [3]\n(b) Write the ratio rice : tomatoes in its simplest form. [1]\n(c) Tomatoes can only be bought in whole tins. How many tins are needed for 15 portions, and how many grams will be left over? [2]\n(d) Calculate the total cost of the ingredients for 15 portions. [3]\n(e) Each portion is sold for $1.20. Calculate the profit as a percentage of the selling price. [3]\n(f) A healthier version uses 35% less oil. Find the amount of oil needed for 6 portions. [2]\n(g) A cook says that cooking time will also be 2.5 times longer for 15 portions. Comment on whether this is likely to be true. [2]",
+  "answer": "(a) Rice 1125 g, tomatoes 750 g, stock 3 L\n(b) 3 : 2\n(c) 2 tins, 50 g left\n(d) $6.57\n(e) 63.5%\n(f) 58.5 ml\n(g) Not necessarily",
+  "markScheme": "(a) BP1 (1): Scale factor 2.5 used (1 for method, awarded with first correct value)\nBP2 (1): Rice 1125 g and tomatoes 750 g\nBP3 (1): Stock 3 litres\n(b) BP1 (1): 3 : 2\n(c) BP1 (1): 750 ÷ 400 = 1.875 so 2 tins\nBP2 (1): 800 − 750 = 50 g left over\n(d) BP1 (1): Rice 1.125 × 1.80 = $2.03 and oil 0.225 × 6.40 = $1.44\nBP2 (1): Tomatoes 2 × 0.95 = $1.90 and stock 3 × 0.40 = $1.20\nBP3 (1): Total $6.57 (1) (accept $6.56 to $6.57)\n(e) BP1 (1): Cost per portion $0.438\nBP2 (1): Profit per portion $0.762\nBP3 (1): 63.5% (1) (accept 63% to 64%)\n(f) BP1 (1): 90 × 0.65 or 90 − 0.35 × 90\nBP2 (1): 58.5 ml\n(g) BP1 (1): Not necessarily: ingredients scale proportionally but time does not\nBP2 (1): Reason, e.g. a bigger pot cooks at the same rate / heat is the same",
+  "commandTerms": [
+   "Calculate",
+   "Comment",
+   "Write"
+  ],
+  "criterion": "D",
+  "criteria": {
+   "D": 13,
+   "A": 1,
+   "C": 2
+  },
+  "calculator": true,
+  "format": "D-REALLIFE",
+  "tags": [
+   "pp",
+   "D-REALLIFE",
+   "gc:personal and cultural expression"
+  ]
+ },
+ {
+  "id": "STD-PP-004",
+  "subject": "Standard Mathematics",
+  "topic": "Geometry and trigonometry",
+  "subtopic": "D-REALLIFE",
+  "difficulty": "EASY",
+  "qType": "STRUCTURED",
+  "maxMarks": 16,
+  "title": "Geometry and trigonometry: A community garden is a rectangle 12 m long and 8 m wide. A rectangula",
+  "text": "A community garden is a rectangle 12 m long and 8 m wide. A rectangular pond measuring 3 m by 2.5 m will be built inside it, and the rest is covered with soil. Fencing costs $14.50 per metre. One bag of soil covers 4 m² and costs $6.20. The committee's budget is $750.\n\n(a) Calculate the area of the whole garden. [1]\n(b) Calculate the area that must be covered with soil. [2]\n(c) Calculate the cost of fencing around the outside of the garden. [3]\n(d) Calculate the number of whole bags of soil needed and their total cost. [3]\n(e) Show that the total cost is within budget and find how much of the budget is left. [2]\n(f) The committee also decides to put a fence around the pond. Calculate the new total cost and state by how much it exceeds the budget. Suggest one change to bring the cost within budget. [3]\n(g) The garden is later made 10 m wide (length stays 12 m). Calculate the percentage increase in area. [2]",
+  "answer": "(a) 96 m²\n(b) 88.5 m²\n(c) $580\n(d) 23 bags, $142.60\n(e) $27.40\n(f) $882.10, $132.10 over\n(g) 25%",
+  "markScheme": "(a) BP1 (1): 96 m²\n(b) BP1 (1): Pond area 3 × 2.5 = 7.5 m²\nBP2 (1): 96 − 7.5 = 88.5 m²\n(c) BP1 (1): Perimeter 2(12 + 8)\nBP2 (1): 40 m\nBP3 (1): 40 × 14.50 = $580\n(d) BP1 (1): 88.5 ÷ 4 = 22.125\nBP2 (1): 23 bags\nBP3 (1): 23 × 6.20 = $142.60\n(e) BP1 (1): 580 + 142.60 = $722.60\nBP2 (1): $27.40 left\n(f) BP1 (1): Pond fence 11 m × 14.50 = $159.50\nBP2 (1): New total $882.10, over budget by $132.10\nBP3 (1): Any sensible change, e.g. smaller pond, cheaper fence, fewer soil bags\n(g) BP1 (1): 120 m²\nBP2 (1): (120 − 96) ÷ 96 × 100 = 25%",
+  "commandTerms": [
+   "Calculate",
+   "Determine"
+  ],
+  "criterion": "D",
+  "criteria": {
+   "D": 13,
+   "C": 3
+  },
+  "calculator": true,
+  "format": "D-REALLIFE",
+  "tags": [
+   "pp",
+   "D-REALLIFE",
+   "gc:globalization and sustainability"
+  ]
+ },
+ {
+  "id": "STD-PP-005",
+  "subject": "Standard Mathematics",
+  "topic": "Functions and graphs",
+  "subtopic": "D-REALLIFE",
+  "difficulty": "EASY",
+  "qType": "STRUCTURED",
+  "maxMarks": 15,
+  "title": "Functions and graphs: A new smartphone costs $900. Its value V dollars after t years is mode",
+  "text": "A new smartphone costs $900. Its value V dollars after t years is modelled by V = 900 × 0.8^t. A shop also uses a straight-line model, V = 900 − 150t, to estimate trade-in values.\n\n(a) Write down the value of the phone when t = 0. [1]\n(b) Calculate the value of the phone after 3 years using the first model. [2]\n(c) State the percentage by which the value falls each year in the first model. [1]\n(d) Find V (to the nearest cent) when t = 2, 4 and 5. [3]\n(e) Use your values to find the first whole year in which the value falls below $300. [2]\n(f) After 5 years, find the value given by the straight-line model. State which model gives the higher value after 5 years and suggest which is more realistic for a phone. [3]\n(g) Express the value after 5 years as a percentage of the original price. [1]\n(h) Comment on one limitation of the first model. [2]",
+  "answer": "(a) $900\n(b) $460.80\n(c) 20%\n(d) 576.00, 368.64, 294.91\n(e) 5 years\n(f) $150; exponential higher\n(g) 32.8%\n(h) Limitation of model",
+  "markScheme": "(a) BP1 (1): $900\n(b) BP1 (1): 900 × 0.8³\nBP2 (1): $460.80\n(c) BP1 (1): 20%\n(d) BP1 (1): t = 2: $576.00\nBP2 (1): t = 4: $368.64\nBP3 (1): t = 5: $294.91\n(e) BP1 (1): t = 4 gives $368.64 which is above 300\nBP2 (1): t = 5 gives $294.91, so 5 years\n(f) BP1 (1): 900 − 150 × 5 = $150\nBP2 (1): The first (exponential) model gives the higher value\nBP3 (1): Justified choice, e.g. phones lose most value early so the exponential model is more realistic; the linear model would reach $0 after 6 years\n(g) BP1 (1): 32.8%\n(h) BP1 (1): It never reaches zero / assumes constant percentage loss\nBP2 (1): Real values depend on condition, new releases or damage, so actual values differ",
+  "commandTerms": [
+   "Calculate",
+   "Comment",
+   "Compare",
+   "Complete",
+   "Determine",
+   "State"
+  ],
+  "criterion": "D",
+  "criteria": {
+   "D": 9,
+   "A": 1,
+   "C": 5
+  },
+  "calculator": true,
+  "format": "D-REALLIFE",
+  "tags": [
+   "pp",
+   "D-REALLIFE",
+   "gc:scientific and technical innovation"
+  ]
+ },
+ {
+  "id": "STD-PP-006",
+  "subject": "Standard Mathematics",
+  "topic": "Statistics and probability",
+  "subtopic": "D-REALLIFE",
+  "difficulty": "EASY",
+  "qType": "STRUCTURED",
+  "maxMarks": 16,
+  "title": "Statistics and probability: A household records its water use (in m³) each month from January to D",
+  "text": "A household records its water use (in m³) each month from January to December: 18, 16, 15, 17, 22, 27, 31, 33, 26, 20, 17, 16. The water company charges $2.40 per m³ plus a fixed fee of $9 per month. The household is considering a rainwater tank costing $600 that would cut water use by 30% in the four months June to September.\n\n(a) Calculate the mean monthly water use. [2]\n(b) Find the median monthly water use. [2]\n(c) Find the range. [1]\n(d) Explain why the mean is greater than the median for this data. [2]\n(e) Calculate the household's total water bill for the year. [3]\n(f) Calculate the money saved per year by the rainwater tank. [3]\n(g) Calculate how many years the tank takes to pay for itself, and comment on whether it is worthwhile financially. [3]",
+  "answer": "(a) 21.5 m³\n(b) 19 m³\n(c) 18 m³\n(d) High summer months raise the mean\n(e) $727.20\n(f) $84.24\n(g) 7.1 years",
+  "markScheme": "(a) BP1 (1): Sum = 258\nBP2 (1): 258 ÷ 12 = 21.5 m³\n(b) BP1 (1): Ordered values with the 6th and 7th being 18 and 20\nBP2 (1): Median 19 m³\n(c) BP1 (1): 18 m³\n(d) BP1 (1): A few high summer values (27 to 33)\nBP2 (1): These pull the mean up but affect the median much less\n(e) BP1 (1): Usage charge 258 × 2.40 = $619.20\nBP2 (1): Fixed fees 12 × 9 = $108\nBP3 (1): Total $727.20\n(f) BP1 (1): Water used June to September = 117 m³\nBP2 (1): 30% of 117 = 35.1 m³\nBP3 (1): × 2.40 = $84.24\n(g) BP1 (1): 600 ÷ 84.24\nBP2 (1): 7.1 years\nBP3 (1): Valid comment, e.g. a long payback but the tank also helps the environment / lifetime of tank matters",
+  "commandTerms": [
+   "Calculate",
+   "Evaluate",
+   "Explain"
+  ],
+  "criterion": "D",
+  "criteria": {
+   "D": 11,
+   "C": 5
+  },
+  "calculator": true,
+  "format": "D-REALLIFE",
+  "tags": [
+   "pp",
+   "D-REALLIFE",
+   "gc:globalization and sustainability"
+  ]
+ },
+ {
+  "id": "STD-PP-007",
+  "subject": "Standard Mathematics",
+  "topic": "Number",
+  "subtopic": "D-REALLIFE",
+  "difficulty": "EASY",
+  "qType": "STRUCTURED",
+  "maxMarks": 15,
+  "title": "Number: Jin is travelling to Thailand for 7 days with a budget of 2400 Thai ba",
+  "text": "Jin is travelling to Thailand for 7 days with a budget of 2400 Thai baht (THB) per day. Exchange office A offers 1 USD = 35.2 THB with no commission. Exchange office B offers 1 USD = 36.0 THB but charges a commission of 2.5% of the US dollars handed over, deducted before the exchange. Jin plans to exchange $450.\n\n(a) Calculate how many baht Jin receives from office A. [2]\n(b) Calculate how many baht Jin receives from office B. [3]\n(c) Show that, after commission, office B gives 35.1 THB for each US dollar. [2]\n(d) Find the total number of baht Jin needs for the trip and the number of US dollars needed from office A, correct to the nearest cent. [3]\n(e) Recommend which office Jin should use. Justify your answer and mention one other factor Jin should consider. [2]\n(f) At the end of the trip Jin has 1250 THB left and converts it back at 34.5 THB per USD. Calculate the dollars received. [2]\n(g) Comment on why the exchange rate used to convert baht back into dollars is lower in value than the rate used to buy baht. [1]",
+  "answer": "(a) 15,840 THB\n(b) 15,795 THB\n(c) 36 × 0.975 = 35.1\n(d) $477.27\n(e) Office A\n(f) $36.23\n(g) Offices make profit",
+  "markScheme": "(a) BP1 (1): 450 × 35.2\nBP2 (1): 15,840 THB\n(b) BP1 (1): Commission 2.5% of 450 = $11.25\nBP2 (1): 450 − 11.25 = $438.75\nBP3 (1): × 36 = 15,795 THB\n(c) BP1 (1): 36 × 0.975\nBP2 (1): = 35.1\n(d) BP1 (1): 7 × 2400 = 16 800 THB\nBP2 (1): 16 800 ÷ 35.2\nBP3 (1): $477.27 (accept $477.27)\n(e) BP1 (1): Office A, because 35.2 > 35.1 THB per dollar\nBP2 (1): Other factor, e.g. travel distance to the office, opening times, or changing rates\n(f) BP1 (1): 1250 ÷ 34.5\nBP2 (1): $36.23\n(g) BP1 (1): Offices make a profit by buying and selling at different rates",
+  "commandTerms": [
+   "Calculate",
+   "Comment",
+   "Recommend",
+   "Show that"
+  ],
+  "criterion": "D",
+  "criteria": {
+   "D": 12,
+   "C": 3
+  },
+  "calculator": true,
+  "format": "D-REALLIFE",
+  "tags": [
+   "pp",
+   "D-REALLIFE",
+   "gc:globalization and sustainability"
+  ]
+ },
+ {
+  "id": "STD-PP-008",
+  "subject": "Standard Mathematics",
+  "topic": "Algebra",
+  "subtopic": "D-REALLIFE",
+  "difficulty": "EASY",
+  "qType": "STRUCTURED",
+  "maxMarks": 15,
+  "title": "Algebra: Two taxi firms in a city charge as follows. Firm A: a fixed charge of ",
+  "text": "Two taxi firms in a city charge as follows. Firm A: a fixed charge of $3.50 plus $1.20 per kilometre. Firm B: a fixed charge of $1.50 plus $1.70 per kilometre. Let C be the cost in dollars and d the distance in kilometres.\n\n(a) Calculate the cost of an 8 km journey with Firm A. [2]\n(b) Write down a formula for C in terms of d for Firm B and use it to find the cost of an 8 km journey. [2]\n(c) Solve an equation to find the distance for which both firms charge the same. [3]\n(d) A passenger travels 10 km. State which firm is cheaper and justify your answer using calculations. [3]\n(e) A passenger has $20. Find the greatest distance Firm A can drive them. [2]\n(f) Five students share a 9 km journey with Firm A equally. Calculate the cost per student. [2]\n(g) Comment on one reason why the fares predicted by these formulas may not match the amount actually paid. [1]",
+  "answer": "(a) $13.10\n(b) $15.10\n(c) 4 km\n(d) Firm A\n(e) 13.75 km\n(f) $2.86\n(g) Traffic or waiting time",
+  "markScheme": "(a) BP1 (1): 3.50 + 1.20 × 8\nBP2 (1): $13.10\n(b) BP1 (1): C = 1.5 + 1.7d\nBP2 (1): $15.10\n(c) BP1 (1): 3.5 + 1.2d = 1.5 + 1.7d\nBP2 (1): 2 = 0.5d\nBP3 (1): d = 4 km\n(d) BP1 (1): Firm A: $15.50\nBP2 (1): Firm B: $18.50\nBP3 (1): Firm A is cheaper\n(e) BP1 (1): 3.5 + 1.2d = 20\nBP2 (1): d = 13.75 km\n(f) BP1 (1): Total $14.30\nBP2 (1): $2.86 each\n(g) BP1 (1): Traffic / waiting time / tolls are not included",
+  "commandTerms": [
+   "Calculate",
+   "Comment",
+   "Justify",
+   "Solve"
+  ],
+  "criterion": "D",
+  "criteria": {
+   "D": 11,
+   "C": 4
+  },
+  "calculator": true,
+  "format": "D-REALLIFE",
+  "tags": [
+   "pp",
+   "D-REALLIFE",
+   "gc:orientation in space and time"
+  ]
+ },
+ {
+  "id": "STD-PP-009",
+  "subject": "Standard Mathematics",
+  "topic": "Geometry and trigonometry",
+  "subtopic": "D-REALLIFE",
+  "difficulty": "EASY",
+  "qType": "STRUCTURED",
+  "maxMarks": 15,
+  "title": "Geometry and trigonometry: A library entrance is 0.45 m above the pavement. A straight ramp of le",
+  "text": "A library entrance is 0.45 m above the pavement. A straight ramp of length 5.4 m is built from the pavement to the entrance (a right-angled triangle with the ramp as hypotenuse and the vertical rise of 0.45 m). An accessibility guideline says the ramp must make an angle of no more than 4.5° with the horizontal.\n\n(a) Calculate the angle the ramp makes with the horizontal. [3]\n(b) Calculate the horizontal distance covered by the ramp. [3]\n(c) State whether the ramp meets the guideline. [1]\n(d) Calculate the shortest ramp length that would meet the guideline for the same rise. [2]\n(e) The gradient is written as 1 : n, where n = horizontal distance ÷ rise. Find n for the original ramp. [2]\n(f) Building the ramp costs $420 per metre of length. Calculate the extra cost of making the ramp the length found in part (d). [2]\n(g) Suggest an alternative design to meet the guideline if there is not enough space for a longer straight ramp. [2]",
+  "answer": "(a) 4.8°\n(b) 5.38 m\n(c) No\n(d) 5.74 m\n(e) n = 12.0\n(f) about $141\n(g) Zigzag ramp with landing",
+  "markScheme": "(a) BP1 (1): sin θ = 0.45 ÷ 5.4\nBP2 (1): θ = sin⁻¹(0.0833)\nBP3 (1): 4.8°\n(b) BP1 (1): Pythagoras: 5.4² − 0.45²\nBP2 (1): √28.9575\nBP3 (1): 5.38 m\n(c) BP1 (1): No, because 4.8° is greater than 4.5°\n(d) BP1 (1): 0.45 ÷ sin 4.5°\nBP2 (1): 5.74 m\n(e) BP1 (1): 5.38 ÷ 0.45\nBP2 (1): n = 12.0 (accept 12)\n(f) BP1 (1): (5.74 − 5.4) × 420\nBP2 (1): $141 (accept $140 to $141)\n(g) BP1 (1): Ramp that turns back on itself / zigzag with a level landing\nBP2 (1): Reason it works, e.g. increases length without needing a longer straight space",
+  "commandTerms": [
+   "Calculate",
+   "State",
+   "Suggest"
+  ],
+  "criterion": "D",
+  "criteria": {
+   "D": 12,
+   "C": 3
+  },
+  "calculator": true,
+  "format": "D-REALLIFE",
+  "tags": [
+   "pp",
+   "D-REALLIFE",
+   "gc:fairness and development"
+  ]
+ },
+ {
+  "id": "STD-PP-010",
+  "subject": "Standard Mathematics",
+  "topic": "Statistics and probability",
+  "subtopic": "D-REALLIFE",
+  "difficulty": "EASY",
+  "qType": "STRUCTURED",
+  "maxMarks": 16,
+  "title": "Statistics and probability: A school council surveys 120 students in Years 9, 10 and 11 about wher",
+  "text": "A school council surveys 120 students in Years 9, 10 and 11 about where they eat lunch.\nYear | Canteen | Packed lunch | Off campus | Total\n9 | 20 | 15 | 5 | 40\n10 | 18 | 14 | 10 | 42\n11 | 12 | 16 | 10 | 38\nTotal | 50 | 45 | 25 | 120\n\n(a) One student is chosen at random from the 120. Find the probability that the student eats in the canteen. [1]\n(b) Find the probability that the student is in Year 10 and brings a packed lunch. [1]\n(c) A Year 11 student is chosen at random. Find the probability that the student has a packed lunch. [2]\n(d) The school has 800 students and the survey is representative. Estimate how many eat in the canteen. [2]\n(e) Compare the proportion of Year 9 students who eat off campus with the proportion of Year 11 students who do. Use percentages. [3]\n(f) Select the statement best supported by the data and justify your choice.\nA: Most students prefer packed lunches.\nB: The canteen is the most common choice in every year group.\nC: Off-campus eating is least common in Year 9. [2]\n(g) Two different Year 11 students are chosen at random. Find the probability that both eat off campus. [3]\n(h) Comment on one reason why this survey may not represent all students' lunch habits. [2]",
+  "answer": "(a) 5/12\n(b) 7/60\n(c) 8/19\n(d) 333\n(e) 12.5% vs 26.3%\n(f) C\n(g) 0.0640\n(h) Limitation of sampling",
+  "markScheme": "(a) BP1 (1): 50/120 = 5/12 (accept 0.417)\n(b) BP1 (1): 14/120 = 7/60 (accept 0.117)\n(c) BP1 (1): Denominator 38\nBP2 (1): 16/38 = 8/19 (accept 0.421)\n(d) BP1 (1): 800 × 50/120\nBP2 (1): 333 students (accept 333.3)\n(e) BP1 (1): Year 9: 5/40 = 12.5%\nBP2 (1): Year 11: 10/38 = 26.3%\nBP3 (1): Year 11 students are about twice as likely to eat off campus\n(f) BP1 (1): Option C\nBP2 (1): Year 9 has the lowest off-campus percentage 12.5% (or numbers). B is false in Year 11 where packed lunch (16) is more than canteen (12)\n(g) BP1 (1): 10/38\nBP2 (1): × 9/37\nBP3 (1): 90/1406 = 0.0640\n(h) BP1 (1): Taken on one day only / only three year groups / self-reported\nBP2 (1): Explains the effect on results, e.g. weather or menu may change choices",
+  "commandTerms": [
+   "Calculate",
+   "Comment",
+   "Compare",
+   "Estimate",
+   "Select"
+  ],
+  "criterion": "D",
+  "criteria": {
+   "D": 9,
+   "C": 7
+  },
+  "calculator": true,
+  "format": "D-REALLIFE",
+  "tags": [
+   "pp",
+   "D-REALLIFE",
+   "gc:identities and relationships"
+  ]
+ },
+ {
+  "id": "STD-PP-011",
+  "subject": "Standard Mathematics",
+  "topic": "Number",
+  "subtopic": "D-REALLIFE",
+  "difficulty": "EASY",
+  "qType": "STRUCTURED",
+  "maxMarks": 15,
+  "title": "Number: A city has a population of 3.2 × 10⁶ people. Each person uses an avera",
+  "text": "A city has a population of 3.2 × 10⁶ people. Each person uses an average of 1.4 × 10² litres of water per day. The city's reservoir holds 6.2 × 10⁷ m³ of water. 1 m³ = 1000 litres. A standard swimming pool holds 2.5 × 10³ m³. Leaks in the pipes lose 1.8 × 10⁴ m³ of water each day.\n\n(a) Calculate the total number of litres used by the city each day. Give your answer in standard form. [2]\n(b) Write your answer to part (a) in m³ per day, in standard form. [1]\n(c) Calculate the number of complete days the reservoir could supply the city if it were not refilled. [3]\n(d) A campaign reduces each person's use by 12%. Find the new average use per person per day. [2]\n(e) Calculate the leaked water as a percentage of the city's daily use. [2]\n(f) How many swimming pools could the city's daily use fill? [2]\n(g) Write the capacity of the reservoir in litres in standard form. [1]\n(h) The population grows by 3% each year. Calculate the population after 5 years in standard form (3 significant figures). [2]",
+  "answer": "(a) 4.48 × 10⁸ L\n(b) 4.48 × 10⁵ m³\n(c) 138 days\n(d) 123.2 L\n(e) 4.0%\n(f) 179.2\n(g) 6.2 × 10¹⁰ L\n(h) 3.71 × 10⁶",
+  "markScheme": "(a) BP1 (1): 3.2 × 10⁶ × 1.4 × 10²\nBP2 (1): 4.48 × 10⁸ litres\n(b) BP1 (1): 4.48 × 10⁵ m³\n(c) BP1 (1): 6.2 × 10⁷ ÷ 4.48 × 10⁵\nBP2 (1): 138.39...\nBP3 (1): 138 days\n(d) BP1 (1): 140 × 0.88\nBP2 (1): 123.2 litres\n(e) BP1 (1): 1.8 × 10⁴ ÷ 4.48 × 10⁵ × 100\nBP2 (1): 4.0%\n(f) BP1 (1): 4.48 × 10⁵ ÷ 2.5 × 10³\nBP2 (1): 179.2 pools (accept 179)\n(g) BP1 (1): 6.2 × 10¹⁰ litres\n(h) BP1 (1): 3.2 × 10⁶ × 1.03⁵\nBP2 (1): 3.71e+06 → 3.71 × 10⁶",
+  "commandTerms": [
+   "Calculate",
+   "Convert",
+   "Write"
+  ],
+  "criterion": "D",
+  "criteria": {
+   "D": 14,
+   "A": 1
+  },
+  "calculator": true,
+  "format": "D-REALLIFE",
+  "tags": [
+   "pp",
+   "D-REALLIFE",
+   "gc:globalization and sustainability"
+  ]
+ },
+ {
+  "id": "STD-PP-012",
+  "subject": "Standard Mathematics",
+  "topic": "Algebra",
+  "subtopic": "D-REALLIFE",
+  "difficulty": "EASY",
+  "qType": "STRUCTURED",
+  "maxMarks": 16,
+  "title": "Algebra: A new stadium has curved rows of seats. Row 1 has 20 seats and each ro",
+  "text": "A new stadium has curved rows of seats. Row 1 has 20 seats and each row has 3 more seats than the row in front of it. The number of seats in row n forms an arithmetic sequence. The total number of seats in the first n rows is given by S = n/2 (2a + (n − 1)d), where a is the first term and d the common difference.\n\n(a) Write down the number of seats in rows 3 and 4. [1]\n(b) Find a formula for the number of seats in row n. [2]\n(c) Find the number of seats in row 25. [1]\n(d) Row k has 68 seats. Find k. [2]\n(e) Calculate the total number of seats in the first 10 rows. [3]\n(f) The stadium needs at least 1500 seats. By trying values of n, find the smallest number of rows required. [3]\n(g) Calculate the number of seats in the last row from part (f) and comment on whether the arithmetic model is realistic for a real stadium. [2]\n(h) Two seats in every row are reserved for wheelchair users and cannot be sold. Find the number of seats that can be sold in the first 10 rows. [2]",
+  "answer": "(a) 26, 29\n(b) 3n + 17\n(c) 92\n(d) 17\n(e) 335\n(f) 27 rows\n(g) 98 seats\n(h) 315",
+  "markScheme": "(a) BP1 (1): 26 and 29 (both needed)\n(b) BP1 (1): d = 3 used, uₙ = 20 + 3(n − 1)\nBP2 (1): uₙ = 3n + 17\n(c) BP1 (1): 92\n(d) BP1 (1): 3k + 17 = 68\nBP2 (1): k = 17\n(e) BP1 (1): S = 10/2 (2 × 20 + 9 × 3)\nBP2 (1): 5 × 67\nBP3 (1): 335 seats\n(f) BP1 (1): n = 26: 1495 seats (below 1500)\nBP2 (1): n = 27: 1593 seats (at least 1500)\nBP3 (1): 27 rows\n(g) BP1 (1): Row 27 has 98 seats\nBP2 (1): Valid comment, e.g. rows would be unrealistically long / upper rows are further away so spacing changes\n(h) BP1 (1): 2 × 10 = 20 seats removed\nBP2 (1): 315 seats",
+  "commandTerms": [
+   "Calculate",
+   "Comment",
+   "Determine",
+   "Find",
+   "Solve",
+   "Write down"
+  ],
+  "criterion": "D",
+  "criteria": {
+   "D": 14,
+   "C": 2
+  },
+  "calculator": true,
+  "format": "D-REALLIFE",
+  "tags": [
+   "pp",
+   "D-REALLIFE",
+   "gc:orientation in space and time"
+  ]
+ },
+ {
+  "id": "STD-PP-013",
+  "subject": "Standard Mathematics",
+  "topic": "Statistics and probability",
+  "subtopic": "D-REALLIFE",
+  "difficulty": "MEDIUM",
+  "qType": "STRUCTURED",
+  "maxMarks": 17,
+  "title": "Statistics and probability: A forestry team plants 40 saplings at each of two sites, A and B, and ",
+  "text": "A forestry team plants 40 saplings at each of two sites, A and B, and measures every sapling's height after one year. The results are shown below.\nHeight h (cm) | Site A frequency | Site B frequency\n0 ≤ h < 20 | 4 | 8\n20 ≤ h < 40 | 10 | 14\n40 ≤ h < 60 | 16 | 10\n60 ≤ h < 80 | 7 | 6\n80 ≤ h < 100 | 3 | 2\n\n(a) Write down the cumulative frequencies for Site A. [2]\n(b) Estimate the mean height of the saplings at Site A. [3]\n(c) Show that the estimated mean height at Site B is 40 cm. [3]\n(d) Write down the number and percentage of saplings taller than 60 cm at each site (using the table). [2]\n(e) Compare the two sites using the means and the percentages from part (d). [3]\n(f) State the median class for each site. [2]\n(g) The team will plant 2000 more saplings at one site. Recommend a site and give one other factor, not shown in the data, that should affect the decision. [2]",
+  "answer": "(a) [4, 14, 30, 37, 40]\n(b) 47.5 cm\n(c) 40 cm\n(d) A 25%, B 20%\n(e) Site A taller\n(f) A: 40-60, B: 20-40\n(g) Site A",
+  "markScheme": "(a) BP1 (1): [4, 14, 30]\nBP2 (1): [37, 40]\n(b) BP1 (1): Midpoints 10, 30, 50, 70, 90\nBP2 (1): Σfm = 1900\nBP3 (1): 1900 ÷ 40 = 47.5 cm\n(c) BP1 (1): Midpoints used\nBP2 (1): Σfm = 1600\nBP3 (1): 1600 ÷ 40 = 40\n(d) BP1 (1): Site A: 10 saplings, 25%\nBP2 (1): Site B: 8 saplings, 20%\n(e) BP1 (1): A has a higher mean (47.5 against 40 cm)\nBP2 (1): A has a larger percentage over 60 cm\nBP3 (1): Conclusion that saplings grow better at Site A\n(f) BP1 (1): Site A 40 ≤ h < 60\nBP2 (1): Site B 20 ≤ h < 40\n(g) BP1 (1): Site A, supported by data\nBP2 (1): Other factor, e.g. soil type, rainfall, cost of access",
+  "commandTerms": [
+   "Compare",
+   "Determine",
+   "Estimate",
+   "Recommend",
+   "Show that",
+   "State",
+   "Write down"
+  ],
+  "criterion": "D",
+  "criteria": {
+   "D": 12,
+   "C": 5
+  },
+  "calculator": true,
+  "format": "D-REALLIFE",
+  "tags": [
+   "pp",
+   "D-REALLIFE",
+   "gc:globalization and sustainability"
+  ]
+ },
+ {
+  "id": "STD-PP-014",
+  "subject": "Standard Mathematics",
+  "topic": "Statistics and probability",
+  "subtopic": "D-REALLIFE",
+  "difficulty": "MEDIUM",
+  "qType": "STRUCTURED",
+  "maxMarks": 15,
+  "title": "Statistics and probability: A kiosk owner records the midday temperature (T °C) and the number of ",
+  "text": "A kiosk owner records the midday temperature (T °C) and the number of cold drinks sold (S) on eight days.\nT | 18 | 20 | 22 | 24 | 26 | 28 | 30 | 32\nS | 120 | 142 | 180 | 205 | 232 | 268 | 298 | 325\nA line of best fit for this data is S = 14.9T − 152.\n\n(a) Calculate the mean temperature and the mean number of drinks sold. [2]\n(b) Describe the correlation between temperature and sales. [1]\n(c) Use the line of best fit to predict sales when the temperature is 27 °C. [2]\n(d) Interpret the gradient of the line in the context of the kiosk. [2]\n(e) The actual sales on the 30 °C day were 298. Calculate the difference between this and the prediction from the line. [2]\n(f) Find the temperature at which the line predicts 250 drinks will be sold. [2]\n(g) Use the line to predict sales at 10 °C. Evaluate how reliable the line is for this temperature. [3]\n(h) Suggest one other variable, besides temperature, that could affect cold drink sales. [1]",
+  "answer": "(a) 25.0 °C, 221.25\n(b) Strong positive\n(c) 250\n(d) 14.9 more drinks per °C\n(e) 3.0\n(f) 27.0 °C\n(g) -3; unreliable\n(h) Visitors, price etc.",
+  "markScheme": "(a) BP1 (1): Mean T = 25.0 °C\nBP2 (1): Mean S = 221.25\n(b) BP1 (1): Strong positive correlation\n(c) BP1 (1): S = 14.9 × 27 − 152\nBP2 (1): 250.3 → about 250 drinks\n(d) BP1 (1): Sales rise by about 14.9 drinks\nBP2 (1): for each 1 °C increase in temperature\n(e) BP1 (1): Predicted 295.0\nBP2 (1): Difference 3.0\n(f) BP1 (1): 14.9T − 152 = 250\nBP2 (1): T = 27.0 °C\n(g) BP1 (1): Prediction -3\nBP2 (1): 10 °C is outside the data range (extrapolation)\nBP3 (1): Unreliable; a negative or very small sales value is not realistic\n(h) BP1 (1): Any sensible factor, e.g. number of visitors, price, events, rain",
+  "commandTerms": [
+   "Calculate",
+   "Evaluate",
+   "Interpret",
+   "Solve",
+   "State",
+   "Suggest"
+  ],
+  "criterion": "D",
+  "criteria": {
+   "D": 8,
+   "A": 1,
+   "C": 6
+  },
+  "calculator": true,
+  "format": "D-REALLIFE",
+  "tags": [
+   "pp",
+   "D-REALLIFE",
+   "gc:scientific and technical innovation"
+  ]
+ },
+ {
+  "id": "STD-PP-015",
+  "subject": "Standard Mathematics",
+  "topic": "Functions and graphs",
+  "subtopic": "D-REALLIFE",
+  "difficulty": "MEDIUM",
+  "qType": "STRUCTURED",
+  "maxMarks": 16,
+  "title": "Functions and graphs: A water jet in a festival fountain leaves a nozzle and follows a curve",
+  "text": "A water jet in a festival fountain leaves a nozzle and follows a curved path. The height h metres of the water above the ground, when it is x metres horizontally from the nozzle, is modelled by h = −0.5x² + 3x + 1. The circular pool around the fountain has its edge 6 m from the nozzle.\n\n(a) Write down the height of the nozzle above the ground. [1]\n(b) Calculate the height of the water when x = 2. [2]\n(c) Find the greatest height reached by the water and the horizontal distance at which it occurs. [3]\n(d) Solve −0.5x² + 3x + 1 = 0 to find how far from the nozzle the water lands on the ground. Give your answer to 2 decimal places. [3]\n(e) Show that the water is still 1 m above the ground at the pool edge, x = 6. State what this means for the design. [2]\n(f) Find the two values of x at which the water is 4.5 m high. Give 2 decimal places. [3]\n(g) Comment on one reason why the model may not predict the real jet exactly. [2]",
+  "answer": "(a) 1 m\n(b) 5 m\n(c) 5.5 m at x = 3\n(d) 6.32 m\n(e) h(6) = 1\n(f) 1.59 m and 4.41 m\n(g) Wind and pressure",
+  "markScheme": "(a) BP1 (1): 1 m\n(b) BP1 (1): −0.5(4) + 3(2) + 1\nBP2 (1): 5 m\n(c) BP1 (1): Axis of symmetry x = −b/2a = 3\nBP2 (1): h = −4.5 + 9 + 1\nBP3 (1): 5.5 m at x = 3 m\n(d) BP1 (1): x² − 6x − 2 = 0 (1) or correct use of formula\nBP2 (1): x = (6 ± √44)/2\nBP3 (1): x = 6.32 m (positive root only)\n(e) BP1 (1): −18 + 18 + 1 = 1\nBP2 (1): Water lands beyond the pool edge\n(f) BP1 (1): −0.5x² + 3x + 1 = 4.5 → x² − 6x + 7 = 0\nBP2 (1): x = 3 ± √2\nBP3 (1): x = 1.59 and 4.41\n(g) BP1 (1): Wind / air resistance / changing water pressure\nBP2 (1): Effect on the path, e.g. shortens or distorts the curve",
+  "commandTerms": [
+   "Calculate",
+   "Comment",
+   "Determine",
+   "Show that",
+   "Solve",
+   "State"
+  ],
+  "criterion": "D",
+  "criteria": {
+   "D": 12,
+   "C": 4
+  },
+  "calculator": true,
+  "format": "D-REALLIFE",
+  "tags": [
+   "pp",
+   "D-REALLIFE",
+   "gc:personal and cultural expression"
+  ]
+ },
+ {
+  "id": "STD-PP-016",
+  "subject": "Standard Mathematics",
+  "topic": "Number",
+  "subtopic": "D-REALLIFE",
+  "difficulty": "MEDIUM",
+  "qType": "STRUCTURED",
+  "maxMarks": 16,
+  "title": "Number: Sana needs $2400 for a bicycle to travel to her work. Option 1 is a ba",
+  "text": "Sana needs $2400 for a bicycle to travel to her work. Option 1 is a bank loan at 6% interest per year, compounded annually, repaid as a single payment after 3 years. Option 2 is a dealer's plan of 30 monthly payments of $98.\n\n(a) Calculate the amount Sana repays with Option 1. [2]\n(b) Calculate the interest paid in Option 1. [1]\n(c) Calculate the total cost of Option 2 and the extra amount paid above $2400. [2]\n(d) Express the extra amount in Option 2 as a percentage of $2400. [2]\n(e) Express the interest in Option 1 as a percentage of $2400, and find the flat simple-interest rate per year equivalent to Option 2 over its 2.5 years. [2]\n(f) Recommend an option for Sana and justify your choice. Refer to the total cost and to how she would find the money. [3]\n(g) The bank changes to compounding monthly at the same 6% per year (0.5% per month). Calculate the amount owed after 36 months. [2]\n(h) Explain why compounding more often gives a larger amount even though the yearly rate is the same. [2]",
+  "answer": "(a) $2858.44\n(b) $458.44\n(c) $2940; $540\n(d) 22.5%\n(e) 19.1%; 9%\n(f) Either, justified\n(g) $2872.03\n(h) Interest on interest sooner",
+  "markScheme": "(a) BP1 (1): 2400 × 1.06³\nBP2 (1): $2858.44\n(b) BP1 (1): $458.44\n(c) BP1 (1): 30 × 98 = $2940\nBP2 (1): $540 extra\n(d) BP1 (1): 540 ÷ 2400\nBP2 (1): 22.5%\n(e) BP1 (1): 19.1%\nBP2 (1): 540 ÷ (2400 × 2.5) = 9% per year\n(f) BP1 (1): Option 1 costs less in total ($2858.44 < $2940)\nBP2 (1): Option 2 spreads payments evenly / no large lump sum\nBP3 (1): A clear justified recommendation linked to her situation\n(g) BP1 (1): 2400 × 1.005³⁶\nBP2 (1): $2872.03\n(h) BP1 (1): Interest is added more often\nBP2 (1): So later interest is earned on interest already added",
+  "commandTerms": [
+   "Calculate",
+   "Explain",
+   "Recommend"
+  ],
+  "criterion": "D",
+  "criteria": {
+   "D": 11,
+   "C": 3,
+   "A": 2
+  },
+  "calculator": true,
+  "format": "D-REALLIFE",
+  "tags": [
+   "pp",
+   "D-REALLIFE",
+   "gc:fairness and development"
+  ]
+ },
+ {
+  "id": "STD-PP-017",
+  "subject": "Standard Mathematics",
+  "topic": "Geometry and trigonometry",
+  "subtopic": "D-REALLIFE",
+  "difficulty": "MEDIUM",
+  "qType": "STRUCTURED",
+  "maxMarks": 17,
+  "title": "Geometry and trigonometry: Solar panels are mounted in rows on a flat roof. Each panel is 1.7 m l",
+  "text": "Solar panels are mounted in rows on a flat roof. Each panel is 1.7 m long (down its slope) and 1.0 m wide, and is tilted at 35° to the horizontal. Diagram: a right-angled triangle with hypotenuse 1.7 m (the panel), the horizontal base along the roof and the vertical height as the third side. The next row's lowest edge is placed 3.0 m horizontally behind the lowest edge of the first row.\n\n(a) Calculate the vertical height of the top edge of the panel above the roof. [2]\n(b) Calculate the horizontal width of the triangle (the base). [2]\n(c) At midday in winter the sun's angle of elevation is 25°. Calculate the length of the horizontal shadow cast by the top edge of the panel. [3]\n(d) Show that the shadow reaches the second row. [2]\n(e) State the smallest row spacing, to the nearest 0.1 m, that avoids this shadow. [1]\n(f) The roof carries 20 panels. Each panel converts 18% of sunlight falling on it, with peak sunlight of 1000 W per m². Calculate the total panel area and the peak power output in kilowatts. [3]\n(g) Assume the panels work at peak power equivalent for 5 hours each day. Find the energy in kWh per day and its value at $0.15 per kWh. [2]\n(h) Comment on one assumption made in part (g) that could make the real value lower. [2]",
+  "answer": "(a) 0.98 m\n(b) 1.39 m\n(c) 2.09 m\n(d) 3.48 > 3.0\n(e) 3.5 m\n(f) 34 m², 6.12 kW\n(g) 30.6 kWh, $4.59\n(h) Weather and season",
+  "markScheme": "(a) BP1 (1): 1.7 sin 35°\nBP2 (1): 0.98 m\n(b) BP1 (1): 1.7 cos 35°\nBP2 (1): 1.39 m\n(c) BP1 (1): tan 25° = height ÷ shadow\nBP2 (1): 0.975 ÷ tan 25°\nBP3 (1): 2.09 m\n(d) BP1 (1): Shadow tip is 1.39 + 2.09 = 3.48 m from the first row's lowest edge\nBP2 (1): 3.48 > 3.0 so shadow reaches the second row by 0.48 m\n(e) BP1 (1): 3.5 m (accept 3.5 m)\n(f) BP1 (1): Area 20 × 1.7 × 1.0 = 34 m²\nBP2 (1): Power 0.18 × 1000 × 34\nBP3 (1): 6.12 kW\n(g) BP1 (1): 30.6 kWh\nBP2 (1): $4.59\n(h) BP1 (1): Cloud / season / dirt / angle of the sun changes output\nBP2 (1): Explained effect",
+  "commandTerms": [
+   "Calculate",
+   "Comment",
+   "Show that",
+   "State"
+  ],
+  "criterion": "D",
+  "criteria": {
+   "D": 15,
+   "C": 2
+  },
+  "calculator": true,
+  "format": "D-REALLIFE",
+  "tags": [
+   "pp",
+   "D-REALLIFE",
+   "gc:scientific and technical innovation"
+  ]
+ },
+ {
+  "id": "STD-PP-018",
+  "subject": "Standard Mathematics",
+  "topic": "Geometry and trigonometry",
+  "subtopic": "D-REALLIFE",
+  "difficulty": "MEDIUM",
+  "qType": "STRUCTURED",
+  "maxMarks": 15,
+  "title": "Geometry and trigonometry: A rotating sprinkler on a school field waters a sector of a circle of ",
+  "text": "A rotating sprinkler on a school field waters a sector of a circle of radius 8 m through an angle of 120°. The lawn to be watered is a rectangle 15 m by 10 m. Each square metre needs 1.5 litres of water per watering, and water costs $2.80 per m³.\n\n(a) Calculate the length of the curved edge (arc) of the watered sector. [2]\n(b) Calculate the area watered by one sprinkler. [2]\n(c) Calculate the percentage of the lawn covered by one sprinkler (assume the sector is entirely on the lawn). [2]\n(d) Estimate the least number of sprinklers needed to cover the lawn, assuming no overlap. [2]\n(e) Calculate the cost of water for one watering by one sprinkler, and for 30 waterings. [3]\n(f) The sprinkler angle is changed to 150°. Find the percentage increase in the area watered. [2]\n(g) Suggest one way the school could reduce the water used and say how the mathematics above would help check that it works. [2]",
+  "answer": "(a) 16.76 m\n(b) 67.02 m²\n(c) 44.7%\n(d) 3\n(e) $8.44\n(f) 25%\n(g) Timer or rainwater",
+  "markScheme": "(a) BP1 (1): 120/360 × 2π × 8\nBP2 (1): 16.76 m\n(b) BP1 (1): 120/360 × π × 8²\nBP2 (1): 67.02 m²\n(c) BP1 (1): 150 m² lawn\nBP2 (1): 44.7%\n(d) BP1 (1): 150 ÷ 67.02 = 2.24\nBP2 (1): 3 sprinklers\n(e) BP1 (1): 67.02 × 1.5 = 100.5 litres\nBP2 (1): 0.281 m³ cost $0.28 per watering\nBP3 (1): 30 waterings $8.44 (1) (accept $8.4 to $8.5)\n(f) BP1 (1): New area 83.78 m²\nBP2 (1): 25% increase\n(g) BP1 (1): Water only on dry days / use a timer / collect rainwater\nBP2 (1): Compare litres per m² or monthly cost before and after",
+  "commandTerms": [
+   "Calculate",
+   "Estimate",
+   "Suggest"
+  ],
+  "criterion": "D",
+  "criteria": {
+   "D": 13,
+   "C": 2
+  },
+  "calculator": true,
+  "format": "D-REALLIFE",
+  "tags": [
+   "pp",
+   "D-REALLIFE",
+   "gc:globalization and sustainability"
+  ]
+ },
+ {
+  "id": "STD-PP-019",
+  "subject": "Standard Mathematics",
+  "topic": "Number",
+  "subtopic": "D-REALLIFE",
+  "difficulty": "MEDIUM",
+  "qType": "STRUCTURED",
+  "maxMarks": 16,
+  "title": "Number: An online shop in Nairobi sells headphones with a list price of $120. ",
+  "text": "An online shop in Nairobi sells headphones with a list price of $120. During a sale there is a 15% discount, and 8% sales tax is then added to the discounted price. Customers who import items from abroad also pay import duty. A customer wants to buy three pairs of headphones for a school club.\n\n(a) Calculate the price after the 15% discount. [1]\n(b) Calculate the price after adding the 8% tax to the discounted price. [2]\n(c) Show that adding the 8% tax first and then taking 15% off gives the same final price. [2]\n(d) Find the overall percentage change from the list price to the final price in part (b). [2]\n(e) A different imported headphone has a displayed price of $198.00 which includes 20% import duty. Find the price before the duty was added. [2]\n(f) Option 1: buy three at the discounted price including tax. Option 2: a 3-for-2 offer at the list price (pay for two), with the 8% tax added. Calculate the total for each option and recommend one, justifying your choice. [3]\n(g) Calculate the percentage saved by choosing Option 2 rather than Option 1. [2]\n(h) The club only needs two pairs. Comment on whether Option 2 is still the better choice. [2]",
+  "answer": "(a) $102.00\n(b) $110.16\n(c) Same price\n(d) 8.2% decrease\n(e) $165.00\n(f) Option 2\n(g) 21.6%\n(h) Discount better for two",
+  "markScheme": "(a) BP1 (1): $102.00\n(b) BP1 (1): 102 × 1.08\nBP2 (1): $110.16\n(c) BP1 (1): 120 × 1.08 = 129.60 and 129.60 × 0.85\nBP2 (1): = $110.16\n(d) BP1 (1): 110.16 ÷ 120 = 0.918\nBP2 (1): 8.2% decrease\n(e) BP1 (1): 198 ÷ 1.2\nBP2 (1): $165.00\n(f) BP1 (1): Option 1: $330.48\nBP2 (1): Option 2: $259.20\nBP3 (1): Option 2 is cheaper\n(g) BP1 (1): (330.48 − 259.20) ÷ 330.48\nBP2 (1): 21.6%\n(h) BP1 (1): Two pairs at list price with tax = 259.20 compared with 220.32 for the discount\nBP2 (1): So the discount is cheaper when only two are needed",
+  "commandTerms": [
+   "Calculate",
+   "Comment",
+   "Compare",
+   "Show that"
+  ],
+  "criterion": "D",
+  "criteria": {
+   "D": 11,
+   "C": 5
+  },
+  "calculator": true,
+  "format": "D-REALLIFE",
+  "tags": [
+   "pp",
+   "D-REALLIFE",
+   "gc:globalization and sustainability"
+  ]
+ },
+ {
+  "id": "STD-PP-020",
+  "subject": "Standard Mathematics",
+  "topic": "Algebra",
+  "subtopic": "D-REALLIFE",
+  "difficulty": "MEDIUM",
+  "qType": "STRUCTURED",
+  "maxMarks": 16,
+  "title": "Algebra: A school music club sells adult tickets (price $a) and child tickets (",
+  "text": "A school music club sells adult tickets (price $a) and child tickets (price $c) for its concert. On Friday it sold 30 adult and 45 child tickets, raising $465. On Saturday it sold 42 adult and 28 child tickets, raising $476. The hall seats 200 people.\n\n(a) Write two equations in a and c to represent the information. [2]\n(b) Solve the equations to find the price of each type of ticket. [4]\n(c) Sunday sales are 50 adult and 60 child tickets. Calculate the revenue. [1]\n(d) A family ticket for 2 adults and 3 children costs $26. Find the percentage saving compared with buying single tickets. [2]\n(e) The club needs at least $1200 from a full hall of 200 people. If x are adults and the rest children, write an inequality and find the smallest number of adults needed. [3]\n(f) The club gives 10% of the Friday and Saturday revenue to charity. Calculate the donation. [2]\n(g) Comment on one assumption made in part (e). [2]",
+  "answer": "(a) 30a + 45c = 465; 42a + 28c = 476\n(b) Adult $8, child $5\n(c) $700\n(d) 16.1%\n(e) 67 adults\n(f) $94.10\n(g) Full hall assumed",
+  "markScheme": "(a) BP1 (1): 30a + 45c = 465\nBP2 (1): 42a + 28c = 476\n(b) BP1 (1): Simplify or multiply to equalise one variable, e.g. 2a + 3c = 31 and 3a + 2c = 34\nBP2 (1): Eliminate to get a or c\nBP3 (1): a = 8\nBP4 (1): c = 5\n(c) BP1 (1): $700\n(d) BP1 (1): Single prices total 16 + 15 = $31\nBP2 (1): 5/31 = 16.1%\n(e) BP1 (1): 8x + 5(200 − x) ≥ 1200\nBP2 (1): 3x ≥ 200\nBP3 (1): x = 67 adults\n(f) BP1 (1): 465 + 476 = 941\nBP2 (1): $94.10\n(g) BP1 (1): Assumes every seat is sold\nBP2 (1): Real attendance varies, so the target may not be met",
+  "commandTerms": [
+   "Calculate",
+   "Comment",
+   "Determine",
+   "Solve",
+   "Write"
+  ],
+  "criterion": "D",
+  "criteria": {
+   "D": 14,
+   "C": 2
+  },
+  "calculator": true,
+  "format": "D-REALLIFE",
+  "tags": [
+   "pp",
+   "D-REALLIFE",
+   "gc:personal and cultural expression"
+  ]
+ },
+ {
+  "id": "STD-PP-021",
+  "subject": "Standard Mathematics",
+  "topic": "Statistics and probability",
+  "subtopic": "D-REALLIFE",
+  "difficulty": "MEDIUM",
+  "qType": "STRUCTURED",
+  "maxMarks": 17,
+  "title": "Statistics and probability: Dev takes a bus to school. The probability it rains on a school day is",
+  "text": "Dev takes a bus to school. The probability it rains on a school day is 0.3. If it rains, the probability the bus is on time is 0.6. If it does not rain, the probability the bus is on time is 0.9. There are 20 school days in a month.\n\n(a) Write down the probabilities of: no rain; late given rain; late given no rain. [2]\n(b) Find the probability that it rains and the bus is late. [1]\n(c) Find the probability that the bus is on time on a given day. [3]\n(d) The bus is late on one day. Find the probability that it was raining. [3]\n(e) Estimate the number of school days in a month on which the bus is late. [2]\n(f) Find the probability that the bus is on time on two particular days in a row, assuming the days are independent. [2]\n(g) The bus company claims that at least 85% of its buses are on time. Comment on this claim and on the assumption of independence in part (f). [3]\n(h) Suggest how Dev could collect better evidence about the bus. [1]",
+  "answer": "(a) 0.7, 0.4, 0.1\n(b) 0.12\n(c) 0.81\n(d) 0.632\n(e) 3.8\n(f) 0.656\n(g) Claim not supported\n(h) Record data",
+  "markScheme": "(a) BP1 (1): 0.7\nBP2 (1): 0.4 and 0.1\n(b) BP1 (1): 0.3 × 0.4 = 0.12\n(c) BP1 (1): 0.3 × 0.6 = 0.18\nBP2 (1): 0.7 × 0.9 = 0.63\nBP3 (1): 0.81\n(d) BP1 (1): P(late) = 0.19\nBP2 (1): 0.12 ÷ 0.19\nBP3 (1): 0.632\n(e) BP1 (1): 20 × 0.19\nBP2 (1): 3.8 days (accept 4)\n(f) BP1 (1): 0.81 × 0.81\nBP2 (1): 0.656\n(g) BP1 (1): 81% < 85%, so the claim is not supported\nBP2 (1): Rain on consecutive days is likely to be linked\nBP3 (1): So independence is probably not valid\n(h) BP1 (1): Record arrival times over several months",
+  "commandTerms": [
+   "Calculate",
+   "Comment",
+   "Estimate",
+   "Suggest",
+   "Write down"
+  ],
+  "criterion": "D",
+  "criteria": {
+   "D": 13,
+   "C": 4
+  },
+  "calculator": true,
+  "format": "D-REALLIFE",
+  "tags": [
+   "pp",
+   "D-REALLIFE",
+   "gc:orientation in space and time"
+  ]
+ },
+ {
+  "id": "STD-PP-022",
+  "subject": "Standard Mathematics",
+  "topic": "Functions and graphs",
+  "subtopic": "D-REALLIFE",
+  "difficulty": "MEDIUM",
+  "qType": "STRUCTURED",
+  "maxMarks": 16,
+  "title": "Functions and graphs: Volunteers clean a polluted beach. The time T hours to finish the job ",
+  "text": "Volunteers clean a polluted beach. The time T hours to finish the job is inversely proportional to the number n of volunteers. With 12 volunteers it takes 6 hours. Supplies cost $60 plus $4.50 per volunteer.\n\n(a) Find the constant k in T = k/n. [1]\n(b) Find the time needed with 18 volunteers. [2]\n(c) Find T when n = 8, 9 and 24. [3]\n(d) Find the least number of volunteers needed to finish the job within 2.5 hours. [3]\n(e) Describe the shape of the graph of T against n and what happens to T as n gets very large. [2]\n(f) Compare the supply cost of 29 volunteers and of 12 volunteers. Recommend which to use, justifying your answer using both time and cost. [3]\n(g) Comment on one reason why the model may not be valid for a very large number of volunteers. [2]",
+  "answer": "(a) 72\n(b) 4 h\n(c) 9, 8, 3\n(d) 29\n(e) Falling curve towards zero\n(f) $190.50 vs $114.00\n(g) Crowding",
+  "markScheme": "(a) BP1 (1): k = 12 × 6 = 72\n(b) BP1 (1): 72 ÷ 18\nBP2 (1): 4 hours\n(c) BP1 (1): n = 8: 9 hours\nBP2 (1): n = 9: 8 hours\nBP3 (1): n = 24: 3 hours\n(d) BP1 (1): 72/n ≤ 2.5\nBP2 (1): n ≥ 28.8\nBP3 (1): 29 volunteers\n(e) BP1 (1): Curve that falls steeply and then levels off (decreasing hyperbola)\nBP2 (1): T approaches zero but never reaches it\n(f) BP1 (1): 29 volunteers: $190.50\nBP2 (1): 12 volunteers: $114.00\nBP3 (1): Recommendation justified, e.g. 29 gives 2.5 h at $76.50 more, 12 is cheaper but takes 6 h\n(g) BP1 (1): Crowding / not enough tools or rubbish to collect\nBP2 (1): Time cannot fall to zero and the work cannot be divided without limit",
+  "commandTerms": [
+   "Calculate",
+   "Comment",
+   "Compare",
+   "Complete",
+   "Describe",
+   "Determine",
+   "Find"
+  ],
+  "criterion": "D",
+  "criteria": {
+   "D": 9,
+   "A": 2,
+   "C": 5
+  },
+  "calculator": true,
+  "format": "D-REALLIFE",
+  "tags": [
+   "pp",
+   "D-REALLIFE",
+   "gc:globalization and sustainability"
+  ]
+ },
+ {
+  "id": "STD-PP-023",
+  "subject": "Standard Mathematics",
+  "topic": "Geometry and trigonometry",
+  "subtopic": "D-REALLIFE",
+  "difficulty": "MEDIUM",
+  "qType": "STRUCTURED",
+  "maxMarks": 16,
+  "title": "Geometry and trigonometry: A family installs a cylindrical rainwater tank with diameter 1.8 m and",
+  "text": "A family installs a cylindrical rainwater tank with diameter 1.8 m and height 2.2 m to water their garden. Their roof has a catchment area of 55 m². One millimetre of rain falling on 1 m² collects 1 litre of water. Mains water costs $3.20 per m³. The tank costs $480. 1 m³ = 1000 litres.\n\n(a) Calculate the volume of the tank in litres. [3]\n(b) A rainfall of 18 mm falls. Calculate the volume of water collected from the roof in litres. [2]\n(c) How many rainfalls of 18 mm, each collecting the amount in part (b), are needed to fill the empty tank? [2]\n(d) The family uses 120 litres of tank water per day. For how many complete days does a full tank last? [2]\n(e) The first 15% of every rainfall is discarded to keep the tank clean. Calculate the volume collected from an 18 mm rainfall. [2]\n(f) Calculate the value of a full tank in mains water, and the number of full tanks the family must use before the tank has paid for itself. [3]\n(g) Evaluate whether the tank is a good investment, referring to your answer to part (f). [2]",
+  "answer": "(a) 5598 L\n(b) 990 L\n(c) 6\n(d) 46 days\n(e) 841.5 L\n(f) 27 tanks\n(g) Judgement with reasons",
+  "markScheme": "(a) BP1 (1): r = 0.9 m\nBP2 (1): π × 0.9² × 2.2 = 5.598 m³\nBP3 (1): 5598 litres\n(b) BP1 (1): 55 × 18\nBP2 (1): 990 litres\n(c) BP1 (1): 5598 ÷ 990 = 5.65\nBP2 (1): 6 rainfalls\n(d) BP1 (1): 5598 ÷ 120 = 46.7\nBP2 (1): 46 days\n(e) BP1 (1): 0.85 × 990\nBP2 (1): 841.5 litres\n(f) BP1 (1): 5.598 × 3.20 = $17.91\nBP2 (1): 480 ÷ 17.91 = 26.8\nBP3 (1): 27 full tanks\n(g) BP1 (1): Needs many full tanks, so a long payback time\nBP2 (1): Other benefits, e.g. less demand on mains water / garden in water restrictions",
+  "commandTerms": [
+   "Calculate",
+   "Evaluate"
+  ],
+  "criterion": "D",
+  "criteria": {
+   "D": 14,
+   "C": 2
+  },
+  "calculator": true,
+  "format": "D-REALLIFE",
+  "tags": [
+   "pp",
+   "D-REALLIFE",
+   "gc:globalization and sustainability"
+  ]
+ },
+ {
+  "id": "STD-PP-024",
+  "subject": "Standard Mathematics",
+  "topic": "Statistics and probability",
+  "subtopic": "D-REALLIFE",
+  "difficulty": "MEDIUM",
+  "qType": "STRUCTURED",
+  "maxMarks": 18,
+  "title": "Statistics and probability: A student council member asks 15 students in Group A about their daily",
+  "text": "A student council member asks 15 students in Group A about their daily screen time for leisure (hours): 1.5, 2, 2.5, 2.5, 3, 3, 3.5, 4, 4, 4.5, 5, 5.5, 6, 6.5, 9. For Group B the summary values are: minimum 1, lower quartile 2, median 3, upper quartile 4, maximum 6. A health guideline recommends under 3.5 hours.\n\n(a) Find the minimum, lower quartile, median, upper quartile and maximum for Group A. [3]\n(b) Calculate the interquartile range for Group A. [1]\n(c) A value is an outlier if it is more than 1.5 × IQR above the upper quartile. Determine whether 9 hours is an outlier. [2]\n(d) Compare the screen times of the two groups using the median and the IQR. [3]\n(e) Calculate the mean screen time for Group A. [2]\n(f) One 9-hour value is found to have been recorded wrongly and should have been 4. Find the new mean and comment on how the mean and median are each affected. [4]\n(g) What percentage of Group A have screen time above the guideline of 3.5 hours? [2]\n(h) Comment on one reason the council member's sample may not represent all students. [1]",
+  "answer": "(a) 1.5, 2.5, 4, 5.5, 9\n(b) 3\n(c) Not an outlier\n(d) A higher and more spread\n(e) 4.2 h\n(f) 3.83\n(g) 53.3%\n(h) Small sample",
+  "markScheme": "(a) BP1 (1): Min 1.5 and max 9\nBP2 (1): Median 4\nBP3 (1): Q1 = 2.5 and Q3 = 5.5\n(b) BP1 (1): 3 hours\n(c) BP1 (1): 5.5 + 1.5 × 3 = 10\nBP2 (1): 9 < 10 so not an outlier\n(d) BP1 (1): Group A median 4 higher than B 3\nBP2 (1): Group A IQR 3 larger than B IQR 2\nBP3 (1): Group A uses screens more and is more varied\n(e) BP1 (1): Sum = 62.5\nBP2 (1): 4.2 hours\n(f) BP1 (1): New mean 3.83\nBP2 (1): Median stays 4\nBP3 (1): Mean changes by about 0.33, the median is unchanged\nBP4 (1): The mean is more sensitive to extreme values\n(g) BP1 (1): 8 students\nBP2 (1): 53.3%\n(h) BP1 (1): Small sample / chosen from one group / self-reporting",
+  "commandTerms": [
+   "Calculate",
+   "Comment",
+   "Compare",
+   "Determine",
+   "Evaluate",
+   "Write down"
+  ],
+  "criterion": "D",
+  "criteria": {
+   "D": 10,
+   "C": 8
+  },
+  "calculator": true,
+  "format": "D-REALLIFE",
+  "tags": [
+   "pp",
+   "D-REALLIFE",
+   "gc:identities and relationships"
+  ]
+ },
+ {
+  "id": "STD-PP-025",
+  "subject": "Standard Mathematics",
+  "topic": "Number",
+  "subtopic": "D-REALLIFE",
+  "difficulty": "HARD",
+  "qType": "STRUCTURED",
+  "maxMarks": 17,
+  "title": "Number: Kwame invests $5000 in a savings scheme for his daughter's education. ",
+  "text": "Kwame invests $5000 in a savings scheme for his daughter's education. The scheme pays 4.2% per year, compounded quarterly (1.05% each quarter). The value after y years is V = 5000 × 1.0105^(4y). A second scheme pays 4.3% per year compounded annually. Inflation is 2.5% per year.\n\n(a) Calculate the value of the first investment after 5 years. [3]\n(b) Calculate the interest earned in 5 years. [1]\n(c) Use the formula to find the first whole number of years after which the investment is worth more than $10 000. Show the values for two consecutive years. [3]\n(d) Calculate the value after 5 years of the second scheme and state which scheme is better. Justify using a calculation. [3]\n(e) Calculate the value of the first investment after 5 years in today's money, by dividing by 1.025⁵. [3]\n(f) Show that the effective annual interest rate of the first scheme is 4.27% to 3 significant figures. [2]\n(g) Evaluate the claim that, because inflation is 2.5%, saving in this scheme is a good way to protect the value of the money. Refer to your answers above. [2]",
+  "answer": "(a) $6161.64\n(b) $1161.64\n(c) 17 years\n(d) Second scheme\n(e) $5445.99\n(f) 4.27%\n(g) Limited protection",
+  "markScheme": "(a) BP1 (1): Quarters = 20\nBP2 (1): 5000 × 1.0105²⁰\nBP3 (1): $6161.64\n(b) BP1 (1): $1161.64\n(c) BP1 (1): 16 years: $9756.51 (below 10 000)\nBP2 (1): 17 years: $10172.78 (above 10 000)\nBP3 (1): 17 years\n(d) BP1 (1): 5000 × 1.043⁵ = $6171.51\nBP2 (1): First scheme $6161.64\nBP3 (1): The second scheme is better\n(e) BP1 (1): 1.025⁵ = 1.1314\nBP2 (1): 6161.64 ÷ 1.025⁵\nBP3 (1): $5445.99 (accept ECF)\n(f) BP1 (1): 1.0105⁴ = 1.04267\nBP2 (1): 4.27% (accept 4.27%)\n(g) BP1 (1): Real growth is only about 1.7% per year\nBP2 (1): Value is protected but only slightly; rates and inflation can change",
+  "commandTerms": [
+   "Calculate",
+   "Compare",
+   "Determine",
+   "Evaluate"
+  ],
+  "criterion": "D",
+  "criteria": {
+   "D": 12,
+   "C": 5
+  },
+  "calculator": true,
+  "format": "D-REALLIFE",
+  "tags": [
+   "pp",
+   "D-REALLIFE",
+   "gc:fairness and development"
+  ]
+ },
+ {
+  "id": "STD-PP-026",
+  "subject": "Standard Mathematics",
+  "topic": "Functions and graphs",
+  "subtopic": "D-REALLIFE",
+  "difficulty": "HARD",
+  "qType": "STRUCTURED",
+  "maxMarks": 17,
+  "title": "Functions and graphs: Conservationists model the number of animals P in a protected reserve ",
+  "text": "Conservationists model the number of animals P in a protected reserve t years after counting began by P = 1200 × 0.94^t. In year 4 the actual count was 905 animals. If the population falls by more than 60% within 15 years, the species is classified as critically endangered.\n\n(a) Calculate the population predicted by the model when t = 5. [2]\n(b) State the percentage decrease each year in the model. [1]\n(c) Find the first whole year in which the model predicts the population is less than 600. Show values for two consecutive years. [3]\n(d) Calculate the percentage error of the model's prediction at t = 4 compared with the actual count of 905. [2]\n(e) A recovery programme starts in year 12 and adds 35 animals per year (linear growth from the population at year 12, P = 571.1 + 35k). Find the number of whole years k until the population returns to 1200. [3]\n(f) Decide whether the species is classified as critically endangered according to the model at t = 15. [3]\n(g) Evaluate the usefulness of the exponential model for predicting the population over a long period. Refer to at least two factors. [3]",
+  "answer": "(a) 881\n(b) 6%\n(c) 12 years\n(d) 3.5%\n(e) 18 years\n(f) 60.5%: yes\n(g) Model limitations",
+  "markScheme": "(a) BP1 (1): 1200 × 0.94⁵\nBP2 (1): 881\n(b) BP1 (1): 6%\n(c) BP1 (1): t = 11: 607.6 (above 600)\nBP2 (1): t = 12: 571.1 (below 600)\nBP3 (1): 12 years\n(d) BP1 (1): Model 936.9\nBP2 (1): |905 − 936.9| ÷ 905 × 100 = 3.5%\n(e) BP1 (1): 1200 − 571.1 = 628.9\nBP2 (1): 628.9 ÷ 35 = 17.97\nBP3 (1): 18 years\n(f) BP1 (1): P(15) = 474.4\nBP2 (1): Decrease = 60.5%\nBP3 (1): More than 60% so critically endangered, but only narrowly\n(g) BP1 (1): Assumes a constant 6% fall each year\nBP2 (1): Ignores changes in habitat, breeding, or protection measures\nBP3 (1): Population cannot fall below zero; model never reaches zero, and small populations may behave differently",
+  "commandTerms": [
+   "Calculate",
+   "Determine",
+   "Evaluate",
+   "State"
+  ],
+  "criterion": "D",
+  "criteria": {
+   "D": 13,
+   "A": 1,
+   "C": 3
+  },
+  "calculator": true,
+  "format": "D-REALLIFE",
+  "tags": [
+   "pp",
+   "D-REALLIFE",
+   "gc:globalization and sustainability"
+  ]
+ },
+ {
+  "id": "STD-PP-027",
+  "subject": "Standard Mathematics",
+  "topic": "Algebra",
+  "subtopic": "D-REALLIFE",
+  "difficulty": "HARD",
+  "qType": "STRUCTURED",
+  "maxMarks": 17,
+  "title": "Algebra: A community farm builds a rectangular vegetable plot against a long st",
+  "text": "A community farm builds a rectangular vegetable plot against a long straight wall using 36 m of fencing for the three other sides. The two sides perpendicular to the wall each have length x metres, and the side parallel to the wall uses the rest of the fencing. Diagram: a rectangle with one long side formed by the wall.\n\n(a) Show that the area A of the plot is A = 36x − 2x². [2]\n(b) Calculate the area when x = 6. [1]\n(c) Find the area when x = 4, 8 and 10. [3]\n(d) Find the value of x that gives the maximum area, and the maximum area. Give the dimensions of the plot. [3]\n(e) Solve 36x − 2x² = 150 to find the values of x, to 2 decimal places. [4]\n(f) The farm wants the side parallel to the wall to be at least twice as long as the width x. Decide which solution in part (e) can be used and state the dimensions of that plot. [2]\n(g) Comment on whether a square plot is possible using the wall and 36 m of fencing, and on one practical factor not included in the model. [2]",
+  "answer": "(a) A = 36x − 2x²\n(b) 144\n(c) 112, 160, 160\n(d) x = 9; 162 m²\n(e) 11.45 and 6.55\n(f) x = 6.55\n(g) Square x = 12; 144 m²",
+  "markScheme": "(a) BP1 (1): Length parallel to wall = 36 − 2x\nBP2 (1): A = x(36 − 2x) = 36x − 2x²\n(b) BP1 (1): 144 m²\n(c) BP1 (1): x = 4: 112 m²\nBP2 (1): x = 8: 160 m²\nBP3 (1): x = 10: 160 m²\n(d) BP1 (1): Symmetry/vertex x = 36 ÷ 4 = 9\nBP2 (1): Area 162 m²\nBP3 (1): Dimensions 9 m by 18 m\n(e) BP1 (1): 2x² − 36x + 150 = 0 → x² − 18x + 75 = 0\nBP2 (1): Formula with discriminant 24\nBP3 (1): x = 11.45\nBP4 (1): x = 6.55\n(f) BP1 (1): 36 − 2x ≥ 2x so x ≤ 9, hence x = 6.55\nBP2 (1): Dimensions 6.55 m by 22.90 m\n(g) BP1 (1): Gate/posts/uneven ground reduce the usable fence\nBP2 (1): Square: x = 36 − 2x gives x = 12, area 144 m², which is not the maximum",
+  "commandTerms": [
+   "Calculate",
+   "Comment",
+   "Complete",
+   "Determine",
+   "Show that",
+   "Solve"
+  ],
+  "criterion": "D",
+  "criteria": {
+   "D": 13,
+   "C": 4
+  },
+  "calculator": true,
+  "format": "D-REALLIFE",
+  "tags": [
+   "pp",
+   "D-REALLIFE",
+   "gc:globalization and sustainability"
+  ]
+ },
+ {
+  "id": "STD-PP-028",
+  "subject": "Standard Mathematics",
+  "topic": "Geometry and trigonometry",
+  "subtopic": "D-REALLIFE",
+  "difficulty": "HARD",
+  "qType": "STRUCTURED",
+  "maxMarks": 17,
+  "title": "Geometry and trigonometry: A research boat leaves harbour H and sails 12 km on a bearing of 070° ",
+  "text": "A research boat leaves harbour H and sails 12 km on a bearing of 070° to a buoy B. It then sails 9 km on a bearing of 150° to a marker C. The boat's speed is 18 km/h, it uses 2.5 litres of fuel per km, and fuel costs $1.35 per litre. Cosine rule: a² = b² + c² − 2bc cos A. Sine rule: sin A / a = sin B / b.\n\n(a) Show that angle HBC = 100°. [2]\n(b) Calculate the direct distance HC. [3]\n(c) Calculate the bearing of C from H. [3]\n(d) State the bearing of H from C. [1]\n(e) Calculate the time taken to sail directly from H to C. Give your answer in minutes. [2]\n(f) The boat actually sails H to B to C. Calculate how much longer this takes than the direct route, in minutes. [2]\n(g) Calculate the cost of the fuel saved by the direct route. [2]\n(h) The researchers must pass the buoy B to collect data. Comment on how this affects the decision about which route to use, and on one factor that may change the real journey time. [2]",
+  "answer": "(a) 100°\n(b) 16.2 km\n(c) 103°\n(d) 283°\n(e) 54 min\n(f) 16 min\n(g) $16.19\n(h) Route needed; currents",
+  "markScheme": "(a) BP1 (1): Bearing of H from B is 250° (070° + 180°)\nBP2 (1): 250° − 150° = 100°\n(b) BP1 (1): HC² = 12² + 9² − 2 × 12 × 9 × cos 100°\nBP2 (1): HC² = 262.5\nBP3 (1): HC = 16.2 km\n(c) BP1 (1): sin H = 9 sin 100° ÷ 16.20\nBP2 (1): Angle BHC = 33.2°\nBP3 (1): 070° + 33.2° = 103° (accept 103°)\n(d) BP1 (1): 283° (ECF)\n(e) BP1 (1): 16.20 ÷ 18\nBP2 (1): 54 minutes\n(f) BP1 (1): 21 ÷ 18 × 60 = 70 minutes\nBP2 (1): 16 minutes longer\n(g) BP1 (1): (21 − 16.2) × 2.5 = 12.0 litres\nBP2 (1): × 1.35 = $16.19\n(h) BP1 (1): The longer route is necessary for the data collection\nBP2 (1): Currents/wind/tide would change speed and time",
+  "commandTerms": [
+   "Calculate",
+   "Comment",
+   "Show that",
+   "State"
+  ],
+  "criterion": "D",
+  "criteria": {
+   "D": 15,
+   "C": 2
+  },
+  "calculator": true,
+  "format": "D-REALLIFE",
+  "tags": [
+   "pp",
+   "D-REALLIFE",
+   "gc:orientation in space and time"
+  ]
+ },
+ {
+  "id": "STD-PP-029",
+  "subject": "Standard Mathematics",
+  "topic": "Statistics and probability",
+  "subtopic": "D-REALLIFE",
+  "difficulty": "HARD",
+  "qType": "STRUCTURED",
+  "maxMarks": 18,
+  "title": "Statistics and probability: A charity records the donations it receives in one week from 50 donors",
+  "text": "A charity records the donations it receives in one week from 50 donors. The table shows the donation d (in dollars). The frequency of the second class is x, an unknown number.\nDonation d ($) | Frequency\n0 ≤ d < 10 | 8\n10 ≤ d < 20 | x\n20 ≤ d < 30 | 15\n30 ≤ d < 40 | 12\n40 ≤ d < 50 | 5\nThe charity's report states that the estimated mean donation is $24.20, and that the target for the week was $1500.\n\n(a) Write an expression for the total number of donors and an expression for the sum of (frequency × midpoint) in terms of x. [2]\n(b) Use the mean of 24.20 to write an equation in x and solve it. [4]\n(c) Complete the cumulative frequency column using your value of x. [2]\n(d) Write down the class that contains the median. [1]\n(e) Calculate the estimated total amount raised and how far it is from the target. [2]\n(f) Next week 20 more donors give a mean of $30 each. Find the new estimated mean for all 70 donors. [2]\n(g) Calculate the percentage of the 50 donors who gave $30 or more. Comment on whether the mean is a good description of a typical donation. [3]\n(h) Two donors are chosen at random without replacement. Find the probability both gave $40 or more. [2]",
+  "answer": "(a) 40 + x; 1060 + 15x\n(b) x = 10\n(c) [8, 18, 33, 45, 50]\n(d) 20 ≤ d < 30\n(e) $1210, short by $290\n(f) $25.86\n(g) 34%\n(h) 0.0082",
+  "markScheme": "(a) BP1 (1): Total 40 + x\nBP2 (1): Σfm = 1060 + 15x\n(b) BP1 (1): (1060 + 15x) ÷ (40 + x) = 24.2\nBP2 (1): 1060 + 15x = 968 + 24.2x\nBP3 (1): 92 = 9.2x\nBP4 (1): x = 10\n(c) BP1 (1): [8, 18, 33]\nBP2 (1): [45, 50]\n(d) BP1 (1): 20 ≤ d < 30\n(e) BP1 (1): 24.2 × 50 = $1210\nBP2 (1): Shortfall $290\n(f) BP1 (1): (1210 + 600) ÷ 70\nBP2 (1): $25.86 (accept $25.9)\n(g) BP1 (1): 17 donors, 34%\nBP2 (1): Most donors (66%) gave less than $30\nBP3 (1): Mean is reasonable but is influenced by large gifts; median class 20 to 30 is similar so it is fairly representative\n(h) BP1 (1): 5/50 × 4/49\nBP2 (1): 0.0082",
+  "commandTerms": [
+   "Calculate",
+   "Evaluate",
+   "Solve",
+   "State",
+   "Write",
+   "Write down"
+  ],
+  "criterion": "D",
+  "criteria": {
+   "D": 15,
+   "C": 3
+  },
+  "calculator": true,
+  "format": "D-REALLIFE",
+  "tags": [
+   "pp",
+   "D-REALLIFE",
+   "gc:fairness and development"
+  ]
+ },
+ {
+  "id": "STD-PP-030",
+  "subject": "Standard Mathematics",
+  "topic": "Algebra",
+  "subtopic": "D-REALLIFE",
+  "difficulty": "HARD",
+  "qType": "STRUCTURED",
+  "maxMarks": 18,
+  "title": "Algebra: An electricity company charges a fixed amount of $12.50 per month, plu",
+  "text": "An electricity company charges a fixed amount of $12.50 per month, plus $0.14 per kWh for the first 200 kWh used and $0.22 per kWh for every kWh above 200. A family currently pays $95.50 in a winter month. They are considering solar panels costing $5400 which would reduce their electricity use by 35%.\n\n(a) Calculate the bill for a month in which 150 kWh is used. [2]\n(b) Calculate the bill for a month in which 320 kWh is used. [3]\n(c) Show that for n > 200 kWh the monthly bill is C = 0.22n − 3.5. [2]\n(d) Use the formula to find the number of kWh used in the winter month when the bill was $95.50. [3]\n(e) Calculate the bill if the use of 450 kWh is reduced by 35% by solar panels, and the saving per month. [3]\n(f) Using the saving in part (e), find the number of months for the solar panels to pay for themselves. [2]\n(g) The family assumes that they use 450 kWh every month. Evaluate this assumption and comment on whether the two-rate tariff is fair to families who use more electricity. [3]",
+  "answer": "(a) $33.50\n(b) $66.90\n(c) C = 0.22n − 3.5\n(d) 450 kWh\n(e) $60.85; saving $34.65\n(f) 156 months\n(g) Assumption unrealistic",
+  "markScheme": "(a) BP1 (1): 12.5 + 150 × 0.14\nBP2 (1): $33.50\n(b) BP1 (1): First 200 kWh: 200 × 0.14 = $28\nBP2 (1): Extra 120 × 0.22 = $26.40\nBP3 (1): Plus fixed charge: $66.90\n(c) BP1 (1): C = 12.5 + 28 + 0.22(n − 200)\nBP2 (1): = 40.5 + 0.22n − 44 = 0.22n − 3.5\n(d) BP1 (1): 0.22n − 3.5 = 95.5\nBP2 (1): 0.22n = 99\nBP3 (1): n = 450 kWh\n(e) BP1 (1): 450 × 0.65 = 292.5 kWh\nBP2 (1): Bill = $60.85\nBP3 (1): Saving = $34.65\n(f) BP1 (1): 5400 ÷ 34.65\nBP2 (1): 156 months (about 13.0 years)\n(g) BP1 (1): Winter use is likely higher than average, so payback would take longer\nBP2 (1): Heavy users pay more per kWh, which encourages saving energy\nBP3 (1): But large families have little choice, so they may argue it is unfair",
+  "commandTerms": [
+   "Calculate",
+   "Evaluate",
+   "Show that"
+  ],
+  "criterion": "D",
+  "criteria": {
+   "D": 15,
+   "C": 3
+  },
+  "calculator": true,
+  "format": "D-REALLIFE",
+  "tags": [
+   "pp",
+   "D-REALLIFE",
+   "gc:scientific and technical innovation"
+  ]
+ },
+ {
+  "id": "STD-PP-031",
+  "subject": "Standard Mathematics",
+  "topic": "Algebra",
+  "subtopic": "D-REALLIFE",
+  "difficulty": "HARD",
+  "qType": "STRUCTURED",
+  "maxMarks": 17,
+  "title": "Algebra: A streaming service offers three plans for n films watched per month. ",
+  "text": "A streaming service offers three plans for n films watched per month. Plan A: $12 per month, unlimited films. Plan B: no monthly fee, $2.50 per film. Plan C: $5 per month plus $1.20 per film.\n\n(a) Find the monthly cost of each plan when n = 4. [3]\n(b) Solve the inequality 2.5n < 5 + 1.2n to find when Plan B is cheaper than Plan C. [3]\n(c) Solve 5 + 1.2n < 12 to find when Plan C is cheaper than Plan A. [2]\n(d) Hence state the numbers of films per month for which each plan is the cheapest. Justify your answer. [3]\n(e) Rhea watches 4 films in some months and 5 in others. Recommend a plan and calculate the cost for each case. [2]\n(f) If Rhea watched 5 films every month for a year, find how much she would save by choosing Plan C rather than Plan A. [2]\n(g) The company charges lower prices in some countries than others. Comment on whether this is fair and one way the mathematics could help a customer compare plans. [2]",
+  "answer": "(a) 12, 10, 9.80\n(b) n ≤ 3\n(c) n ≤ 5\n(d) B: ≤3, C: 4-5, A: ≥6\n(e) Plan C\n(f) $12\n(g) Discussion",
+  "markScheme": "(a) BP1 (1): Plan A $12\nBP2 (1): Plan B $10\nBP3 (1): Plan C $9.80\n(b) BP1 (1): 1.3n < 5\nBP2 (1): n < 3.846...\nBP3 (1): n ≤ 3 for whole numbers\n(c) BP1 (1): 1.2n < 7\nBP2 (1): n < 5.83..., so n ≤ 5\n(d) BP1 (1): Plan B for 0 to 3 films\nBP2 (1): Plan C for 4 or 5 films\nBP3 (1): Plan A for 6 or more films (n = 6: C costs $12.20 > $12)\n(e) BP1 (1): Plan C\nBP2 (1): $9.80 for 4 films and $11.00 for 5 films\n(f) BP1 (1): 12 − 11 = $1 per month\nBP2 (1): $12 per year\n(g) BP1 (1): Valid view about fairness, e.g. based on average incomes or costs\nBP2 (1): Customers can use formulas or graphs to find the cheapest plan for their viewing",
+  "commandTerms": [
+   "Calculate",
+   "Determine",
+   "Evaluate",
+   "Recommend",
+   "Solve"
+  ],
+  "criterion": "D",
+  "criteria": {
+   "D": 10,
+   "C": 7
+  },
+  "calculator": true,
+  "format": "D-REALLIFE",
+  "tags": [
+   "pp",
+   "D-REALLIFE",
+   "gc:globalization and sustainability"
+  ]
+ },
+ {
+  "id": "STD-PP-032",
+  "subject": "Standard Mathematics",
+  "topic": "Geometry and trigonometry",
+  "subtopic": "D-REALLIFE",
+  "difficulty": "HARD",
+  "qType": "STRUCTURED",
+  "maxMarks": 17,
+  "title": "Geometry and trigonometry: An engineering student builds a model of a wind turbine. The model tow",
+  "text": "An engineering student builds a model of a wind turbine. The model tower and blades stand 36 cm tall, and the real turbine will be 90 m tall. The model's rotor (the circle swept by the blades) has a diameter of 28 cm. The model has a mass of 0.85 kg and its base has a volume of 120 cm³.\n\n(a) Calculate the scale of the model in the form 1 : n. [2]\n(b) Calculate the real rotor diameter in metres. [1]\n(c) State the scale factor for areas and calculate the area swept by the real rotor. [2]\n(d) If the real turbine were built from the same material as the model, calculate its mass in kilograms in standard form (2 significant figures). [3]\n(e) Explain why a real turbine cannot be built with the same density distribution as the model. [2]\n(f) The real base has a volume that corresponds to the model's 120 cm³. Calculate the real volume in m³. [3]\n(g) A wind farm needs 30 turbines, each with a square of side 5 rotor diameters. Calculate the total area needed in km². [2]\n(h) Evaluate one benefit and one drawback of using a model to test the turbine design. [2]",
+  "answer": "(a) 1 : 250\n(b) 70 m\n(c) 62 500; 3848 m²\n(d) 1.3 × 10⁷ kg\n(e) Mass grows faster than strength\n(f) 1875 m³\n(g) 3.675 km²\n(h) Benefit and drawback",
+  "markScheme": "(a) BP1 (1): 90 m = 9000 cm\nBP2 (1): 9000 ÷ 36 = 250 so 1 : 250\n(b) BP1 (1): 28 × 250 = 7000 cm = 70 m\n(c) BP1 (1): Area scale factor 250² = 62 500\nBP2 (1): π × 35² = 3848 m²\n(d) BP1 (1): Volume scale factor 250³ = 15 625 000\nBP2 (1): 0.85 × 15 625 000\nBP3 (1): 1.3e+07 → 1.3 × 10⁷ kg\n(e) BP1 (1): Mass scales with the cube, strength with the square of the dimensions\nBP2 (1): Real tower would be too heavy for its supports; real turbines are hollow/lighter materials\n(f) BP1 (1): 120 × 250³ cm³\nBP2 (1): 1.875 × 10⁹ cm³\nBP3 (1): 1875 m³\n(g) BP1 (1): (5 × 70)² = 122 500 m² each\nBP2 (1): 30 × 122 500 = 3.675 km²\n(h) BP1 (1): Benefit, e.g. cheaper to test / safe\nBP2 (1): Drawback, e.g. wind and material behaviour do not scale exactly",
+  "commandTerms": [
+   "Calculate",
+   "Evaluate",
+   "Explain",
+   "State"
+  ],
+  "criterion": "D",
+  "criteria": {
+   "D": 13,
+   "A": 2,
+   "C": 2
+  },
+  "calculator": true,
+  "format": "D-REALLIFE",
+  "tags": [
+   "pp",
+   "D-REALLIFE",
+   "gc:scientific and technical innovation"
+  ]
+ },
+ {
+  "id": "STD-PP-033",
+  "subject": "Standard Mathematics",
+  "topic": "Functions and graphs",
+  "subtopic": "D-REALLIFE",
+  "difficulty": "HARD",
+  "qType": "STRUCTURED",
+  "maxMarks": 18,
+  "title": "Functions and graphs: A telecom company records the number of customers using its mobile app",
+  "text": "A telecom company records the number of customers using its mobile app (in millions) at the end of each year t, starting at t = 0.\nt | 0 | 1 | 2 | 3 | 4\nCustomers (millions) | 1.5 | 1.80 | 2.16 | 2.592 | 3.1104\nThe company wants a model to predict future numbers. The country has a population of 12 million people.\n\n(a) Calculate the year-to-year increases in customers. Explain why a linear model is not suitable. [2]\n(b) Show that the numbers of customers form a pattern with a constant ratio. [2]\n(c) Write down a model of the form N = a × b^t. [1]\n(d) Use the model to predict the number of customers when t = 8. [2]\n(e) Find the first whole year in which the model predicts more than 10 million customers. [3]\n(f) A linear model passes through (0, 1.5) and (4, 3.1104). Find its prediction at t = 8 and compare it with the exponential prediction. [3]\n(g) The model predicts more than 12 million customers in year 12. Evaluate this prediction and suggest what kind of model might be better. [3]\n(h) State the percentage growth per year and calculate the overall percentage increase over 3 years. [2]",
+  "answer": "(a) Increases not constant\n(b) Ratio 1.2\n(c) N = 1.5 × 1.2^t\n(d) 6.45 million\n(e) t = 11\n(f) 4.72 million\n(g) Exponential unrealistic long-term\n(h) 20%; 72.8%",
+  "markScheme": "(a) BP1 (1): Increases 0.3, 0.36, 0.432, 0.5184\nBP2 (1): They are not constant so the data is not linear\n(b) BP1 (1): 1.8 ÷ 1.5 = 1.2 and 2.16 ÷ 1.8 = 1.2\nBP2 (1): 2.592 ÷ 2.16 = 1.2 and 3.1104 ÷ 2.592 = 1.2\n(c) BP1 (1): N = 1.5 × 1.2^t\n(d) BP1 (1): 1.5 × 1.2⁸\nBP2 (1): 6.45 million\n(e) BP1 (1): t = 10: 9.29\nBP2 (1): t = 11: 11.15\nBP3 (1): t = 11\n(f) BP1 (1): Gradient 0.4026\nBP2 (1): Linear t = 8: 4.72 million\nBP3 (1): Exponential is higher by 1.73 million\n(g) BP1 (1): Cannot exceed the population\nBP2 (1): Growth must slow down as the market is full\nBP3 (1): Suggest a model that levels off, e.g. a curve with an upper limit\n(h) BP1 (1): 20%\nBP2 (1): 1.2³ = 1.728 so 72.8%",
+  "commandTerms": [
+   "Calculate",
+   "Compare",
+   "Determine",
+   "Evaluate",
+   "Show that",
+   "Write down"
+  ],
+  "criterion": "D",
+  "criteria": {
+   "D": 12,
+   "C": 6
+  },
+  "calculator": true,
+  "format": "D-REALLIFE",
+  "tags": [
+   "pp",
+   "D-REALLIFE",
+   "gc:scientific and technical innovation"
+  ]
+ },
+ {
+  "id": "STD-PP-034",
+  "subject": "Standard Mathematics",
+  "topic": "Statistics and probability",
+  "subtopic": "D-REALLIFE",
+  "difficulty": "HARD",
+  "qType": "STRUCTURED",
+  "maxMarks": 17,
+  "title": "Statistics and probability: At a charity fair a bag contains 12 red and 8 blue tokens. A player pa",
+  "text": "At a charity fair a bag contains 12 red and 8 blue tokens. A player pays $3 to draw two tokens at random, without replacement. The player wins $10 if both tokens are blue, otherwise wins nothing. The organisers hope to raise money for a school library.\n\n(a) Find the probability that both tokens are red. [2]\n(b) Find the probability that the two tokens are different colours. [3]\n(c) Find the probability that at least one token is blue. [2]\n(d) Find the probability that both tokens are blue and hence calculate the player's expected winnings per game (before paying $3). [3]\n(e) The game is played 200 times. Estimate the organisers' profit. [2]\n(f) A visitor says the game is unfair. Is the game fair to the players? Justify your answer using your calculations, and comment on whether the organisers' aim justifies it. [2]\n(g) Find the prize that would make the game exactly fair for players. [3]",
+  "answer": "(a) 0.347\n(b) 0.505\n(c) 0.653\n(d) $1.47\n(e) $305\n(f) Not fair\n(g) $20.36",
+  "markScheme": "(a) BP1 (1): 12/20 × 11/19\nBP2 (1): 0.347 (= 33/95)\n(b) BP1 (1): 12/20 × 8/19\nBP2 (1): Doubled for two orders\nBP3 (1): 0.505 (= 48/95)\n(c) BP1 (1): 1 − 0.347\nBP2 (1): 0.653\n(d) BP1 (1): 8/20 × 7/19 = 0.1474\nBP2 (1): Expected winnings 10 × 0.1474\nBP3 (1): $1.47\n(e) BP1 (1): Profit per game 3 − 1.474 = 1.526\nBP2 (1): 305 dollars (accept $305)\n(f) BP1 (1): Not fair: expected winnings $1.47 are less than the $3 cost\nBP2 (1): Comment on fundraising purpose; players know the risk\n(g) BP1 (1): Fair when prize × 0.1474 = 3\nBP2 (1): 3 ÷ 0.1474\nBP3 (1): $20.36",
+  "commandTerms": [
+   "Calculate",
+   "Determine",
+   "Evaluate"
+  ],
+  "criterion": "D",
+  "criteria": {
+   "D": 15,
+   "C": 2
+  },
+  "calculator": true,
+  "format": "D-REALLIFE",
+  "tags": [
+   "pp",
+   "D-REALLIFE",
+   "gc:fairness and development"
+  ]
+ },
+ {
+  "id": "STD-PP-035",
+  "subject": "Standard Mathematics",
+  "topic": "Geometry and trigonometry",
+  "subtopic": "D-REALLIFE",
+  "difficulty": "HARD",
+  "qType": "STRUCTURED",
+  "maxMarks": 19,
+  "title": "Geometry and trigonometry: A farming cooperative builds a grain silo to store harvests safely. Th",
+  "text": "A farming cooperative builds a grain silo to store harvests safely. The silo is a cylinder of radius 3 m and height 8 m with a hemisphere of radius 3 m on top. The grain has a density of 0.75 tonnes per m³. The outside (curved cylinder and hemisphere, not the base) is painted, with 1 litre of paint covering 9 m². Paint is sold in 5-litre tins at $62.50 each. Volume of a sphere = 4/3 πr³; surface area of a sphere = 4πr².\n\n(a) Calculate the total volume of the silo in m³. [4]\n(b) Calculate the mass of grain in tonnes when the silo is full. [2]\n(c) The silo is filled to 85% of its capacity. Find the mass of grain stored. [1]\n(d) Calculate the area to be painted. [3]\n(e) Find the number of tins of paint to buy and their cost. [3]\n(f) A conveyor fills the silo at 40 m³ per hour. Calculate the time to fill it completely, in hours and minutes. [2]\n(g) A truck carries 24 tonnes. Find the number of truck loads needed to fill the silo from the harvest. [2]\n(h) Comment on why the real amount of grain stored may be less than the calculation suggests. [2]",
+  "answer": "(a) 282.7 m³\n(b) 212.1 t\n(c) 180.2 t\n(d) 207.3 m²\n(e) 5 tins, $312.50\n(f) 7 h 4 min\n(g) 9\n(h) Unused space",
+  "markScheme": "(a) BP1 (1): Cylinder π × 3² × 8 = 72π\nBP2 (1): Hemisphere ½ × 4/3 × π × 27 = 18π\nBP3 (1): 90π\nBP4 (1): 282.7 m³\n(b) BP1 (1): 0.75 × 282.7\nBP2 (1): 212.1 tonnes\n(c) BP1 (1): 180.2 tonnes\n(d) BP1 (1): Curved cylinder 2π × 3 × 8 = 48π\nBP2 (1): Hemisphere ½ × 4π × 9 = 18π\nBP3 (1): 207.3 m²\n(e) BP1 (1): 207.3 ÷ 9 = 23.04 litres\nBP2 (1): 5 tins\nBP3 (1): $312.50\n(f) BP1 (1): 282.7 ÷ 40 = 7.07 hours\nBP2 (1): 7 h 4 min\n(g) BP1 (1): 212.1 ÷ 24 = 8.84\nBP2 (1): 9 trucks\n(h) BP1 (1): Grain does not fill the whole volume / gaps, dome space, discharge cone\nBP2 (1): Packing density may vary with moisture",
+  "commandTerms": [
+   "Calculate",
+   "Comment"
+  ],
+  "criterion": "D",
+  "criteria": {
+   "D": 17,
+   "C": 2
+  },
+  "calculator": true,
+  "format": "D-REALLIFE",
+  "tags": [
+   "pp",
+   "D-REALLIFE",
+   "gc:fairness and development"
+  ]
+ },
+ {
+  "id": "STD-PP-036",
+  "subject": "Standard Mathematics",
+  "topic": "Number",
+  "subtopic": "D-REALLIFE",
+  "difficulty": "HARD",
+  "qType": "STRUCTURED",
+  "maxMarks": 18,
+  "title": "Number: Two cities are 640 km apart. A train leaves the central station at 08:",
+  "text": "Two cities are 640 km apart. A train leaves the central station at 08:15 and arrives at 12:03. A flight between the cities takes 70 minutes in the air. A traveller needs 25 minutes to reach the train station, but 150 minutes at the airport before the flight and 40 minutes to reach the destination city centre from the airport. Train emissions are 41 g of CO₂ per passenger per km and flight emissions are 255 g. The train ticket costs $58 and the flight $49 plus $12 for transport to the airport.\n\n(a) Find the train journey time and its average speed in km/h. [3]\n(b) Calculate the plane's average speed in the air. [2]\n(c) Calculate the total door-to-door time for each option in minutes, and state which is quicker and by how many minutes. [3]\n(d) Calculate the CO₂ emissions per passenger for each journey in kilograms. [3]\n(e) Calculate the percentage reduction in emissions by taking the train instead of the plane. [2]\n(f) Compare the total costs and recommend a travel option for (i) a traveller who values time and (ii) a traveller who values the environment. Justify each recommendation. [3]\n(g) Comment on one assumption in these calculations that may not hold in practice. [2]",
+  "answer": "(a) 3 h 48 min; 168.4 km/h\n(b) 549 km/h\n(c) train 253, flight 260\n(d) 26.24 kg; 163.2 kg\n(e) 83.9%\n(f) Train\n(g) Delay assumptions",
+  "markScheme": "(a) BP1 (1): 3 h 48 min = 3.8 h\nBP2 (1): 640 ÷ 3.8\nBP3 (1): 168.4 km/h\n(b) BP1 (1): 70 min = 1.1667 h\nBP2 (1): 549 km/h\n(c) BP1 (1): Train 228 + 25 = 253 min\nBP2 (1): Flight 70 + 150 + 40 = 260 min\nBP3 (1): Train is quicker by 7 min\n(d) BP1 (1): Train 640 × 41 = 26 240 g\nBP2 (1): Flight 640 × 255 = 163 200 g\nBP3 (1): 26.24 kg and 163.2 kg\n(e) BP1 (1): (163.2 − 26.24) ÷ 163.2\nBP2 (1): 83.9%\n(f) BP1 (1): Train $58, flight $61\nBP2 (1): Train recommended for the environment (84% less CO₂) and for cost\nBP3 (1): Time: difference is very small so train is also best for time-conscious travellers\n(g) BP1 (1): Delays / waiting times differ / flight check-in time may vary\nBP2 (1): Effect on the comparison",
+  "commandTerms": [
+   "Calculate",
+   "Comment",
+   "Compare",
+   "Recommend"
+  ],
+  "criterion": "D",
+  "criteria": {
+   "D": 13,
+   "C": 5
+  },
+  "calculator": true,
+  "format": "D-REALLIFE",
+  "tags": [
+   "pp",
+   "D-REALLIFE",
+   "gc:globalization and sustainability"
+  ]
+ }
+]

@@ -1,0 +1,299 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Atlas · Student concept</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter+Tight:wght@300;400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/atlas-ui.css">
+<link rel="stylesheet" href="assets/atlas-lux.css">
+<script>
+window.ATLAS = {
+  portal: "student", label: "Student", home: "dashboard", profile: "#/profile", user: { init: "AT" },
+  nav: [
+    { label: "Today", page: "dashboard" },
+    { label: "Learn", items: [
+      { label: "Subjects", page: "subjects", icon: "book", d: "Your MYP subjects" },
+      { label: "Video solutions", page: "videos", icon: "play", d: "Worked, step by step" },
+      { label: "Flashcards", page: "flashcards", icon: "cards", d: "Spaced repetition" } ] },
+    { label: "Practise", items: [
+      { label: "Question bank", page: "qbank", icon: "check", d: "Marked against criteria" },
+      { label: "Practice test", page: "practice", icon: "target", d: "Timed, 100 marks" },
+      { label: "Mock exams", page: "mock", icon: "file", d: "Past results and review" },
+      { label: "Diagnostic", page: "diagnostic", icon: "chart", d: "Find your gaps" } ] },
+    { label: "Coursework", items: [
+      { label: "Coursework checker", page: "checker", icon: "file", d: "Criteria, line by line" },
+      { label: "Exemplars", page: "exemplars", icon: "award", d: "Graded examples" },
+      { label: "Personal project", page: "project", icon: "compass", d: "Plan it with Pip" } ] },
+    { label: "Plan", page: "plan" },
+    { label: "More", items: [
+      { label: "Ask Pip", page: "pip", icon: "spark", d: "Your AI tutor" },
+      { label: "Classroom", page: "classroom", icon: "users", d: "Assignments from teachers" },
+      { label: "Consultancy", page: "consultancy", icon: "user", d: "Talk to a human" },
+      { label: "Profile", page: "profile", icon: "gear", d: "Subjects and targets" },
+      { label: "Subscription", page: "subscription", icon: "card", d: "Plan and billing" } ] }
+  ],
+  tabs: [
+    { label: "Today", page: "dashboard", icon: "home" }, { label: "Learn", page: "subjects", icon: "book" },
+    { label: "Practise", page: "qbank", icon: "check" }, { label: "Pip", page: "pip", icon: "spark" }, { label: "Plan", page: "plan", icon: "cal" }
+  ]
+};
+</script>
+</head>
+<body>
+<main class="app"><div class="wrap">
+
+<!-- ═════════════ TODAY ═════════════ -->
+<section class="page" data-page="dashboard" data-title="Today">
+  <div class="head">
+    <div><span class="mono">Friday 30 October</span><h1 class="words">Kia ora, <em>Affan.</em></h1><p>Two things move the needle today: Atomic structure, then a ten-minute Physics sprint.</p></div>
+    <div class="card tight row rv" style="gap:18px"><div class="ring-wrap" style="--s:76px" data-ring="63" data-show="12"><div class="ring" style="--c1:var(--orange);--c2:var(--pink-hi)"></div><b>0</b></div><div><span class="mono">Day streak</span><div class="tiny">Your best is 19 days</div></div></div>
+  </div>
+  <div class="bento">
+    <div class="card fill-blue s5 rv" style="min-height:310px;display:flex;flex-direction:column;justify-content:space-between">
+      <div class="row" style="justify-content:space-between"><span class="eyebrow">Your ascent</span><span class="badge" style="color:#fff;border-color:rgba(255,255,255,.4)">Base Camp</span></div>
+      <div><div class="big-num"><span data-count="64">0</span><small style="font-size:1.6rem">/100</small></div><p style="max-width:34ch;margin-top:8px;opacity:.9">14.9 points to Foothills. Diagnostics unlock the next 20.</p></div>
+      <div class="progress" data-prog="64" style="background:rgba(255,255,255,.2)"><i style="background:#fff;box-shadow:none"></i></div>
+    </div>
+    <div class="card s7 rv">
+      <div class="row" style="justify-content:space-between"><span class="eyebrow">Questions this week</span><div class="seg" data-group="wk"><button class="on" data-tab="w">Week</button><button data-tab="m">Month</button></div></div>
+      <div class="sub-tab on" data-group="wk" data-tab="w" style="margin-top:22px"><div class="bars" data-bars="12,28,18,34,22,46,38" data-hot="5" data-h="150"></div><div class="axis"><span>Mon</span><span>Tue</span><span>Wed</span><span>Thu</span><span>Fri</span><span>Sat</span><span>Sun</span></div></div>
+      <div class="sub-tab" data-group="wk" data-tab="m" style="margin-top:22px"><div class="bars" data-bars="80,120,96,160" data-hot="3" data-h="150"></div><div class="axis"><span>W1</span><span>W2</span><span>W3</span><span>W4</span></div></div>
+    </div>
+    <div class="card s7 rv">
+      <span class="eyebrow">Today's route</span>
+      <ul class="list" style="margin-top:8px">
+        <a href="#/qbank"><span class="idx">01</span><div class="grow"><div class="t">Chemistry · Atomic structure</div><div class="s">Do 2 easy questions on protons and neutrons</div></div><span class="badge b">20 min</span></a>
+        <a href="#/flashcards"><span class="idx">02</span><div class="grow"><div class="t">Physics · Forces and motion</div><div class="s">12 flashcards are due</div></div><span class="badge p">10 min</span></a>
+        <a href="#/videos"><span class="idx">03</span><div class="grow"><div class="t">Mathematics · Quadratics</div><div class="s">Watch the worked solution, then try one</div></div><span class="badge o">15 min</span></a>
+      </ul>
+    </div>
+    <div class="card s5 rv" style="position:relative;min-height:260px">
+      <span class="eyebrow">Pip's fun fact</span>
+      <div style="position:absolute;right:-30px;top:10px;width:200px;height:200px;opacity:.9"><canvas class="orb" data-n="520" data-r="0.3"></canvas></div>
+      <p class="display" style="font-size:1.7rem;margin-top:18px;max-width:20ch;position:relative">A sodium atom has 11 protons, <em>so</em> it can never be anything else.</p>
+      <button class="btn ghost sm" style="position:absolute;left:22px;bottom:20px" data-toast="Fresh fact on the way">New fact</button>
+    </div>
+    <div class="card s12 rv">
+      <div class="row" style="justify-content:space-between"><span class="eyebrow">Your subjects</span><a class="btn plain sm" href="#/subjects">All subjects →</a></div>
+      <div class="grid g4" style="margin-top:16px">
+        <a href="#/subject" class="card tight lift"><span class="swatch" style="color:var(--blue-hi)"></span><h3 style="margin:12px 0 4px">Chemistry</h3><span class="tiny">399 questions</span><div class="progress" data-prog="42" style="margin-top:14px"><i></i></div></a>
+        <a href="#/subject" class="card tight lift"><span class="swatch" style="color:var(--pink-hi)"></span><h3 style="margin:12px 0 4px">Physics</h3><span class="tiny">1,039 questions</span><div class="progress" data-prog="28" style="margin-top:14px"><i></i></div></a>
+        <a href="#/subject" class="card tight lift"><span class="swatch" style="color:var(--orange)"></span><h3 style="margin:12px 0 4px">Mathematics</h3><span class="tiny">1,269 questions</span><div class="progress o" data-prog="61" style="margin-top:14px"><i></i></div></a>
+        <a href="#/subject" class="card tight lift"><span class="swatch" style="color:var(--good)"></span><h3 style="margin:12px 0 4px">English</h3><span class="tiny">115 questions</span><div class="progress" data-prog="35" style="margin-top:14px"><i></i></div></a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═════════════ SUBJECTS ═════════════ -->
+<section class="page" data-page="subjects" data-title="Subjects">
+  <div class="head"><div><span class="eyebrow">Learn</span><h1>Your <em>subjects.</em></h1><p>Open one for lessons, questions, flashcards, books and past papers.</p></div><a class="btn ghost" href="#/profile">Edit subjects</a></div>
+  <div class="grid g3">
+    <a href="#/subject" class="card lift rv" style="min-height:200px"><span class="badge b">Sciences</span><h3 class="display" style="font-size:2.6rem;margin:16px 0 4px">Chemistry</h3><span class="tiny">8 topics · 399 questions</span><div class="progress" data-prog="42" style="margin-top:22px"><i></i></div></a>
+    <a href="#/subject" class="card lift rv"><span class="badge p">Sciences</span><h3 class="display" style="font-size:2.6rem;margin:16px 0 4px">Physics</h3><span class="tiny">11 topics · 1,039 questions</span><div class="progress" data-prog="28" style="margin-top:22px"><i></i></div></a>
+    <a href="#/subject" class="card lift rv"><span class="badge o">Mathematics</span><h3 class="display" style="font-size:2.6rem;margin:16px 0 4px">Mathematics: Extended</h3><span class="tiny">14 topics · 1,269 questions</span><div class="progress o" data-prog="61" style="margin-top:22px"><i></i></div></a>
+    <a href="#/subject" class="card lift rv"><span class="badge g">Language</span><h3 class="display" style="font-size:2.6rem;margin:16px 0 4px">Lang &amp; Lit: English</h3><span class="tiny">6 topics · 115 questions</span><div class="progress" data-prog="35" style="margin-top:22px"><i></i></div></a>
+    <a href="#/subject" class="card lift rv"><span class="badge g">Language</span><h3 class="display" style="font-size:2.6rem;margin:16px 0 4px">Lang &amp; Lit: Bengali</h3><span class="tiny">4 topics · 58 questions</span><div class="progress" data-prog="20" style="margin-top:22px"><i></i></div></a>
+    <a href="#/exemplars" class="card lift rv fill-pink"><span class="badge" style="color:#fff;border-color:rgba(255,255,255,.4)">Arts</span><h3 class="display" style="font-size:2.6rem;margin:16px 0 4px">Design</h3><span class="tiny" style="color:rgba(255,255,255,.85)">Portfolio based · see exemplars</span><div style="margin-top:22px"><span class="btn sm" style="background:#fff;color:#a31d78">Open exemplars →</span></div></a>
+  </div>
+</section>
+
+<!-- ═════════════ SUBJECT DETAIL ═════════════ -->
+<section class="page" data-page="subject" data-also="subjects" data-title="Chemistry">
+  <div class="head"><div><a class="mono" href="#/subjects">← Subjects</a><h1 style="margin-top:14px">Chem<em>istry</em></h1><p>Eight topics. You have finished two, and Atomic structure is next.</p></div>
+    <div class="row"><a class="btn grad" href="#/qbank">Practise <span class="arr">→</span></a><a class="btn ghost" href="#/flashcards">Flashcards</a></div></div>
+  <div class="seg" data-group="sub" style="margin-bottom:22px"><button class="on" data-tab="topics">Topics</button><button data-tab="papers">Past papers</button><button data-tab="books">Books</button></div>
+  <div class="sub-tab on" data-group="sub" data-tab="topics"><div class="card"><ul class="list">
+    <a href="#/qbank"><span class="idx">01</span><div class="grow"><div class="t">Atomic structure and the periodic table</div><div class="s">52 questions · 6 lessons</div></div><div style="width:140px"><div class="progress" data-prog="70"><i></i></div></div></a>
+    <a href="#/qbank"><span class="idx">02</span><div class="grow"><div class="t">Bonding and structure</div><div class="s">61 questions · 5 lessons</div></div><div style="width:140px"><div class="progress" data-prog="45"><i></i></div></div></a>
+    <a href="#/qbank"><span class="idx">03</span><div class="grow"><div class="t">Chemical reactions and equations</div><div class="s">74 questions · 7 lessons</div></div><div style="width:140px"><div class="progress o" data-prog="18"><i></i></div></div></a>
+    <a href="#/qbank"><span class="idx">04</span><div class="grow"><div class="t">Acids, bases and salts</div><div class="s">48 questions · 4 lessons</div></div><div style="width:140px"><div class="progress" data-prog="0"><i></i></div></div></a>
+  </ul></div></div>
+  <div class="sub-tab" data-group="sub" data-tab="papers"><div class="grid g3"><div class="card lift"><span class="badge o">2025</span><h3 style="margin-top:12px">Paper 1 + mark scheme</h3></div><div class="card lift"><span class="badge o">2024</span><h3 style="margin-top:12px">Paper 2 + mark scheme</h3></div><div class="card lift"><span class="badge o">2023</span><h3 style="margin-top:12px">Paper 1 + mark scheme</h3></div></div></div>
+  <div class="sub-tab" data-group="sub" data-tab="books"><div class="grid g3"><div class="card lift"><h3>Chemistry for the MYP 4&amp;5</h3><p class="tiny">Open in reader</p></div><div class="card lift"><h3>Periodic table pocket guide</h3><p class="tiny">PDF · 2 pages</p></div></div></div>
+</section>
+
+<!-- ═════════════ VIDEOS ═════════════ -->
+<section class="page" data-page="videos" data-title="Video solutions">
+  <div class="head"><div><span class="eyebrow">Learn</span><h1>Video <em>solutions.</em></h1><p>Worked, step by step, by people who mark these papers.</p></div><div class="search" style="min-width:260px"><svg viewBox="0 0 24 24"><path d="M11 18a7 7 0 1 0 0-14 7 7 0 0 0 0 14zM21 21l-5-5"/></svg><input class="in" placeholder="Search videos" data-filter="vids"></div></div>
+  <div class="chips single" style="margin-bottom:22px"><span class="chip on">All</span><span class="chip">Chemistry</span><span class="chip">Physics</span><span class="chip">Mathematics</span></div>
+  <div class="grid g3" id="vids">
+    <div class="card pad0 lift rv" data-row><div style="aspect-ratio:16/9;background:linear-gradient(140deg,var(--blue),var(--pink));display:grid;place-items:center"><span class="ibtn" style="width:58px;height:58px;background:rgba(255,255,255,.2);color:#fff;-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px)">▶</span></div><div style="padding:18px"><span class="mono">Chemistry · 6:42</span><h4 style="margin-top:6px">Electronic configuration of sodium</h4></div></div>
+    <div class="card pad0 lift rv" data-row><div style="aspect-ratio:16/9;background:linear-gradient(140deg,var(--pink),var(--orange));display:grid;place-items:center"><span class="ibtn" style="width:58px;height:58px;background:rgba(255,255,255,.2);color:#fff">▶</span></div><div style="padding:18px"><span class="mono">Physics · 8:10</span><h4 style="margin-top:6px">Resultant force and acceleration</h4></div></div>
+    <div class="card pad0 lift rv" data-row><div style="aspect-ratio:16/9;background:linear-gradient(140deg,#0160c8,var(--blue-hi));display:grid;place-items:center"><span class="ibtn" style="width:58px;height:58px;background:rgba(255,255,255,.2);color:#fff">▶</span></div><div style="padding:18px"><span class="mono">Mathematics · 11:25</span><h4 style="margin-top:6px">Completing the square, every case</h4></div></div>
+  </div>
+</section>
+
+<!-- ═════════════ FLASHCARDS ═════════════ -->
+<section class="page" data-page="flashcards" data-title="Flashcards">
+  <div class="head"><div><span class="eyebrow">Learn</span><h1>Flash<em>cards.</em></h1><p>Cards come back just before you would forget them.</p></div><span class="badge o">12 due today</span></div>
+  <div class="split">
+    <div class="card side"><span class="eyebrow">Decks</span><ul class="list" style="margin-top:8px"><a href="#/flashcards"><div class="grow"><div class="t">Chemistry · Atoms</div><div class="s">42 cards</div></div><span class="badge p">8 due</span></a><a href="#/flashcards"><div class="grow"><div class="t">Physics · Forces</div><div class="s">36 cards</div></div><span class="badge p">4 due</span></a><a href="#/flashcards"><div class="grow"><div class="t">Maths · Algebra</div><div class="s">58 cards</div></div></a></ul></div>
+    <div><div class="flip"><div style="min-height:340px"><div class="face card glow"><span class="mono">Question · tap to flip</span><b class="display" style="font-size:clamp(2rem,4vw,3.2rem);margin-top:14px">What is the charge of a neutron?</b></div><div class="face card back fill-blue"><span class="mono">Answer</span><b class="display" style="font-size:clamp(2.4rem,5vw,4rem);margin-top:10px">None. It is neutral.</b></div></div></div>
+      <div class="row" style="justify-content:center;margin-top:22px"><button class="btn danger" data-toast="Back in 10 minutes">Again</button><button class="btn ghost" data-toast="Back in 1 day">Good</button><button class="btn grad" data-toast="Back in 4 days">Easy</button></div></div>
+  </div>
+</section>
+
+<!-- ═════════════ QUESTION BANK ═════════════ -->
+<section class="page" data-page="qbank" data-title="Question bank">
+  <div class="head"><div><span class="eyebrow">Practise</span><h1>Question <em>bank.</em></h1><p><b>2,880</b> questions from your subjects. Arts subjects have exemplars instead.</p></div><div class="search" style="min-width:260px"><svg viewBox="0 0 24 24"><path d="M11 18a7 7 0 1 0 0-14 7 7 0 0 0 0 14zM21 21l-5-5"/></svg><input class="in" placeholder="Search questions"></div></div>
+  <div class="split">
+    <aside class="card side">
+      <span class="eyebrow">Filters</span>
+      <div class="stack" style="margin-top:14px">
+        <div><span class="mono">Subject</span><div class="chips single" style="margin-top:8px"><span class="chip on">All</span><span class="chip">Chemistry</span><span class="chip">Physics</span><span class="chip">Maths</span></div></div>
+        <div><span class="mono">Difficulty</span><div class="seg" style="margin-top:8px;display:flex"><button class="on" style="flex:1">Any</button><button style="flex:1">Easy</button><button style="flex:1">Med</button><button style="flex:1">Hard</button></div></div>
+        <div><span class="mono">Type</span><div class="chips" style="margin-top:8px"><span class="chip">Multiple choice</span><span class="chip on">Structured</span><span class="chip">Short answer</span></div></div>
+        <label class="field"><span>Topic</span><select class="selx"><option>All topics</option><option>Atomic structure</option><option>Bonding</option><option>Reactions</option></select></label>
+      </div>
+    </aside>
+    <div class="stack">
+      <div class="progress" data-prog="3"><i></i></div><span class="tiny">0 of 2,880 done</span>
+      <article class="card rv" data-steps>
+        <div class="row" style="justify-content:space-between"><span class="mono">1 · Chemistry › Atomic structure</span><span class="row"><span class="badge g">Easy</span><span class="badge">Structured · 3 marks</span></span></div>
+        <p style="font-size:1.12rem;margin:16px 0">An atom of sodium has atomic number 11 and mass number 23.<br>(a) State the number of protons, neutrons and electrons. [2]<br>(b) Write its electronic configuration. [1]</p>
+        <textarea class="ta" placeholder="Type your answer here. Show your working."></textarea>
+        <div class="row" style="margin-top:14px;justify-content:space-between"><div class="row"><button class="btn ghost sm" data-open="calc">Σ Equation</button><button class="btn ghost sm" data-toast="Calculator opens beside your answer">Calculator</button></div>
+          <div class="row"><button class="btn ghost sm" data-toast="Pip: start with the atomic number">Hint</button><button class="btn grad" data-toast="Pip is marking against Criterion A…">Check answer</button></div></div>
+      </article>
+      <article class="card rv"><div class="row" style="justify-content:space-between"><span class="mono">2 · Chemistry › Atomic structure</span><span class="badge o">Medium · MCQ</span></div>
+        <p style="font-size:1.12rem;margin:16px 0">Which particle has a relative mass of approximately 1 and no charge?</p>
+        <div class="opts stack" data-fb><button class="opt"><span class="k">A</span>Electron</button><button class="opt" data-ok><span class="k">B</span>Neutron</button><button class="opt"><span class="k">C</span>Proton</button></div>
+        <div data-feedback style="margin-top:14px;min-height:28px"></div></article>
+    </div>
+  </div>
+  <div class="modal" id="calc"><div class="box"><div class="row" style="justify-content:space-between"><span class="eyebrow">Equation editor</span><button class="ibtn" data-close>✕</button></div><div class="card flat tight" style="margin:16px 0"><div class="display" style="font-size:2.4rem">x = (−b ± √(b² − 4ac)) / 2a</div></div><div class="chips"><span class="chip">√</span><span class="chip">x²</span><span class="chip">π</span><span class="chip">∑</span><span class="chip">∫</span><span class="chip">≤</span><span class="chip">÷</span></div><button class="btn grad" style="margin-top:20px" data-close data-toast="Inserted into your answer">Insert</button></div></div>
+</section>
+
+<!-- ═════════════ PRACTICE TEST ═════════════ -->
+<section class="page" data-page="practice" data-title="Practice test">
+  <div class="head"><div><span class="eyebrow">Practise</span><h1>Practice <em>test.</em></h1><p>Timed, 100 marks, built from your weak points.</p></div></div>
+  <div class="bento">
+    <div class="card s7 rv"><span class="eyebrow">Build a test</span>
+      <div class="grid g2" style="margin-top:16px"><label class="field"><span>Subject</span><select class="selx"><option>Chemistry</option><option>Physics</option><option>Mathematics</option></select></label><label class="field"><span>Length</span><select class="selx"><option>60 minutes</option><option>90 minutes</option><option>120 minutes</option></select></label></div>
+      <div class="stack" style="margin-top:18px"><div class="row" style="justify-content:space-between"><span>Focus on weak topics</span><span class="switch" role="switch" aria-checked="true"></span></div><div class="row" style="justify-content:space-between"><span>Include Pip hints</span><span class="switch" role="switch" aria-checked="false"></span></div></div>
+      <button class="btn grad lg" style="margin-top:24px" data-toast="Test built: 100 marks, 24 questions">Build my test <span class="arr">→</span></button></div>
+    <div class="card fill-orange s5 rv" style="display:flex;flex-direction:column;justify-content:space-between;min-height:260px"><span class="eyebrow">Your last test</span><div><div class="big-num"><span data-count="72">0</span><small style="font-size:1.6rem">/100</small></div><p style="font-weight:500">Grade 5. Bonding cost you the most.</p></div></div>
+  </div>
+</section>
+
+<!-- ═════════════ MOCK EXAMS ═════════════ -->
+<section class="page" data-page="mock" data-title="Mock exams">
+  <div class="head"><div><span class="eyebrow">Practise</span><h1>Mock <em>exams.</em></h1><p>Results from the eAssessment simulator.</p></div><label class="field" style="min-width:200px"><select class="selx"><option>Any subject</option><option>Chemistry</option><option>Physics</option></select></label></div>
+  <div class="tbl-wrap"><table class="tbl"><thead><tr><th>Exam</th><th>Date</th><th>Score</th><th>Grade</th><th></th></tr></thead><tbody>
+    <tr><td>Chemistry · Paper 1</td><td class="num">12 Oct</td><td class="num">68/90</td><td><span class="badge g">6</span></td><td><button class="btn ghost sm">Review</button></td></tr>
+    <tr><td>Physics · Paper 2</td><td class="num">04 Oct</td><td class="num">51/90</td><td><span class="badge o">5</span></td><td><button class="btn ghost sm">Review</button></td></tr>
+    <tr><td>Mathematics · Paper 1</td><td class="num">27 Sep</td><td class="num">74/90</td><td><span class="badge g">7</span></td><td><button class="btn ghost sm">Review</button></td></tr>
+  </tbody></table></div>
+</section>
+
+<!-- ═════════════ DIAGNOSTIC ═════════════ -->
+<section class="page" data-page="diagnostic" data-title="Diagnostic">
+  <div class="head"><div><span class="eyebrow">Practise</span><h1><em>Diagnostic.</em></h1><p>Ten minutes to find what to fix first.</p></div></div>
+  <div class="bento">
+    <div class="card s5 rv" style="text-align:center"><div class="ring-wrap" style="--s:200px;margin:10px auto" data-ring="64"><div class="ring"></div><b>0%</b><small>Readiness</small></div><p class="muted" style="margin-top:12px">Updated from your last 40 answers</p></div>
+    <div class="card s7 rv"><span class="eyebrow">Weakest topics</span><ul class="list" style="margin-top:10px"><li><span class="idx">01</span><div class="grow">Bonding and structure</div><span class="badge p">38%</span></li><li><span class="idx">02</span><div class="grow">Forces and motion</div><span class="badge p">44%</span></li><li><span class="idx">03</span><div class="grow">Quadratic equations</div><span class="badge o">57%</span></li></ul><button class="btn grad" style="margin-top:14px" data-toast="Starting a 10-minute diagnostic">Retake diagnostic</button></div>
+  </div>
+</section>
+
+<!-- ═════════════ COURSEWORK CHECKER ═════════════ -->
+<section class="page" data-page="checker" data-title="Coursework checker">
+  <div class="head"><div><span class="eyebrow">Coursework</span><h1>Coursework <em>checker.</em></h1><p>Draft in, criteria out.</p></div></div>
+  <div class="bento">
+    <div class="card s6 rv"><span class="eyebrow">Your draft</span><label class="field" style="margin:14px 0"><span>Type of work</span><select class="selx"><option>Design e-portfolio</option><option>Personal project report</option><option>Science investigation</option></select></label><textarea class="ta" style="min-height:220px" placeholder="Paste your draft here, or drop a file."></textarea><button class="btn grad" style="margin-top:14px" data-toast="Checking against the criteria…">Check my work <span class="arr">→</span></button></div>
+    <div class="card s6 rv"><span class="eyebrow">Feedback</span><div class="stack" style="margin-top:16px"><div><div class="row" style="justify-content:space-between"><b>A · Investigating</b><span class="num">7/8</span></div><div class="progress" data-prog="88"><i></i></div><p class="tiny" style="margin-top:6px">Strong research. Cite two more sources.</p></div><div><div class="row" style="justify-content:space-between"><b>B · Developing ideas</b><span class="num">5/8</span></div><div class="progress o" data-prog="62"><i></i></div><p class="tiny" style="margin-top:6px">Justify why you chose the final design.</p></div><div><div class="row" style="justify-content:space-between"><b>C · Creating</b><span class="num">6/8</span></div><div class="progress" data-prog="75"><i></i></div></div><div><div class="row" style="justify-content:space-between"><b>D · Evaluating</b><span class="num">4/8</span></div><div class="progress o" data-prog="50"><i></i></div><p class="tiny" style="margin-top:6px">Test against your own success criteria.</p></div></div></div>
+  </div>
+</section>
+
+<!-- ═════════════ EXEMPLARS ═════════════ -->
+<section class="page" data-page="exemplars" data-title="Exemplars">
+  <div class="head"><div><span class="eyebrow">Coursework</span><h1>Coursework <em>exemplars.</em></h1><p>Graded examples of arts portfolios, performances and personal projects. Arts subjects have no question bank, so this is where you see what strong looks like.</p></div></div>
+  <a href="#/project" class="card row lift" style="margin-bottom:22px;gap:14px"><span class="pip-orb sm"></span><span><b>Planning your personal project?</b> <span class="muted">Use the planner and let Pip help you find an idea.</span></span></a>
+  <div class="grid g3" style="margin-bottom:22px"><label class="field"><span>Subject</span><select class="selx"><option>All arts and personal project</option><option>Visual Arts</option><option>Design</option><option>Drama</option><option>Music</option><option>Dance</option><option>Media Arts</option><option>Personal Project</option></select></label><label class="field"><span>Grade</span><select class="selx"><option>Any grade</option><option>Grade 7</option><option>Grade 6</option><option>Grade 5</option></select></label><label class="field"><span>Type</span><select class="selx"><option>All types</option><option>Arts e-portfolio</option><option>Personal project</option></select></label></div>
+  <div class="grid g3">
+    <a class="card lift rv pad0"><div style="aspect-ratio:4/3;background:linear-gradient(140deg,var(--blue),var(--pink) 70%,var(--orange));display:grid;place-items:center;font-family:var(--display);font-size:3rem">Design</div><div style="padding:18px"><div class="row"><span class="badge g">Grade 7</span><span class="badge">Arts e-portfolio</span></div><h4 style="margin:10px 0 4px">Design e-portfolio journal</h4><span class="tiny">Full design cycle from investigation to evaluation.</span></div></a>
+    <a class="card lift rv pad0"><div style="aspect-ratio:4/3;background:linear-gradient(140deg,#0160c8,var(--blue-hi));display:grid;place-items:center;font-family:var(--display);font-size:3rem">Project</div><div style="padding:18px"><div class="row"><span class="badge g">Grade 7</span><span class="badge">Personal project</span></div><h4 style="margin:10px 0 4px">Student wellbeing guide</h4><span class="tiny">Global context: identities and relationships.</span></div></a>
+  </div>
+</section>
+
+<!-- ═════════════ PERSONAL PROJECT ═════════════ -->
+<section class="page" data-page="project" data-title="Personal project">
+  <div class="head"><div><span class="eyebrow">Coursework</span><h1>Personal <em>project.</em></h1><p>Track the whole project in one place. Pip can help you find the idea.</p></div><div class="row"><span class="tiny" id="saved">Saved</span><button class="btn ghost sm" data-toast="Downloaded as text">Download</button></div></div>
+  <div class="split">
+    <aside class="card side"><div class="progress" data-prog="45" style="margin-bottom:16px"><i></i></div><span class="mono">5 of 11 required</span>
+      <div class="seg" data-group="pp" style="flex-direction:column;border-radius:20px;margin-top:14px;display:flex;width:100%"><button class="on" data-tab="idea" style="text-align:left">1 · Idea</button><button data-tab="plan" style="text-align:left">2 · A Planning</button><button data-tab="skills" style="text-align:left">3 · B Applying skills</button><button data-tab="reflect" style="text-align:left">4 · C Reflecting</button></div></aside>
+    <div>
+      <div class="sub-tab on" data-group="pp" data-tab="idea" data-steps>
+        <div class="card glow" style="margin-bottom:16px"><div class="row" style="gap:16px"><span class="pip-orb"></span><div><span class="eyebrow">Pip's idea finder</span><h3 style="margin:6px 0 0">What do you love doing when nobody is telling you what to do?</h3></div></div><textarea class="ta" style="margin-top:16px" placeholder="Hobbies, things you binge, rabbit holes you fall into"></textarea><div class="row" style="justify-content:space-between;margin-top:12px"><span class="tiny">Question 1 of 7</span><button class="btn grad" data-toast="Pip is thinking…">Next →</button></div></div>
+        <div class="card stack"><label class="field"><span>Idea · required</span><input class="in" placeholder="A guide for new students who move to a new country"></label><label class="field"><span>Problem tackled · required</span><textarea class="ta"></textarea></label><label class="field"><span>Product · required</span><textarea class="ta" style="min-height:80px"></textarea></label></div></div>
+      <div class="sub-tab" data-group="pp" data-tab="plan"><div class="card stack"><label class="field"><span>Learning goal · required</span><textarea class="ta"></textarea></label><span class="mono">Global context · required</span><div class="chips single"><span class="chip">Identities and relationships</span><span class="chip on">Personal and cultural expression</span><span class="chip">Orientation in space and time</span><span class="chip">Scientific and technical innovation</span><span class="chip">Globalization and sustainability</span><span class="chip">Fairness and development</span></div><label class="field"><span>How does your project connect to it?</span><textarea class="ta"></textarea></label></div></div>
+      <div class="sub-tab" data-group="pp" data-tab="skills"><div class="card stack"><span class="mono">ATL skills · required</span><div class="chips"><span class="chip on">Research</span><span class="chip">Communication</span><span class="chip on">Self-management</span><span class="chip">Thinking</span><span class="chip">Social</span></div><label class="field"><span>Process journal</span><textarea class="ta"></textarea></label></div></div>
+      <div class="sub-tab" data-group="pp" data-tab="reflect"><div class="card stack"><label class="field"><span>Impact on yourself</span><textarea class="ta"></textarea></label><label class="field"><span>Reflection on your product goal</span><textarea class="ta"></textarea></label></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- ═════════════ PLAN ═════════════ -->
+<section class="page" data-page="plan" data-title="Study plan">
+  <div class="head"><div><span class="eyebrow">Plan</span><h1>Study <em>plan.</em></h1><p>Built from your diagnostic, your calendar and your targets.</p></div><button class="btn ghost" data-toast="Plan rebuilt">Rebuild plan</button></div>
+  <div class="grid" style="grid-template-columns:repeat(7,minmax(130px,1fr));overflow-x:auto;gap:10px;padding-bottom:6px">
+    <div class="card tight"><span class="mono">Mon</span><div class="stack" style="margin-top:10px"><span class="badge b">Chem · 20m</span><span class="badge p">Phys · 10m</span></div></div>
+    <div class="card tight glow"><span class="mono">Tue · today</span><div class="stack" style="margin-top:10px"><span class="badge b">Chem · 20m</span><span class="badge o">Maths · 15m</span></div></div>
+    <div class="card tight"><span class="mono">Wed</span><div class="stack" style="margin-top:10px"><span class="badge p">Phys · 25m</span></div></div>
+    <div class="card tight"><span class="mono">Thu</span><div class="stack" style="margin-top:10px"><span class="badge o">Maths · 30m</span><span class="badge b">Cards · 10m</span></div></div>
+    <div class="card tight"><span class="mono">Fri</span><div class="stack" style="margin-top:10px"><span class="badge b">Chem test</span></div></div>
+    <div class="card tight"><span class="mono">Sat</span><div class="stack" style="margin-top:10px"><span class="badge g">Rest</span></div></div>
+    <div class="card tight"><span class="mono">Sun</span><div class="stack" style="margin-top:10px"><span class="badge p">Review · 30m</span></div></div>
+  </div>
+</section>
+
+<!-- ═════════════ PIP ═════════════ -->
+<section class="page" data-page="pip" data-title="Ask Pip">
+  <div class="head"><div><span class="eyebrow">Your AI tutor</span><h1>Ask <em>Pip.</em></h1><p>Explanations in your syllabus's language, with your working checked.</p></div><span class="pip-orb"></span></div>
+  <div class="card" style="min-height:460px;display:flex;flex-direction:column">
+    <div class="chat" id="chatlog" style="flex:1"><div class="msg pip">Hoot! I'm Pip. What are we working on today?</div></div>
+    <div class="chips" style="margin:18px 0 10px"><button class="chip" data-say="Explain oxidation and reduction">Explain oxidation and reduction</button><button class="chip" data-say="Help me plan my revision">Plan my revision</button><button class="chip" data-say="Check my working on question 1">Check my working</button></div>
+    <form class="row" data-chat="chatlog" style="flex-wrap:nowrap"><input class="in" placeholder="Ask Pip anything…" aria-label="Message Pip"><button class="btn grad">Send</button></form>
+  </div>
+</section>
+
+<!-- ═════════════ CLASSROOM ═════════════ -->
+<section class="page" data-page="classroom" data-title="Classroom">
+  <div class="head"><div><span class="eyebrow">More</span><h1>Class<em>room.</em></h1><p>Assignments and announcements from your teachers.</p></div></div>
+  <div class="grid g2">
+    <div class="card"><span class="eyebrow">Chemistry · MYP 5A</span><ul class="list" style="margin-top:8px"><li><div class="grow"><div class="t">Atomic structure worksheet</div><div class="s">Due Friday</div></div><span class="badge o">Due soon</span></li><li><div class="grow"><div class="t">Lab report draft</div><div class="s">Due 6 Nov</div></div><span class="badge">Open</span></li></ul></div>
+    <div class="card"><span class="eyebrow">Physics · MYP 5A</span><ul class="list" style="margin-top:8px"><li><div class="grow"><div class="t">Forces quiz</div><div class="s">Submitted</div></div><span class="badge g">Marked 18/20</span></li></ul></div>
+  </div>
+</section>
+
+<!-- ═════════════ CONSULTANCY ═════════════ -->
+<section class="page" data-page="consultancy" data-title="Consultancy">
+  <div class="head"><div><span class="eyebrow">More</span><h1>Talk to a <em>human.</em></h1><p>Stuck on something Pip cannot fix? Send a request to the Atlas team.</p></div></div>
+  <div class="card" style="max-width:640px"><form class="stack" onsubmit="event.preventDefault();atlasToast('Request sent')"><label class="field"><span>Category</span><select class="selx"><option>Study strategy</option><option>Coursework help</option><option>University planning</option></select></label><label class="field"><span>Message</span><textarea class="ta"></textarea></label><button class="btn grad">Send request</button></form></div>
+</section>
+
+<!-- ═════════════ PROFILE ═════════════ -->
+<section class="page" data-page="profile" data-title="Profile">
+  <div class="head"><div><span class="eyebrow">More</span><h1>Your <em>profile.</em></h1></div></div>
+  <div class="bento">
+    <div class="card s5 rv"><div class="row" style="gap:18px"><span class="avatar" style="width:72px;height:72px;font-size:1.2rem">AT</span><div><h3>Affan Tariq</h3><span class="tiny">MYP 5 · affan@school.edu</span></div></div><div class="stack" style="margin-top:22px"><label class="field"><span>Display name</span><input class="in" value="Affan"></label><label class="field"><span>MYP year</span><select class="selx"><option>MYP 5</option><option>MYP 4</option></select></label></div></div>
+    <div class="card s7 rv"><span class="eyebrow">Subjects and targets</span><ul class="list" style="margin-top:8px"><li><span class="swatch" style="color:var(--blue-hi)"></span><div class="grow">Chemistry</div><select class="selx"><option>7 / 7</option><option>6 / 7</option></select></li><li><span class="swatch" style="color:var(--pink-hi)"></span><div class="grow">Physics</div><select class="selx"><option>6 / 7</option><option>7 / 7</option></select></li><li><span class="swatch" style="color:var(--orange)"></span><div class="grow">Mathematics: Extended</div><select class="selx"><option>7 / 7</option><option>6 / 7</option></select></li></ul><button class="btn ghost" style="margin-top:14px">+ Add a subject</button></div>
+    <div class="card s12 rv"><span class="eyebrow">Preferences</span><div class="stack" style="margin-top:12px"><div class="row" style="justify-content:space-between"><span>Daily reminder</span><span class="switch" role="switch" aria-checked="true"></span></div><div class="row" style="justify-content:space-between"><span>White palette (Electric Blue &amp; Hot Pink)</span><button class="switch" role="switch" aria-checked="false" data-theme-btn-x onclick="document.querySelector('[data-theme-btn]').click();this.setAttribute('aria-checked',document.documentElement.getAttribute('data-theme')==='light')"></button></div></div></div>
+  </div>
+</section>
+
+<!-- ═════════════ SUBSCRIPTION ═════════════ -->
+<section class="page" data-page="subscription" data-title="Subscription">
+  <div class="head"><div><span class="eyebrow">More</span><h1>Sub<em>scription.</em></h1></div></div>
+  <div class="bento"><div class="card glow s7 rv"><div class="row" style="justify-content:space-between"><span class="eyebrow">Premium trial</span><span class="badge o">5 days left</span></div><div class="big-num" style="margin:14px 0">$9<small style="font-size:1.2rem" class="muted"> / month after</small></div><div class="progress o" data-prog="28"><i></i></div><div class="row" style="margin-top:20px"><button class="btn grad">Add payment</button><button class="btn ghost">Cancel trial</button></div></div>
+  <div class="card s5 rv"><span class="eyebrow">Invoices</span><p class="muted" style="margin-top:12px">Nothing yet. Your first invoice appears after the trial.</p></div></div>
+</section>
+
+</div></main>
+<script src="assets/atlas-ui.js"></script>
+<script src="assets/atlas-lux.js"></script>
+</body>
+</html>

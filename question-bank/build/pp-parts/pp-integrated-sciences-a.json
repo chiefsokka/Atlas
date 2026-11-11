@@ -1,0 +1,1066 @@
+[
+ {
+  "id": "ISC-PP-001",
+  "subject": "Integrated Sciences",
+  "topic": "Science, health and society",
+  "subtopic": "A-CONTEXT",
+  "difficulty": "EASY",
+  "qType": "STRUCTURED",
+  "maxMarks": 10,
+  "title": "Science, health and society: A prosthetic 'bionic' hand is fitted to a cyclist who lost her hand in",
+  "text": "A prosthetic 'bionic' hand is fitted to a cyclist who lost her hand in an accident. Sensors on the skin of her forearm detect tiny electrical signals from the muscles and a small motor closes the fingers. The hand is powered by a 7.4 V battery and the motor draws a current of 0.50 A. The fingers are made from a titanium alloy.\n\n(a) State the name of the cells that carry electrical impulses from the brain to the muscles. [1]\n(b) Select the tissue that contracts to move the fingers of a natural hand.\nA nerve tissue  B muscle tissue  C bone tissue  D skin tissue [1]\n(c) Calculate the power of the motor. Use P = V × I. [2]\n(d) Calculate the energy transferred by the motor in 60 seconds. Use E = P × t. [2]\n(e) Titanium is a metal that conducts electricity well. Explain this in terms of its bonding. [2]\n(f) Suggest one reason why a titanium alloy is a better choice than steel for the fingers. [2]",
+  "answer": "(a) Neurones\n(b) B\n(c) 3.7 W\n(d) 222 J\n(e) Delocalised electrons move through the metal lattice\n(f) Light and corrosion resistant",
+  "markScheme": "(a) BP1 (1): Neurones (accept nerve cells, motor neurones)\n(b) BP1 (1): B (muscle tissue)\n(c) BP1 (1): Substitution 7.4 × 0.50\nBP2 (1): 3.7 W\n(d) BP1 (1): Substitution 3.7 × 60 (1) (accept ECF)\nBP2 (1): 222 J\n(e) BP1 (1): Metals have a lattice of positive ions in a sea of delocalised electrons\nBP2 (1): The delocalised electrons are free to move and carry charge\n(f) BP1 (1): Lower density / lighter for the same strength\nBP2 (1): so the hand is less tiring to wear (accept: resists corrosion from sweat, so it lasts longer)",
+  "commandTerms": [
+   "Calculate",
+   "Explain",
+   "Select",
+   "State",
+   "Suggest"
+  ],
+  "criterion": "A",
+  "criteria": {
+   "A": 10
+  },
+  "calculator": false,
+  "format": "A-CONTEXT",
+  "tags": [
+   "pp",
+   "A-CONTEXT"
+  ]
+ },
+ {
+  "id": "ISC-PP-002",
+  "subject": "Integrated Sciences",
+  "topic": "Ecosystems and the environment",
+  "subtopic": "A-CONTEXT",
+  "difficulty": "MEDIUM",
+  "qType": "STRUCTURED",
+  "maxMarks": 11,
+  "title": "Ecosystems and the environment: At an Arctic research station scientists study this food chain: phytop",
+  "text": "At an Arctic research station scientists study this food chain: phytoplankton → zooplankton → Arctic cod → ringed seal → polar bear. The phytoplankton in one area store 2.0 × 10⁶ kJ of energy. Assume 10% of the energy is passed on at each step. The station is heated and its walls contain layers of trapped air. Its diesel generator releases carbon dioxide.\n\n(a) Identify the producer in the food chain. [1]\n(b) State the trophic level of the ringed seal. [1]\n(c) Calculate the energy available to the Arctic cod. [2]\n(d) Explain why food chains rarely have more than five trophic levels. [2]\n(e) Polar bears contain much more mercury per gram than zooplankton. Explain why. [2]\n(f) Suggest why trapped air layers in the station walls reduce heat loss. [2]\n(g) State one effect of the carbon dioxide from the generator on Arctic sea ice. [1]",
+  "answer": "(a) Phytoplankton\n(b) Fourth / tertiary consumer\n(c) 2.0 × 10⁴ kJ\n(d) Energy is lost at every step\n(e) Bioaccumulation\n(f) Trapped air insulates\n(g) Warming / melting",
+  "markScheme": "(a) BP1 (1): Phytoplankton\n(b) BP1 (1): Fourth trophic level (accept tertiary consumer)\n(c) BP1 (1): 2.0 × 10⁶ × 0.10 × 0.10\nBP2 (1): 20000 kJ = 2.0 × 10⁴ kJ\n(d) BP1 (1): Energy is lost at each level as heat from respiration, movement and uneaten parts\nBP2 (1): So too little energy remains to support more levels\n(e) BP1 (1): Mercury is not excreted or broken down, so it builds up in the body\nBP2 (1): Each consumer eats many organisms, so concentration increases along the chain (bioaccumulation)\n(f) BP1 (1): Air is a poor conductor (good insulator)\nBP2 (1): Trapped air cannot move, so convection is reduced\n(g) BP1 (1): Enhances the greenhouse effect, causing warming and melting of ice",
+  "commandTerms": [
+   "Calculate",
+   "Explain",
+   "Identify",
+   "State",
+   "Suggest"
+  ],
+  "criterion": "A",
+  "criteria": {
+   "A": 11
+  },
+  "calculator": false,
+  "format": "A-CONTEXT",
+  "tags": [
+   "pp",
+   "A-CONTEXT"
+  ]
+ },
+ {
+  "id": "ISC-PP-003",
+  "subject": "Integrated Sciences",
+  "topic": "Chemical change",
+  "subtopic": "A-CONTEXT",
+  "difficulty": "MEDIUM",
+  "qType": "STRUCTURED",
+  "maxMarks": 12,
+  "title": "Chemical change: A public swimming pool measures 25 m × 10 m × 2.0 m. The manager adds ",
+  "text": "A public swimming pool measures 25 m × 10 m × 2.0 m. The manager adds chlorine so that the water contains 2.0 mg of free chlorine per dm³ (1 m³ = 1000 dm³). Chlorine, Cl₂, reacts with water to form chloric(I) acid, which kills microorganisms. A water test shows the pool has a pH of 6.5, but the safe range is 7.2 to 7.8. The pump circulates the full volume of water every 6.0 hours.\n\n(a) State the type of bonding in a chlorine molecule, Cl₂. [1]\n(b) Select the substance that should be added to raise the pH.\nA sodium carbonate  B hydrochloric acid  C sulfuric acid  D chlorine\nJustify your choice. [2]\n(c) Calculate the mass of chlorine, in grams, needed in the pool. [3]\n(d) Explain how chlorine in the water protects swimmers' health. [2]\n(e) Calculate the average flow rate of the pump in m³ per hour. [2]\n(f) Suggest two safety precautions when storing chlorine tablets. [2]",
+  "answer": "(a) Covalent\n(b) A, alkaline\n(c) 1000 g\n(d) Kills pathogens\n(e) 83.3 m³/h\n(f) Two valid precautions",
+  "markScheme": "(a) BP1 (1): Covalent\n(b) BP1 (1): A\nBP2 (1): It is alkaline / a base so it neutralises acid in the water\n(c) BP1 (1): Volume = 500 m³ = 500000 dm³\nBP2 (1): Mass = 500000 × 2.0 = 1000000 mg\nBP3 (1): 1000 g (1.0 kg)\n(d) BP1 (1): Kills bacteria and other pathogens\nBP2 (1): Preventing diseases spreading between swimmers, e.g. stomach infections\n(e) BP1 (1): 500 ÷ 6.0\nBP2 (1): 83.3 m³/h\n(f) BP1 (2): Any two: ventilated place; sealed, labelled container; away from acids and flammable materials; away from children; wear gloves and goggles when handling",
+  "commandTerms": [
+   "Calculate",
+   "Explain",
+   "Justify",
+   "Select",
+   "State",
+   "Suggest"
+  ],
+  "criterion": "A",
+  "criteria": {
+   "A": 12
+  },
+  "calculator": false,
+  "format": "A-CONTEXT",
+  "tags": [
+   "pp",
+   "A-CONTEXT"
+  ]
+ },
+ {
+  "id": "ISC-PP-004",
+  "subject": "Integrated Sciences",
+  "topic": "Energy",
+  "subtopic": "A-CONTEXT",
+  "difficulty": "EASY",
+  "qType": "STRUCTURED",
+  "maxMarks": 13,
+  "title": "Energy: A school replaces a 60 W filament lamp with a 9 W LED lamp that gives ",
+  "text": "A school replaces a 60 W filament lamp with a 9 W LED lamp that gives the same amount of light. In the filament lamp only 10% of the electrical energy is transferred as light. The filament is made of tungsten and the bulb is filled with argon gas. The lamp is used for 4 hours every day for 365 days. Electricity costs $0.12 per kWh.\n\n(a) State the form of the wasted energy from a filament lamp. [1]\n(b) Calculate the useful (light) power output of the filament lamp. [2]\n(c) Calculate the efficiency of the LED lamp as a percentage. Give your answer to 2 significant figures. [2]\n(d) Calculate the energy saved in one year by using the LED lamp instead of the filament lamp, in kWh. [3]\n(e) Calculate the money saved in one year. [1]\n(f) Tungsten is used for the filament and argon is used in the bulb. Explain why each is suitable. [2]\n(g) Bright blue-rich LED light in the evening can delay sleep. Suggest why. [2]",
+  "answer": "(a) Thermal energy\n(b) 6.0 W\n(c) 67%\n(d) 74.5 kWh\n(e) $8.94\n(f) High melting point; inert gas\n(g) Suppresses melatonin",
+  "markScheme": "(a) BP1 (1): Thermal (heat) energy\n(b) BP1 (1): 10% of 60 W\nBP2 (1): 6.0 W\n(c) BP1 (1): 6.0 ÷ 9.0 × 100\nBP2 (1): 67%\n(d) BP1 (1): Power difference 51 W = 0.051 kW\nBP2 (1): Time = 1460 h\nBP3 (1): 74.5 kWh\n(e) BP1 (1): $8.94\n(f) BP1 (1): Tungsten has a very high melting point so it does not melt when white-hot\nBP2 (1): Argon is unreactive so the filament does not oxidise / burn away\n(g) BP1 (1): It reduces production of the hormone melatonin\nBP2 (1): which signals the body that it is time to sleep",
+  "commandTerms": [
+   "Calculate",
+   "Explain",
+   "State",
+   "Suggest"
+  ],
+  "criterion": "A",
+  "criteria": {
+   "A": 13
+  },
+  "calculator": false,
+  "format": "A-CONTEXT",
+  "tags": [
+   "pp",
+   "A-CONTEXT"
+  ]
+ },
+ {
+  "id": "ISC-PP-005",
+  "subject": "Integrated Sciences",
+  "topic": "Waves, light and electricity",
+  "subtopic": "A-CONTEXT",
+  "difficulty": "HARD",
+  "qType": "STRUCTURED",
+  "maxMarks": 14,
+  "title": "Waves, light and electricity: A surgeon uses a green laser of wavelength 532 nm to seal small bleedi",
+  "text": "A surgeon uses a green laser of wavelength 532 nm to seal small bleeding blood vessels in a wound. The speed of light is 3.00 × 10⁸ m/s. Afterwards the wound is cleaned with 3% hydrogen peroxide solution, which fizzes as the enzyme catalase in the tissue breaks it down. Everyone in the operating room wears laser safety goggles.\n\n(a) Select the type of wave that light is.\nA longitudinal  B transverse  C sound  D mechanical [1]\n(b) Calculate the frequency of the laser light. Use v = f × λ. Give your answer to 3 significant figures. [3]\n(c) Explain how the laser seals a blood vessel. [2]\n(d) Describe how the body naturally stops bleeding from a cut. [3]\n(e) Write a balanced symbol equation for the breakdown of hydrogen peroxide. [2]\n(f) State the test for oxygen and the positive result. [1]\n(g) Explain why laser safety goggles are essential. [2]",
+  "answer": "(a) B\n(b) 5.64e+14 Hz\n(c) Absorbed light heats and clots blood\n(d) Platelets and fibrin form a clot\n(e) 2H₂O₂ → 2H₂O + O₂\n(f) Glowing splint relights\n(g) Retina damage",
+  "markScheme": "(a) BP1 (1): B\n(b) BP1 (1): Wavelength converted to 5.32 × 10⁻⁷ m\nBP2 (1): f = 3.00 × 10⁸ ÷ 5.32 × 10⁻⁷\nBP3 (1): 5.64e+14 Hz\n(c) BP1 (1): Blood absorbs the light energy, which is transferred as thermal energy\nBP2 (1): Heat makes the blood proteins denature and clot, sealing the vessel\n(d) BP1 (1): Platelets stick to the wound / gather at the cut\nBP2 (1): Fibrin threads form from fibrinogen creating a mesh\nBP3 (1): Which traps red blood cells and forms a clot / scab\n(e) BP1 (1): Reactants and products correct: H₂O₂ → H₂O + O₂\nBP2 (1): Balanced: 2H₂O₂ → 2H₂O + O₂\n(f) BP1 (1): A glowing splint relights\n(g) BP1 (1): The laser beam is intense / concentrated energy\nBP2 (1): The eye lens focuses it onto the retina, damaging light-sensitive cells",
+  "commandTerms": [
+   "Calculate",
+   "Describe",
+   "Explain",
+   "Select",
+   "State",
+   "Write"
+  ],
+  "criterion": "A",
+  "criteria": {
+   "A": 14
+  },
+  "calculator": false,
+  "format": "A-CONTEXT",
+  "tags": [
+   "pp",
+   "A-CONTEXT"
+  ]
+ },
+ {
+  "id": "ISC-PP-006",
+  "subject": "Integrated Sciences",
+  "topic": "Matter and the particle model",
+  "subtopic": "A-CONTEXT",
+  "difficulty": "HARD",
+  "qType": "STRUCTURED",
+  "maxMarks": 12,
+  "title": "Matter and the particle model: A coastal village tests a solar still. Seawater in a shallow black tra",
+  "text": "A coastal village tests a solar still. Seawater in a shallow black tray of area 2.0 m² is covered by a sloping glass sheet. Sunlight of average intensity 600 W/m² shines on the tray for 8.0 hours. Only 30% of the energy absorbed is used to evaporate water. The specific latent heat of vaporisation of water is 2.26 × 10⁶ J/kg. The pure water condenses on the glass and runs into a channel.\n\n(a) Describe, using the particle model, what happens during evaporation and condensation in the still. [2]\n(b) State why the collected water contains no salt. [1]\n(c) Calculate the energy absorbed by the tray in 8.0 hours. Use energy = intensity × area × time. [2]\n(d) Calculate the mass of pure water collected. Use E = m × L. [3]\n(e) Describe the result of adding silver nitrate solution to seawater and to the collected water. [2]\n(f) Explain why drinking seawater can make a person dehydrated. [2]",
+  "answer": "(a) Particles gain energy and escape; lose energy and re-form liquid\n(b) Salt stays in tray\n(c) 3.46e+07 J\n(d) 4.59 kg\n(e) White precipitate in seawater only\n(f) Osmosis out of cells",
+  "markScheme": "(a) BP1 (1): Evaporation: particles gain kinetic energy and escape from the liquid surface as vapour\nBP2 (1): Condensation: particles lose energy on the cooler glass and form liquid\n(b) BP1 (1): The salt does not evaporate (it is left behind)\n(c) BP1 (1): 600 × 2.0 × (8.0 × 3600)\nBP2 (1): 3.46e+07 J (3.46 × 10⁷ J)\n(d) BP1 (1): Useful energy = 30% × 3.46e+07 = 1.04e+07 J\nBP2 (1): m = E ÷ L = 1.04 × 10⁷ ÷ 2.26 × 10⁶\nBP3 (1): 4.59 kg\n(e) BP1 (1): Seawater gives a white precipitate (silver chloride)\nBP2 (1): Collected water gives no precipitate / stays clear\n(f) BP1 (1): Seawater is more concentrated (less water) than body fluids\nBP2 (1): Water moves out of cells by osmosis, so cells lose water",
+  "commandTerms": [
+   "Calculate",
+   "Describe",
+   "Explain",
+   "State"
+  ],
+  "criterion": "A",
+  "criteria": {
+   "A": 12
+  },
+  "calculator": false,
+  "format": "A-CONTEXT",
+  "tags": [
+   "pp",
+   "A-CONTEXT"
+  ]
+ },
+ {
+  "id": "ISC-PP-007",
+  "subject": "Integrated Sciences",
+  "topic": "Earth and space",
+  "subtopic": "A-CONTEXT",
+  "difficulty": "MEDIUM",
+  "qType": "STRUCTURED",
+  "maxMarks": 13,
+  "title": "Earth and space: Scientists monitor a volcano using seismometers and gas sensors. A sei",
+  "text": "Scientists monitor a volcano using seismometers and gas sensors. A seismometer 48 km from the vent records the P-waves of a tremor. P-waves travel through the crust at 6.0 km/s. Gas sensors on the crater rim detect rising levels of sulfur dioxide, SO₂. Years after an eruption, lichens and mosses begin to grow on the cooled lava.\n\n(a) State what a seismometer detects. [1]\n(b) Calculate the time taken by the P-wave to reach the seismometer. Use time = distance ÷ speed. [2]\n(c) State the pH range of acid rain. [1]\n(d) Explain how sulfur dioxide from a volcano can cause acid rain. [2]\n(e) Name the process by which communities of organisms gradually colonise new bare rock. [1]\n(f) Explain why lichens are usually the first organisms to colonise bare lava. [2]\n(g) Basalt lava cools quickly at the surface and forms rock with very small crystals. Explain why the crystals are small. [2]\n(h) Suggest two precautions for scientists collecting gas samples near the crater. [2]",
+  "answer": "(a) Ground vibrations\n(b) 8.0 s\n(c) Below 5.6\n(d) SO₂ dissolves forming acid\n(e) Succession\n(f) Pioneer species\n(g) Fast cooling, little time to grow\n(h) Two valid precautions",
+  "markScheme": "(a) BP1 (1): Vibrations of the ground / seismic waves\n(b) BP1 (1): 48 ÷ 6.0\nBP2 (1): 8.0 s\n(c) BP1 (1): Below 5.6 (accept less than 7 / below 5)\n(d) BP1 (1): SO₂ dissolves in water in the clouds / reacts with water and oxygen\nBP2 (1): forming sulfurous or sulfuric acid that falls as rain\n(e) BP1 (1): Succession (ecological succession)\n(f) BP1 (1): They can survive without soil and with little water\nBP2 (1): They break down rock and add organic matter when they die, forming soil for later plants\n(g) BP1 (1): Rapid cooling gives little time\nBP2 (1): for large crystals to grow\n(h) BP1 (2): Two from: gas mask / respirator; heat-resistant clothing; monitor wind direction; work in pairs, escape plan; helmet",
+  "commandTerms": [
+   "Calculate",
+   "Explain",
+   "Name",
+   "State",
+   "Suggest"
+  ],
+  "criterion": "A",
+  "criteria": {
+   "A": 13
+  },
+  "calculator": false,
+  "format": "A-CONTEXT",
+  "tags": [
+   "pp",
+   "A-CONTEXT"
+  ]
+ },
+ {
+  "id": "ISC-PP-008",
+  "subject": "Integrated Sciences",
+  "topic": "Energy",
+  "subtopic": "A-CONTEXT",
+  "difficulty": "HARD",
+  "qType": "STRUCTURED",
+  "maxMarks": 13,
+  "title": "Energy: A city replaces diesel buses with electric buses. Each bus has a batte",
+  "text": "A city replaces diesel buses with electric buses. Each bus has a battery of capacity 280 kWh and uses 1.4 kWh per km. A fully loaded bus has a mass of 13 500 kg and travels at 15 m/s. When braking, a regenerative system recovers 60% of the kinetic energy and stores it in the battery. Diesel engines can release carbon monoxide through incomplete combustion. The battery contains lithium (atomic number 3).\n\n(a) Calculate the maximum distance the bus can travel on one full charge. [2]\n(b) Calculate the kinetic energy of the bus at 15 m/s. Use KE = ½mv². Give your answer to 3 significant figures. [3]\n(c) Calculate the energy recovered when the bus stops. [2]\n(d) Explain why carbon monoxide is harmful to people. [2]\n(e) State the electron arrangement of a lithium atom and the charge on a lithium ion. [2]\n(f) Suggest two reasons why an electric bus may not be completely emission free. [2]",
+  "answer": "(a) 200 km\n(b) 1.52e+06 J\n(c) 9.11e+05 J\n(d) Binds haemoglobin, reduces oxygen transport\n(e) 2,1; Li⁺\n(f) Power station and manufacture emissions",
+  "markScheme": "(a) BP1 (1): 280 ÷ 1.4\nBP2 (1): 200 km\n(b) BP1 (1): Substitution ½ × 13 500 × 15²\nBP2 (1): 1518750 J\nBP3 (1): 1.52e+06 J\n(c) BP1 (1): 60% of KE\nBP2 (1): 9.11e+05 J (1) (ECF)\n(d) BP1 (1): It binds to haemoglobin in red blood cells\nBP2 (1): more strongly than oxygen, so less oxygen is carried to tissues\n(e) BP1 (1): 2,1\nBP2 (1): 1+\n(f) BP1 (1): Electricity may be generated by burning fossil fuels\nBP2 (1): Manufacturing the battery / mining lithium uses energy and causes pollution; tyre and brake dust",
+  "commandTerms": [
+   "Calculate",
+   "Explain",
+   "State",
+   "Suggest"
+  ],
+  "criterion": "A",
+  "criteria": {
+   "A": 13
+  },
+  "calculator": false,
+  "format": "A-CONTEXT",
+  "tags": [
+   "pp",
+   "A-CONTEXT"
+  ]
+ },
+ {
+  "id": "ISC-PP-009",
+  "subject": "Integrated Sciences",
+  "topic": "Chemical change",
+  "subtopic": "A-CONTEXT",
+  "difficulty": "MEDIUM",
+  "qType": "STRUCTURED",
+  "maxMarks": 13,
+  "title": "Chemical change: A baker mixes flour, water, sugar and yeast and leaves the dough at 35",
+  "text": "A baker mixes flour, water, sugar and yeast and leaves the dough at 35 °C for an hour. The yeast respires anaerobically, using glucose (C₆H₁₂O₆) and producing ethanol and a gas that makes the dough rise. The dough is then baked at 220 °C. In the bakery the dough is stored at 5 °C when not in use. Relative atomic masses: C = 12, H = 1, O = 16.\n\n(a) Name the gas that makes the dough rise. [1]\n(b) Write a balanced symbol equation for the anaerobic respiration of glucose in yeast. [2]\n(c) Calculate the mass of carbon dioxide produced when 90 g of glucose is used up. [3]\n(d) Explain why the dough rises very slowly at 5 °C and not at all if heated to 70 °C. [3]\n(e) The centre of the loaf is cooler than the crust at the end of baking. Explain why. [2]\n(f) Ethanol (boiling point 78 °C) is lost during baking. Explain this using the particle model. [2]",
+  "answer": "(a) Carbon dioxide\n(b) C₆H₁₂O₆ → 2C₂H₅OH + 2CO₂\n(c) 44 g\n(d) Low KE at 5 °C; denatured at 70 °C\n(e) Poor conductor\n(f) Particles escape as vapour",
+  "markScheme": "(a) BP1 (1): Carbon dioxide\n(b) BP1 (1): Correct formulae C₆H₁₂O₆ → C₂H₅OH + CO₂\nBP2 (1): Balanced: C₆H₁₂O₆ → 2C₂H₅OH + 2CO₂\n(c) BP1 (1): Mr glucose = 180, moles = 90 ÷ 180 = 0.50 mol\nBP2 (1): Moles CO₂ = 2 × 0.50 = 1.0 mol\nBP3 (1): Mass = 1.0 × 44 = 44 g\n(d) BP1 (1): At 5 °C enzyme and substrate particles have low kinetic energy, so fewer collisions\nBP2 (1): At 70 °C the enzymes denature\nBP3 (1): The active site changes shape so the substrate no longer fits\n(e) BP1 (1): Bread (with trapped air) is a poor conductor\nBP2 (1): so energy conducts slowly from the crust to the centre\n(f) BP1 (1): Oven temperature is above the boiling point so particles gain kinetic energy\nBP2 (1): and escape as vapour",
+  "commandTerms": [
+   "Calculate",
+   "Explain",
+   "Name",
+   "Write"
+  ],
+  "criterion": "A",
+  "criteria": {
+   "A": 13
+  },
+  "calculator": false,
+  "format": "A-CONTEXT",
+  "tags": [
+   "pp",
+   "A-CONTEXT"
+  ]
+ },
+ {
+  "id": "ISC-PP-010",
+  "subject": "Integrated Sciences",
+  "topic": "Ecosystems and the environment",
+  "subtopic": "A-CONTEXT",
+  "difficulty": "EASY",
+  "qType": "STRUCTURED",
+  "maxMarks": 11,
+  "title": "Ecosystems and the environment: A wildlife sanctuary protects the following feeding relationships. Gra",
+  "text": "A wildlife sanctuary protects the following feeding relationships. Grass is eaten by zebra, gazelles and locusts. Lions eat zebra and gazelles. Cheetahs eat only gazelles. Locusts are eaten by lizards, and lizards are eaten by eagles. Bones of the animals contain calcium phosphate. A cheetah chases a gazelle over 120 m in 6.0 s.\n\n(a) Write a food chain containing four organisms. [2]\n(b) Select the secondary consumer.\nA grass  B zebra  C lion  D locust [1]\n(c) A disease kills most of the gazelles. Suggest the effect on the cheetah population and explain why. [2]\n(d) Suggest what would happen to the amount of grass after the gazelles die, and why. [2]\n(e) Calculate the average speed of the cheetah. [2]\n(f) Calcium phosphate is an ionic compound. Explain how an ionic bond forms. [2]",
+  "answer": "(a) grass → locust → lizard → eagle\n(b) C\n(c) Decrease; lose food\n(d) Increase\n(e) 20 m/s\n(f) Electron transfer, electrostatic attraction",
+  "markScheme": "(a) BP1 (1): Correct organisms in order of consumption, e.g. grass → locust → lizard → eagle\nBP2 (1): Arrows point in the direction of energy flow\n(b) BP1 (1): C\n(c) BP1 (1): Cheetah numbers decrease\nBP2 (1): Gazelles are their only food source\n(d) BP1 (1): Grass would increase (accept: increase slightly)\nBP2 (1): Fewer herbivores eating it\n(e) BP1 (1): 120 ÷ 6.0\nBP2 (1): 20 m/s\n(f) BP1 (1): Electrons are transferred from a metal atom to a non-metal atom, forming positive and negative ions\nBP2 (1): Oppositely charged ions attract by electrostatic forces",
+  "commandTerms": [
+   "Calculate",
+   "Explain",
+   "Select",
+   "Suggest",
+   "Write"
+  ],
+  "criterion": "A",
+  "criteria": {
+   "A": 11
+  },
+  "calculator": false,
+  "format": "A-CONTEXT",
+  "tags": [
+   "pp",
+   "A-CONTEXT"
+  ]
+ },
+ {
+  "id": "ISC-PP-011",
+  "subject": "Integrated Sciences",
+  "topic": "Waves, light and electricity",
+  "subtopic": "A-CONTEXT",
+  "difficulty": "MEDIUM",
+  "qType": "STRUCTURED",
+  "maxMarks": 10,
+  "title": "Waves, light and electricity: A child with severe hearing loss receives a cochlear implant. A microp",
+  "text": "A child with severe hearing loss receives a cochlear implant. A microphone picks up sound, and a processor sends electrical signals along fine platinum wires to the cochlea. The implant's power cell is a zinc-air battery in which zinc reacts with oxygen to form zinc oxide, ZnO. A typical speech sound has a frequency of 2000 Hz, and sound travels in air at 340 m/s.\n\n(a) Name the part of the ear containing hair cells that convert vibrations into nerve impulses. [1]\n(b) Select the correct order in which sound vibrations pass through the ear.\nA eardrum → ossicles → oval window  B ossicles → eardrum → oval window  C oval window → ossicles → eardrum  D eardrum → oval window → ossicles [1]\n(c) Calculate the wavelength of the sound in air. Use v = f × λ. [2]\n(d) State why sound cannot travel through a vacuum. [1]\n(e) Write a balanced symbol equation for zinc reacting with oxygen to form zinc oxide. [2]\n(f) Justify why platinum is used for the electrode wires. [2]\n(g) Suggest one way a person could protect their remaining hearing at a loud concert. [1]",
+  "answer": "(a) Cochlea\n(b) A\n(c) 0.17 m\n(d) No particles\n(e) 2Zn + O₂ → 2ZnO\n(f) Conductive and unreactive\n(g) Ear protection",
+  "markScheme": "(a) BP1 (1): Cochlea\n(b) BP1 (1): A\n(c) BP1 (1): λ = 340 ÷ 2000\nBP2 (1): 0.17 m\n(d) BP1 (1): There are no particles to vibrate / pass on the vibrations\n(e) BP1 (1): Correct formulae\nBP2 (1): 2Zn + O₂ → 2ZnO balanced\n(f) BP1 (1): It is a good electrical conductor\nBP2 (1): It is unreactive so it does not corrode in body fluids\n(g) BP1 (1): Wear ear plugs / earmuffs; stand away from speakers; take breaks",
+  "commandTerms": [
+   "Calculate",
+   "Justify",
+   "Name",
+   "Select",
+   "State",
+   "Suggest",
+   "Write"
+  ],
+  "criterion": "A",
+  "criteria": {
+   "A": 10
+  },
+  "calculator": false,
+  "format": "A-CONTEXT",
+  "tags": [
+   "pp",
+   "A-CONTEXT"
+  ]
+ },
+ {
+  "id": "ISC-PP-012",
+  "subject": "Integrated Sciences",
+  "topic": "Living systems",
+  "subtopic": "A-CONTEXT",
+  "difficulty": "EASY",
+  "qType": "STRUCTURED",
+  "maxMarks": 9,
+  "title": "Living systems: A student wears a fitness tracker that shows her heart rate rising fro",
+  "text": "A student wears a fitness tracker that shows her heart rate rising from 70 beats per minute at rest to 130 beats per minute when she runs up a staircase. The staircase has a vertical height of 4.0 m and she takes 10 s. Her mass is 55 kg and g = 10 N/kg. The tracker has a lithium-ion battery.\n\n(a) State why her heart rate increases during exercise. [1]\n(b) Write the word equation for aerobic respiration. [2]\n(c) Calculate the work done against gravity. Use W = m × g × h. [2]\n(d) Calculate her power. Use P = W ÷ t. [2]\n(e) State the type of respiration that produces lactic acid in muscles. [1]\n(f) State what is meant by an ion. [1]",
+  "answer": "(a) More oxygen/glucose delivered\n(b) glucose + oxygen → carbon dioxide + water\n(c) 2200 J\n(d) 220 W\n(e) Anaerobic\n(f) Charged atom/particle",
+  "markScheme": "(a) BP1 (1): To supply more oxygen and glucose to the muscles (and remove carbon dioxide) faster\n(b) BP1 (1): glucose + oxygen\nBP2 (1): → carbon dioxide + water\n(c) BP1 (1): 55 × 10 × 4.0\nBP2 (1): 2200 J\n(d) BP1 (1): 2200 ÷ 10 (1) (ECF)\nBP2 (1): 220 W\n(e) BP1 (1): Anaerobic respiration\n(f) BP1 (1): A charged particle formed when an atom gains or loses electrons",
+  "commandTerms": [
+   "Calculate",
+   "State",
+   "Write"
+  ],
+  "criterion": "A",
+  "criteria": {
+   "A": 9
+  },
+  "calculator": false,
+  "format": "A-CONTEXT",
+  "tags": [
+   "pp",
+   "A-CONTEXT"
+  ]
+ },
+ {
+  "id": "ISC-PP-013",
+  "subject": "Integrated Sciences",
+  "topic": "Living systems",
+  "subtopic": "A-CONTEXT",
+  "difficulty": "HARD",
+  "qType": "STRUCTURED",
+  "maxMarks": 14,
+  "title": "Living systems: A patient with kidney failure has blood dialysis. Blood flows past a p",
+  "text": "A patient with kidney failure has blood dialysis. Blood flows past a partially permeable membrane with dialysis fluid on the other side. The fluid is replaced continuously. Urea, CO(NH₂)₂, passes from blood to fluid. The patient's blood volume is 5.0 dm³ with urea at 0.45 g/dm³. The machine pumps blood at 300 cm³ per minute. Relative atomic masses: C = 12, O = 16, N = 14, H = 1.\n\n(a) Name the organ that normally removes urea from the blood. [1]\n(b) Explain how urea moves from the blood into the dialysis fluid and why the fluid is replaced continuously. [3]\n(c) Calculate the relative formula mass of urea. [2]\n(d) Calculate the mass of urea in the patient's blood. [2]\n(e) Calculate the number of moles of urea in the blood. Give your answer to 3 significant figures. [2]\n(f) Calculate the time for the whole blood volume to pass through the machine once, in minutes. [2]\n(g) Suggest why the dialysis fluid contains glucose at the same concentration as in blood. [2]",
+  "answer": "(a) Kidney\n(b) Diffusion; gradient maintained\n(c) 60\n(d) 2.25 g\n(e) 0.0375 mol\n(f) 16.7 min\n(g) Prevents glucose loss",
+  "markScheme": "(a) BP1 (1): Kidney\n(b) BP1 (1): Urea diffuses from high concentration in blood to low concentration in the fluid\nBP2 (1): through the partially permeable membrane\nBP3 (1): Replacing fluid maintains a steep concentration gradient\n(c) BP1 (1): 12 + 16 + 2 × (14 + 2)\nBP2 (1): 60\n(d) BP1 (1): 0.45 × 5.0\nBP2 (1): 2.25 g\n(e) BP1 (1): moles = mass ÷ Mr = 2.25 ÷ 60 (1) (ECF)\nBP2 (1): 0.0375 mol\n(f) BP1 (1): 5.0 dm³ = 5000 cm³; 5000 ÷ 300\nBP2 (1): 16.7 min\n(g) BP1 (1): So no net diffusion of glucose out of the blood\nBP2 (1): so the patient does not lose useful glucose",
+  "commandTerms": [
+   "Calculate",
+   "Explain",
+   "Name",
+   "Suggest"
+  ],
+  "criterion": "A",
+  "criteria": {
+   "A": 14
+  },
+  "calculator": false,
+  "format": "A-CONTEXT",
+  "tags": [
+   "pp",
+   "A-CONTEXT"
+  ]
+ },
+ {
+  "id": "ISC-PP-014",
+  "subject": "Integrated Sciences",
+  "topic": "Living systems",
+  "subtopic": "A-CONTEXT",
+  "difficulty": "HARD",
+  "qType": "STRUCTURED",
+  "maxMarks": 13,
+  "title": "Living systems: A greenhouse grows tomatoes under red and blue LED lamps. To raise car",
+  "text": "A greenhouse grows tomatoes under red and blue LED lamps. To raise carbon dioxide levels, a propane burner is run: C₃H₈ + 5O₂ → 3CO₂ + 4H₂O. The farmer adds ammonium nitrate, NH₄NO₃, fertiliser to the soil. The glass roof lets sunlight in and keeps the greenhouse warm at night. Relative atomic masses: H = 1, C = 12, N = 14, O = 16.\n\n(a) Write the word equation for photosynthesis. [2]\n(b) Explain why increasing the carbon dioxide concentration increases plant growth only up to a point. [2]\n(c) The burner uses 2.2 kg of propane (Mr = 44). Calculate the mass of carbon dioxide produced. [3]\n(d) Explain why the grower uses red and blue LEDs rather than green LEDs. [2]\n(e) Calculate the percentage by mass of nitrogen in ammonium nitrate. [2]\n(f) Explain how the glass roof keeps the greenhouse warm. [2]",
+  "answer": "(a) CO₂ + water → glucose + oxygen\n(b) Limiting factors\n(c) 6.6 kg\n(d) Chlorophyll absorbs red/blue\n(e) 35%\n(f) Greenhouse effect",
+  "markScheme": "(a) BP1 (1): carbon dioxide + water\nBP2 (1): → glucose + oxygen (1) (accept light energy / chlorophyll above arrow)\n(b) BP1 (1): Carbon dioxide is a limiting factor so more allows more glucose to be made\nBP2 (1): Beyond a point another factor (light, temperature, water) becomes limiting\n(c) BP1 (1): Moles propane = 2200 ÷ 44 = 50 mol\nBP2 (1): Moles CO₂ = 3 × 50 = 150 mol\nBP3 (1): Mass = 150 × 44 = 6600 g = 6.6 kg\n(d) BP1 (1): Chlorophyll absorbs red and blue light strongly\nBP2 (1): Green light is mostly reflected so little is used for photosynthesis\n(e) BP1 (1): Mr = 80, N = 28\nBP2 (1): 35%\n(f) BP1 (1): Short-wavelength radiation from the Sun passes through the glass and is absorbed\nBP2 (1): Re-emitted infrared radiation cannot pass out through the glass, and warm air is trapped",
+  "commandTerms": [
+   "Calculate",
+   "Explain",
+   "Write"
+  ],
+  "criterion": "A",
+  "criteria": {
+   "A": 13
+  },
+  "calculator": false,
+  "format": "A-CONTEXT",
+  "tags": [
+   "pp",
+   "A-CONTEXT"
+  ]
+ },
+ {
+  "id": "ISC-PP-015",
+  "subject": "Integrated Sciences",
+  "topic": "Matter and the particle model",
+  "subtopic": "A-CONTEXT",
+  "difficulty": "EASY",
+  "qType": "STRUCTURED",
+  "maxMarks": 9,
+  "title": "Matter and the particle model: In a village, muddy river water is cleaned by pouring it through a lay",
+  "text": "In a village, muddy river water is cleaned by pouring it through a layer of sand in a bucket. A student finds that 150 g of the sand displaces 60 cm³ of water. Cholera is spread by contaminated water. Sand is mostly silicon dioxide, which has a very high melting point.\n\n(a) Select the process that removes sand from water.\nA distillation  B filtration  C evaporation  D chromatography [1]\n(b) State why dissolved salts are not removed by the sand filter. [1]\n(c) Calculate the density of the sand. Use density = mass ÷ volume. [2]\n(d) Cholera is caused by a pathogen. Identify the type of pathogen. [1]\n(e) Suggest why boiling the water makes it safer to drink. [2]\n(f) Explain why silicon dioxide has a very high melting point. [2]",
+  "answer": "(a) B\n(b) Particles too small\n(c) 2.5 g/cm³\n(d) Bacterium\n(e) Heat kills microorganisms\n(f) Strong covalent bonds throughout",
+  "markScheme": "(a) BP1 (1): B\n(b) BP1 (1): Dissolved particles are smaller than the gaps (pores) so pass through\n(c) BP1 (1): 150 ÷ 60\nBP2 (1): 2.5 g/cm³\n(d) BP1 (1): Bacterium (bacteria)\n(e) BP1 (1): High temperature denatures proteins / enzymes of the microorganisms\nBP2 (1): killing them\n(f) BP1 (1): Giant covalent structure with many strong covalent bonds\nBP2 (1): A large amount of energy is needed to break them",
+  "commandTerms": [
+   "Calculate",
+   "Explain",
+   "Identify",
+   "Select",
+   "State",
+   "Suggest"
+  ],
+  "criterion": "A",
+  "criteria": {
+   "A": 9
+  },
+  "calculator": false,
+  "format": "A-CONTEXT",
+  "tags": [
+   "pp",
+   "A-CONTEXT"
+  ]
+ },
+ {
+  "id": "ISC-PP-016",
+  "subject": "Integrated Sciences",
+  "topic": "Forces and motion",
+  "subtopic": "A-CONTEXT",
+  "difficulty": "HARD",
+  "qType": "STRUCTURED",
+  "maxMarks": 12,
+  "title": "Forces and motion: In a crash test, a car of mass 1200 kg travelling at 20 m/s is brought",
+  "text": "In a crash test, a car of mass 1200 kg travelling at 20 m/s is brought to rest in 0.15 s. The front of the car crumples. The driver's airbag is inflated by the decomposition of sodium azide: 2NaN₃ → 2Na + 3N₂. The airbag contains 65 g of sodium azide (Mr = 65). One mole of gas occupies 24 dm³ at room temperature and pressure.\n\n(a) Calculate the deceleration of the car. Give your answer to 3 significant figures. [2]\n(b) Calculate the average force on the car. Use F = m × a. [2]\n(c) Explain how crumple zones reduce injuries. [2]\n(d) Calculate the volume of nitrogen gas formed from 65 g of sodium azide. [3]\n(e) Explain why nitrogen is a suitable gas for filling an airbag. [1]\n(f) The brain is surrounded by cerebrospinal fluid inside the skull. Suggest how this fluid reduces brain injury in a collision. [2]",
+  "answer": "(a) 133 m/s²\n(b) 1.6e+05 N\n(c) Longer stopping time, smaller force\n(d) 36 dm³\n(e) Unreactive, non-toxic\n(f) Cushions the brain",
+  "markScheme": "(a) BP1 (1): a = Δv ÷ t = 20 ÷ 0.15\nBP2 (1): 133 m/s²\n(b) BP1 (1): 1200 × 133.3 (1) (ECF)\nBP2 (1): 1.6e+05 N\n(c) BP1 (1): They increase the time taken to stop\nBP2 (1): so deceleration and force on the occupants are smaller\n(d) BP1 (1): Moles NaN₃ = 65 ÷ 65 = 1.0 mol\nBP2 (1): Moles N₂ = 1.5 × 1.0 = 1.5 mol\nBP3 (1): Volume = 1.5 × 24 = 36 dm³\n(e) BP1 (1): Unreactive and non-toxic (accept: makes up most of air, harmless)\n(f) BP1 (1): It acts as a cushion / absorbs shock\nBP2 (1): spreading the force over the brain's surface",
+  "commandTerms": [
+   "Calculate",
+   "Explain",
+   "Suggest"
+  ],
+  "criterion": "A",
+  "criteria": {
+   "A": 12
+  },
+  "calculator": false,
+  "format": "A-CONTEXT",
+  "tags": [
+   "pp",
+   "A-CONTEXT"
+  ]
+ },
+ {
+  "id": "ISC-PP-017",
+  "subject": "Integrated Sciences",
+  "topic": "Energy",
+  "subtopic": "A-CONTEXT",
+  "difficulty": "MEDIUM",
+  "qType": "STRUCTURED",
+  "maxMarks": 12,
+  "title": "Energy: A mountaineer of mass 80 kg climbs 800 m vertically from base camp in ",
+  "text": "A mountaineer of mass 80 kg climbs 800 m vertically from base camp in 4.0 hours (g = 10 N/kg). At altitude the air contains fewer oxygen particles per cubic metre. In the tent she cooks on a butane stove: 2C₄H₁₀ + 13O₂ → 8CO₂ + 10H₂O. Water in her pan boils at 85 °C instead of 100 °C.\n\n(a) Describe one way the body adapts to low oxygen over several weeks at altitude. [2]\n(b) Calculate the gain in gravitational potential energy. Use E = m × g × h. [2]\n(c) Calculate the average power of the climb. Give your answer to 3 significant figures. [2]\n(d) Complete the equation: 2C₄H₁₀ + ___O₂ → 8CO₂ + ___H₂O. Write the two missing numbers. [2]\n(e) Explain why using the stove in a sealed tent is dangerous. [2]\n(f) Using the particle model, suggest why water boils at a lower temperature at altitude, and the effect on cooking time. [2]",
+  "answer": "(a) More red blood cells\n(b) 640000 J\n(c) 44.4 W\n(d) 13 and 10\n(e) Carbon monoxide poisoning\n(f) Lower pressure; slower cooking",
+  "markScheme": "(a) BP1 (1): More red blood cells are made\nBP2 (1): to carry more oxygen\n(b) BP1 (1): 80 × 10 × 800\nBP2 (1): 640000 J\n(c) BP1 (1): 640 000 ÷ (4.0 × 3600)\nBP2 (1): 44.4 W\n(d) BP1 (1): 13\nBP2 (1): 10\n(e) BP1 (1): Oxygen runs low so incomplete combustion occurs, producing carbon monoxide\nBP2 (1): Carbon monoxide is poisonous\n(f) BP1 (1): Lower air pressure means particles escape the liquid more easily\nBP2 (1): Food cooks more slowly because the water is cooler",
+  "commandTerms": [
+   "Calculate",
+   "Complete",
+   "Describe",
+   "Explain",
+   "Suggest"
+  ],
+  "criterion": "A",
+  "criteria": {
+   "A": 12
+  },
+  "calculator": false,
+  "format": "A-CONTEXT",
+  "tags": [
+   "pp",
+   "A-CONTEXT"
+  ]
+ },
+ {
+  "id": "ISC-PP-018",
+  "subject": "Integrated Sciences",
+  "topic": "Energy",
+  "subtopic": "A-CONTEXT",
+  "difficulty": "MEDIUM",
+  "qType": "STRUCTURED",
+  "maxMarks": 11,
+  "title": "Energy: A student burns a 0.80 g piece of peanut under a test tube containing ",
+  "text": "A student burns a 0.80 g piece of peanut under a test tube containing 100 g of water. The water temperature rises from 20 °C to 53 °C. The specific heat capacity of water is 4200 J/kg°C. The label on the peanut packet says it contains 25 kJ of energy per gram. Peanuts contain fats and proteins.\n\n(a) Name the instrument used to measure the temperature of the water. [1]\n(b) Calculate the energy transferred to the water. Use Q = m × c × ΔT (mass in kg). [3]\n(c) Calculate the energy per gram of peanut from the experiment, in kJ/g. [2]\n(d) The result is lower than the label. Suggest two reasons. [2]\n(e) Describe the emulsion test for fats and the positive result. [2]\n(f) State the test for carbon dioxide produced by burning. [1]",
+  "answer": "(a) Thermometer\n(b) 13860 J\n(c) 17.3 kJ/g\n(d) Heat loss, incomplete burning\n(e) Cloudy white emulsion\n(f) Limewater turns milky",
+  "markScheme": "(a) BP1 (1): Thermometer\n(b) BP1 (1): Mass 0.100 kg and ΔT = 33 °C\nBP2 (1): Q = 0.100 × 4200 × 33\nBP3 (1): 13860 J (1.39 × 10⁴ J)\n(c) BP1 (1): 13 860 ÷ 0.80 (1) (ECF)\nBP2 (1): 17.3 kJ/g\n(d) BP1 (2): Two from: heat lost to the surroundings; heat absorbed by the test tube; incomplete combustion; peanut not fully burned\n(e) BP1 (1): Shake the sample with ethanol, then add to water\nBP2 (1): A cloudy white emulsion forms\n(f) BP1 (1): Limewater turns milky / cloudy",
+  "commandTerms": [
+   "Calculate",
+   "Describe",
+   "Name",
+   "State",
+   "Suggest"
+  ],
+  "criterion": "A",
+  "criteria": {
+   "A": 11
+  },
+  "calculator": false,
+  "format": "A-CONTEXT",
+  "tags": [
+   "pp",
+   "A-CONTEXT"
+  ]
+ },
+ {
+  "id": "ISC-PP-019",
+  "subject": "Integrated Sciences",
+  "topic": "Science, health and society",
+  "subtopic": "A-CONTEXT",
+  "difficulty": "MEDIUM",
+  "qType": "STRUCTURED",
+  "maxMarks": 11,
+  "title": "Science, health and society: A hospital tests wound dressings containing silver nanoparticles with ",
+  "text": "A hospital tests wound dressings containing silver nanoparticles with a diameter of 50 nm (1 nm = 10⁻⁹ m). Silver ions, Ag⁺, kill bacteria. Doctors worry about antibiotic resistance, such as MRSA. A microscope image of one nanoparticle cluster measures 15 mm across, while the real cluster is 0.050 mm across. Silver has atomic number 47.\n\n(a) Describe how antibiotic resistance develops in a bacterial population. [3]\n(b) State the number of electrons in an Ag⁺ ion. [1]\n(c) Write 50 nm in metres, in standard form. [2]\n(d) Calculate the magnification of the microscope image. [2]\n(e) Explain why silver conducts electricity and can be hammered into shape. [2]\n(f) Suggest one environmental risk of widespread use of silver nanoparticles. [1]",
+  "answer": "(a) Natural selection\n(b) 46\n(c) 5.0 × 10⁻⁸ m\n(d) ×300\n(e) Metallic bonding\n(f) Harm to aquatic life",
+  "markScheme": "(a) BP1 (1): Random mutation produces a resistant bacterium\nBP2 (1): The antibiotic kills non-resistant bacteria; resistant ones survive and reproduce\nBP3 (1): The resistance allele is passed on so resistant bacteria become common\n(b) BP1 (1): 46\n(c) BP1 (1): 50 × 10⁻⁹\nBP2 (1): 5.0 × 10⁻⁸ m\n(d) BP1 (1): image ÷ actual = 15 ÷ 0.050\nBP2 (1): ×300\n(e) BP1 (1): Delocalised electrons move through the metal and carry charge\nBP2 (1): Layers of positive ions can slide over each other\n(f) BP1 (1): Washed into rivers, killing beneficial bacteria or aquatic organisms",
+  "commandTerms": [
+   "Calculate",
+   "Describe",
+   "Explain",
+   "State",
+   "Suggest",
+   "Write"
+  ],
+  "criterion": "A",
+  "criteria": {
+   "A": 11
+  },
+  "calculator": false,
+  "format": "A-CONTEXT",
+  "tags": [
+   "pp",
+   "A-CONTEXT"
+  ]
+ },
+ {
+  "id": "ISC-PP-020",
+  "subject": "Integrated Sciences",
+  "topic": "Scientific inquiry and measurement",
+  "subtopic": "A-CONTEXT",
+  "difficulty": "EASY",
+  "qType": "STRUCTURED",
+  "maxMarks": 12,
+  "title": "Scientific inquiry and measurement: Conservationists measure the temperature of sand around sea turtle nes",
+  "text": "Conservationists measure the temperature of sand around sea turtle nests on a beach. The sex of the hatchlings depends on nest temperature. Data: Sand temperature (°C) | Female hatchlings (%): 27 | 5; 28 | 15; 29 | 40; 30 | 70; 31 | 92; 32 | 100. In three nests at 30 °C the percentages of females were 66, 72 and 72. Eggshells are mostly calcium carbonate.\n\n(a) Identify the independent variable. [1]\n(b) Describe the trend in the data. [2]\n(c) Determine the temperature at which about 50% of hatchlings are female. [2]\n(d) Calculate the mean percentage of females for the three nests at 30 °C. [2]\n(e) Suggest why nests in dark sand are usually warmer than nests in pale sand. [2]\n(f) State the gas released when calcium carbonate reacts with an acid. [1]\n(g) Suggest how global warming could threaten the survival of the turtle population. [2]",
+  "answer": "(a) Sand temperature\n(b) Higher temperature, more females\n(c) About 29.3 °C\n(d) 70%\n(e) Dark absorbs more radiation\n(f) Carbon dioxide\n(g) Skewed sex ratio",
+  "markScheme": "(a) BP1 (1): Sand (nest) temperature\n(b) BP1 (1): As temperature increases, percentage of females increases\nBP2 (1): reaching 100% at 32 °C / increases fastest between 29 and 30 °C\n(c) BP1 (1): Between 29 °C (40%) and 30 °C (70%)\nBP2 (1): About 29.3 °C (accept 29.3 to 29.5)\n(d) BP1 (1): (66 + 72 + 72) ÷ 3\nBP2 (1): 70%\n(e) BP1 (1): Dark surfaces absorb more radiation\nBP2 (1): pale surfaces reflect more\n(f) BP1 (1): Carbon dioxide\n(g) BP1 (1): More nests become warm, producing mostly females\nBP2 (1): Too few males to fertilise eggs, so reproduction falls",
+  "commandTerms": [
+   "Calculate",
+   "Describe",
+   "Determine",
+   "Identify",
+   "State",
+   "Suggest"
+  ],
+  "criterion": "A",
+  "criteria": {
+   "A": 12
+  },
+  "calculator": false,
+  "format": "A-CONTEXT",
+  "tags": [
+   "pp",
+   "A-CONTEXT"
+  ]
+ },
+ {
+  "id": "ISC-PP-021",
+  "subject": "Integrated Sciences",
+  "topic": "Scientific inquiry and measurement",
+  "subtopic": "A-CONTEXT",
+  "difficulty": "EASY",
+  "qType": "STRUCTURED",
+  "maxMarks": 11,
+  "title": "Scientific inquiry and measurement: A student team studies a river below a sewage outfall. They time a flo",
+  "text": "A student team studies a river below a sewage outfall. They time a floating cork travelling 20.0 m in 16.0 s. A probe shows pH 5.5. Three readings of dissolved oxygen downstream were 4.2, 4.5 and 4.4 mg/dm³, compared with 9 mg/dm³ upstream. Fish numbers are lower downstream. Warm water holds less dissolved gas.\n\n(a) Calculate the speed of the river. [2]\n(b) Suggest one way to make the speed measurement more reliable. [1]\n(c) Select the best instrument to measure pH.\nA pH probe  B thermometer  C ammeter  D measuring cylinder [1]\n(d) State whether pH 5.5 is acidic, neutral or alkaline. [1]\n(e) Calculate the mean dissolved oxygen. Give your answer to 2 significant figures. [2]\n(f) Explain why dissolved oxygen is lower downstream of the sewage outfall. [3]\n(g) State why a warm summer day would reduce dissolved oxygen. [1]",
+  "answer": "(a) 1.25 m/s\n(b) Repeat and average\n(c) A\n(d) Acidic\n(e) 4.4 mg/dm³\n(f) Bacteria use oxygen\n(g) Lower solubility when warm",
+  "markScheme": "(a) BP1 (1): 20.0 ÷ 16.0\nBP2 (1): 1.25 m/s\n(b) BP1 (1): Repeat several times and calculate a mean\n(c) BP1 (1): A\n(d) BP1 (1): Acidic\n(e) BP1 (1): (4.2 + 4.5 + 4.4) ÷ 3\nBP2 (1): 4.4 mg/dm³\n(f) BP1 (1): Sewage provides food for bacteria which multiply\nBP2 (1): They use oxygen in aerobic respiration\nBP3 (1): So less oxygen remains for fish\n(g) BP1 (1): Gases are less soluble at higher temperature",
+  "commandTerms": [
+   "Calculate",
+   "Explain",
+   "Select",
+   "State",
+   "Suggest"
+  ],
+  "criterion": "A",
+  "criteria": {
+   "A": 11
+  },
+  "calculator": false,
+  "format": "A-CONTEXT",
+  "tags": [
+   "pp",
+   "A-CONTEXT"
+  ]
+ },
+ {
+  "id": "ISC-PP-022",
+  "subject": "Integrated Sciences",
+  "topic": "Earth and space",
+  "subtopic": "A-CONTEXT",
+  "difficulty": "HARD",
+  "qType": "STRUCTURED",
+  "maxMarks": 10,
+  "title": "Earth and space: An Earth-observation satellite orbits at a distance of 6771 km from th",
+  "text": "An Earth-observation satellite orbits at a distance of 6771 km from the centre of the Earth in a circular path, taking 92.4 minutes per orbit. Its images show where forests are being cleared. The satellite's solar panels contain silicon. Radio signals travel at 3.00 × 10⁸ m/s. Earth's radius is 6371 km.\n\n(a) Calculate the circumference of the orbit, in metres. Use C = 2πr. Give your answer to 3 significant figures. [2]\n(b) Convert the orbit time into seconds. [1]\n(c) Calculate the speed of the satellite. Give your answer to 3 significant figures. [2]\n(d) Explain how clearing forests affects carbon dioxide levels in the atmosphere. [2]\n(e) Silicon is in Group 4. State the number of outer electrons in a silicon atom. [1]\n(f) Calculate the time for a radio signal to travel from the satellite to a ground station directly below. Give your answer in seconds to 3 significant figures. [2]",
+  "answer": "(a) 4.25e+07 m\n(b) 5544 s\n(c) 7.67e+03 m/s\n(d) Less photosynthesis, more release\n(e) 4\n(f) 0.00133 s",
+  "markScheme": "(a) BP1 (1): 2 × π × 6.771 × 10⁶\nBP2 (1): 4.25e+07 m\n(b) BP1 (1): 5544 s\n(c) BP1 (1): speed = distance ÷ time\nBP2 (1): 7.67e+03 m/s\n(d) BP1 (1): Fewer trees so less carbon dioxide taken in by photosynthesis\nBP2 (1): Burning or decay of trees releases carbon dioxide\n(e) BP1 (1): 4\n(f) BP1 (1): Height = 6771 − 6371 = 400 km = 4.00 × 10⁵ m\nBP2 (1): t = d ÷ v = 0.00133 s",
+  "commandTerms": [
+   "Calculate",
+   "Explain",
+   "State"
+  ],
+  "criterion": "A",
+  "criteria": {
+   "A": 10
+  },
+  "calculator": false,
+  "format": "A-CONTEXT",
+  "tags": [
+   "pp",
+   "A-CONTEXT"
+  ]
+ },
+ {
+  "id": "ISC-PP-023",
+  "subject": "Integrated Sciences",
+  "topic": "Earth and space",
+  "subtopic": "A-CONTEXT",
+  "difficulty": "EASY",
+  "qType": "STRUCTURED",
+  "maxMarks": 9,
+  "title": "Earth and space: Engineers plan a greenhouse on Mars. Mars's gravitational field streng",
+  "text": "Engineers plan a greenhouse on Mars. Mars's gravitational field strength is 3.7 N/kg, compared with 10 N/kg on Earth. The Martian atmosphere is 95% carbon dioxide and very thin. Surface ice can turn straight to vapour. The red soil contains iron(III) oxide. An astronaut of mass 60 kg will work in the greenhouse.\n\n(a) State the name of the force that gives an object weight. [1]\n(b) Calculate the astronaut's weight on Mars. Use W = m × g. [2]\n(c) State the astronaut's mass on Mars. [1]\n(d) Name the process by which plants could use the carbon dioxide to make food. [1]\n(e) Name the change of state from solid ice directly to vapour. [1]\n(f) State two substances needed for iron to rust. [2]\n(g) Mars's axis is tilted by about 25°, similar to Earth's. Suggest what this causes on Mars. [1]",
+  "answer": "(a) Gravity\n(b) 222 N\n(c) 60 kg\n(d) Photosynthesis\n(e) Sublimation\n(f) Oxygen and water\n(g) Seasons",
+  "markScheme": "(a) BP1 (1): Gravity (gravitational force)\n(b) BP1 (1): 60 × 3.7\nBP2 (1): 222 N\n(c) BP1 (1): 60 kg (mass does not change)\n(d) BP1 (1): Photosynthesis\n(e) BP1 (1): Sublimation\n(f) BP1 (1): Oxygen\nBP2 (1): Water\n(g) BP1 (1): Seasons",
+  "commandTerms": [
+   "Calculate",
+   "Name",
+   "State",
+   "Suggest"
+  ],
+  "criterion": "A",
+  "criteria": {
+   "A": 9
+  },
+  "calculator": false,
+  "format": "A-CONTEXT",
+  "tags": [
+   "pp",
+   "A-CONTEXT"
+  ]
+ },
+ {
+  "id": "ISC-PP-024",
+  "subject": "Integrated Sciences",
+  "topic": "Chemical change",
+  "subtopic": "A-CONTEXT",
+  "difficulty": "MEDIUM",
+  "qType": "STRUCTURED",
+  "maxMarks": 11,
+  "title": "Chemical change: At a firework display, strontium compounds make red flames and copper ",
+  "text": "At a firework display, strontium compounds make red flames and copper compounds make blue-green flames. A spectator sees a flash and hears the bang 3.0 s later. The speed of sound in air is 340 m/s. The fireworks contain gunpowder (potassium nitrate, charcoal and sulfur) which releases sulfur dioxide gas when it burns.\n\n(a) Select the colour strontium gives in a flame test.\nA lilac  B yellow  C red  D green [1]\n(b) Strontium is in Group 2. State the charge on a strontium ion and explain how it forms. [2]\n(c) Explain how a metal ion in the flame gives out coloured light. [2]\n(d) Calculate the distance from the spectator to the firework. [2]\n(e) Explain why the flash is seen before the bang is heard. [1]\n(f) Suggest two safety precautions for people setting off fireworks. [2]\n(g) State one effect of sulfur dioxide on the respiratory system. [1]",
+  "answer": "(a) C\n(b) Sr²⁺ by losing 2 electrons\n(c) Electron transitions release light\n(d) 1020 m\n(e) Light faster than sound\n(f) Two valid precautions\n(g) Irritates airways",
+  "markScheme": "(a) BP1 (1): C\n(b) BP1 (1): 2+\nBP2 (1): The atom loses two outer electrons\n(c) BP1 (1): Electrons absorb energy and move to higher energy levels\nBP2 (1): They fall back, releasing energy as light of a specific colour\n(d) BP1 (1): 340 × 3.0\nBP2 (1): 1020 m\n(e) BP1 (1): Light travels much faster than sound\n(f) BP1 (2): Two from: wear goggles; wear gloves / flame-resistant clothing; light with a long fuse and stand back; keep spectators at a safe distance; ear protection\n(g) BP1 (1): It irritates the airways and lungs, triggering coughing or asthma attacks",
+  "commandTerms": [
+   "Calculate",
+   "Explain",
+   "Select",
+   "State",
+   "Suggest"
+  ],
+  "criterion": "A",
+  "criteria": {
+   "A": 11
+  },
+  "calculator": false,
+  "format": "A-CONTEXT",
+  "tags": [
+   "pp",
+   "A-CONTEXT"
+  ]
+ },
+ {
+  "id": "ISC-PP-025",
+  "subject": "Integrated Sciences",
+  "topic": "Chemical change",
+  "subtopic": "A-CONTEXT",
+  "difficulty": "MEDIUM",
+  "qType": "STRUCTURED",
+  "maxMarks": 12,
+  "title": "Chemical change: A recycling plant recovers metals from old batteries. Four metals reac",
+  "text": "A recycling plant recovers metals from old batteries. Four metals reacted with dilute acid as follows. Magnesium | vigorous fizzing; Zinc | steady fizzing; Iron | slow bubbles; Copper | no reaction. A battery pack contains three 3.7 V cells connected in series. Iron is added to blue copper(II) sulfate solution in the plant. Batteries contain toxic metals.\n\n(a) State the order of reactivity from most to least reactive, and name the least reactive metal. [2]\n(b) Predict whether iron will displace copper from copper(II) sulfate solution and give a reason. [2]\n(c) Write the word equation for the reaction and describe two observations. [3]\n(d) Calculate the pack voltage and the energy transferred when a current of 2.0 A flows for 30 minutes. Use E = V × I × t. [3]\n(e) Explain how toxic metals from dumped batteries could harm organisms in a food chain. [2]",
+  "answer": "(a) Mg > Zn > Fe > Cu\n(b) Yes; iron more reactive\n(c) Displacement\n(d) 11.1 V; 4e+04 J\n(e) Bioaccumulation",
+  "markScheme": "(a) BP1 (1): magnesium > zinc > iron > copper\nBP2 (1): Least reactive is copper\n(b) BP1 (1): Yes\nBP2 (1): Iron is more reactive than copper\n(c) BP1 (1): iron + copper sulfate → iron sulfate + copper\nBP2 (1): Brown / orange solid forms\nBP3 (1): Blue solution fades to pale green\n(d) BP1 (1): V = 3 × 3.7 = 11.1 V\nBP2 (1): E = 11.1 × 2.0 × 1800\nBP3 (1): 4e+04 J\n(e) BP1 (1): They leach into soil and water and are taken up by organisms\nBP2 (1): They build up in the bodies of consumers (bioaccumulate)",
+  "commandTerms": [
+   "Calculate",
+   "Describe",
+   "Explain",
+   "Predict",
+   "State"
+  ],
+  "criterion": "A",
+  "criteria": {
+   "A": 12
+  },
+  "calculator": false,
+  "format": "A-CONTEXT",
+  "tags": [
+   "pp",
+   "A-CONTEXT"
+  ]
+ },
+ {
+  "id": "ISC-PP-026",
+  "subject": "Integrated Sciences",
+  "topic": "Ecosystems and the environment",
+  "subtopic": "A-CONTEXT",
+  "difficulty": "HARD",
+  "qType": "STRUCTURED",
+  "maxMarks": 12,
+  "title": "Ecosystems and the environment: Coral reefs depend on microscopic algae that live in coral tissue, pho",
+  "text": "Coral reefs depend on microscopic algae that live in coral tissue, photosynthesising and passing sugars to the coral. When seawater warms, corals expel the algae and turn white. Carbon dioxide dissolving in seawater forms carbonic acid. In an aquarium, the pH is lowered from 8.1 to 7.1. Coral skeletons are made of calcium carbonate. A lagoon contains 1.0 × 10⁶ kg of water; specific heat capacity 4200 J/kg°C.\n\n(a) Name the type of relationship between coral and algae. [1]\n(b) Explain why corals turn white during warm periods. [2]\n(c) State how the pH change from 8.1 to 7.1 affects the acidity, giving the factor. [2]\n(d) Write a balanced symbol equation for calcium carbonate reacting with hydrochloric acid. [2]\n(e) Calculate the energy needed to raise the temperature of the lagoon water by 2.0 °C. [2]\n(f) Explain why the sea warms more slowly than land. [1]\n(g) Suggest two actions to reduce damage to coral reefs. [2]",
+  "answer": "(a) Mutualism\n(b) Algae expelled\n(c) 10 times more acidic\n(d) CaCO₃ + 2HCl → CaCl₂ + H₂O + CO₂\n(e) 8.4 × 10⁹ J\n(f) High specific heat capacity\n(g) Two valid actions",
+  "markScheme": "(a) BP1 (1): Mutualism\n(b) BP1 (1): Algae are expelled\nBP2 (1): so the coral loses its colour and its food supply\n(c) BP1 (1): More acidic\nBP2 (1): 10 times more acidic\n(d) BP1 (1): CaCO₃ + HCl → CaCl₂ + H₂O + CO₂ (formulae)\nBP2 (1): CaCO₃ + 2HCl → CaCl₂ + H₂O + CO₂ (balanced)\n(e) BP1 (1): 1.0 × 10⁶ × 4200 × 2.0\nBP2 (1): 8.4e+09 J (8.4 × 10⁹ J)\n(f) BP1 (1): Water has a high specific heat capacity\n(g) BP1 (2): Two from: reduce carbon dioxide emissions; control pollution and fertiliser run-off; marine protected areas; limit tourism / anchoring",
+  "commandTerms": [
+   "Calculate",
+   "Explain",
+   "Name",
+   "State",
+   "Suggest",
+   "Write"
+  ],
+  "criterion": "A",
+  "criteria": {
+   "A": 12
+  },
+  "calculator": false,
+  "format": "A-CONTEXT",
+  "tags": [
+   "pp",
+   "A-CONTEXT"
+  ]
+ },
+ {
+  "id": "ISC-PP-027",
+  "subject": "Integrated Sciences",
+  "topic": "Ecosystems and the environment",
+  "subtopic": "A-CONTEXT",
+  "difficulty": "MEDIUM",
+  "qType": "STRUCTURED",
+  "maxMarks": 12,
+  "title": "Ecosystems and the environment: A beekeeper notices fewer bees visiting an apple orchard after a neoni",
+  "text": "A beekeeper notices fewer bees visiting an apple orchard after a neonicotinoid pesticide is sprayed. A bee beats its wings 230 times per second and flies at 7.0 m/s to flowers 3.5 km away. Inside the hive the temperature is kept near 35 °C by the bees shivering their flight muscles. Nectar contains sugars.\n\n(a) Describe pollination. [2]\n(b) Suggest how the fall in bee numbers may affect the apple harvest. [2]\n(c) Calculate the time for one wing beat, in milliseconds, to 2 significant figures. [2]\n(d) Calculate the time for the flight to the flowers, in seconds. [2]\n(e) Describe the energy transfers when bees shiver to warm the hive. [2]\n(f) Describe the test for reducing sugars in nectar. [2]",
+  "answer": "(a) Pollen anther to stigma\n(b) Lower yield\n(c) 4.3 ms\n(d) 500 s\n(e) Chemical → kinetic → thermal\n(f) Benedict's test",
+  "markScheme": "(a) BP1 (1): Transfer of pollen from the anther\nBP2 (1): to the stigma of a flower of the same species\n(b) BP1 (1): Fewer flowers are pollinated\nBP2 (1): so fewer fruits and seeds form\n(c) BP1 (1): 1 ÷ 230\nBP2 (1): 4.3 ms\n(d) BP1 (1): 3500 ÷ 7.0\nBP2 (1): 500 s\n(e) BP1 (1): Chemical energy in sugar\nBP2 (1): to kinetic energy of muscles, then thermal energy\n(f) BP1 (1): Add Benedict's solution and heat\nBP2 (1): Blue changes to a brick-red precipitate",
+  "commandTerms": [
+   "Calculate",
+   "Describe",
+   "Explain",
+   "Suggest"
+  ],
+  "criterion": "A",
+  "criteria": {
+   "A": 12
+  },
+  "calculator": false,
+  "format": "A-CONTEXT",
+  "tags": [
+   "pp",
+   "A-CONTEXT"
+  ]
+ },
+ {
+  "id": "ISC-PP-028",
+  "subject": "Integrated Sciences",
+  "topic": "Science, health and society",
+  "subtopic": "A-CONTEXT",
+  "difficulty": "EASY",
+  "qType": "STRUCTURED",
+  "maxMarks": 9,
+  "title": "Science, health and society: A company makes shopping bags from a bioplastic made from cornstarch i",
+  "text": "A company makes shopping bags from a bioplastic made from cornstarch instead of from crude oil. A 15 g sample of the bioplastic has a volume of 12 cm³. The bioplastic can be broken down in compost. Water has a density of 1.0 g/cm³.\n\n(a) State what is meant by a polymer. [1]\n(b) Describe the test for starch and its positive result. [2]\n(c) Name the type of organism that breaks down the bioplastic in compost. [1]\n(d) Calculate the density of the bioplastic and state whether it floats on water. [3]\n(e) State one advantage of bioplastic over oil-based plastic. [1]\n(f) Suggest one disadvantage of growing crops for bioplastic. [1]",
+  "answer": "(a) Long chain of monomers\n(b) Iodine, blue-black\n(c) Decomposers\n(d) 1.25 g/cm³; sinks\n(e) Renewable or biodegradable\n(f) Competes with food",
+  "markScheme": "(a) BP1 (1): A large molecule made of many repeating small units (monomers)\n(b) BP1 (1): Add iodine solution\nBP2 (1): Turns from brown/orange to blue-black\n(c) BP1 (1): Decomposers (bacteria and fungi)\n(d) BP1 (1): 15 ÷ 12\nBP2 (1): 1.25 g/cm³\nBP3 (1): Greater than 1.0 so it sinks\n(e) BP1 (1): Renewable resource / biodegradable / reduces fossil fuel use\n(f) BP1 (1): Uses farmland needed for food / uses fertilisers and water",
+  "commandTerms": [
+   "Calculate",
+   "Describe",
+   "Name",
+   "State",
+   "Suggest"
+  ],
+  "criterion": "A",
+  "criteria": {
+   "A": 9
+  },
+  "calculator": false,
+  "format": "A-CONTEXT",
+  "tags": [
+   "pp",
+   "A-CONTEXT"
+  ]
+ },
+ {
+  "id": "ISC-PP-029",
+  "subject": "Integrated Sciences",
+  "topic": "Chemical change",
+  "subtopic": "A-CONTEXT",
+  "difficulty": "HARD",
+  "qType": "STRUCTURED",
+  "maxMarks": 12,
+  "title": "Chemical change: An antacid tablet contains 0.50 g of magnesium hydroxide, Mg(OH)₂, to ",
+  "text": "An antacid tablet contains 0.50 g of magnesium hydroxide, Mg(OH)₂, to neutralise excess stomach acid, hydrochloric acid: Mg(OH)₂ + 2HCl → MgCl₂ + 2H₂O. Stomach acid has a concentration of 0.10 mol/dm³. The enzyme pepsin works in the stomach. A doctor examines the stomach with an endoscope that uses optical fibres. Relative atomic masses: Mg = 24, O = 16, H = 1.\n\n(a) State the approximate pH of stomach acid. [1]\n(b) Explain why pepsin works in the stomach but not in the small intestine. [2]\n(c) Calculate the relative formula mass of Mg(OH)₂. [2]\n(d) Calculate the moles of Mg(OH)₂ in the tablet. Give your answer to 3 significant figures. [2]\n(e) Calculate the moles of hydrochloric acid neutralised. [1]\n(f) Calculate the volume of stomach acid neutralised, in cm³. Use volume = moles ÷ concentration. Give your answer to 3 significant figures. [2]\n(g) Light passes along the optical fibres without escaping. State the name of this effect and the condition needed. [2]",
+  "answer": "(a) pH 1-2\n(b) Optimum acidic pH\n(c) 58\n(d) 0.00862 mol\n(e) 0.0172 mol\n(f) 172 cm³\n(g) Total internal reflection",
+  "markScheme": "(a) BP1 (1): 1 to 2 (accept 1 to 3)\n(b) BP1 (1): Pepsin has an optimum acidic pH\nBP2 (1): The alkaline small intestine denatures it\n(c) BP1 (1): 24 + 2 × (16 + 1)\nBP2 (1): 58\n(d) BP1 (1): 0.50 ÷ 58\nBP2 (1): 0.00862 mol\n(e) BP1 (1): 0.0172 mol (2 × moles Mg(OH)₂) (ECF)\n(f) BP1 (1): 0.01724 ÷ 0.10 = 0.1724 dm³\nBP2 (1): 172 cm³\n(g) BP1 (1): Total internal reflection\nBP2 (1): Angle of incidence greater than the critical angle",
+  "commandTerms": [
+   "Calculate",
+   "Explain",
+   "State"
+  ],
+  "criterion": "A",
+  "criteria": {
+   "A": 12
+  },
+  "calculator": false,
+  "format": "A-CONTEXT",
+  "tags": [
+   "pp",
+   "A-CONTEXT"
+  ]
+ },
+ {
+  "id": "ISC-PP-030",
+  "subject": "Integrated Sciences",
+  "topic": "Waves, light and electricity",
+  "subtopic": "A-CONTEXT",
+  "difficulty": "EASY",
+  "qType": "STRUCTURED",
+  "maxMarks": 9,
+  "title": "Waves, light and electricity: Rangers set a camera trap with a passive infrared sensor that detects ",
+  "text": "Rangers set a camera trap with a passive infrared sensor that detects warm animals at night. The trap runs on three 1.5 V alkaline cells connected in series. The current in the circuit is 0.30 A. The wires are made of copper. Leopards, which hunt at night, have a reflective layer behind the retina.\n\n(a) State the type of radiation emitted by warm animals that the sensor detects. [1]\n(b) Select the radiation with the longest wavelength.\nA visible light  B infrared  C ultraviolet  D gamma rays [1]\n(c) State the total voltage of the three cells in series. [1]\n(d) Calculate the resistance of the circuit. Use R = V ÷ I. [2]\n(e) Explain why copper is used for the wires. [2]\n(f) Explain how the reflective layer helps a leopard see in dim light. [2]",
+  "answer": "(a) Infrared\n(b) B\n(c) 4.5 V\n(d) 15 Ω\n(e) Delocalised electrons\n(f) Reflects light back",
+  "markScheme": "(a) BP1 (1): Infrared\n(b) BP1 (1): B\n(c) BP1 (1): 4.5 V\n(d) BP1 (1): 4.5 ÷ 0.30 (1) (ECF)\nBP2 (1): 15 Ω\n(e) BP1 (1): Copper has delocalised electrons that are free to move\nBP2 (1): so it is a good conductor; it is also ductile\n(f) BP1 (1): Light not absorbed on first pass is reflected back through the retina\nBP2 (1): giving light-sensitive cells a second chance to detect it",
+  "commandTerms": [
+   "Calculate",
+   "Explain",
+   "Select",
+   "State"
+  ],
+  "criterion": "A",
+  "criteria": {
+   "A": 9
+  },
+  "calculator": false,
+  "format": "A-CONTEXT",
+  "tags": [
+   "pp",
+   "A-CONTEXT"
+  ]
+ },
+ {
+  "id": "ISC-PP-031",
+  "subject": "Integrated Sciences",
+  "topic": "Matter and the particle model",
+  "subtopic": "A-CONTEXT",
+  "difficulty": "MEDIUM",
+  "qType": "STRUCTURED",
+  "maxMarks": 11,
+  "title": "Matter and the particle model: Researchers extract chemicals from a rainforest leaf and separate them",
+  "text": "Researchers extract chemicals from a rainforest leaf and separate them by paper chromatography using ethanol as the solvent. The solvent front moved 8.0 cm from the baseline. Spot A moved 2.0 cm and spot B moved 5.6 cm. A known pure compound Q has an Rf value of 0.70. The leaf's green pigment, chlorophyll, also separates.\n\n(a) State why the baseline is drawn in pencil. [1]\n(b) Calculate the Rf value of spot A. Use Rf = distance moved by spot ÷ distance moved by solvent. [2]\n(c) Calculate the Rf value of spot B and state whether B could be compound Q. [2]\n(d) Explain why different chemicals travel different distances. [2]\n(e) State how a chromatogram shows that a substance is pure. [1]\n(f) Explain how ethanol can be separated from the extract by distillation. [2]\n(g) Name the process in which chlorophyll absorbs light in leaves. [1]",
+  "answer": "(a) Pencil does not dissolve\n(b) 0.25\n(c) 0.70; yes\n(d) Solubility and attraction\n(e) One spot\n(f) Evaporate then condense\n(g) Photosynthesis",
+  "markScheme": "(a) BP1 (1): Pencil does not dissolve / run in the solvent\n(b) BP1 (1): 2.0 ÷ 8.0\nBP2 (1): 0.25\n(c) BP1 (1): 5.6 ÷ 8.0 = 0.70\nBP2 (1): Yes, same Rf as Q\n(d) BP1 (1): They differ in solubility in the solvent\nBP2 (1): and in attraction to the paper\n(e) BP1 (1): It gives only one spot\n(f) BP1 (1): Heat to 78 °C so ethanol evaporates\nBP2 (1): Vapour is cooled in a condenser and collected as liquid; the extract stays behind\n(g) BP1 (1): Photosynthesis",
+  "commandTerms": [
+   "Calculate",
+   "Explain",
+   "Name",
+   "State"
+  ],
+  "criterion": "A",
+  "criteria": {
+   "A": 11
+  },
+  "calculator": false,
+  "format": "A-CONTEXT",
+  "tags": [
+   "pp",
+   "A-CONTEXT"
+  ]
+ },
+ {
+  "id": "ISC-PP-032",
+  "subject": "Integrated Sciences",
+  "topic": "Forces and motion",
+  "subtopic": "A-CONTEXT",
+  "difficulty": "HARD",
+  "qType": "STRUCTURED",
+  "maxMarks": 14,
+  "title": "Forces and motion: A research submersible dives to a hydrothermal vent 2500 m below the s",
+  "text": "A research submersible dives to a hydrothermal vent 2500 m below the sea surface. Seawater density is 1030 kg/m³ and g = 10 N/kg. The vent water is at 350 °C but stays liquid. Bacteria at the vent oxidise hydrogen sulfide, H₂S, for energy, and tube worms live with them. A circular window of area 0.040 m² is in the hull. The hull is made of titanium.\n\n(a) Calculate the pressure at 2500 m. Use p = ρ × g × h. Give your answer to 3 significant figures. [3]\n(b) Calculate the force on the window. Use F = p × A. [2]\n(c) Explain why the water at 350 °C does not boil. [2]\n(d) Explain why the bacteria cannot use photosynthesis. [1]\n(e) Describe the role of the bacteria in the food chain. [2]\n(f) Balance: ___H₂S + O₂ → ___S + ___H₂O. Write the three numbers. [2]\n(g) Suggest two reasons why titanium is used for the submersible hull. [2]",
+  "answer": "(a) 2.58e+07 Pa\n(b) 1.03e+06 N\n(c) High pressure raises boiling point\n(d) No light\n(e) Chemosynthetic producers\n(f) 2, 2, 2\n(g) Strong, corrosion resistant",
+  "markScheme": "(a) BP1 (1): Substitution 1030 × 10 × 2500\nBP2 (1): 25 750 000 Pa\nBP3 (1): 2.58e+07 Pa\n(b) BP1 (1): 25 750 000 × 0.040 (1) (ECF)\nBP2 (1): 1.03e+06 N\n(c) BP1 (1): Very high pressure\nBP2 (1): raises the boiling point above 350 °C\n(d) BP1 (1): No sunlight reaches this depth\n(e) BP1 (1): They are producers\nBP2 (1): They use chemical energy to make organic compounds that feed tube worms\n(f) BP1 (1): 2, 2\nBP2 (1): and 2 (1) (2H₂S + O₂ → 2S + 2H₂O)\n(g) BP1 (1): Strong enough to resist pressure\nBP2 (1): Resists corrosion by seawater / low density",
+  "commandTerms": [
+   "Calculate",
+   "Complete",
+   "Describe",
+   "Explain",
+   "Suggest"
+  ],
+  "criterion": "A",
+  "criteria": {
+   "A": 14
+  },
+  "calculator": false,
+  "format": "A-CONTEXT",
+  "tags": [
+   "pp",
+   "A-CONTEXT"
+  ]
+ },
+ {
+  "id": "ISC-PP-033",
+  "subject": "Integrated Sciences",
+  "topic": "Forces and motion",
+  "subtopic": "A-CONTEXT",
+  "difficulty": "EASY",
+  "qType": "STRUCTURED",
+  "maxMarks": 11,
+  "title": "Forces and motion: A cheetah of mass 50 kg accelerates from rest to 25 m/s in 3.0 s while",
+  "text": "A cheetah of mass 50 kg accelerates from rest to 25 m/s in 3.0 s while chasing a gazelle. Its muscles work very hard and produce lactic acid. After the chase it pants heavily. Its body temperature rises quickly.\n\n(a) Calculate the cheetah's acceleration. Use a = (v − u) ÷ t. [2]\n(b) Calculate the distance covered while accelerating, using average speed × time. [2]\n(c) Calculate the resultant force on the cheetah. Use F = m × a. Give your answer to 3 significant figures. [2]\n(d) Explain why muscles use anaerobic respiration during the sprint. [2]\n(e) State why the cheetah pants after the chase. [1]\n(f) State the colour universal indicator turns in lactic acid. [1]\n(g) Suggest why the cheetah cannot keep sprinting for long. [1]",
+  "answer": "(a) 8.33 m/s²\n(b) 37.5 m\n(c) 417 N\n(d) Oxygen supply too low\n(e) Repay oxygen debt\n(f) Red / orange\n(g) Overheating, lactic acid",
+  "markScheme": "(a) BP1 (1): 25 ÷ 3.0\nBP2 (1): 8.33 m/s²\n(b) BP1 (1): Average speed 12.5 m/s\nBP2 (1): 37.5 m\n(c) BP1 (1): 50 × 8.33\nBP2 (1): 417 N\n(d) BP1 (1): Oxygen demand is greater than supply\nBP2 (1): So glucose is partly broken down without oxygen, producing lactic acid\n(e) BP1 (1): To take in extra oxygen to break down lactic acid (repay oxygen debt) / to lose heat\n(f) BP1 (1): Red or orange (accept yellow)\n(g) BP1 (1): Overheating and lactic acid build-up / exhaustion of energy",
+  "commandTerms": [
+   "Calculate",
+   "Explain",
+   "State",
+   "Suggest"
+  ],
+  "criterion": "A",
+  "criteria": {
+   "A": 11
+  },
+  "calculator": false,
+  "format": "A-CONTEXT",
+  "tags": [
+   "pp",
+   "A-CONTEXT"
+  ]
+ },
+ {
+  "id": "ISC-PP-034",
+  "subject": "Integrated Sciences",
+  "topic": "Living systems",
+  "subtopic": "A-CONTEXT",
+  "difficulty": "HARD",
+  "qType": "STRUCTURED",
+  "maxMarks": 14,
+  "title": "Living systems: A pressurised asthma inhaler contains salbutamol and a liquid propella",
+  "text": "A pressurised asthma inhaler contains salbutamol and a liquid propellant in a 15 cm³ aluminium canister at a pressure of 600 kPa. When sprayed, the gas is released at atmospheric pressure, 100 kPa, at constant temperature. During an asthma attack, the airways narrow. Salbutamol relaxes the smooth muscle in airway walls. The canister feels cold after spraying.\n\n(a) Describe how oxygen moves from the alveoli to the blood. [3]\n(b) Explain why a person having an asthma attack becomes breathless. [2]\n(c) Calculate the volume the gas occupies at 100 kPa. Use p₁V₁ = p₂V₂. [3]\n(d) Explain, using the particle model, how a gas exerts pressure on the canister wall. [2]\n(e) Explain why the canister feels cold when it is sprayed. [2]\n(f) Explain why aluminium canisters resist corrosion. [2]",
+  "answer": "(a) Diffusion across thin walls\n(b) Less air reaches alveoli\n(c) 90 cm³\n(d) Particle collisions with wall\n(e) Evaporation cools\n(f) Oxide layer protects",
+  "markScheme": "(a) BP1 (1): Oxygen diffuses from high concentration in alveoli to low in blood\nBP2 (1): across the thin alveolar wall and capillary wall\nBP3 (1): Large surface area and rich blood supply keep the gradient steep\n(b) BP1 (1): Narrowed airways reduce the amount of air reaching the alveoli\nBP2 (1): so less oxygen enters the blood\n(c) BP1 (1): 600 × 15 = 100 × V\nBP2 (1): V = 9000 ÷ 100\nBP3 (1): 90 cm³\n(d) BP1 (1): Gas particles move randomly and collide with walls\nBP2 (1): Each collision exerts a force; many collisions give pressure\n(e) BP1 (1): Liquid propellant evaporates, taking energy from its surroundings\nBP2 (1): The canister's energy decreases so its temperature falls\n(f) BP1 (1): A thin layer of aluminium oxide forms on the surface\nBP2 (1): It is unreactive and prevents further reaction with air",
+  "commandTerms": [
+   "Calculate",
+   "Describe",
+   "Explain"
+  ],
+  "criterion": "A",
+  "criteria": {
+   "A": 14
+  },
+  "calculator": false,
+  "format": "A-CONTEXT",
+  "tags": [
+   "pp",
+   "A-CONTEXT"
+  ]
+ },
+ {
+  "id": "ISC-PP-035",
+  "subject": "Integrated Sciences",
+  "topic": "Energy",
+  "subtopic": "A-CONTEXT",
+  "difficulty": "MEDIUM",
+  "qType": "STRUCTURED",
+  "maxMarks": 11,
+  "title": "Energy: A family in a sunny region uses a solar cooker: a curved reflector of ",
+  "text": "A family in a sunny region uses a solar cooker: a curved reflector of aluminium foil focuses sunlight onto a black pot containing 1.5 kg of water at 20 °C. The water is heated to 80 °C to pasteurise it. The cooker delivers 250 W to the water. The specific heat capacity of water is 4200 J/kg°C.\n\n(a) Select the best surface for the pot to absorb thermal radiation.\nA shiny silver  B matt black  C white  D shiny black [1]\n(b) State the role of the foil reflector. [1]\n(c) Calculate the energy needed to heat the water. Use Q = m × c × ΔT. [3]\n(d) Calculate the time taken to heat the water. Use time = energy ÷ power. Give your answer to 3 significant figures. [2]\n(e) Explain how heating to 80 °C makes the water safer to drink. [2]\n(f) Explain why aluminium does not corrode quickly in air. [2]",
+  "answer": "(a) B\n(b) Reflect sunlight\n(c) 3.78e+05 J\n(d) 1.51e+03 s\n(e) Denatures pathogen proteins\n(f) Protective oxide layer",
+  "markScheme": "(a) BP1 (1): B\n(b) BP1 (1): Reflects and concentrates sunlight onto the pot\n(c) BP1 (1): Temperature change 60 °C\nBP2 (1): 1.5 × 4200 × 60\nBP3 (1): 3.78e+05 J\n(d) BP1 (1): 378 000 ÷ 250 (1) (ECF)\nBP2 (1): 1.51e+03 s\n(e) BP1 (1): Heat denatures the proteins / enzymes of pathogens\nBP2 (1): killing them\n(f) BP1 (1): It forms a thin layer of aluminium oxide\nBP2 (1): which protects the metal underneath",
+  "commandTerms": [
+   "Calculate",
+   "Explain",
+   "Select",
+   "State"
+  ],
+  "criterion": "A",
+  "criteria": {
+   "A": 11
+  },
+  "calculator": false,
+  "format": "A-CONTEXT",
+  "tags": [
+   "pp",
+   "A-CONTEXT"
+  ]
+ },
+ {
+  "id": "ISC-PP-036",
+  "subject": "Integrated Sciences",
+  "topic": "Living systems",
+  "subtopic": "A-CONTEXT",
+  "difficulty": "HARD",
+  "qType": "STRUCTURED",
+  "maxMarks": 15,
+  "title": "Living systems: A forensic team compares DNA from a crime scene with a suspect using g",
+  "text": "A forensic team compares DNA from a crime scene with a suspect using gel electrophoresis. DNA fragments, which carry a negative charge, are placed in a gel and a voltage of 100 V is applied across a tank containing a buffer solution of dissolved ions. The current is 25 mA (0.025 A) and the run lasts 45 minutes. A child's DNA pattern has bands matching each parent.\n\n(a) Name the part of a cell that contains DNA. [1]\n(b) Explain why half of a child's DNA bands match the mother and half match the father. [2]\n(c) State which electrode the DNA moves towards and explain why. [2]\n(d) Smaller fragments travel further through the gel. Explain why. [2]\n(e) Calculate the power supplied. Use P = V × I. [2]\n(f) Calculate the energy transferred in 45 minutes. Use E = P × t. [2]\n(g) Explain why a solution of dissolved ions conducts electricity. [2]\n(h) Suggest two safety precautions when using a mains-powered electrophoresis tank. [2]",
+  "answer": "(a) Nucleus\n(b) Gametes haploid\n(c) Positive electrode\n(d) Smaller move faster\n(e) 2.5 W\n(f) 6750 J\n(g) Mobile ions\n(h) Two valid precautions",
+  "markScheme": "(a) BP1 (1): Nucleus\n(b) BP1 (1): Gametes carry half the genetic material\nBP2 (1): Fertilisation combines one set from each parent\n(c) BP1 (1): Positive electrode\nBP2 (1): Opposite charges attract\n(d) BP1 (1): Smaller fragments move more easily through the pores in the gel\nBP2 (1): Larger fragments are slowed more\n(e) BP1 (1): 100 × 0.025\nBP2 (1): 2.5 W\n(f) BP1 (1): 45 × 60 = 2700 s\nBP2 (1): 6750 J\n(g) BP1 (1): Ions are charged particles\nBP2 (1): free to move in solution and carry charge\n(h) BP1 (2): Two from: switch off before touching tank; keep lid on; dry hands and bench; insulated leads; keep liquids away from sockets",
+  "commandTerms": [
+   "Calculate",
+   "Explain",
+   "Name",
+   "Suggest"
+  ],
+  "criterion": "A",
+  "criteria": {
+   "A": 15
+  },
+  "calculator": false,
+  "format": "A-CONTEXT",
+  "tags": [
+   "pp",
+   "A-CONTEXT"
+  ]
+ }
+]

@@ -1,0 +1,1413 @@
+[
+ {
+  "id": "EXT-PP-001",
+  "subject": "Extended Mathematics",
+  "topic": "Statistics and probability",
+  "subtopic": "D-REALLIFE",
+  "difficulty": "EASY",
+  "qType": "STRUCTURED",
+  "maxMarks": 15,
+  "title": "Statistics and probability: A music streaming app tracks 60 randomly chosen listeners for one week",
+  "text": "A music streaming app tracks 60 randomly chosen listeners for one week. The table shows the number of songs s each listener played.\nSongs s | 0 ≤ s < 20 | 20 ≤ s < 40 | 40 ≤ s < 60 | 60 ≤ s < 80 | 80 ≤ s < 120\nListeners | 8 | 15 | 19 | 12 | 6\n\n(a) Write down the cumulative frequencies for the five classes, in order. [2]\n(b) Calculate an estimate of the mean number of songs played per listener. [3]\n(c) Estimate how many listeners played at least 50 songs. Assume the listeners in each class are spread evenly. [2]\n(d) The app's advert says, \"Most of our listeners play more than 50 songs a week.\" Comment on this claim using your answer to part (c). [3]\n(e) The app gives a 'Super Fan' badge to the top 10% of listeners. Determine the least number of songs that could qualify for the badge. [2]\n(f) The app wants to describe a 'typical' listener. Justify whether the mean or the median class is more suitable. [3]",
+  "answer": "(a) [8, 23, 42, 54, 60]\n(b) 48.67\n(c) 27.5 (about 28)\n(d) Not supported: about 46% of listeners\n(e) 80 songs\n(f) Median class 40-60 is more typical; mean pulled up by heavy listeners",
+  "markScheme": "(a) BP1 (1): First three correct 8, 23, 42\nBP2 (1): 54 and 60\n(b) BP1 (1): Midpoints 10, 30, 50, 70, 100\nBP2 (1): Σfx = 2920\nBP3 (1): 2920 ÷ 60 = 48.67 songs\n(c) BP1 (1): Half of the 40-60 class: 9.5\nBP2 (1): 9.5 + 12 + 6 = 27.5, so about 28 listeners\n(d) BP1 (1): 27.5 ÷ 60\nBP2 (1): about 45.8%, which is less than 50%\nBP3 (1): Claim not supported by the sample\n(e) BP1 (1): 10% of 60 = 6 listeners\nBP2 (1): These 6 are exactly the 80 ≤ s < 120 class, so at least 80 songs\n(f) BP1 (1): Median class is 40 ≤ s < 60 (30th value, cumulative 23 then 42)\nBP2 (1): Mean is pulled up by the wide top class 80-120\nBP3 (1): Valid conclusion in context; accept either with reasoning",
+  "commandTerms": [
+   "Calculate",
+   "Comment",
+   "Complete",
+   "Determine",
+   "Estimate",
+   "Justify"
+  ],
+  "criterion": "D",
+  "criteria": {
+   "D": 9,
+   "C": 6
+  },
+  "calculator": false,
+  "format": "D-REALLIFE",
+  "tags": [
+   "pp",
+   "D-REALLIFE",
+   "gc:personal and cultural expression"
+  ]
+ },
+ {
+  "id": "EXT-PP-002",
+  "subject": "Extended Mathematics",
+  "topic": "Algebra",
+  "subtopic": "D-REALLIFE",
+  "difficulty": "EASY",
+  "qType": "STRUCTURED",
+  "maxMarks": 16,
+  "title": "Algebra: A music-download service offers three monthly plans. Plan P: fixed fee",
+  "text": "A music-download service offers three monthly plans. Plan P: fixed fee 5 dollars plus 0.20 dollars for each track downloaded. Plan Q: fixed fee 8 dollars plus 0.05 dollars per track. Plan R: unlimited tracks for a fixed 11 dollars. Let n be the number of tracks downloaded in a month.\n\n(a) Write down an expression for the monthly cost, in dollars, of Plan P and of Plan Q. [2]\n(b) Calculate the cost of Plan P for a month with 28 tracks. [1]\n(c) Form and solve an equation to find the value of n for which Plans P and Q cost the same. Hence state the common cost. [3]\n(d) Write and solve an inequality to find when Plan Q is cheaper than Plan P. [2]\n(e) Plan R is cheapest compared with both other plans for n greater than a certain value. Determine this value of n. [3]\n(f) In three months Mara downloads 12, 26 and 31 tracks and keeps the same plan throughout. Justify which of Plans P, Q or R is cheapest for her. [3]\n(g) Give one limitation of using these cost models to compare the plans. [2]",
+  "answer": "(a) P = 5 + 0.2n; Q = 8 + 0.05n\n(b) 10.60 dollars\n(c) n = 20, 9 dollars\n(d) n > 20\n(e) n > 60\n(f) Plan Q (27.45 dollars)\n(g) Constant price and fixed demand assumed",
+  "markScheme": "(a) BP1 (1): P = 5 + 0.2n\nBP2 (1): Q = 8 + 0.05n\n(b) BP1 (1): 5 + 0.2 × 28 = 10.60 dollars\n(c) BP1 (1): 5 + 0.2n = 8 + 0.05n\nBP2 (1): 0.15n = 3, n = 20\nBP3 (1): Cost 9 dollars\n(d) BP1 (1): 8 + 0.05n < 5 + 0.2n\nBP2 (1): n > 20\n(e) BP1 (1): R < Q: 11 < 8 + 0.05n gives n > 60\nBP2 (1): R < P: 11 < 5 + 0.2n gives n > 30\nBP3 (1): R cheapest for n > 60\n(f) BP1 (1): Total 69 tracks; P = 3 × 5 + 0.2 × 69 = 28.80\nBP2 (1): Q = 24 + 0.05 × 69 = 27.45; R = 33\nBP3 (1): Q is cheapest\n(g) BP1 (1): Assumes prices constant for every track\nBP2 (1): Ignores discounts/taxes or changes in listening habits",
+  "commandTerms": [
+   "Calculate",
+   "Comment",
+   "Determine",
+   "Justify",
+   "Solve",
+   "Write"
+  ],
+  "criterion": "D",
+  "criteria": {
+   "D": 11,
+   "C": 5
+  },
+  "calculator": false,
+  "format": "D-REALLIFE",
+  "tags": [
+   "pp",
+   "D-REALLIFE",
+   "gc:personal and cultural expression"
+  ]
+ },
+ {
+  "id": "EXT-PP-003",
+  "subject": "Extended Mathematics",
+  "topic": "Number",
+  "subtopic": "D-REALLIFE",
+  "difficulty": "EASY",
+  "qType": "STRUCTURED",
+  "maxMarks": 15,
+  "title": "Number: A lantern festival sold 5000 tickets. The standard ticket price was 42",
+  "text": "A lantern festival sold 5000 tickets. The standard ticket price was 42.00 dollars. 1500 early-bird tickets were sold at 25% off the standard price, 600 group tickets at 15% off, and the remaining tickets at the full price. The festival's costs were 160 000 dollars.\n\n(a) Calculate the price of an early-bird ticket. [1]\n(b) Show that the number of full-price tickets sold was 2900. [1]\n(c) Calculate the total income from ticket sales. [3]\n(d) Calculate the percentage of all tickets that were sold at a discount. [2]\n(e) Calculate the profit as a percentage of the costs, to 3 significant figures. [3]\n(f) The organisers' target was a profit of at least 20% of costs. Justify whether the target was met. [2]\n(g) Determine how many more full-price tickets would have been needed to reach exactly 20% profit, to the nearest whole ticket (rounded up). [3]",
+  "answer": "(a) 31.50\n(b) 2900\n(c) 190470 dollars\n(d) 42%\n(e) 19.0%\n(f) Not met\n(g) 37 tickets",
+  "markScheme": "(a) BP1 (1): 42 × 0.75 = 31.50 dollars\n(b) BP1 (1): 5000 − 1500 − 600 = 2900\n(c) BP1 (1): Early 1500 × 31.50 = 47250\nBP2 (1): Group 600 × 35.70 = 21420\nBP3 (1): Full 2900 × 42 = 121800; total 190470 dollars\n(d) BP1 (1): (1500 + 600) ÷ 5000\nBP2 (1): 42%\n(e) BP1 (1): Profit 30470\nBP2 (1): 30470 ÷ 160000 × 100\nBP3 (1): 19.0% = 19.0% (3 s.f.)\n(f) BP1 (1): 19.0% is less than 20%\nBP2 (1): Target not met\n(g) BP1 (1): Required income 1.2 × 160000 = 192000\nBP2 (1): Shortfall 1530\nBP3 (1): 1530 ÷ 42 = 36.4, so 37 tickets",
+  "commandTerms": [
+   "Calculate",
+   "Determine",
+   "Justify",
+   "Show that"
+  ],
+  "criterion": "D",
+  "criteria": {
+   "D": 13,
+   "C": 2
+  },
+  "calculator": false,
+  "format": "D-REALLIFE",
+  "tags": [
+   "pp",
+   "D-REALLIFE",
+   "gc:personal and cultural expression"
+  ]
+ },
+ {
+  "id": "EXT-PP-004",
+  "subject": "Extended Mathematics",
+  "topic": "Geometry and trigonometry",
+  "subtopic": "D-REALLIFE",
+  "difficulty": "EASY",
+  "qType": "STRUCTURED",
+  "maxMarks": 15,
+  "title": "Geometry and trigonometry: A gallery prints an enlarged poster of a painting for an exhibition on",
+  "text": "A gallery prints an enlarged poster of a painting for an exhibition on local art. The original canvas measures 90 cm by 60 cm. The poster is an enlargement with scale factor 2.5. Printing the original size costs 1.62 dollars. The poster will be framed with a flat border 6 cm wide on every side and hung in an alcove 2.4 m wide and 1.7 m high.\n\n(a) Calculate the dimensions of the poster. [2]\n(b) Determine the ratio of the area of the poster to the area of the original canvas. [3]\n(c) Printing cost is proportional to area. Calculate the cost of printing the poster, to the nearest cent. [2]\n(d) Calculate the perimeter of the outer edge of the framed poster. [3]\n(e) Justify whether the framed poster fits in the alcove. [3]\n(f) Explain why doubling the scale factor does not simply double the printing cost. [2]",
+  "answer": "(a) 225 cm by 150 cm\n(b) 6.25 : 1\n(c) 10.13 dollars\n(d) 798 cm\n(e) Yes, it fits\n(f) Cost scales with k²",
+  "markScheme": "(a) BP1 (1): 90 × 2.5 = 225 cm\nBP2 (1): 60 × 2.5 = 150 cm\n(b) BP1 (1): Original area 5400 cm²\nBP2 (1): Poster area 33750 cm²\nBP3 (1): Ratio 6.25 : 1\n(c) BP1 (1): 1.62 × 6.25\nBP2 (1): 10.13 dollars\n(d) BP1 (1): Outer width 237 cm\nBP2 (1): Outer height 162 cm\nBP3 (1): Perimeter 2(237 + 162) = 798 cm\n(e) BP1 (1): Alcove is 240 cm × 170 cm\nBP2 (1): 237 < 240 and 162 < 170\nBP3 (1): Fits with 3 cm spare width and 8 cm spare height\n(f) BP1 (1): Cost depends on area\nBP2 (1): Area scales by the square of the scale factor, so cost × 4",
+  "commandTerms": [
+   "Calculate",
+   "Determine",
+   "Explain",
+   "Justify"
+  ],
+  "criterion": "D",
+  "criteria": {
+   "D": 10,
+   "C": 5
+  },
+  "calculator": false,
+  "format": "D-REALLIFE",
+  "tags": [
+   "pp",
+   "D-REALLIFE",
+   "gc:personal and cultural expression"
+  ]
+ },
+ {
+  "id": "EXT-PP-005",
+  "subject": "Extended Mathematics",
+  "topic": "Number",
+  "subtopic": "D-REALLIFE",
+  "difficulty": "EASY",
+  "qType": "STRUCTURED",
+  "maxMarks": 15,
+  "title": "Number: A boutique in Lagos sells a hand-dyed jacket with a marked price of 12",
+  "text": "A boutique in Lagos sells a hand-dyed jacket with a marked price of 120 dollars. During a sale the price is reduced by 30%. Loyalty-card holders then receive a further 15% off the sale price. The boutique buys each jacket from the dyer for 48 dollars.\n\n(a) Calculate the sale price of the jacket. [1]\n(b) Calculate the price paid by a loyalty-card holder. [2]\n(c) Show that the two discounts together are not equivalent to a single 45% discount, and find the single equivalent percentage discount. [3]\n(d) A customer paid 63.75 dollars for a different item after only the 15% loyalty discount. Calculate the price before the discount. [2]\n(e) Calculate the percentage mark-up on cost of the boutique's marked price of 120 dollars. [2]\n(f) The manager insists on a profit of at least 40% of cost on every sale. Justify whether a loyalty-card sale of the jacket meets this rule. [3]\n(g) Two loyalty-card customers each buy one jacket in the sale, and 5% sales tax is added to the combined price. Calculate the total they pay. [2]",
+  "answer": "(a) 84 dollars\n(b) 71.40 dollars\n(c) 40.5%\n(d) 75 dollars\n(e) 150%\n(f) Yes, 48.75%\n(g) 149.94 dollars",
+  "markScheme": "(a) BP1 (1): 120 × 0.7 = 84 dollars\n(b) BP1 (1): 84 × 0.85\nBP2 (1): 71.40 dollars\n(c) BP1 (1): Multiplier 0.7 × 0.85\nBP2 (1): = 0.595\nBP3 (1): Equivalent discount 40.5%, not 45%\n(d) BP1 (1): 63.75 ÷ 0.85\nBP2 (1): 75 dollars\n(e) BP1 (1): (120 − 48) ÷ 48\nBP2 (1): 150%\n(f) BP1 (1): Profit 71.40 − 48 = 23.40\nBP2 (1): 23.40 ÷ 48 = 48.75%\nBP3 (1): 48.75% > 40% so the rule is met\n(g) BP1 (1): 2 × 71.40 = 142.80\nBP2 (1): 142.80 × 1.05 = 149.94 dollars",
+  "commandTerms": [
+   "Calculate",
+   "Justify",
+   "Show that"
+  ],
+  "criterion": "D",
+  "criteria": {
+   "D": 9,
+   "C": 6
+  },
+  "calculator": false,
+  "format": "D-REALLIFE",
+  "tags": [
+   "pp",
+   "D-REALLIFE",
+   "gc:personal and cultural expression"
+  ]
+ },
+ {
+  "id": "EXT-PP-006",
+  "subject": "Extended Mathematics",
+  "topic": "Number",
+  "subtopic": "D-REALLIFE",
+  "difficulty": "EASY",
+  "qType": "STRUCTURED",
+  "maxMarks": 15,
+  "title": "Number: The Okoye family has a monthly income of 4200 dollars. They show their",
+  "text": "The Okoye family has a monthly income of 4200 dollars. They show their budget in a pie chart with these angles: rent 150°, food 90°, transport 45°, savings 30°, other 45°. The family is saving 5000 dollars for a trip to visit relatives abroad. Fuel is 60% of the transport budget.\n\n(a) Calculate the amount spent on rent each month. [2]\n(b) Write the percentage of income spent on food. [1]\n(c) The price of fuel rises by 12%. Calculate the increase in the monthly transport cost. [3]\n(d) Calculate how many whole months of saving are needed to reach 5000 dollars at the current savings amount. [2]\n(e) The family cuts the 'other' budget by 20% and moves the money into savings. Calculate the new number of months needed. [3]\n(f) Calculate the angle for savings in a new pie chart after this change (income unchanged). [2]\n(g) The family wants to go within one year. Justify whether the change allows this. [2]",
+  "answer": "(a) 1750 dollars\n(b) 25%\n(c) 37.80 dollars\n(d) 15 months\n(e) 11 months\n(f) 39°\n(g) Yes",
+  "markScheme": "(a) BP1 (1): 150 ÷ 360 × 4200\nBP2 (1): 1750 dollars\n(b) BP1 (1): 90 ÷ 360 = 25%\n(c) BP1 (1): Transport budget 525 dollars\nBP2 (1): Fuel 315 dollars\nBP3 (1): 12% of fuel = 37.80 dollars\n(d) BP1 (1): Savings 350 dollars a month; 5000 ÷ 350 = 14.29\nBP2 (1): 15 months\n(e) BP1 (1): 20% of 525 = 105\nBP2 (1): New savings 455 dollars\nBP3 (1): 5000 ÷ 455 = 10.99, so 11 months\n(f) BP1 (1): 455 ÷ 4200 × 360\nBP2 (1): 39°\n(g) BP1 (1): 11 months ≤ 12 months\nBP2 (1): Yes, with one month spare",
+  "commandTerms": [
+   "Calculate",
+   "Justify"
+  ],
+  "criterion": "D",
+  "criteria": {
+   "D": 13,
+   "C": 2
+  },
+  "calculator": false,
+  "format": "D-REALLIFE",
+  "tags": [
+   "pp",
+   "D-REALLIFE",
+   "gc:identities and relationships"
+  ]
+ },
+ {
+  "id": "EXT-PP-007",
+  "subject": "Extended Mathematics",
+  "topic": "Number",
+  "subtopic": "D-REALLIFE",
+  "difficulty": "EASY",
+  "qType": "STRUCTURED",
+  "maxMarks": 15,
+  "title": "Number: A community kitchen cooks jollof rice for a heritage-day lunch. The fa",
+  "text": "A community kitchen cooks jollof rice for a heritage-day lunch. The family recipe serves 6 people and uses 450 g of rice, 600 ml of stock and 2 tablespoons of oil. The kitchen must serve 150 people. Rice is sold in 5 kg bags at 6.40 dollars per bag. One tablespoon of oil is 15 ml.\n\n(a) Write down the scale factor needed to change the recipe from 6 people to 150 people. [1]\n(b) Calculate the mass of rice needed, in kilograms. [2]\n(c) Calculate the volume of stock needed, in litres. [2]\n(d) Calculate the cost of the bags of rice that must be bought. [3]\n(e) A volunteer says that 8 kg of rice is enough if the standard portions are kept. Justify whether she is correct and state the greatest number of people that 8 kg would serve. [3]\n(f) The kitchen has a 1 litre bottle of oil. Calculate how much oil, in ml, is left after cooking for 150 people. [2]\n(g) Explain one reason why scaling the recipe by direct proportion may not work perfectly for a very large pot. [2]",
+  "answer": "(a) 25\n(b) 11.25 kg\n(c) 15 litres\n(d) 19.20 dollars\n(e) Not enough; 106 people\n(f) 250 ml\n(g) Cooking conditions differ",
+  "markScheme": "(a) BP1 (1): 150 ÷ 6 = 25\n(b) BP1 (1): 450 × 25 = 11250 g\nBP2 (1): 11.25 kg\n(c) BP1 (1): 600 × 25 = 15000 ml\nBP2 (1): 15 litres\n(d) BP1 (1): 11.25 ÷ 5 = 2.25 so 3 bags\nBP2 (1): 3 × 6.40\nBP3 (1): 19.20 dollars\n(e) BP1 (1): Portion is 450 ÷ 6 = 75 g\nBP2 (1): 8000 ÷ 75 = 106.7 so 106 people\nBP3 (1): 8 kg is not enough for 150 people\n(f) BP1 (1): 2 × 25 = 50 tbsp = 750 ml\nBP2 (1): 1000 − 750 = 250 ml\n(g) BP1 (1): Cooking time or heat distribution changes in a larger pot\nBP2 (1): Liquid evaporation does not scale in the same ratio",
+  "commandTerms": [
+   "Calculate",
+   "Explain",
+   "Justify",
+   "Write down"
+  ],
+  "criterion": "D",
+  "criteria": {
+   "D": 10,
+   "C": 5
+  },
+  "calculator": false,
+  "format": "D-REALLIFE",
+  "tags": [
+   "pp",
+   "D-REALLIFE",
+   "gc:personal and cultural expression"
+  ]
+ },
+ {
+  "id": "EXT-PP-008",
+  "subject": "Extended Mathematics",
+  "topic": "Algebra",
+  "subtopic": "D-REALLIFE",
+  "difficulty": "EASY",
+  "qType": "STRUCTURED",
+  "maxMarks": 15,
+  "title": "Algebra: Zara belongs to a book club that is reading a 520-page novel in transl",
+  "text": "Zara belongs to a book club that is reading a 520-page novel in translation. She has already read 96 pages. She reads 24 pages each day. The club meets in 14 days' time. Zara reads at a speed of 40 pages per hour.\n\n(a) Write down an expression for the total number of pages Zara has read after d more days. [1]\n(b) Write an inequality in d that must hold for her to have finished the novel. [1]\n(c) Solve your inequality and state the least whole number of days she needs. [2]\n(d) Zara wants to finish by the meeting in 14 days. Determine the least whole number of pages per day she must read. [3]\n(e) Calculate the time, in minutes, she needs to read 31 pages. [2]\n(f) Zara can read for at most 45 minutes each day. Justify whether she can finish in 14 days at this speed. [3]\n(g) Suggest a change to Zara's plan, with a calculation, that would let her finish in 14 days. [3]",
+  "answer": "(a) 96 + 24d\n(b) 96 + 24d ≥ 520\n(c) 18 days\n(d) 31 pages\n(e) 46.5 minutes\n(f) No, 4 pages short\n(g) Read 47 min daily",
+  "markScheme": "(a) BP1 (1): 96 + 24d\n(b) BP1 (1): 96 + 24d ≥ 520\n(c) BP1 (1): d ≥ 17.67\nBP2 (1): 18 days\n(d) BP1 (1): 96 + 14p ≥ 520\nBP2 (1): p ≥ 30.29\nBP3 (1): 31 pages per day\n(e) BP1 (1): 31 ÷ 40 = 0.775 hours\nBP2 (1): 46.5 minutes\n(f) BP1 (1): 45 min = 30 pages per day\nBP2 (1): 96 + 14 × 30 = 516\nBP3 (1): 516 < 520, so she cannot; 4 pages short\n(g) BP1 (1): Identifies change such as 5 extra minutes a day or reading extra pages today\nBP2 (1): Calculation: 31 pages needs 46.5 min so at least 47 min per day, or 4 extra pages once\nBP3 (1): Consistent with the 520-page target",
+  "commandTerms": [
+   "Calculate",
+   "Determine",
+   "Justify",
+   "Solve",
+   "Suggest",
+   "Write down"
+  ],
+  "criterion": "D",
+  "criteria": {
+   "D": 9,
+   "C": 6
+  },
+  "calculator": false,
+  "format": "D-REALLIFE",
+  "tags": [
+   "pp",
+   "D-REALLIFE",
+   "gc:identities and relationships"
+  ]
+ },
+ {
+  "id": "EXT-PP-009",
+  "subject": "Extended Mathematics",
+  "topic": "Sequences and series",
+  "subtopic": "D-REALLIFE",
+  "difficulty": "EASY",
+  "qType": "STRUCTURED",
+  "maxMarks": 15,
+  "title": "Sequences and series: A concert hall hosts a folk-music festival. Hall A has 18 rows of seat",
+  "text": "A concert hall hosts a folk-music festival. Hall A has 18 rows of seats. The first row has 14 seats and each row has 2 more seats than the row in front. Hall B has 20 rows; its first row has 12 seats and its last row has 50 seats, with the same number of extra seats in each row.\n\n(a) Write down the number of seats in rows 2 and 3 of Hall A. [1]\n(b) Find an expression, in terms of n, for the number of seats in row n of Hall A. [2]\n(c) Calculate the number of seats in the last row of Hall A. [1]\n(d) Calculate the total number of seats in Hall A. [3]\n(e) Show that the number of extra seats in each row of Hall B is also 2 and find the total number of seats in Hall B. [4]\n(f) The front 6 rows of Hall A are premium. Calculate the number of premium seats. [2]\n(g) A sold-out concert needs 580 seats. Justify which hall, if either, can be used. [2]",
+  "answer": "(a) 16, 18\n(b) 2n + 12\n(c) 48\n(d) 558\n(e) d = 2; 620\n(f) 114\n(g) Hall B only",
+  "markScheme": "(a) BP1 (1): 16 and 18\n(b) BP1 (1): u_n = 14 + 2(n − 1)\nBP2 (1): u_n = 2n + 12\n(c) BP1 (1): 2 × 18 + 12 = 48\n(d) BP1 (1): Uses S = n/2 (first + last)\nBP2 (1): 18/2 × (14 + 48)\nBP3 (1): 558 seats\n(e) BP1 (1): 50 = 12 + 19d\nBP2 (1): d = 2\nBP3 (1): 20/2 × (12 + 50)\nBP4 (1): 620 seats\n(f) BP1 (1): Row 6 has 24 seats\nBP2 (1): 6/2 × (14 + 24) = 114\n(g) BP1 (1): Hall A has 558 < 580\nBP2 (1): Hall B has 620 ≥ 580, so only Hall B",
+  "commandTerms": [
+   "Calculate",
+   "Find",
+   "Justify",
+   "Show that",
+   "Write down"
+  ],
+  "criterion": "D",
+  "criteria": {
+   "D": 13,
+   "C": 2
+  },
+  "calculator": false,
+  "format": "D-REALLIFE",
+  "tags": [
+   "pp",
+   "D-REALLIFE",
+   "gc:personal and cultural expression"
+  ]
+ },
+ {
+  "id": "EXT-PP-010",
+  "subject": "Extended Mathematics",
+  "topic": "Number",
+  "subtopic": "D-REALLIFE",
+  "difficulty": "EASY",
+  "qType": "STRUCTURED",
+  "maxMarks": 16,
+  "title": "Number: A documentary about traditional weaving was streamed 4.8 × 10⁶ times i",
+  "text": "A documentary about traditional weaving was streamed 4.8 × 10⁶ times in its first week. Each stream used on average 1.2 gigabytes (GB) of data. The studio earns 0.0035 dollars in advertising for each stream. In week 2 the number of streams was 25% higher than in week 1. The studio's server contract allows 1.0 × 10⁷ GB of data transfer in the first two weeks.\n\n(a) Calculate the total data used in week 1. Give your answer in GB in the form a × 10ᵏ. [2]\n(b) Convert your answer to terabytes (1 TB = 1000 GB), in standard form. [1]\n(c) Calculate the advertising income from week 1, in standard form. [2]\n(d) Calculate the advertising income from week 2, in standard form. [2]\n(e) Calculate the number of streams in week 2, in standard form. [2]\n(f) The studio advertises \"over 10 million streams in two weeks\". Justify whether this is true. [2]\n(g) Determine by how much the data used in the two weeks exceeds the server contract. Give your answer in standard form to 3 significant figures. [3]\n(h) Explain why standard form is a useful way to present figures like these in a report. [2]",
+  "answer": "(a) 5.76 × 10⁶ GB\n(b) 5.76 × 10³ TB\n(c) 1.68 × 10⁴ dollars\n(d) 2.1 × 10⁴ dollars\n(e) 6.0 × 10⁶\n(f) True: 1.08 × 10⁷\n(g) 2.96 × 10⁶ GB\n(h) Compact and easy to compare",
+  "markScheme": "(a) BP1 (1): 4.8 × 10⁶ × 1.2\nBP2 (1): 5.76 × 10⁶ GB\n(b) BP1 (1): 5.76 × 10³ TB\n(c) BP1 (1): 4.8 × 10⁶ × 0.0035\nBP2 (1): 1.68 × 10⁴ dollars\n(d) BP1 (1): 6.0 × 10⁶ × 0.0035\nBP2 (1): 2.1 × 10⁴ dollars\n(e) BP1 (1): 4.8 × 10⁶ × 1.25\nBP2 (1): 6.0 × 10⁶\n(f) BP1 (1): Total 1.08 × 10⁷\nBP2 (1): This is more than 10⁷, so true\n(g) BP1 (1): 1.08 × 10⁷ × 1.2 = 1.296 × 10⁷ GB\nBP2 (1): 1.296 × 10⁷ − 1.0 × 10⁷\nBP3 (1): 2.96 × 10⁶ GB (3 s.f.)\n(h) BP1 (1): Handles very large numbers compactly\nBP2 (1): Makes it easy to compare sizes by the power of 10 / avoids counting zeros",
+  "commandTerms": [
+   "Calculate",
+   "Determine",
+   "Explain",
+   "Justify"
+  ],
+  "criterion": "D",
+  "criteria": {
+   "D": 12,
+   "C": 4
+  },
+  "calculator": false,
+  "format": "D-REALLIFE",
+  "tags": [
+   "pp",
+   "D-REALLIFE",
+   "gc:personal and cultural expression"
+  ]
+ },
+ {
+  "id": "EXT-PP-011",
+  "subject": "Extended Mathematics",
+  "topic": "Functions and graphs",
+  "subtopic": "D-REALLIFE",
+  "difficulty": "EASY",
+  "qType": "STRUCTURED",
+  "maxMarks": 15,
+  "title": "Functions and graphs: A running club member records a 75-minute training run on a distance-t",
+  "text": "A running club member records a 75-minute training run on a distance-time graph. Section 1: from 0 to 30 minutes she runs at a constant speed and covers 5.4 km. Section 2: from 30 to 45 minutes she stops to stretch (the graph is horizontal). Section 3: from 45 to 75 minutes she runs at a constant speed and covers a further 6.6 km.\n\n(a) Calculate her speed in section 1, in km/h. [2]\n(b) Calculate her speed in section 3, in km/h. [2]\n(c) Calculate her average speed for the whole 75 minutes, including the stop. [3]\n(d) Calculate her average speed while she was actually running. [2]\n(e) Let d be the distance in km and t the time in minutes (45 ≤ t ≤ 75). Find an equation for d in terms of t in section 3. [3]\n(f) The coach's target is an overall average speed of at least 10 km/h. Justify whether the run met the target and find the longest stop that would still have met it. [3]",
+  "answer": "(a) 10.8 km/h\n(b) 13.2 km/h\n(c) 9.6 km/h\n(d) 12 km/h\n(e) d = 0.22t − 4.5\n(f) Not met; stop at most 12 min",
+  "markScheme": "(a) BP1 (1): 5.4 ÷ 0.5\nBP2 (1): 10.8 km/h\n(b) BP1 (1): 6.6 ÷ 0.5\nBP2 (1): 13.2 km/h\n(c) BP1 (1): Total distance 12 km\nBP2 (1): Total time 1.25 h\nBP3 (1): 9.6 km/h\n(d) BP1 (1): Running time 60 min = 1 h\nBP2 (1): 12 km/h\n(e) BP1 (1): Gradient 6.6 ÷ 30 = 0.22 km/min\nBP2 (1): d = 5.4 + 0.22(t − 45)\nBP3 (1): Simplified d = 0.22t − 4.5\n(f) BP1 (1): 9.6 < 10 so not met\nBP2 (1): 12 ÷ 10 = 1.2 h = 72 min in total\nBP3 (1): Stop would need to be at most 12 minutes",
+  "commandTerms": [
+   "Calculate",
+   "Find",
+   "Justify"
+  ],
+  "criterion": "D",
+  "criteria": {
+   "D": 12,
+   "C": 3
+  },
+  "calculator": false,
+  "format": "D-REALLIFE",
+  "tags": [
+   "pp",
+   "D-REALLIFE",
+   "gc:personal and cultural expression"
+  ]
+ },
+ {
+  "id": "EXT-PP-012",
+  "subject": "Extended Mathematics",
+  "topic": "Statistics and probability",
+  "subtopic": "D-REALLIFE",
+  "difficulty": "EASY",
+  "qType": "STRUCTURED",
+  "maxMarks": 16,
+  "title": "Statistics and probability: A translation app for language learners is tested on 400 sentences. La",
+  "text": "A translation app for language learners is tested on 400 sentences. Language | Sentences tested | Translated correctly\nSpanish | 150 | 138\nSwahili | 120 | 102\nKorean | 130 | 91\nOne tested sentence is chosen at random.\n\n(a) Complete the number of incorrectly translated sentences for each language and in total. [2]\n(b) Find the probability that the chosen sentence was translated correctly. [2]\n(c) Find the probability that the sentence is Swahili and was translated incorrectly. [2]\n(d) Given that the sentence was translated incorrectly, find the probability that it was Korean. [3]\n(e) The app translates 2500 sentences a day. Estimate how many it translates incorrectly, using the test results. [2]\n(f) The company says its app is \"more than 85% accurate\". Justify whether the test data support this claim. [3]\n(g) Comment on one reason why a test of 400 sentences may not represent all use of the app. [2]",
+  "answer": "(a) 12, 18, 39; 69\n(b) 0.8275\n(c) 0.045\n(d) 0.565\n(e) 431\n(f) Not supported\n(g) Sample not representative",
+  "markScheme": "(a) BP1 (1): Spanish 12, Swahili 18, Korean 39\nBP2 (1): Total 69\n(b) BP1 (1): 331 ÷ 400\nBP2 (1): 0.8275\n(c) BP1 (1): 18 ÷ 400\nBP2 (1): 0.045\n(d) BP1 (1): Incorrect total 69\nBP2 (1): 39 out of 69\nBP3 (1): 0.565\n(e) BP1 (1): 69 ÷ 400 × 2500\nBP2 (1): About 431 sentences\n(f) BP1 (1): Overall accuracy 82.75%\nBP2 (1): 82.75% < 85%\nBP3 (1): Only Spanish (92%) and Swahili (85%, not above) are at or near; claim not supported overall\n(g) BP1 (1): Sample may not match real use, e.g. sentence length, slang\nBP2 (1): Small sample for languages with many dialects",
+  "commandTerms": [
+   "Calculate",
+   "Comment",
+   "Complete",
+   "Estimate",
+   "Justify"
+  ],
+  "criterion": "D",
+  "criteria": {
+   "D": 11,
+   "C": 5
+  },
+  "calculator": false,
+  "format": "D-REALLIFE",
+  "tags": [
+   "pp",
+   "D-REALLIFE",
+   "gc:personal and cultural expression"
+  ]
+ },
+ {
+  "id": "EXT-PP-013",
+  "subject": "Extended Mathematics",
+  "topic": "Statistics and probability",
+  "subtopic": "D-REALLIFE",
+  "difficulty": "EASY",
+  "qType": "STRUCTURED",
+  "maxMarks": 15,
+  "title": "Statistics and probability: A swimming club is choosing one swimmer for a 100 m freestyle relay an",
+  "text": "A swimming club is choosing one swimmer for a 100 m freestyle relay and records two swimmers' times, in seconds, from nine training races.\nSwimmer A | 62.4 | 61.8 | 63.0 | 62.1 | 61.5 | 62.7 | 62.4 | 61.9 | 62.2\nSwimmer B | 60.9 | 63.8 | 61.2 | 62.9 | 60.5 | 64.1 | 61.0 | 63.5 | 62.3\nThe coach uses the quartile method that excludes the median from each half when n is odd.\n\n(a) Calculate the mean time for each swimmer, to 2 decimal places. [2]\n(b) Write down the median time for each swimmer. [2]\n(c) Calculate the range for each swimmer. [2]\n(d) Calculate the interquartile range for each swimmer. [3]\n(e) Compare the two swimmers' performances using a measure of average and a measure of spread. [3]\n(f) The relay needs a reliable time. Justify which swimmer the coach should choose. [3]",
+  "answer": "(a) A 62.22, B 62.24\n(b) A 62.2, B 62.3\n(c) A 1.5, B 3.6\n(d) A 0.70, B 2.70\n(e) Similar average; A far more consistent\n(f) Swimmer A",
+  "markScheme": "(a) BP1 (1): Mean A = 62.22 s\nBP2 (1): Mean B = 62.24 s\n(b) BP1 (1): Ordered A: median 62.2 s\nBP2 (1): Ordered B: median 62.3 s\n(c) BP1 (1): A: 63.0 − 61.5 = 1.5 s\nBP2 (1): B: 64.1 − 60.5 = 3.6 s\n(d) BP1 (1): A: Q1 = 61.85, Q3 = 62.55\nBP2 (1): B: Q1 = 60.95, Q3 = 63.65\nBP3 (1): IQR A = 0.70 s, IQR B = 2.70 s\n(e) BP1 (1): Averages are very similar (means 62.22 and 62.24)\nBP2 (1): A has the smaller range and IQR, so is more consistent\nBP3 (1): B's times vary much more from race to race\n(f) BP1 (1): Chooses Swimmer A\nBP2 (1): Uses spread: A's IQR/range much smaller\nBP3 (1): Mentions similar average so no speed is lost / B's best 60.5 s but worst 64.1 s",
+  "commandTerms": [
+   "Calculate",
+   "Compare",
+   "Justify",
+   "State"
+  ],
+  "criterion": "D",
+  "criteria": {
+   "D": 9,
+   "C": 6
+  },
+  "calculator": false,
+  "format": "D-REALLIFE",
+  "tags": [
+   "pp",
+   "D-REALLIFE",
+   "gc:identities and relationships"
+  ]
+ },
+ {
+  "id": "EXT-PP-014",
+  "subject": "Extended Mathematics",
+  "topic": "Geometry and trigonometry",
+  "subtopic": "D-REALLIFE",
+  "difficulty": "EASY",
+  "qType": "STRUCTURED",
+  "maxMarks": 17,
+  "title": "Geometry and trigonometry: A collector plays a vinyl record of traditional folk songs. The record",
+  "text": "A collector plays a vinyl record of traditional folk songs. The record is a circle of radius 15 cm and spins at 33⅓ revolutions per minute. The grooves run from radius 14.5 cm (outer) to radius 6 cm (inner). One side plays for 22 minutes. The record is kept in a square sleeve of side 31 cm.\n\n(a) Calculate the number of revolutions during one 22-minute side, to the nearest whole number. [2]\n(b) Calculate the circumference of the outer groove, to 3 significant figures. [2]\n(c) Calculate the speed, in cm/s, of a point on the outer groove, to 3 significant figures. [3]\n(d) Calculate the speed of a point on the inner groove, to 3 significant figures. [2]\n(e) Explain why the outer groove moves faster than the inner groove although the record turns at one fixed rate. [2]\n(f) Calculate the area of the record's grooved region, to 3 significant figures. [3]\n(g) A shop claims the record covers more than three quarters of its sleeve's area. Justify whether this is correct. [3]",
+  "answer": "(a) 733\n(b) 91.1 cm\n(c) 50.6 cm/s\n(d) 20.9 cm/s\n(e) Larger radius, longer path\n(f) 547 cm²\n(g) No, 73.6%",
+  "markScheme": "(a) BP1 (1): 33⅓ × 22\nBP2 (1): 733 revolutions\n(b) BP1 (1): 2π × 14.5\nBP2 (1): 91.1 cm (3 s.f. 91.1)\n(c) BP1 (1): 33⅓ rev/min = 0.5556 rev/s\nBP2 (1): Speed = 0.5556 × 91.11\nBP3 (1): 50.6 cm/s\n(d) BP1 (1): Circumference 37.70 cm\nBP2 (1): 20.9 cm/s\n(e) BP1 (1): Same time per revolution\nBP2 (1): Outer groove travels a longer circumference in that time / speed proportional to radius\n(f) BP1 (1): π × 14.5² − π × 6²\nBP2 (1): π × (210.25 − 36)\nBP3 (1): 547 cm²\n(g) BP1 (1): Record area π × 15² = 706.9 cm²\nBP2 (1): Sleeve area 961 cm²; fraction 0.736\nBP3 (1): 73.6% < 75%, claim is not correct",
+  "commandTerms": [
+   "Calculate",
+   "Explain",
+   "Justify"
+  ],
+  "criterion": "D",
+  "criteria": {
+   "D": 12,
+   "C": 5
+  },
+  "calculator": false,
+  "format": "D-REALLIFE",
+  "tags": [
+   "pp",
+   "D-REALLIFE",
+   "gc:personal and cultural expression"
+  ]
+ },
+ {
+  "id": "EXT-PP-015",
+  "subject": "Extended Mathematics",
+  "topic": "Algebra",
+  "subtopic": "D-REALLIFE",
+  "difficulty": "EASY",
+  "qType": "STRUCTURED",
+  "maxMarks": 15,
+  "title": "Algebra: A learner uses a language app to master a list of 600 Swahili words. I",
+  "text": "A learner uses a language app to master a list of 600 Swahili words. If she learns w new words each day, the number of days d needed is given by d = 600 ÷ w.\nWords per day w | 10 | 15 | 20 | 25 | 30 | 40\nDays d | 60 | 40 | 30 | 24 | ? | 15\nShe leaves for a trip to Tanzania in 36 days.\n\n(a) Find the missing value in the table. [1]\n(b) Calculate the number of days needed if she learns 12 words each day, and if she learns 8 words each day. [2]\n(c) Describe how the number of days changes as the number of words per day increases, and name the type of variation. [2]\n(d) Determine the least whole number of words per day she must learn to finish in 36 days. [3]\n(e) She only studies on 6 days of every 7. Calculate the number of whole study days available in 36 calendar days and the least whole number of words per study day to finish. [3]\n(f) Justify whether 17 words per day is realistic for her if she can memorise at most 15 words in a session and does two sessions a day. [2]\n(g) Explain one weakness of the model d = 600 ÷ w. [2]",
+  "answer": "(a) 20 days\n(b) 50 days; 75 days\n(c) Inverse variation\n(d) 17 words\n(e) 20 words\n(f) Realistic\n(g) Ignores forgetting",
+  "markScheme": "(a) BP1 (1): 600 ÷ 30 = 20\n(b) BP1 (1): 600 ÷ 12 = 50 days\nBP2 (1): 600 ÷ 8 = 75 days\n(c) BP1 (1): As w increases, d decreases\nBP2 (1): Inverse proportion (w × d constant at 600)\n(d) BP1 (1): 600 ÷ w ≤ 36\nBP2 (1): w ≥ 16.67\nBP3 (1): 17 words per day\n(e) BP1 (1): 36 ÷ 7 × 6 = 30.86 so 30 study days\nBP2 (1): 600 ÷ 30 = 20\nBP3 (1): 20 words per study day\n(f) BP1 (1): Two sessions give up to 30 words a day\nBP2 (1): 17 ≤ 30 so realistic, but 20 needed on study days is also within 30\n(g) BP1 (1): Assumes every day has the same number of new words\nBP2 (1): Ignores revision time / forgetting of earlier words",
+  "commandTerms": [
+   "Calculate",
+   "Complete",
+   "Describe",
+   "Determine",
+   "Explain",
+   "Justify"
+  ],
+  "criterion": "D",
+  "criteria": {
+   "D": 9,
+   "C": 6
+  },
+  "calculator": false,
+  "format": "D-REALLIFE",
+  "tags": [
+   "pp",
+   "D-REALLIFE",
+   "gc:personal and cultural expression"
+  ]
+ },
+ {
+  "id": "EXT-PP-016",
+  "subject": "Extended Mathematics",
+  "topic": "Functions and graphs",
+  "subtopic": "D-REALLIFE",
+  "difficulty": "MEDIUM",
+  "qType": "STRUCTURED",
+  "maxMarks": 17,
+  "title": "Functions and graphs: A language-learning app models how much of a new vocabulary list a lea",
+  "text": "A language-learning app models how much of a new vocabulary list a learner still remembers t days after studying it, without any review. Model A (typical learner): R = 100 × 0.85ᵗ. Model B (learner using the app's memory cards): R = 100 × 0.92ᵗ. In both, R is the percentage remembered.\n\n(a) Use Model A to find R when t = 0 and when t = 3, to 3 significant figures. [2]\n(b) Use Model A to find the percentage remembered after 7 days, to 3 significant figures. [1]\n(c) Find, to 2 significant figures, after how many days Model A predicts that a learner remembers less than 50%. [3]\n(d) Show that Model B predicts the learner using memory cards remembers more after 7 days than Model A. [2]\n(e) Determine how many days longer Model B takes than Model A to fall to 50%, to 1 decimal place. [2]\n(f) State the value that R approaches as t becomes very large and explain what this means for the learner. [2]\n(g) The app sends a review reminder when a learner's remembered percentage in Model A would fall below 60%. Justify the whole number of days after which the reminder should be sent. [3]\n(h) Comment on one limitation of using Model A for every learner. [2]",
+  "answer": "(a) 100; 61.4\n(b) 32.1%\n(c) 4.3 days\n(d) 55.8% > 32.1%\n(e) 4.0 days\n(f) Approaches 0\n(g) After 3 days\n(h) Not all learners the same",
+  "markScheme": "(a) BP1 (1): t = 0: R = 100\nBP2 (1): t = 3: R = 61.4%\n(b) BP1 (1): 32.1%\n(c) BP1 (1): 0.85ᵗ = 0.5\nBP2 (1): t = ln 0.5 ÷ ln 0.85\nBP3 (1): t = 4.3 days, so after about 4.3 days\n(d) BP1 (1): Model B: R = 55.8%\nBP2 (1): 55.8% > 32.1%\n(e) BP1 (1): Model B: t = 8.31 days\nBP2 (1): Difference 4.0 days\n(f) BP1 (1): R approaches 0\nBP2 (1): The model never predicts exactly 0%: some memory remains/forgetting slows\n(g) BP1 (1): 0.85ᵗ = 0.6 gives t = 3.14\nBP2 (1): Reminder must be before 60% is lost, so after 3 days\nBP3 (1): R(3) = 61.4% ≥ 60% but R(4) = 52.2% < 60%\n(h) BP1 (1): Individual differences, word difficulty, study method\nBP2 (1): Model assumes constant decay rate per day",
+  "commandTerms": [
+   "Calculate",
+   "Comment",
+   "Determine",
+   "Explain",
+   "Justify",
+   "Show that",
+   "Solve"
+  ],
+  "criterion": "D",
+  "criteria": {
+   "D": 10,
+   "C": 7
+  },
+  "calculator": false,
+  "format": "D-REALLIFE",
+  "tags": [
+   "pp",
+   "D-REALLIFE",
+   "gc:personal and cultural expression"
+  ]
+ },
+ {
+  "id": "EXT-PP-017",
+  "subject": "Extended Mathematics",
+  "topic": "Statistics and probability",
+  "subtopic": "D-REALLIFE",
+  "difficulty": "MEDIUM",
+  "qType": "STRUCTURED",
+  "maxMarks": 16,
+  "title": "Statistics and probability: A netball club has two training sessions a week, on Tuesday and Thursd",
+  "text": "A netball club has two training sessions a week, on Tuesday and Thursday. The probability that a member attends Tuesday is 0.8. If a member attends Tuesday, the probability they attend Thursday is 0.9. If a member does not attend Tuesday, the probability they attend Thursday is 0.5. The club has 40 members.\n\n(a) Complete a probability tree diagram: state the probability of not attending Tuesday, and of not attending Thursday after attending Tuesday. [2]\n(b) Find the probability that a member attends both sessions. [1]\n(c) Find the probability that a member attends exactly one session. [3]\n(d) Find the probability that a member attends at least one session. [2]\n(e) Estimate how many of the 40 members attend both sessions. [2]\n(f) A member is known to have attended Thursday. Find the probability that they also attended Tuesday. [3]\n(g) The coach says attending Thursday is independent of attending Tuesday. Justify whether this is true. [3]",
+  "answer": "(a) 0.2; 0.1\n(b) 0.72\n(c) 0.18\n(d) 0.9\n(e) 29\n(f) 0.878\n(g) Not independent",
+  "markScheme": "(a) BP1 (1): 0.2\nBP2 (1): 0.1\n(b) BP1 (1): 0.8 × 0.9 = 0.72\n(c) BP1 (1): Tue only 0.8 × 0.1 = 0.08\nBP2 (1): Thu only 0.2 × 0.5 = 0.10\nBP3 (1): 0.18\n(d) BP1 (1): 1 − 0.2 × 0.5\nBP2 (1): 0.9\n(e) BP1 (1): 40 × 0.72\nBP2 (1): 28.8, about 29 members\n(f) BP1 (1): P(Thursday) = 0.72 + 0.10 = 0.82\nBP2 (1): 0.72 ÷ 0.82\nBP3 (1): 0.878\n(g) BP1 (1): P(Thu) = 0.82\nBP2 (1): P(Thu | Tue) = 0.9\nBP3 (1): 0.9 ≠ 0.82, so not independent",
+  "commandTerms": [
+   "Calculate",
+   "Complete",
+   "Estimate",
+   "Justify"
+  ],
+  "criterion": "D",
+  "criteria": {
+   "D": 13,
+   "C": 3
+  },
+  "calculator": false,
+  "format": "D-REALLIFE",
+  "tags": [
+   "pp",
+   "D-REALLIFE",
+   "gc:identities and relationships"
+  ]
+ },
+ {
+  "id": "EXT-PP-018",
+  "subject": "Extended Mathematics",
+  "topic": "Sequences and series",
+  "subtopic": "D-REALLIFE",
+  "difficulty": "MEDIUM",
+  "qType": "STRUCTURED",
+  "maxMarks": 16,
+  "title": "Sequences and series: A fashion creator has 1200 followers on a video platform. Her follower",
+  "text": "A fashion creator has 1200 followers on a video platform. Her follower count grows by 6% each week. A second creator, who focuses on traditional dress, starts with 2000 followers and gains 45 new followers each week.\n\n(a) Calculate the first creator's followers after 1 week and after 2 weeks. [2]\n(b) Write an expression for the first creator's followers after n weeks. [1]\n(c) Calculate her followers after 12 weeks, to the nearest whole number. [2]\n(d) Calculate the percentage increase in her followers over the first 12 weeks, to 3 significant figures. [2]\n(e) Determine the number of whole weeks until the first creator has at least 3000 followers. [3]\n(f) Find the first week in which the first creator has more followers than the second creator. [3]\n(g) Justify which model, geometric or arithmetic, is more likely to predict follower counts well over three years. [3]",
+  "answer": "(a) 1272; 1348\n(b) 1200 × 1.06ⁿ\n(c) 2415\n(d) 101%\n(e) 16 weeks\n(f) week 14\n(g) Neither fits long term",
+  "markScheme": "(a) BP1 (1): 1272\nBP2 (1): 1348.32, so about 1348\n(b) BP1 (1): 1200 × 1.06ⁿ\n(c) BP1 (1): 1200 × 1.06¹²\nBP2 (1): 2415\n(d) BP1 (1): (2415 − 1200) ÷ 1200\nBP2 (1): 101%\n(e) BP1 (1): 1200 × 1.06ⁿ ≥ 3000\nBP2 (1): n ≥ 15.73\nBP3 (1): 16 weeks\n(f) BP1 (1): Second: 2000 + 45n\nBP2 (1): n = 13: 2560 vs 2585\nBP3 (1): n = 14: 2713 > 2630; week 14\n(g) BP1 (1): Chooses either model with reasoning\nBP2 (1): Exponential growth of 6% a week becomes unrealistic (over 3 years it predicts millions)\nBP3 (1): Neither is perfect: growth likely slows as the audience saturates",
+  "commandTerms": [
+   "Calculate",
+   "Determine",
+   "Justify",
+   "Write down"
+  ],
+  "criterion": "D",
+  "criteria": {
+   "D": 13,
+   "C": 3
+  },
+  "calculator": false,
+  "format": "D-REALLIFE",
+  "tags": [
+   "pp",
+   "D-REALLIFE",
+   "gc:personal and cultural expression"
+  ]
+ },
+ {
+  "id": "EXT-PP-019",
+  "subject": "Extended Mathematics",
+  "topic": "Statistics and probability",
+  "subtopic": "D-REALLIFE",
+  "difficulty": "MEDIUM",
+  "qType": "STRUCTURED",
+  "maxMarks": 15,
+  "title": "Statistics and probability: Two Year 10 classes of 32 students took the same Spanish vocabulary te",
+  "text": "Two Year 10 classes of 32 students took the same Spanish vocabulary test out of 30. The five-number summaries are:\nClass P | min 8 | Q1 14 | median 18 | Q3 23 | max 30\nClass Q | min 4 | Q1 15 | median 19 | Q3 21 | max 28\nAn outlier is a value more than 1.5 × IQR below Q1 or above Q3.\n\n(a) Find the interquartile range of each class. [2]\n(b) Find the range of each class. [1]\n(c) Use the outlier rule to decide whether Class Q's lowest mark of 4 is an outlier. Show the lower fence. [3]\n(d) Estimate the number of students in Class P who scored more than 23. [1]\n(e) Compare the middle 50% of the marks in the two classes. [3]\n(f) The teacher will give a prize for the class that performed more consistently. Justify the class she should choose, and say what effect the outlier has on your answer. [3]\n(g) Explain why a teacher should use the median rather than the mean to describe Class Q's typical mark. [2]",
+  "answer": "(a) P 9; Q 6\n(b) 22; 24\n(c) Yes, outlier\n(d) 8\n(e) Q higher, more consistent\n(f) Class Q\n(g) Median resistant to outliers",
+  "markScheme": "(a) BP1 (1): P: 23 − 14 = 9\nBP2 (1): Q: 21 − 15 = 6\n(b) BP1 (1): P 22, Q 24\n(c) BP1 (1): 1.5 × 6 = 9\nBP2 (1): Lower fence 15 − 9 = 6\nBP3 (1): 4 < 6, so it is an outlier\n(d) BP1 (1): One quarter of 32 = 8\n(e) BP1 (1): Class Q has the higher median 19 vs 18\nBP2 (1): Class Q's IQR is smaller\nBP3 (1): So Class Q's middle half is higher and more consistent\n(f) BP1 (1): Class Q by IQR\nBP2 (1): Range of Q (24) is larger than P (22) because of the outlier\nBP3 (1): IQR is unaffected by the outlier, so a better measure here\n(g) BP1 (1): Mean is affected by the outlier 4\nBP2 (1): Median is resistant to extreme values",
+  "commandTerms": [
+   "Calculate",
+   "Compare",
+   "Determine",
+   "Estimate",
+   "Explain",
+   "Justify"
+  ],
+  "criterion": "C",
+  "criteria": {
+   "D": 7,
+   "C": 8
+  },
+  "calculator": false,
+  "format": "D-REALLIFE",
+  "tags": [
+   "pp",
+   "D-REALLIFE",
+   "gc:personal and cultural expression"
+  ]
+ },
+ {
+  "id": "EXT-PP-020",
+  "subject": "Extended Mathematics",
+  "topic": "Geometry and trigonometry",
+  "subtopic": "D-REALLIFE",
+  "difficulty": "MEDIUM",
+  "qType": "STRUCTURED",
+  "maxMarks": 15,
+  "title": "Geometry and trigonometry: Students paint a mural of a local dance tradition on a wall panel. The",
+  "text": "Students paint a mural of a local dance tradition on a wall panel. The panel is a rectangle 4.8 m wide and 2.5 m high, with a semicircle of diameter 4.8 m on top. Paint covers 8 m² per litre for one coat and two coats are needed. Paint is sold in 1 litre tins at 13.50 dollars and 2.5 litre tins at 28.90 dollars. A decorative trim will run round the whole outline of the panel.\n\n(a) Calculate the area of the rectangular part. [1]\n(b) Calculate the area of the semicircle, to 3 significant figures. [2]\n(c) Calculate the total area of the panel, to 3 significant figures. [1]\n(d) Calculate the volume of paint needed for two coats, to 3 significant figures. [2]\n(e) Justify the cheapest combination of tins that gives at least this volume of paint. Compare at least three combinations. [4]\n(f) Calculate the length of trim needed to go along the two vertical sides and the curved top (not the base), to 3 significant figures. [3]\n(g) The students draw a scale plan of the panel at 1 : 20. Calculate the width and height of the rectangular part on the plan, in cm. [2]",
+  "answer": "(a) 12 m²\n(b) 9.05 m²\n(c) 21 m²\n(d) 5.26 L\n(e) 69.40 dollars\n(f) 12.5 m\n(g) 24 cm by 12.5 cm",
+  "markScheme": "(a) BP1 (1): 4.8 × 2.5 = 12 m²\n(b) BP1 (1): ½ × π × 2.4²\nBP2 (1): 9.05 m²\n(c) BP1 (1): 21 m²\n(d) BP1 (1): 21.05 × 2\nBP2 (1): ÷ 8 = 5.26 L\n(e) BP1 (1): Needs at least 5.26 L\nBP2 (1): Compares three valid combinations with costs, e.g. 3 × 2.5 L = 86.70; 2 × 2.5 L + 1 L = 71.30\nBP3 (1): 3 × 1 L + 1 × 2.5 L = 5.5 L costs 69.40\nBP4 (1): Cheapest 69.40 dollars with 1 × 2.5 L and 3 × 1 L\n(f) BP1 (1): Two vertical sides 5.0 m\nBP2 (1): Arc π × 2.4 = 7.54 m\nBP3 (1): Total 12.5 m\n(g) BP1 (1): 480 ÷ 20 = 24 cm\nBP2 (1): 250 ÷ 20 = 12.5 cm",
+  "commandTerms": [
+   "Calculate",
+   "Justify"
+  ],
+  "criterion": "D",
+  "criteria": {
+   "D": 11,
+   "C": 4
+  },
+  "calculator": false,
+  "format": "D-REALLIFE",
+  "tags": [
+   "pp",
+   "D-REALLIFE",
+   "gc:personal and cultural expression"
+  ]
+ },
+ {
+  "id": "EXT-PP-021",
+  "subject": "Extended Mathematics",
+  "topic": "Statistics and probability",
+  "subtopic": "D-REALLIFE",
+  "difficulty": "MEDIUM",
+  "qType": "STRUCTURED",
+  "maxMarks": 16,
+  "title": "Statistics and probability: A youth football academy records the weekly practice hours x outside t",
+  "text": "A youth football academy records the weekly practice hours x outside team training and the score y (out of 100) in a skills test for eight players.\nx | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9\ny | 41 | 47 | 50 | 58 | 61 | 68 | 70 | 79\nA line of best fit calculated from the data is y = 5.2x + 30.6.\n\n(a) Calculate the mean of x and the mean of y. [2]\n(b) Show that the line of best fit passes close to the point (mean x, mean y). [2]\n(c) Interpret the gradient 5.2 in the context of the academy. [2]\n(d) Use the line to predict the test score of a player who practises for 7 hours, and find the residual for the player in the table with x = 7. [2]\n(e) Estimate the weekly practice hours needed for a score of 70, to 1 decimal place. [2]\n(f) A parent uses the line to predict the score for 20 hours of weekly practice. Comment on the reliability of this prediction. [3]\n(g) The academy claims that more practice causes higher test scores. Justify whether the data prove this. [3]",
+  "answer": "(a) 5.5; 59.25\n(b) 59.2 ≈ 59.25\n(c) 5.2 points per hour\n(d) 67.0; residual +1\n(e) 7.6 hours\n(f) Unreliable extrapolation\n(g) Not proved",
+  "markScheme": "(a) BP1 (1): Mean x = 5.5\nBP2 (1): Mean y = 59.25\n(b) BP1 (1): 5.2 × 5.5 + 30.6\nBP2 (1): = 59.2, which is within 0.05 of 59.25\n(c) BP1 (1): Each extra hour of weekly practice\nBP2 (1): is associated with about 5.2 more points in the skills test\n(d) BP1 (1): 5.2 × 7 + 30.6 = 67.0\nBP2 (1): Residual 68 − 67 = +1\n(e) BP1 (1): 5.2x + 30.6 = 70\nBP2 (1): x = 7.6 hours\n(f) BP1 (1): Prediction 5.2 × 20 + 30.6 = 134.6\nBP2 (1): This is more than the maximum score of 100\nBP3 (1): Extrapolation far beyond the data (2 to 9 hours) is unreliable\n(g) BP1 (1): Strong positive correlation in the data\nBP2 (1): Correlation does not prove causation\nBP3 (1): Other factors such as age, talent or sleep may affect both; only eight players",
+  "commandTerms": [
+   "Calculate",
+   "Comment",
+   "Interpret",
+   "Justify",
+   "Show that"
+  ],
+  "criterion": "D",
+  "criteria": {
+   "D": 8,
+   "C": 8
+  },
+  "calculator": false,
+  "format": "D-REALLIFE",
+  "tags": [
+   "pp",
+   "D-REALLIFE",
+   "gc:identities and relationships"
+  ]
+ },
+ {
+  "id": "EXT-PP-022",
+  "subject": "Extended Mathematics",
+  "topic": "Algebra",
+  "subtopic": "D-REALLIFE",
+  "difficulty": "MEDIUM",
+  "qType": "STRUCTURED",
+  "maxMarks": 16,
+  "title": "Algebra: A family is decorating a hall for a wedding celebration. A florist quo",
+  "text": "A family is decorating a hall for a wedding celebration. A florist quotes: 4 table centrepieces and 6 garlands cost 138 dollars; 6 table centrepieces and 3 garlands cost 129 dollars. Let c be the price of one centrepiece and g the price of one garland, both in dollars. The florist gives a 12% discount on orders above 250 dollars before discount.\n\n(a) Write two equations for c and g. [2]\n(b) Solve the equations to find c and g. [4]\n(c) Calculate the cost, before discount, of 10 centrepieces and 12 garlands. [1]\n(d) Calculate the cost of this order after the 12% discount. [2]\n(e) The family's budget is 250 dollars. Justify whether they can afford 10 centrepieces and 12 garlands. [2]\n(f) With 10 centrepieces, find the greatest number of garlands they can buy within 250 dollars after the 12% discount. [3]\n(g) The two equations are drawn as straight lines on one graph. State what the point of intersection represents in this context. [2]",
+  "answer": "(a) 4c + 6g = 138; 6c + 3g = 129\n(b) c = 15, g = 13\n(c) 306\n(d) 269.28\n(e) No\n(f) 10 garlands\n(g) c = 15, g = 13",
+  "markScheme": "(a) BP1 (1): 4c + 6g = 138\nBP2 (1): 6c + 3g = 129\n(b) BP1 (1): Eliminates one variable, e.g. doubling the second: 12c + 6g = 258\nBP2 (1): 8c = 120\nBP3 (1): c = 15\nBP4 (1): g = 13\n(c) BP1 (1): 150 + 156 = 306 dollars\n(d) BP1 (1): 306 × 0.88\nBP2 (1): 269.28 dollars\n(e) BP1 (1): 269.28 > 250\nBP2 (1): Cannot afford it; 19.28 dollars over\n(f) BP1 (1): Before-discount cost allowed 250 ÷ 0.88 = 284.09\nBP2 (1): 284.09 − 150 = 134.09, ÷ 13 = 10.3\nBP3 (1): 10 garlands\n(g) BP1 (1): The point (15, 13)\nBP2 (1): Prices at which both quotes are correct at the same time",
+  "commandTerms": [
+   "Calculate",
+   "Determine",
+   "Interpret",
+   "Justify",
+   "Solve",
+   "Write down"
+  ],
+  "criterion": "D",
+  "criteria": {
+   "D": 12,
+   "C": 4
+  },
+  "calculator": false,
+  "format": "D-REALLIFE",
+  "tags": [
+   "pp",
+   "D-REALLIFE",
+   "gc:identities and relationships"
+  ]
+ },
+ {
+  "id": "EXT-PP-023",
+  "subject": "Extended Mathematics",
+  "topic": "Algebra",
+  "subtopic": "D-REALLIFE",
+  "difficulty": "MEDIUM",
+  "qType": "STRUCTURED",
+  "maxMarks": 15,
+  "title": "Algebra: A street musician plays x hours a week at a market and y hours a week ",
+  "text": "A street musician plays x hours a week at a market and y hours a week at a train station. At the market she earns 18 dollars per hour and at the station 25 dollars per hour. Her licence rules: she plays at most 20 hours in total, at least 6 hours at the market, and at most 12 hours at the station. She also pays 15 dollars a week for a permit.\n\n(a) Write three inequalities, other than x ≥ 0 and y ≥ 0, that describe her rules. [3]\n(b) Write an expression for her weekly earnings E before the permit. [1]\n(c) The feasible region has four vertices when y ≥ 0. List the vertices and calculate E at each. [5]\n(d) State the hours at each location that give her maximum earnings, and the maximum. [1]\n(e) Calculate her maximum weekly profit after the permit. [1]\n(f) She considers playing all 20 hours at the market because it is closer to home. Justify whether this earns more. [2]\n(g) Comment on one reason why her real earnings may differ from this model. [2]",
+  "answer": "(a) x + y ≤ 20; x ≥ 6; y ≤ 12\n(b) E = 18x + 25y\n(c) (6,0)=108; (20,0)=360; (8,12)=444; (6,12)=408\n(d) 8 h and 12 h; 444 dollars\n(e) 429 dollars\n(f) Earns less\n(g) Earnings vary",
+  "markScheme": "(a) BP1 (1): x + y ≤ 20\nBP2 (1): x ≥ 6\nBP3 (1): y ≤ 12\n(b) BP1 (1): E = 18x + 25y\n(c) BP1 (2): Vertices (6, 0), (20, 0), (8, 12), (6, 12)\nBP2 (1): E = 108 at (6, 0)\nBP3 (1): E = 360 at (20, 0) and 444 at (8, 12)\nBP4 (1): E = 408 at (6, 12)\n(d) BP1 (1): 8 hours at the market, 12 at the station, 444 dollars\n(e) BP1 (1): 444 − 15 = 429 dollars\n(f) BP1 (1): 20 hours at the market earn 360 dollars\nBP2 (1): 360 < 444, so it earns less\n(g) BP1 (1): Tips vary by crowd, weather or day\nBP2 (1): Model assumes a fixed hourly rate",
+  "commandTerms": [
+   "Calculate",
+   "Comment",
+   "Determine",
+   "Justify",
+   "State",
+   "Write down"
+  ],
+  "criterion": "D",
+  "criteria": {
+   "D": 11,
+   "C": 4
+  },
+  "calculator": false,
+  "format": "D-REALLIFE",
+  "tags": [
+   "pp",
+   "D-REALLIFE",
+   "gc:personal and cultural expression"
+  ]
+ },
+ {
+  "id": "EXT-PP-024",
+  "subject": "Extended Mathematics",
+  "topic": "Number",
+  "subtopic": "D-REALLIFE",
+  "difficulty": "MEDIUM",
+  "qType": "STRUCTURED",
+  "maxMarks": 16,
+  "title": "Number: A community choir has raised 8500 dollars for a trip to an internation",
+  "text": "A community choir has raised 8500 dollars for a trip to an international choral festival. Account A pays 3.2% compound interest per year. Account B pays 3.6% simple interest per year. The trip costs 10 000 dollars in total and will take place when the account reaches that amount. Inflation is 2.5% per year.\n\n(a) Calculate the balance in Account A after 1 year. [1]\n(b) Calculate the balance in Account A after 5 years, to the nearest dollar. [2]\n(c) Calculate the interest earned in Account A over the 5 years. [1]\n(d) Find the least whole number of years for Account A to reach 10 000 dollars. [3]\n(e) Calculate the balance in Account B after 5 years and after 10 years. [3]\n(f) Justify which account the choir should choose if the trip is in 5 years, and which if it is in 10 years. [3]\n(g) Account A's balance after 5 years is worth less in real terms because of inflation. Calculate its value in today's money, to the nearest dollar. [3]",
+  "answer": "(a) 8772\n(b) 9950\n(c) 1450\n(d) 6 years\n(e) 10030; 11560\n(f) B for 5 years; A for 10 years\n(g) 8794",
+  "markScheme": "(a) BP1 (1): 8500 × 1.032 = 8772 dollars\n(b) BP1 (1): 8500 × 1.032⁵\nBP2 (1): 9950 dollars\n(c) BP1 (1): 9950 − 8500 = 1450 dollars\n(d) BP1 (1): 8500 × 1.032ⁿ ≥ 10000\nBP2 (1): n = 5: 9950; n = 6: 10268\nBP3 (1): 6 years\n(e) BP1 (1): Simple interest 8500 × 0.036 = 306 per year\nBP2 (1): 5 years: 10030\nBP3 (1): 10 years: 11560\n(f) BP1 (1): 5 years: B (10030) > A (9950)\nBP2 (1): 10 years: A (11647) > B (11560)\nBP3 (1): Compound interest overtakes simple interest over time, so choice depends on the date\n(g) BP1 (1): Divides by 1.025⁵\nBP2 (1): 9950 ÷ 1.1314\nBP3 (1): 8794 dollars",
+  "commandTerms": [
+   "Calculate",
+   "Determine",
+   "Justify"
+  ],
+  "criterion": "D",
+  "criteria": {
+   "D": 13,
+   "C": 3
+  },
+  "calculator": false,
+  "format": "D-REALLIFE",
+  "tags": [
+   "pp",
+   "D-REALLIFE",
+   "gc:personal and cultural expression"
+  ]
+ },
+ {
+  "id": "EXT-PP-025",
+  "subject": "Extended Mathematics",
+  "topic": "Functions and graphs",
+  "subtopic": "D-REALLIFE",
+  "difficulty": "MEDIUM",
+  "qType": "STRUCTURED",
+  "maxMarks": 17,
+  "title": "Functions and graphs: A town's skate club designs a bowl for its new park. The cross-section",
+  "text": "A town's skate club designs a bowl for its new park. The cross-section of the bowl is modelled by y = 0.125x² − x for 0 ≤ x ≤ 8, where x is the horizontal distance in metres from the left edge and y is the height in metres relative to ground level (negative y is below ground).\nx | 0 | 2 | 4 | 6 | 8\ny | ? | ? | ? | ? | ?\nThe club's safety rule says that the average gradient between any two points 1 m apart horizontally must not exceed 0.8 in size.\n\n(a) Complete the table of values. [2]\n(b) State the equation of the line of symmetry of the bowl and the greatest depth below ground. [2]\n(c) A skater is 1.5 m below ground level. Solve 0.125x² − x = −1.5 to find the possible values of x. [3]\n(d) Find the width of the bowl at a depth of 1 m below ground, to 3 significant figures. [3]\n(e) Calculate the average gradient of the bowl between x = 0 and x = 1. [2]\n(f) Justify whether the design meets the club's safety rule between x = 0 and x = 1. [3]\n(g) Suggest how the equation could be changed so the bowl meets the rule, and explain why. [2]",
+  "answer": "(a) 0, −1.5, −2, −1.5, 0\n(b) x = 4; 2 m\n(c) x = 2 or 6\n(d) 5.66 m\n(e) −0.875\n(f) Does not meet rule\n(g) Make the bowl wider",
+  "markScheme": "(a) BP1 (1): 0 and −1.5\nBP2 (1): −2, −1.5 and 0\n(b) BP1 (1): x = 4\nBP2 (1): 2 m\n(c) BP1 (1): x² − 8x + 12 = 0\nBP2 (1): (x − 2)(x − 6) = 0\nBP3 (1): x = 2 or x = 6\n(d) BP1 (1): x² − 8x + 8 = 0\nBP2 (1): x = 4 ± 2√2, i.e. 1.17 and 6.83\nBP3 (1): Width 5.66 m\n(e) BP1 (1): y(1) = −0.875\nBP2 (1): Gradient −0.875\n(f) BP1 (1): Size of gradient 0.875\nBP2 (1): 0.875 > 0.8\nBP3 (1): Fails the rule near the edges; slope is steepest there\n(g) BP1 (1): Reduce the coefficient of x² or make the bowl wider\nBP2 (1): This makes the sides less steep",
+  "commandTerms": [
+   "Calculate",
+   "Complete",
+   "Justify",
+   "Solve",
+   "State",
+   "Suggest"
+  ],
+  "criterion": "D",
+  "criteria": {
+   "D": 12,
+   "C": 5
+  },
+  "calculator": false,
+  "format": "D-REALLIFE",
+  "tags": [
+   "pp",
+   "D-REALLIFE",
+   "gc:personal and cultural expression"
+  ]
+ },
+ {
+  "id": "EXT-PP-026",
+  "subject": "Extended Mathematics",
+  "topic": "Statistics and probability",
+  "subtopic": "D-REALLIFE",
+  "difficulty": "MEDIUM",
+  "qType": "STRUCTURED",
+  "maxMarks": 16,
+  "title": "Statistics and probability: At an archery club, an archer's arrow scores 10 for the bullseye, 7 fo",
+  "text": "At an archery club, an archer's arrow scores 10 for the bullseye, 7 for the inner ring, 4 for the outer ring and 0 for a miss. For one arrow the probabilities are: bullseye 0.15, inner ring 0.35, outer ring 0.30. The arrows are independent. A round has 12 arrows and the archer needs a total of at least 60 to qualify for a regional competition.\n\n(a) Find the probability that an arrow misses. [1]\n(b) Calculate the expected score for one arrow. [3]\n(c) Find the probability that three arrows in a row are all bullseyes. [2]\n(d) Find the probability that at least one of three arrows is a bullseye. [2]\n(e) Find the probability that the first two arrows score exactly 14 points in total. [3]\n(f) Use the expected score per arrow to justify whether the archer should be expected to qualify. [3]\n(g) Comment on one limitation of assuming the arrows are independent with fixed probabilities. [2]",
+  "answer": "(a) 0.2\n(b) 5.15\n(c) 0.003375\n(d) 0.3859\n(e) 0.09\n(f) Expected, narrowly\n(g) Conditions change",
+  "markScheme": "(a) BP1 (1): 1 − 0.80 = 0.2\n(b) BP1 (1): 10 × 0.15 = 1.5 and 7 × 0.35 = 2.45\nBP2 (1): 4 × 0.30 = 1.2\nBP3 (1): Expected score 5.15\n(c) BP1 (1): 0.15³\nBP2 (1): 0.003375\n(d) BP1 (1): 1 − 0.85³\nBP2 (1): 0.3859\n(e) BP1 (1): 10 + 4 or 4 + 10\nBP2 (1): 2 × 0.15 × 0.30\nBP3 (1): 0.09\n(f) BP1 (1): Expected for 12 arrows 12 × 5.15 = 61.8\nBP2 (1): 61.8 ≥ 60\nBP3 (1): Expected to qualify, but only narrowly, so not certain\n(g) BP1 (1): Fatigue, wind or confidence change performance during a round\nBP2 (1): Probabilities may vary from arrow to arrow",
+  "commandTerms": [
+   "Calculate",
+   "Comment",
+   "Justify"
+  ],
+  "criterion": "D",
+  "criteria": {
+   "D": 11,
+   "C": 5
+  },
+  "calculator": false,
+  "format": "D-REALLIFE",
+  "tags": [
+   "pp",
+   "D-REALLIFE",
+   "gc:identities and relationships"
+  ]
+ },
+ {
+  "id": "EXT-PP-027",
+  "subject": "Extended Mathematics",
+  "topic": "Algebra",
+  "subtopic": "D-REALLIFE",
+  "difficulty": "MEDIUM",
+  "qType": "STRUCTURED",
+  "maxMarks": 16,
+  "title": "Algebra: A social media manager rates how well a post connects with followers u",
+  "text": "A social media manager rates how well a post connects with followers using the engagement score E = 100(L + 2C + 3S) ÷ F, where L is the number of likes, C the number of comments, S the number of shares and F the number of followers. She is promoting a youth theatre group's page.\n\n(a) A post has L = 420, C = 65, S = 30 and F = 5200. Calculate E, to 2 decimal places. [2]\n(b) Rearrange the formula to make L the subject. [3]\n(c) A target is E = 15 with F = 5200, C = 70 and S = 40. Calculate the number of likes needed. [2]\n(d) Rearrange the formula to make F the subject. [2]\n(e) A post has L = 300, C = 40 and S = 20. Find the greatest number of followers the page can have for the post to reach E ≥ 10. [2]\n(f) Explain, using the formula, why E falls when the number of followers grows but likes, comments and shares stay the same. [2]\n(g) Justify whether E is a fair way to compare a page with 800 followers to one with 50 000 followers. [3]",
+  "answer": "(a) 12.31\n(b) L = EF/100 − 2C − 3S\n(c) 520\n(d) F = 100(L + 2C + 3S) ÷ E\n(e) 4400\n(f) E inversely proportional to F\n(g) Fair for rate, not reach",
+  "markScheme": "(a) BP1 (1): L + 2C + 3S = 420 + 130 + 90 = 640\nBP2 (1): E = 12.31\n(b) BP1 (1): EF = 100(L + 2C + 3S)\nBP2 (1): EF/100 − 2C − 3S = L\nBP3 (1): L = EF/100 − 2C − 3S\n(c) BP1 (1): L = 15 × 5200 ÷ 100 − 140 − 120\nBP2 (1): L = 520\n(d) BP1 (1): F × E = 100(L + 2C + 3S)\nBP2 (1): F = 100(L + 2C + 3S) ÷ E\n(e) BP1 (1): L + 2C + 3S = 440, F ≤ 100 × 440 ÷ 10\nBP2 (1): F ≤ 4400\n(f) BP1 (1): F is in the denominator\nBP2 (1): Dividing by a larger F gives a smaller E (inverse relationship)\n(g) BP1 (1): Percentage-style measure adjusts for page size\nBP2 (1): Small pages often have close-knit audiences so higher E, large pages reach more people in total\nBP3 (1): Conclusion: fair for rate, not for total reach",
+  "commandTerms": [
+   "Calculate",
+   "Explain",
+   "Justify",
+   "Rearrange"
+  ],
+  "criterion": "D",
+  "criteria": {
+   "D": 11,
+   "C": 5
+  },
+  "calculator": false,
+  "format": "D-REALLIFE",
+  "tags": [
+   "pp",
+   "D-REALLIFE",
+   "gc:personal and cultural expression"
+  ]
+ },
+ {
+  "id": "EXT-PP-028",
+  "subject": "Extended Mathematics",
+  "topic": "Functions and graphs",
+  "subtopic": "D-REALLIFE",
+  "difficulty": "MEDIUM",
+  "qType": "STRUCTURED",
+  "maxMarks": 18,
+  "title": "Functions and graphs: A family's electricity bill C dollars for u units (kWh) in a month use",
+  "text": "A family's electricity bill C dollars for u units (kWh) in a month uses a tiered tariff: a fixed charge of 12 dollars, plus 0.14 dollars per unit for the first 200 units, 0.20 dollars per unit for the next 300 units (units 201 to 500) and 0.28 dollars per unit for every unit above 500. A rival company offers a flat rate of 0.21 dollars per unit with no fixed charge.\n\n(a) Calculate the bill for 150 units. [2]\n(b) Calculate the bill for 420 units. [3]\n(c) Calculate the bill for 650 units. [3]\n(d) Show that, for 200 < u ≤ 500, the bill is C = 0.2u. [2]\n(e) One month's bill was 96 dollars. Find the number of units used. [2]\n(f) Justify which company is cheaper for a family that normally uses between 300 and 450 units a month. [3]\n(g) Find the number of units above 500 at which the two companies charge the same, to the nearest unit. [3]",
+  "answer": "(a) 33.00\n(b) 84.00\n(c) 142.00\n(d) C = 0.2u\n(e) 480\n(f) Tiered tariff\n(g) 571 units",
+  "markScheme": "(a) BP1 (1): 12 + 0.14 × 150\nBP2 (1): 33.00 dollars\n(b) BP1 (1): First 200 units cost 28\nBP2 (1): Next 220 units cost 44\nBP3 (1): 12 + 28 + 44 = 84.00 dollars\n(c) BP1 (1): 12 + 28 + 60\nBP2 (1): 150 units at 0.28 = 42\nBP3 (1): 142.00 dollars\n(d) BP1 (1): C = 12 + 28 + 0.2(u − 200)\nBP2 (1): = 40 + 0.2u − 40 = 0.2u\n(e) BP1 (1): 0.2u = 96\nBP2 (1): u = 480\n(f) BP1 (1): Tiered: C = 0.2u\nBP2 (1): Rival: 0.21u, which is greater for every u > 0\nBP3 (1): So the tiered tariff is cheaper in this range\n(g) BP1 (1): Tiered for u > 500: C = 0.28u − 40\nBP2 (1): 0.28u − 40 = 0.21u\nBP3 (1): u = 571.4, so 571 units",
+  "commandTerms": [
+   "Calculate",
+   "Justify",
+   "Show that"
+  ],
+  "criterion": "D",
+  "criteria": {
+   "D": 15,
+   "C": 3
+  },
+  "calculator": false,
+  "format": "D-REALLIFE",
+  "tags": [
+   "pp",
+   "D-REALLIFE",
+   "gc:identities and relationships"
+  ]
+ },
+ {
+  "id": "EXT-PP-029",
+  "subject": "Extended Mathematics",
+  "topic": "Algebra",
+  "subtopic": "D-REALLIFE",
+  "difficulty": "MEDIUM",
+  "qType": "STRUCTURED",
+  "maxMarks": 17,
+  "title": "Algebra: A student sells hand-made beaded bracelets at a cultural fair. The sta",
+  "text": "A student sells hand-made beaded bracelets at a cultural fair. The stall costs 240 dollars to hire and each bracelet costs 6.50 dollars to make. She sells each bracelet for 15.50 dollars. Let n be the number of bracelets made and sold.\n\n(a) Write expressions for the total cost C and the total income R, in dollars. [2]\n(b) Find the least whole number of bracelets she must sell to make a profit. [3]\n(c) Calculate her profit if she sells 80 bracelets. [2]\n(d) She wants a profit of at least 600 dollars. Find the least whole number of bracelets she must sell. [3]\n(e) She considers lowering the price to 12 dollars. Find the least whole number she must then sell to make a profit. [2]\n(f) She expects to sell 60 at 15.50 dollars or 100 at 12 dollars. Justify which price gives the greater profit and comment on the risk. [3]\n(g) Comment on one limitation of the cost and income model. [2]",
+  "answer": "(a) C = 240 + 6.5n; R = 15.5n\n(b) 27\n(c) 480 dollars\n(d) 94\n(e) 44\n(f) 12 dollars gives 310 vs 300\n(g) Assumes all sold",
+  "markScheme": "(a) BP1 (1): C = 240 + 6.5n\nBP2 (1): R = 15.5n\n(b) BP1 (1): 15.5n > 240 + 6.5n\nBP2 (1): 9n > 240, n > 26.67\nBP3 (1): 27 bracelets\n(c) BP1 (1): Income 1240, cost 760\nBP2 (1): Profit 480 dollars\n(d) BP1 (1): 9n − 240 ≥ 600\nBP2 (1): n ≥ 93.33\nBP3 (1): 94 bracelets\n(e) BP1 (1): 5.5n > 240 gives n > 43.6\nBP2 (1): 44 bracelets\n(f) BP1 (1): Profit at 15.50: 60 × 9 − 240 = 300\nBP2 (1): Profit at 12: 100 × 5.5 − 240 = 310\nBP3 (1): 12 dollars is slightly higher but depends on selling 100; a small gain for a larger risk\n(g) BP1 (1): Assumes every bracelet made is sold\nBP2 (1): Ignores her time and unexpected costs",
+  "commandTerms": [
+   "Calculate",
+   "Comment",
+   "Justify",
+   "Solve",
+   "Write down"
+  ],
+  "criterion": "D",
+  "criteria": {
+   "D": 12,
+   "C": 5
+  },
+  "calculator": false,
+  "format": "D-REALLIFE",
+  "tags": [
+   "pp",
+   "D-REALLIFE",
+   "gc:personal and cultural expression"
+  ]
+ },
+ {
+  "id": "EXT-PP-030",
+  "subject": "Extended Mathematics",
+  "topic": "Statistics and probability",
+  "subtopic": "D-REALLIFE",
+  "difficulty": "MEDIUM",
+  "qType": "STRUCTURED",
+  "maxMarks": 16,
+  "title": "Statistics and probability: A cricket club has two teams. The 11 players in the first team scored ",
+  "text": "A cricket club has two teams. The 11 players in the first team scored these season totals of runs: 12, 18, 25, 28, 30, 33, 36, 40, 44, 50, 58. The 14 players in the second team had a mean season total of 21.5 runs. The captain wants to compare the teams.\n\n(a) Calculate the mean number of runs for the first team. [2]\n(b) State the median and the range for the first team. [2]\n(c) Calculate the total runs for the second team and the mean for all 25 players. [3]\n(d) Explain why the mean for all 25 players is not (34 + 21.5) ÷ 2. [2]\n(e) A new player with a season total of 52 runs joins the second team. Find the new mean for that team, to 2 decimal places. [2]\n(f) The captain says the first team is twice as good as the second team. Comment using the means. [3]\n(g) The 58 in the first team is replaced by 100. Justify whether the mean or the median is more affected. [2]",
+  "answer": "(a) 34\n(b) 33; 46\n(c) 301; 27\n(d) Weighted mean needed\n(e) 23.53\n(f) Not twice\n(g) Mean more affected",
+  "markScheme": "(a) BP1 (1): Sum 374\nBP2 (1): 374 ÷ 11 = 34 runs\n(b) BP1 (1): Median 33\nBP2 (1): Range 58 − 12 = 46\n(c) BP1 (1): 14 × 21.5 = 301\nBP2 (1): 374 + 301 = 675\nBP3 (1): 675 ÷ 25 = 27\n(d) BP1 (1): (34 + 21.5) ÷ 2 = 27.75\nBP2 (1): The teams have different numbers of players, so a weighted mean is needed\n(e) BP1 (1): (301 + 52) ÷ 15\nBP2 (1): 23.53\n(f) BP1 (1): Ratio 34 ÷ 21.5\nBP2 (1): = 1.58\nBP3 (1): Not twice; first team about 58% higher, and mean is only one measure of quality\n(g) BP1 (1): Mean becomes 416 ÷ 11 = 37.8, the median stays 33\nBP2 (1): Mean is more affected by an extreme value",
+  "commandTerms": [
+   "Calculate",
+   "Comment",
+   "Explain",
+   "Justify",
+   "State"
+  ],
+  "criterion": "D",
+  "criteria": {
+   "D": 9,
+   "C": 7
+  },
+  "calculator": false,
+  "format": "D-REALLIFE",
+  "tags": [
+   "pp",
+   "D-REALLIFE",
+   "gc:identities and relationships"
+  ]
+ },
+ {
+  "id": "EXT-PP-031",
+  "subject": "Extended Mathematics",
+  "topic": "Geometry and trigonometry",
+  "subtopic": "D-REALLIFE",
+  "difficulty": "HARD",
+  "qType": "STRUCTURED",
+  "maxMarks": 16,
+  "title": "Geometry and trigonometry: A church in a historic town has an arched window in the shape of a cir",
+  "text": "A church in a historic town has an arched window in the shape of a circular segment. The arc belongs to a circle of radius 1.0 m and the straight base (a chord) is 1.6 m long. The glazier charges 120 dollars per m² for stained glass and 18 dollars per metre for lead trim fitted round the whole boundary (arc and chord).\n\n(a) Show that the angle at the centre of the circle subtended by the chord is 106.3° to 1 decimal place. [3]\n(b) Calculate the length of the curved arc, to 3 significant figures. [2]\n(c) Calculate the area of the sector with this angle, to 3 significant figures. [2]\n(d) Calculate the area of the triangle formed by the two radii and the chord, to 3 significant figures. [2]\n(e) Hence find the area of the glass, to 3 significant figures. [1]\n(f) Calculate the total cost of the glass and lead trim, to the nearest dollar. [3]\n(g) A heritage rule requires the arch to rise at least 0.45 m above the chord. Justify whether the window meets the rule. [3]",
+  "answer": "(a) 106.3°\n(b) 1.85 m\n(c) 0.927 m²\n(d) 0.48 m²\n(e) 0.447 m²\n(f) 116 dollars\n(g) No: 0.4 m",
+  "markScheme": "(a) BP1 (1): Right-angled triangle with hypotenuse 1.0 and opposite side 0.8\nBP2 (1): sin(½θ) = 0.8, ½θ = 53.13°\nBP3 (1): θ = 106.3°\n(b) BP1 (1): 106.26 ÷ 360 × 2π × 1\nBP2 (1): 1.85 m\n(c) BP1 (1): 106.26 ÷ 360 × π × 1²\nBP2 (1): 0.927 m²\n(d) BP1 (1): ½ × 1 × 1 × sin 106.26°\nBP2 (1): 0.48 m²\n(e) BP1 (1): 0.9273 − 0.4800 = 0.447 m²\n(f) BP1 (1): Glass 0.4473 × 120 = 53.68\nBP2 (1): Trim (arc + 1.6) × 18 = 62.18\nBP3 (1): Total 116 dollars\n(g) BP1 (1): Distance from centre to chord = cos 53.13° = 0.6\nBP2 (1): Height of arch = 1 − 0.6 = 0.4 m\nBP3 (1): 0.4 < 0.45, so the rule is not met",
+  "commandTerms": [
+   "Calculate",
+   "Justify",
+   "Show that"
+  ],
+  "criterion": "D",
+  "criteria": {
+   "D": 13,
+   "C": 3
+  },
+  "calculator": false,
+  "format": "D-REALLIFE",
+  "tags": [
+   "pp",
+   "D-REALLIFE",
+   "gc:personal and cultural expression"
+  ]
+ },
+ {
+  "id": "EXT-PP-032",
+  "subject": "Extended Mathematics",
+  "topic": "Statistics and probability",
+  "subtopic": "D-REALLIFE",
+  "difficulty": "HARD",
+  "qType": "STRUCTURED",
+  "maxMarks": 17,
+  "title": "Statistics and probability: A school choir has 12 members for a regional festival: 5 sopranos, 4 a",
+  "text": "A school choir has 12 members for a regional festival: 5 sopranos, 4 altos and 3 tenors. The conductor chooses 3 members at random, without replacement, to perform a solo trio at the opening ceremony.\n\n(a) Write down the probability that the first member chosen is a soprano. [1]\n(b) Find the probability that the first two members chosen are both sopranos. [2]\n(c) Find the probability that one soprano, one alto and one tenor are chosen. [3]\n(d) Find the probability that at least one tenor is chosen, to 3 significant figures. [3]\n(e) Find the probability that exactly two altos are chosen. [3]\n(f) Show that each individual member has probability ¼ of being chosen. [2]\n(g) The conductor wants every voice part represented. Justify whether random choice is a suitable method. [3]",
+  "answer": "(a) 5/12\n(b) 5/33\n(c) 3/11\n(d) 0.618\n(e) 12/55\n(f) 1/4\n(g) Not suitable",
+  "markScheme": "(a) BP1 (1): 5/12\n(b) BP1 (1): 5/12 × 4/11\nBP2 (1): 5/33\n(c) BP1 (1): Number of ordered choices 5 × 4 × 3 = 60\nBP2 (1): 6 orders: 6 × 60 ÷ (12 × 11 × 10)\nBP3 (1): 3/11\n(d) BP1 (1): P(no tenor) = 9/12 × 8/11 × 7/10\nBP2 (1): = 0.3818\nBP3 (1): 1 − 0.3818 = 0.618\n(e) BP1 (1): Ways to choose 2 altos 6\nBP2 (1): Ways to choose the third from the other 8 members: 8; total ways C(12,3) = 220\nBP3 (1): 48/220 = 12/55\n(f) BP1 (1): P = 3/12\nBP2 (1): = ¼\n(g) BP1 (1): P(no tenor) = 0.382\nBP2 (1): About 38% of random choices have no tenor, so representation is not guaranteed\nBP3 (1): Suggest choosing one from each part instead",
+  "commandTerms": [
+   "Calculate",
+   "Justify",
+   "Show that",
+   "Write down"
+  ],
+  "criterion": "D",
+  "criteria": {
+   "D": 14,
+   "C": 3
+  },
+  "calculator": false,
+  "format": "D-REALLIFE",
+  "tags": [
+   "pp",
+   "D-REALLIFE",
+   "gc:personal and cultural expression"
+  ]
+ },
+ {
+  "id": "EXT-PP-033",
+  "subject": "Extended Mathematics",
+  "topic": "Functions and graphs",
+  "subtopic": "D-REALLIFE",
+  "difficulty": "HARD",
+  "qType": "STRUCTURED",
+  "maxMarks": 17,
+  "title": "Functions and graphs: A dance troupe stages a hip-hop show. If the ticket price is p dollars",
+  "text": "A dance troupe stages a hip-hop show. If the ticket price is p dollars, the expected attendance is A = 300 − 10p people. The show's costs are 1200 dollars. The profit in dollars is P = revenue − costs.\n\n(a) Find the attendance and the revenue when p = 8. [2]\n(b) Show that P = −10p² + 300p − 1200. [2]\n(c) Find the ticket prices at which the troupe just breaks even, to 2 decimal places. [3]\n(d) Find the ticket price that gives the greatest profit and the value of that profit. [3]\n(e) A local rule says the price cannot be above 12 dollars. Find the greatest profit under this rule. [2]\n(f) The troupe prefers a price of 12 dollars to 15 dollars to make the show accessible. Justify this choice using the model. [3]\n(g) Comment on one limitation of using A = 300 − 10p to predict attendance. [2]",
+  "answer": "(a) 220; 1760\n(b) P = −10p² + 300p − 1200\n(c) 4.75 or 25.25\n(d) 15 dollars; 1050\n(e) 960\n(f) Loses 90 dollars, gains 30 audience\n(g) Linear demand assumption",
+  "markScheme": "(a) BP1 (1): A = 220\nBP2 (1): Revenue 8 × 220 = 1760 dollars\n(b) BP1 (1): Revenue p(300 − 10p)\nBP2 (1): P = 300p − 10p² − 1200\n(c) BP1 (1): p² − 30p + 120 = 0\nBP2 (1): Quadratic formula\nBP3 (1): p = 4.75 or 25.25\n(d) BP1 (1): Axis p = −300 ÷ (2 × −10) = 15\nBP2 (1): Substitution\nBP3 (1): P = 1050 dollars\n(e) BP1 (1): Maximum at p = 12 because 12 < 15 and P rises up to 15\nBP2 (1): P(12) = 960 dollars\n(f) BP1 (1): Profit loss only 90 dollars\nBP2 (1): Attendance 180 instead of 150, so 30 more people\nBP3 (1): Small loss of profit for wider access\n(g) BP1 (1): Linear demand rarely continues at extreme prices\nBP2 (1): Venue capacity or competing events not included",
+  "commandTerms": [
+   "Calculate",
+   "Comment",
+   "Determine",
+   "Justify",
+   "Show that",
+   "Solve"
+  ],
+  "criterion": "D",
+  "criteria": {
+   "D": 12,
+   "C": 5
+  },
+  "calculator": false,
+  "format": "D-REALLIFE",
+  "tags": [
+   "pp",
+   "D-REALLIFE",
+   "gc:personal and cultural expression"
+  ]
+ },
+ {
+  "id": "EXT-PP-034",
+  "subject": "Extended Mathematics",
+  "topic": "Functions and graphs",
+  "subtopic": "D-REALLIFE",
+  "difficulty": "HARD",
+  "qType": "STRUCTURED",
+  "maxMarks": 16,
+  "title": "Functions and graphs: A festival Ferris wheel has radius 12 m with its centre 14 m above the",
+  "text": "A festival Ferris wheel has radius 12 m with its centre 14 m above the ground. It turns once every 80 seconds. A passenger's height h metres above the ground t seconds after boarding at the lowest point is h = 14 − 12 cos(4.5t), where the angle is in degrees.\n\n(a) State the lowest and highest heights of the passenger. [2]\n(b) Calculate the height at t = 20 seconds. [1]\n(c) Calculate the height at t = 10 seconds, to 3 significant figures. [2]\n(d) Solve 14 − 12 cos(4.5t) = 20 for 0 ≤ t ≤ 80, giving both values of t to 1 decimal place. [3]\n(e) Calculate the time during one turn that the passenger is above 20 m. [2]\n(f) The festival advertises a photo-opportunity of at least 20 seconds above 20 m on each ride. Justify whether one turn meets this claim. [2]\n(g) A new wheel with the same size turns once every 60 seconds. Write down the new equation for h. [2]\n(h) Show that a passenger on the new wheel is above 20 m for 20 seconds in each turn, and compare this with the old wheel. [2]",
+  "answer": "(a) 2 m; 26 m\n(b) 14 m\n(c) 5.51 m\n(d) 26.7 s and 53.3 s\n(e) 26.7 s\n(f) Met\n(g) h = 14 − 12 cos(6t)\n(h) 20 s; same fraction",
+  "markScheme": "(a) BP1 (1): 2 m\nBP2 (1): 26 m\n(b) BP1 (1): cos 90° = 0, h = 14 m\n(c) BP1 (1): cos 45° = 0.7071\nBP2 (1): h = 5.51 m\n(d) BP1 (1): cos(4.5t) = −0.5\nBP2 (1): 4.5t = 120° or 240°\nBP3 (1): t = 26.7 s and t = 53.3 s\n(e) BP1 (1): 53.33 − 26.67\nBP2 (1): 26.7 s\n(f) BP1 (1): 26.7 s ≥ 20 s\nBP2 (1): Claim is met with 6.7 s to spare\n(g) BP1 (1): Angle per second 360 ÷ 60 = 6°\nBP2 (1): h = 14 − 12 cos(6t)\n(h) BP1 (1): 6t = 120° and 240° gives t = 20 s and 40 s, so 20 s above 20 m\nBP2 (1): Shorter than 26.7 s, although the fraction of the turn (one third) is the same",
+  "commandTerms": [
+   "Calculate",
+   "Justify",
+   "Show that",
+   "Solve",
+   "State",
+   "Write down"
+  ],
+  "criterion": "D",
+  "criteria": {
+   "D": 12,
+   "C": 4
+  },
+  "calculator": false,
+  "format": "D-REALLIFE",
+  "tags": [
+   "pp",
+   "D-REALLIFE",
+   "gc:personal and cultural expression"
+  ]
+ },
+ {
+  "id": "EXT-PP-035",
+  "subject": "Extended Mathematics",
+  "topic": "Geometry and trigonometry",
+  "subtopic": "D-REALLIFE",
+  "difficulty": "HARD",
+  "qType": "STRUCTURED",
+  "maxMarks": 16,
+  "title": "Geometry and trigonometry: A potter makes ceramic vases for a heritage crafts market. The small v",
+  "text": "A potter makes ceramic vases for a heritage crafts market. The small vase is 18 cm tall, holds 1200 cm³ and has an outer surface area of 650 cm². The large vase is mathematically similar and 27 cm tall. Glazing the small vase uses 3.20 dollars of glaze. The clay in the wall of the small vase has volume 380 cm³ and the clay has density 1.8 g/cm³.\n\n(a) Calculate the linear scale factor from the small vase to the large vase. [1]\n(b) Calculate the volume the large vase holds. [2]\n(c) Calculate the outer surface area of the large vase. [2]\n(d) Glaze use is proportional to surface area. Calculate the cost of glaze for the large vase. [2]\n(e) Calculate the mass of clay in the large vase, in kg to 3 significant figures. [3]\n(f) A customer wants a similar vase that holds exactly 2.7 litres. Calculate its height, to 3 significant figures. [3]\n(g) The small vase sells for 28 dollars. Justify whether the large vase should be priced in proportion to its height (42), surface area (63) or volume (94.50 dollars), given that glaze and clay are the main costs. [3]",
+  "answer": "(a) 1.5\n(b) 4050 cm³\n(c) 1462.5 cm²\n(d) 7.20\n(e) 2.31 kg\n(f) 23.6 cm\n(g) Between area and volume pricing",
+  "markScheme": "(a) BP1 (1): 27 ÷ 18 = 1.5\n(b) BP1 (1): 1200 × 1.5³\nBP2 (1): 4050 cm³\n(c) BP1 (1): 650 × 1.5²\nBP2 (1): 1462.5 cm²\n(d) BP1 (1): 3.20 × 2.25\nBP2 (1): 7.20 dollars\n(e) BP1 (1): Clay volume 380 × 1.5³ = 1282.5 cm³\nBP2 (1): Mass 1282.5 × 1.8 = 2308.5 g\nBP3 (1): 2.31 kg\n(f) BP1 (1): k³ = 2700 ÷ 1200 = 2.25\nBP2 (1): k = 1.3104\nBP3 (1): Height 23.6 cm\n(g) BP1 (1): Chooses surface area or volume or a combination with reasoning\nBP2 (1): Clay cost scales with volume (×3.375), glaze with area (×2.25), so the height rule under-prices it\nBP3 (1): A fair price lies between 63 and 94.50 dollars",
+  "commandTerms": [
+   "Calculate",
+   "Justify"
+  ],
+  "criterion": "D",
+  "criteria": {
+   "D": 13,
+   "C": 3
+  },
+  "calculator": false,
+  "format": "D-REALLIFE",
+  "tags": [
+   "pp",
+   "D-REALLIFE",
+   "gc:personal and cultural expression"
+  ]
+ },
+ {
+  "id": "EXT-PP-036",
+  "subject": "Extended Mathematics",
+  "topic": "Geometry and trigonometry",
+  "subtopic": "D-REALLIFE",
+  "difficulty": "HARD",
+  "qType": "STRUCTURED",
+  "maxMarks": 15,
+  "title": "Geometry and trigonometry: A photographer wants a whole street mural in one frame. The mural's bo",
+  "text": "A photographer wants a whole street mural in one frame. The mural's bottom edge is 2.0 m above the pavement and its top edge is 8.0 m above the pavement. The camera lens is 1.6 m above the pavement and the camera is a horizontal distance of 12 m from the wall. The camera's lens can capture a vertical angle of view of at most 30°.\n\n(a) Calculate the angle of elevation of the top edge of the mural from the camera, to 1 decimal place. [2]\n(b) Calculate the angle of elevation of the bottom edge of the mural from the camera, to 1 decimal place. [2]\n(c) Hence find the angle the mural fills in the photograph at 12 m. [1]\n(d) Calculate the straight-line distance from the camera to the top edge of the mural, to 3 significant figures. [2]\n(e) The photographer moves closer. Show that at 10 m the mural no longer fits the lens, but at 11 m it does. [4]\n(f) Explain why the angle that the mural fills becomes smaller as the camera moves further from the wall. [2]\n(g) Comment on one reason why the real camera position may differ from this model. [2]",
+  "answer": "(a) 28.1°\n(b) 1.9°\n(c) 26.2°\n(d) 13.6 m\n(e) 10 m: 30.3°, 11 m: 28.1°\n(f) Angles decrease\n(g) Assumptions about ground and lens",
+  "markScheme": "(a) BP1 (1): tan θ = 6.4 ÷ 12\nBP2 (1): θ = 28.1°\n(b) BP1 (1): tan θ = 0.4 ÷ 12\nBP2 (1): θ = 1.9°\n(c) BP1 (1): 28.07 − 1.91 = 26.2°\n(d) BP1 (1): √(12² + 6.4²)\nBP2 (1): 13.6 m\n(e) BP1 (1): At 10 m: angles atan(0.64) = 32.6° and atan(0.04) = 2.3°\nBP2 (1): Angle 30.3° > 30°\nBP3 (1): At 11 m: 30.2° and 2.1°\nBP4 (1): Angle 28.1° < 30°\n(f) BP1 (1): Heights stay the same while the horizontal distance increases\nBP2 (1): Tangent of each angle decreases, so the two angles come closer together\n(g) BP1 (1): Pavement may slope or have obstacles\nBP2 (1): Camera tilt and lens distortion are ignored",
+  "commandTerms": [
+   "Calculate",
+   "Comment",
+   "Explain",
+   "Show that"
+  ],
+  "criterion": "D",
+  "criteria": {
+   "D": 11,
+   "C": 4
+  },
+  "calculator": false,
+  "format": "D-REALLIFE",
+  "tags": [
+   "pp",
+   "D-REALLIFE",
+   "gc:personal and cultural expression"
+  ]
+ },
+ {
+  "id": "EXT-PP-037",
+  "subject": "Extended Mathematics",
+  "topic": "Statistics and probability",
+  "subtopic": "D-REALLIFE",
+  "difficulty": "HARD",
+  "qType": "STRUCTURED",
+  "maxMarks": 17,
+  "title": "Statistics and probability: An online clothing store records orders and returns last month. Catego",
+  "text": "An online clothing store records orders and returns last month.\nCategory | Orders | Returned\nDresses | 240 | 72\nJeans | 320 | 48\nJackets | 240 | 60\nTotal | 800 | 180\nThe store pays 6.40 dollars in handling for every returned item.\n\n(a) Complete the number of items not returned for each category and in total. [2]\n(b) An order is chosen at random. Find the probability that it was returned. [1]\n(c) A returned item is chosen at random. Find the probability that it is a jacket. [2]\n(d) Determine whether being a dress order and being returned are independent events. [3]\n(e) Next month the store expects 1000 orders: 30% dresses, 40% jeans and 30% jackets, with the same return rates as last month. Estimate the number of returned items. [3]\n(f) Two different orders from last month are chosen at random. Find the probability that both were returned, to 3 significant figures. [3]\n(g) The manager wants to reduce handling costs and can improve only one category's size guide. Justify which category she should focus on, using costs. [3]",
+  "answer": "(a) 168, 272, 180; 620\n(b) 0.225\n(c) 1/3\n(d) Not independent\n(e) 225\n(f) 0.0504\n(g) Dresses",
+  "markScheme": "(a) BP1 (1): 168, 272, 180\nBP2 (1): Total 620\n(b) BP1 (1): 180 ÷ 800 = 0.225\n(c) BP1 (1): 60 ÷ 180\nBP2 (1): 1/3\n(d) BP1 (1): P(returned | dress) = 72 ÷ 240 = 0.3\nBP2 (1): P(returned) = 0.225\nBP3 (1): 0.3 ≠ 0.225, so not independent\n(e) BP1 (1): Return rates 0.3, 0.15, 0.25\nBP2 (1): 1000 × (0.3 × 0.3 + 0.4 × 0.15 + 0.3 × 0.25)\nBP3 (1): 225 items\n(f) BP1 (1): 180/800 × 179/799\nBP2 (1): = 0.05041\nBP3 (1): 0.0504\n(g) BP1 (1): Dresses cost 72 × 6.40 = 460.80\nBP2 (1): Jackets 384.00 and jeans 307.20\nBP3 (1): Dresses: highest cost and highest return rate 30%",
+  "commandTerms": [
+   "Calculate",
+   "Complete",
+   "Determine",
+   "Estimate",
+   "Justify"
+  ],
+  "criterion": "D",
+  "criteria": {
+   "D": 14,
+   "C": 3
+  },
+  "calculator": false,
+  "format": "D-REALLIFE",
+  "tags": [
+   "pp",
+   "D-REALLIFE",
+   "gc:personal and cultural expression"
+  ]
+ },
+ {
+  "id": "EXT-PP-038",
+  "subject": "Extended Mathematics",
+  "topic": "Sequences and series",
+  "subtopic": "D-REALLIFE",
+  "difficulty": "HARD",
+  "qType": "STRUCTURED",
+  "maxMarks": 18,
+  "title": "Sequences and series: A weaver makes a mat with a diamond motif. Stage 1 is 1 coloured squar",
+  "text": "A weaver makes a mat with a diamond motif. Stage 1 is 1 coloured square, stage 2 is 5 squares, stage 3 is 13 squares and stage 4 is 25 squares: each stage adds a ring of squares around the previous diamond. Each coloured square needs 0.4 m of thread.\n\n(a) Write down the number of coloured squares in stages 5 and 6. [2]\n(b) Show that the sequence 1, 5, 13, 25, 41 has a constant second difference of 4. [2]\n(c) Find a formula for the number of squares in stage n. [3]\n(d) Calculate the number of squares in stage 15. [1]\n(e) A stage has 313 coloured squares. Solve an equation to find which stage this is. [3]\n(f) Calculate the thread needed for the stage 10 motif. [2]\n(g) A customer asks for a motif with exactly 1000 coloured squares. Justify whether this is possible. [3]\n(h) The weaver makes one sample patch for each of stages 1 to 5. Calculate the total number of coloured squares across the five patches. [2]",
+  "answer": "(a) 41; 61\n(b) Second difference 4\n(c) 2n² − 2n + 1\n(d) 421\n(e) n = 13\n(f) 72.4 m\n(g) Not possible\n(h) 85",
+  "markScheme": "(a) BP1 (1): 41\nBP2 (1): 61\n(b) BP1 (1): First differences 4, 8, 12, 16\nBP2 (1): Second differences all 4\n(c) BP1 (1): Quadratic with a = 2\nBP2 (1): Uses terms to find b and c\nBP3 (1): 2n² − 2n + 1\n(d) BP1 (1): 421\n(e) BP1 (1): 2n² − 2n + 1 = 313\nBP2 (1): n² − n − 156 = 0\nBP3 (1): (n − 13)(n + 12) = 0, so n = 13\n(f) BP1 (1): 181 squares\nBP2 (1): 181 × 0.4 = 72.4 m\n(g) BP1 (1): 2n² − 2n + 1 = 1000 gives 2n(n − 1) = 999\nBP2 (1): Left side is even and 999 is odd\nBP3 (1): So no whole stage has 1000 squares; not possible\n(h) BP1 (1): 1 + 5 + 13 + 25 + 41\nBP2 (1): 85",
+  "commandTerms": [
+   "Calculate",
+   "Find",
+   "Justify",
+   "Show that",
+   "Solve",
+   "Write down"
+  ],
+  "criterion": "D",
+  "criteria": {
+   "D": 15,
+   "C": 3
+  },
+  "calculator": false,
+  "format": "D-REALLIFE",
+  "tags": [
+   "pp",
+   "D-REALLIFE",
+   "gc:personal and cultural expression"
+  ]
+ },
+ {
+  "id": "EXT-PP-039",
+  "subject": "Extended Mathematics",
+  "topic": "Functions and graphs",
+  "subtopic": "D-REALLIFE",
+  "difficulty": "HARD",
+  "qType": "STRUCTURED",
+  "maxMarks": 17,
+  "title": "Functions and graphs: A podcast about regional folk music has 400 subscribers at the start a",
+  "text": "A podcast about regional folk music has 400 subscribers at the start and the number doubles every 6 months. The number of subscribers after t months is modelled by S = 400 × 2^(t/6). A second podcast starts with 1000 subscribers and gains 150 per month.\n\n(a) Find the number of subscribers at t = 6 and t = 12. [2]\n(b) Calculate the number of subscribers at t = 15, to the nearest whole number. [2]\n(c) Find the number of months for the first podcast to reach 10 000 subscribers, to 1 decimal place. [3]\n(d) Show that the monthly growth factor is 2^(1/6) and find the monthly percentage growth to 3 significant figures. [2]\n(e) Find the first whole month in which the first podcast has more subscribers than the second. [3]\n(f) The platform's server can only support 50 000 subscribers. Find after how many months the first podcast would reach this, to 1 decimal place. [2]\n(g) Justify whether the model S = 400 × 2^(t/6) is suitable for predicting subscribers beyond 3 years. [3]",
+  "answer": "(a) 800; 1600\n(b) 2263\n(c) 27.9\n(d) 12.2%\n(e) month 20\n(f) 41.8 months\n(g) Not suitable long term",
+  "markScheme": "(a) BP1 (1): 800\nBP2 (1): 1600\n(b) BP1 (1): 400 × 2^2.5\nBP2 (1): 2263\n(c) BP1 (1): 2^(t/6) = 25\nBP2 (1): t = 6 × log₂25 or 6 ln 25 ÷ ln 2\nBP3 (1): t = 27.9 months\n(d) BP1 (1): 2^(1/6) = 1.1225\nBP2 (1): 12.2% per month\n(e) BP1 (1): Second: 1000 + 150t\nBP2 (1): t = 19: 3592 vs 3850\nBP3 (1): t = 20: 4032 > 4000\n(f) BP1 (1): 2^(t/6) = 125\nBP2 (1): t = 41.8 months\n(g) BP1 (1): After 36 months S = 25 600\nBP2 (1): The model has no upper limit; population interested in folk music is finite\nBP3 (1): Growth would slow (logistic); model only suitable for the early stage",
+  "commandTerms": [
+   "Calculate",
+   "Determine",
+   "Justify",
+   "Solve"
+  ],
+  "criterion": "D",
+  "criteria": {
+   "D": 14,
+   "C": 3
+  },
+  "calculator": false,
+  "format": "D-REALLIFE",
+  "tags": [
+   "pp",
+   "D-REALLIFE",
+   "gc:personal and cultural expression"
+  ]
+ },
+ {
+  "id": "EXT-PP-040",
+  "subject": "Extended Mathematics",
+  "topic": "Geometry and trigonometry",
+  "subtopic": "D-REALLIFE",
+  "difficulty": "HARD",
+  "qType": "STRUCTURED",
+  "maxMarks": 16,
+  "title": "Geometry and trigonometry: A cathedral in an old trading town has a cylindrical tower of radius 3",
+  "text": "A cathedral in an old trading town has a cylindrical tower of radius 3 m and height 12 m, topped by a copper-clad conical spire of height 8 m and base radius 3 m. A heritage group is building a 1 : 40 scale model for visitors. Copper sheet costs 95 dollars per m² for the curved surface of the spire.\n\n(a) Calculate the slant height of the cone, to 3 significant figures. [2]\n(b) Calculate the curved surface area of the spire, to 3 significant figures. [2]\n(c) Calculate the cost of the copper sheet, to the nearest 10 dollars. [2]\n(d) Calculate the volume of the spire, to 3 significant figures. [2]\n(e) Calculate the volume of the cylindrical tower, to 3 significant figures. [2]\n(f) A visitor with eye height 1.6 m stands on level ground 20 m from the centre line of the tower. Calculate the angle of elevation of the tip of the spire, to 1 decimal place. [3]\n(g) Calculate the volume of the model's spire in cm³, to 3 significant figures. [3]",
+  "answer": "(a) 8.54 m\n(b) 80.5 m²\n(c) 7650\n(d) 75.4 m³\n(e) 339 m³\n(f) 42.6°\n(g) 1.18e+03 cm³",
+  "markScheme": "(a) BP1 (1): √(3² + 8²)\nBP2 (1): 8.54 m\n(b) BP1 (1): π × 3 × 8.544\nBP2 (1): 80.5 m²\n(c) BP1 (1): 80.53 × 95\nBP2 (1): 7650, i.e. about 7650 dollars\n(d) BP1 (1): ⅓ × π × 3² × 8\nBP2 (1): 75.4 m³\n(e) BP1 (1): π × 3² × 12\nBP2 (1): 339 m³\n(f) BP1 (1): Tip height 12 + 8 = 20 m, so 18.4 m above eye level\nBP2 (1): tan θ = 18.4 ÷ 20\nBP3 (1): θ = 42.6°\n(g) BP1 (1): Volume scale factor 40³ = 64 000\nBP2 (1): 75.4 m³ = 75 398 224 cm³\nBP3 (1): 1.18e+03 cm³",
+  "commandTerms": [
+   "Calculate"
+  ],
+  "criterion": "D",
+  "criteria": {
+   "D": 16
+  },
+  "calculator": false,
+  "format": "D-REALLIFE",
+  "tags": [
+   "pp",
+   "D-REALLIFE",
+   "gc:personal and cultural expression"
+  ]
+ },
+ {
+  "id": "EXT-PP-041",
+  "subject": "Extended Mathematics",
+  "topic": "Sequences and series",
+  "subtopic": "D-REALLIFE",
+  "difficulty": "HARD",
+  "qType": "STRUCTURED",
+  "maxMarks": 18,
+  "title": "Sequences and series: At a lantern festival, volunteers release sky lanterns each evening. P",
+  "text": "At a lantern festival, volunteers release sky lanterns each evening. Plan A: 32 lanterns on night 1, and each night 1.5 times as many as the night before. Plan B: 32 lanterns on night 1 and 40 more each night than the night before. The festival lasts 6 nights and the organisers have a supply of 1000 lanterns.\n\n(a) Show that Plan A is a geometric sequence and write the number of lanterns on night 2 and night 3. [2]\n(b) Find an expression for the number of lanterns released on night n under Plan A. [1]\n(c) Calculate the number of lanterns released on night 6 under Plan A. [1]\n(d) Calculate the total number of lanterns used in the 6 nights under Plan A. [3]\n(e) The organisers think about a 7th night under Plan A. Show that they would not have enough lanterns. [3]\n(f) Calculate the total number of lanterns under Plan B for the 6 nights. [3]\n(g) The mayor wants at least 700 lanterns released over the 6 nights and for as few as possible to be left unused. Justify which plan to choose. [3]\n(h) Comment on one limitation of assuming lantern numbers rise by a constant ratio each night. [2]",
+  "answer": "(a) 48, 72\n(b) 32 × 1.5^(n−1)\n(c) 243\n(d) 665\n(e) 1030 > 1000\n(f) 792\n(g) Plan B\n(h) Supply and crowd limits",
+  "markScheme": "(a) BP1 (1): Common ratio 1.5\nBP2 (1): 48 and 72\n(b) BP1 (1): 32 × 1.5^(n − 1)\n(c) BP1 (1): 243\n(d) BP1 (1): S = 32(1.5⁶ − 1) ÷ (1.5 − 1)\nBP2 (1): = 32 × 10.390625 ÷ 0.5\nBP3 (1): 665 lanterns\n(e) BP1 (1): Night 7: 243 × 1.5 = 364.5, so 365 lanterns\nBP2 (1): Total 665 + 365 = 1030\nBP3 (1): 1030 > 1000\n(f) BP1 (1): Night 6: 32 + 5 × 40 = 232\nBP2 (1): S = 6/2 × (32 + 232)\nBP3 (1): 792 lanterns\n(g) BP1 (1): Plan A gives 665 < 700, so does not meet the target\nBP2 (1): Plan B gives 792 ≥ 700\nBP3 (1): Plan B uses 792, leaving 208 lanterns spare\n(h) BP1 (1): Crowd size and weather are not constant\nBP2 (1): Growth cannot continue indefinitely; supply limits apply",
+  "commandTerms": [
+   "Calculate",
+   "Comment",
+   "Find",
+   "Justify",
+   "Show that"
+  ],
+  "criterion": "D",
+  "criteria": {
+   "D": 13,
+   "C": 5
+  },
+  "calculator": false,
+  "format": "D-REALLIFE",
+  "tags": [
+   "pp",
+   "D-REALLIFE",
+   "gc:personal and cultural expression"
+  ]
+ },
+ {
+  "id": "EXT-PP-042",
+  "subject": "Extended Mathematics",
+  "topic": "Algebra",
+  "subtopic": "D-REALLIFE",
+  "difficulty": "HARD",
+  "qType": "STRUCTURED",
+  "maxMarks": 17,
+  "title": "Algebra: A chess club runs a round-robin tournament, in which each of n players",
+  "text": "A chess club runs a round-robin tournament, in which each of n players plays every other player exactly once. Each game lasts 1.5 hours. The club has 3 boards, so 3 games can be played at the same time. The hall is available for 8 hours each day.\n\n(a) Calculate the number of games with 8 players. [1]\n(b) Complete the table of games G for n = 4, 5, 6. [2]\n(c) Explain why G = n(n − 1) ÷ 2. [2]\n(d) The tournament has 45 games. Form and solve an equation to find n. [3]\n(e) For the 45-game tournament, calculate the number of days the hall is needed. [3]\n(f) In a double round-robin each pair plays twice, so there are n(n − 1) games. A tournament has 132 games. Find n. [3]\n(g) The club has 24 players. Justify whether a round-robin is practical, comparing it with a knockout tournament (23 games). [3]",
+  "answer": "(a) 28\n(b) 6, 10, 15\n(c) Each game counted twice\n(d) n = 10\n(e) 3 days\n(f) n = 12\n(g) Impractical; use knockout",
+  "markScheme": "(a) BP1 (1): 8 × 7 ÷ 2 = 28\n(b) BP1 (1): 6 and 10\nBP2 (1): 15\n(c) BP1 (1): Each player plays n − 1 opponents, giving n(n − 1) pairings\nBP2 (1): Each game counted twice, so divide by 2\n(d) BP1 (1): n(n − 1) = 90, n² − n − 90 = 0\nBP2 (1): (n − 10)(n + 9) = 0\nBP3 (1): n = 10 (reject −9)\n(e) BP1 (1): 45 ÷ 3 = 15 rounds\nBP2 (1): 15 × 1.5 = 22.5 hours\nBP3 (1): 22.5 ÷ 8 = 2.8, so 3 days\n(f) BP1 (1): n² − n − 132 = 0\nBP2 (1): (n − 12)(n + 11) = 0\nBP3 (1): n = 12\n(g) BP1 (1): Round-robin has 276 games\nBP2 (1): 276 ÷ 3 = 92 rounds, 138 hours, about 17.2 days\nBP3 (1): Knockout needs 23 games, so it is far more practical although players may play fewer games",
+  "commandTerms": [
+   "Calculate",
+   "Complete",
+   "Explain",
+   "Justify",
+   "Solve"
+  ],
+  "criterion": "D",
+  "criteria": {
+   "D": 12,
+   "C": 5
+  },
+  "calculator": false,
+  "format": "D-REALLIFE",
+  "tags": [
+   "pp",
+   "D-REALLIFE",
+   "gc:identities and relationships"
+  ]
+ },
+ {
+  "id": "EXT-PP-043",
+  "subject": "Extended Mathematics",
+  "topic": "Geometry and trigonometry",
+  "subtopic": "D-REALLIFE",
+  "difficulty": "HARD",
+  "qType": "STRUCTURED",
+  "maxMarks": 18,
+  "title": "Geometry and trigonometry: A theatre technician lights a point T on the stage with two spotlights",
+  "text": "A theatre technician lights a point T on the stage with two spotlights A and B fixed on a horizontal bar. The spotlights are 6 m apart. The distance from A to T is 9.5 m and from B to T is 8.2 m. Light intensity at T is inversely proportional to the square of the distance from the lamp.\n\n(a) Calculate the angle ATB between the two beams, to 1 decimal place. [3]\n(b) Calculate the angle TAB, to 1 decimal place. [3]\n(c) Calculate the area of triangle ABT, to 3 significant figures. [2]\n(d) Hence find the perpendicular distance from T to the line AB, to 3 significant figures. [2]\n(e) A third lamp M is at the midpoint of AB. Calculate MT, to 3 significant figures. [3]\n(f) Justify which of lamps A or B gives the brighter light at T and by what percentage, assuming the lamps are identical. [3]\n(g) Suggest one way to make the two lamps give equal brightness at T, and explain why it works. [2]",
+  "answer": "(a) 38.8°\n(b) 58.8°\n(c) 24.4 m²\n(d) 8.13 m\n(e) 8.35 m\n(f) B, about 34% brighter\n(g) Equalise distance or power",
+  "markScheme": "(a) BP1 (1): Cosine rule with the angle opposite AB\nBP2 (1): cos T = (9.5² + 8.2² − 6²) ÷ (2 × 9.5 × 8.2)\nBP3 (1): T = 38.8°\n(b) BP1 (1): Cosine rule\nBP2 (1): cos A = (6² + 9.5² − 8.2²) ÷ (2 × 6 × 9.5)\nBP3 (1): A = 58.8°\n(c) BP1 (1): ½ × 9.5 × 8.2 × sin T\nBP2 (1): 24.4 m²\n(d) BP1 (1): Area = ½ × 6 × h\nBP2 (1): h = 8.13 m\n(e) BP1 (1): Triangle AMT with AM = 3\nBP2 (1): MT² = 3² + 9.5² − 2 × 3 × 9.5 × cos A\nBP3 (1): MT = 8.35 m\n(f) BP1 (1): B is closer so brighter\nBP2 (1): Intensity ratio (9.5 ÷ 8.2)² = 1.342\nBP3 (1): B is about 34% brighter\n(g) BP1 (1): Move A closer or increase B's distance / dim B\nBP2 (1): Equal distances or intensities give equal light by the inverse-square rule",
+  "commandTerms": [
+   "Calculate",
+   "Justify",
+   "Suggest"
+  ],
+  "criterion": "D",
+  "criteria": {
+   "D": 13,
+   "C": 5
+  },
+  "calculator": false,
+  "format": "D-REALLIFE",
+  "tags": [
+   "pp",
+   "D-REALLIFE",
+   "gc:personal and cultural expression"
+  ]
+ },
+ {
+  "id": "EXT-PP-044",
+  "subject": "Extended Mathematics",
+  "topic": "Statistics and probability",
+  "subtopic": "D-REALLIFE",
+  "difficulty": "HARD",
+  "qType": "STRUCTURED",
+  "maxMarks": 19,
+  "title": "Statistics and probability: A hip-hop dance studio records the ages of its 120 members. Age a (yea",
+  "text": "A hip-hop dance studio records the ages of its 120 members.\nAge a (years) | 10 ≤ a < 15 | 15 ≤ a < 20 | 20 ≤ a < 25 | 25 ≤ a < 35 | 35 ≤ a < 55\nMembers | 12 | 30 | 36 | 30 | 12\nThe studio is planning classes and discounts.\n\n(a) Write down the cumulative frequencies for the five classes. [2]\n(b) Estimate the median age, to 1 decimal place, using the assumption that ages are spread evenly within a class. [3]\n(c) Estimate the interquartile range, to 1 decimal place. [3]\n(d) Estimate the number of members younger than 28. [2]\n(e) Members aged under 18 receive a discount. Estimate the percentage of members who qualify. [2]\n(f) Calculate an estimate of the mean age. [3]\n(g) Compare the mean and median and say what this tells you about the shape of the age distribution. [2]\n(h) The studio will promote a new beginner class to its largest age group. Justify which age group to target, taking the class widths into account. [2]",
+  "answer": "(a) 12, 42, 78, 108, 120\n(b) 22.5\n(c) 11.0\n(d) 87\n(e) 25%\n(f) 24.4\n(g) Positive skew\n(h) Ages 20-25",
+  "markScheme": "(a) BP1 (1): 12, 42, 78\nBP2 (1): 108, 120\n(b) BP1 (1): 60th value lies in 20 ≤ a < 25\nBP2 (1): 20 + (60 − 42) ÷ 36 × 5\nBP3 (1): 22.5 years\n(c) BP1 (1): Q1 (30th value) = 18.0\nBP2 (1): Q3 (90th value) = 29.00\nBP3 (1): IQR = 11.0 years\n(d) BP1 (1): Part of the 25-35 class: 3/10 × 30 = 9\nBP2 (1): 78 + 9 = 87\n(e) BP1 (1): 12 + 0.6 × 30 = 30\nBP2 (1): 30 ÷ 120 = 25%\n(f) BP1 (1): Midpoints 12.5, 17.5, 22.5, 30, 45\nBP2 (1): Σfx = 2925\nBP3 (1): 2925 ÷ 120 = 24.4 years\n(g) BP1 (1): Mean 24.4 > median 22.5\nBP2 (1): Distribution is positively skewed: a few older members raise the mean\n(h) BP1 (1): Frequency density: 20-25 has 36 ÷ 5 = 7.2 per year, highest\nBP2 (1): Target ages 20 to 25, even though the 25-35 class is wider",
+  "commandTerms": [
+   "Calculate",
+   "Complete",
+   "Estimate",
+   "Explain",
+   "Justify"
+  ],
+  "criterion": "D",
+  "criteria": {
+   "D": 15,
+   "C": 4
+  },
+  "calculator": false,
+  "format": "D-REALLIFE",
+  "tags": [
+   "pp",
+   "D-REALLIFE",
+   "gc:identities and relationships"
+  ]
+ },
+ {
+  "id": "EXT-PP-045",
+  "subject": "Extended Mathematics",
+  "topic": "Geometry and trigonometry",
+  "subtopic": "D-REALLIFE",
+  "difficulty": "HARD",
+  "qType": "STRUCTURED",
+  "maxMarks": 18,
+  "title": "Geometry and trigonometry: At a kite festival a team member at ground point A flies a kite K on a",
+  "text": "At a kite festival a team member at ground point A flies a kite K on a straight 80 m line at an angle of elevation of 52°. The kite is directly above ground point C. A second team member stands at B, 35 m from A, where angle CAB = 70°. The ground is level. Festival rules say a kite must be at least 50 m horizontally from the person flying it.\n\n(a) Calculate the height of the kite above the ground, to 3 significant figures. [2]\n(b) Calculate the horizontal distance AC, to 3 significant figures. [2]\n(c) Calculate the distance BC, to 3 significant figures. [3]\n(d) Calculate the angle of elevation of the kite from B, to 1 decimal place. [2]\n(e) Calculate the length of straight line needed from B to the kite, to 3 significant figures. [2]\n(f) Justify whether the kite at C obeys the festival rule about horizontal distance. [2]\n(g) Find the greatest angle of elevation, to 1 decimal place, for the 80 m line so that the horizontal distance stays at least 50 m. [3]\n(h) Comment on one assumption made when modelling the kite line as a straight line. [2]",
+  "answer": "(a) 63 m\n(b) 49.3 m\n(c) 49.7 m\n(d) 51.7°\n(e) 80.3 m\n(f) Rule broken\n(g) 51.3°\n(h) Line sags",
+  "markScheme": "(a) BP1 (1): 80 sin 52°\nBP2 (1): 63 m\n(b) BP1 (1): 80 cos 52°\nBP2 (1): 49.3 m\n(c) BP1 (1): BC² = AC² + AB² − 2 × AC × AB × cos 70°\nBP2 (1): Substitution with AC = 49.25 and AB = 35\nBP3 (1): BC = 49.7 m\n(d) BP1 (1): tan θ = 63.04 ÷ BC\nBP2 (1): θ = 51.7°\n(e) BP1 (1): √(BC² + 63.04²)\nBP2 (1): 80.3 m\n(f) BP1 (1): Horizontal distance AC = 49.25 m\nBP2 (1): 49.25 m < 50 m, so the rule is broken by 0.75 m\n(g) BP1 (1): 80 cos θ ≥ 50\nBP2 (1): cos θ ≥ 0.625\nBP3 (1): θ ≤ 51.3°\n(h) BP1 (1): Wind causes the line to sag or curve\nBP2 (1): Real horizontal distance and height are smaller than calculated",
+  "commandTerms": [
+   "Calculate",
+   "Comment",
+   "Determine",
+   "Justify"
+  ],
+  "criterion": "D",
+  "criteria": {
+   "D": 14,
+   "C": 4
+  },
+  "calculator": false,
+  "format": "D-REALLIFE",
+  "tags": [
+   "pp",
+   "D-REALLIFE",
+   "gc:personal and cultural expression"
+  ]
+ }
+]

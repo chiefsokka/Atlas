@@ -1,0 +1,108 @@
+# Raw MYP data from IB "Find an IB World School" directory (pulled 2 Nov 2026). Format: CC | total IB schools in country | MYP schools listed (page 1 unless noted)
+BD | 10 | Australian International School Dhaka; International School Dhaka; Pledge Harbor International School; The Aga Khan Academy Dhaka
+IN | 282 | PAGE1 of MYP-first sort: 10 X International School; Aarth Universal School; aLphabet internationaL schooL; Amrita International Vidyalayam; Apeejay School International Panchsheel Park; Ascend International School (+ more pending pages)
+AL | 3 | Albanian College Tirana; World Academy of Tirana
+AO | 2 | Luanda International School
+AM | 5 | Shirakatsy Lyceum International Scientific-Educational Complex CJSC
+AZ | 10 | Baku City Lyceum No.132-134; Baku City Lyceum No.6 named after Tofig Ismayilov; Dunya School; European Azerbaijan School; The International School of Azerbaijan (TISA)
+BY | 0 |
+BJ | 1 | Oak International School
+BO | 5 | Colegio Aleman Santa Cruz; Colegio Saint Andrew's
+BA | 3 | Druga Gimnazija Sarajevo
+BW | 3 | Westwood International School
+BR | 100 | PAGE1: Beacon School; Bright Bee/Bright School; Colegio 7 de Setembro; Colegio Positivo Internacional; Coree International School; Escola Americana do Rio de Janeiro; Escola Americana Rio de Janeiro - Barra; Escola Beit Yaacov; Escola Canadense de Brasilia; Escola Cidade Jardim Play Pen LTDA; Escola Dinamica Bilingual School - Unidade Ambiental; Escola Dinamica Bilingual School - Unidade Leste; Escola Internacional de Alphaville; Escola Suico Brasileira Rio de Janeiro by SIS Swiss International Schools; Land School; Liceu Albert Sabin; Pan American - The International School of Porto Alegre; RED HOUSE INTERNATIONAL SCHOOL Campus Higienopolis; SIS Swiss International School Brasilia; Sphere International School (+ pending pages)
+BF | 2 |
+BI | 1 | Cubahiro International School
+KH | 7 | Australian International School Phnom Penh (AISPP); Golden Gate American School; International School of Phnom Penh; Northbridge International School Cambodia
+CM | 6 | The American International School of Yaounde
+CO | 80 | PAGE1: British International School of Barranquilla; British School of Monteria; Buckingham School; Colegio Albania; Colegio Anglo Colombiano; Colegio CIEDI SAS; Colegio Colombo Britanico; Colegio Colombo Gales; Colegio Domingo Savio Bilingual School; Colegio Mayor de los Andes; Colegio San Viator Bilingue Internacional; Corporacion Educativa Bilingue de Santa Marta; Fundacion Gimnasio Ingles de Armenia; Fundacion Nuevo Marymount; Gimnasio del Norte; Gimnasio Femenino; Gimnasio Los Pinos; Gimnasio Los Portales Colegio Bilingue; Liceo Pino Verde; The English School (+ pending pages)
+CG | 1 | American International School Brazzaville
+CD | 10 | Academy For English Education of Lubumbashi; British International School Lubumbashi; Institut Aurora; Jewels International School of Kinshasa; The American School of Kinshasa (TASOK)
+CR | 54 | Anglo American School; Del Mar Academy; Golden Valley School; Instituto Dr. Jaim Weizman; Lincoln School; Pan-American School
+CI | 3 | ENKO EDUCATION COTE D'IVOIRE; Groupe Scolaire l'Ardoise
+CU | 1 |
+DO | 7 |
+EC | 82 | PAGE1: Centro Educativo Naciones Unidas; Colegio Americano de Quito; Colegio Britanico Internacional; Colegio Internacional Rudolf Steiner; Colegio Internacional SEK Los Valles; Colegio Internacional SEK-Ecuador Quito; Fundacion Educacional Alberto Einstein; ISM ACADEMY QUITO; ISM International Academy; Principito y Marcel Laniado de Wind; UK SCHOOL; Unidad Educativa Bilingue CEBI; Unidad Educativa Bilingue Nueva Semilla; Unidad Educativa Bilingue Nuevo Mundo; Unidad Educativa Bilingue Sagrados Corazones; Unidad Educativa Letort; Unidad Educativa Liceo del Valle; Unidad Educativa Monte Tabor Nazaret; Unidad Educativa Particular Bilingue Cardenal Spellman; Unidad Educativa Particular Ludoteca Padre Victor Grados (+ pending pages)
+EG | 53 | PAGE1: Carleton College International School; Ecole Oasis Internationale; Egyptian International School-Zayed (EIS-Zayed); Elite International School; Evolution International School - NewGiza; Gateway International Montessori School; GEMS ACADEMIE D'ALEXANDRIE; GEMS International School Cairo; Global Paradigm Baccalaureate School; Green Land Pre Vert International Schools- GPIS Giza/Zayed; Hayah International Academy; Kaumeya International (KLS); Leaders International College; Lycee Europeen International; Manaret Heliopolis International School; Mount International School Community; Narmer American College; New Vision International School Giza; Nile International College; Notion International School (+ pending pages)
+SV | 5 | Academia Britanica Cuscatleca
+ER | 0 |
+SZ | 2 | Lilima Montessori High School
+ET | 3 | International Community School of Addis Ababa
+FJ | 3 | Champs International School; International School Nadi; International School Suva
+GA | 3 | Lycee Franco-Britannique Ecole Internationale
+GE | 5 | European School; New School; Newton Free School
+GH | 14 | Al-Rayan International School; Association International School; Cornerstone International Academy; Healthy-Mind International School; Lincoln Community School; SOS International College; Tema International School
+GT | 6 |
+GY | 1 |
+HN | 2 |
+ID | 84 | PAGE1: Al Firdaus; Al Jabr Islamic School; AMMAN ACADEMY; Bali Island School; Bandung Independent School; BINUS School Serpong; Binus School Simprug; British School Jakarta; Chung Chung Christian School; Cita Hati Christian School; Cita Hati Christian School - West Campus; Gandhi Memorial Intercontinental School Bali; Gandhi Memorial Intercontinental School Jakarta; Global Jaya School; Insan Kamil Junior High School; Islamic Village School; Medan Independent School; Mentari Intercultural School Jakarta; Nassa School; North Jakarta Intercultural School (+ pending pages)
+IR | 5 | Mehr-e-Taban International School; Shahid Mahdavi Educational Foundation; Soodeh Educational Complex
+IQ | 10 | Cedars International Compound; Da Vinci School - International; Da Vinci School International - Erbil; Eastwood International School Erbil; INTERNATIONAL MAARIF SCHOOLS ERBIL; Mar Qardakh School
+JM | 2 |
+JO | 22 | Ahliyyah and Mutran School; Amman Academy; Amman Baccalaureate School; Amman National School; Asamiah International School; British International Academy (BIA); Cambridge High School; Canadian International School - Amman; College De La Salle (Freres); English Talents School; Ibn Rushd National Academy; International Academy Amman; Islamic Educational College-Al Jubeiha; Mashrek International School; Modern American School; Modern Montessori School; Sedra Jordan Pioneer Academy
+KZ | 23 | Astana Bilim-Innovation Lyceum for gifted boys; Astana Garden International School; Branch of Public Foundation NNEF International School of Almaty; International College of Continuous Education; International College of Continuous Education Astana; International School No. 81 Astana English School; International Steppe School of Astana; Kazakh Elite School Zaman LLP; Kazakhstan International School; Kemel Bilim International School; Miras International School Almaty; Miras International School Astana; Nazarbayev Intellectual School of Astana; PMEME Sheikh Tamim bin Hamad Al-Thani School-lyceum No 85; Riviera International School; SCE on REM School-Gymnasium No201; School-Gymnasium No. 153; School-gymnasium No.91; State utility School-gymnasium No 159
+KE | 17 | Aga Khan Academy Nairobi; Freedom International Schools - Africa; Still I Rise International School Nairobi; The Aga Khan Academy Mombasa
+XK | 1 | ILG School (International Learning Group)
+KG | 2 | Bishkek International School
+LA | 3 | Vientiane International School
+LB | 31 | Al-Hayat International School (HIS); Eastwood International School; INSTITUT MODERNE DU LIBAN-College Pere Michel KHALIFE-Fanar; Wellspring Learning Community
+LS | 1 |
+LR | 2 |
+LY | 1 |
+MG | 1 | American School of Antananarivo
+MW | 1 | Bishop Mackenzie International School
+MY | 17 | Aspiration International School; Fairview International School Ipoh; Fairview International School Johor; Fairview International School Kuala Lumpur; Fairview International School Penang; Fairview International School Subang; IGB International School; Mont'Kiara International School; Sunway International School Sunway Iskandar; The International School of Penang (Uplands); UCSI International School Springhill
+ML | 1 |
+MU | 4 | Le Bocage International School
+MX | 127 | PAGE1: Bachillerato Alexander Bain S.C.; Bosques International School; Celtic International School de Mexico; Centro Educativo Alexander Bain Irapuato; Centro Educativo Crecer; Centro Escolar Instituto La Paz S.C.; Colegio Alerce Formacion Integral; Colegio Altum de Mexico Atlixco; Colegio ALTUM de Mexico San Pablo; Colegio Americano de San Carlos; Colegio Arji; Colegio Atid A.C.; Colegio Bilingue Madison de Monterrey; Colegio Ciudad de Mexico - Polanco; Colegio El Camino; Colegio Hebreo Maguen David A.C.; Colegio Hebreo Monte Sinai A.C.; Colegio Internacional de Mexico; Colegio Internacional Terranova; Colegio La Paz de Chiapas A.C. (+ pending pages)
+MN | 7 | International School of Ulaanbaatar
+ME | 3 | Knightsbridge Schools International Montenegro
+MA | 16 | Al Madina Ain Sebaa; Al Madina Polo; Ecoles Al Madina; Elbilia International Casablanca; Elbilia International Marrakech; Institution El YAKADA; Newton International School
+MZ | 4 | American International School of Mozambique; The Aga Khan Academy Maputo
+MM | 8 | American International Partner LTD
+NA | 1 | Windhoek International School
+NP | 10 | Genius School; Premier International School; Swostishree Gurukul
+NI | 0 |
+NE | 1 |
+NG | 4 | American International School of Lagos
+MK | 6 | IPS Macedonia; NOVA International School Skopje; OOU Braka Miladinovci
+PK | 32 | Angels International College; Beaconhouse Newlands Islamabad; Beaconhouse Newlands Multan; Beaconhouse Newlands Lahore; Headstart School - Kuri Campus; Ilmesters; Lahore Grammar School International; Learning Alliance International; Rupani Academy; Sheikh Zayed International Academy-Islamabad; The Democratic School; The International School; TNS Beaconhouse; TNS Beaconhouse - Gulberg; Trinity School
+PS | 3 | Ramallah Friends Schools
+PA | 9 | Boston School International; Colegio Isaac Rabin; Instituto Alberto Einstein; Metropolitan School of Panama
+PG | 1 |
+PY | 5 |
+PE | 96 | Asociacion Colegio Mater Admirabilis; Casuarinas International College; CEP Altair SAC; CEP Mixto Cristo Salvador; CEP Pedro Ruiz Gallo; Colegio Anglo Americano Prescott; Colegio Champagnat; Colegio Leon Pinelo; Colegio Nuestra Senora del Pilar; Colegio Santa Maria Marianistas; Cooperativa de Servicios Educacionales Abraham Lincoln; Hiram Bingham The British International School of Lima; Lord Byron School; Newton College
+PH | 34 | Cebu International School; Chiang Kai Shek College; Hope Christian High School; Noblesse International School; Our Lady of Victories Catholic School of Quezon City; The Beacon Academy; The Beacon School
+RW | 5 | Dove International Montessori School; Green Hills Academy; Ntare Louisenlund School; Sainte-Anne School of Kigali
+SN | 8 | Enko Dakar International School; International School of Dakar
+RS | 6 | International School of Belgrade; Rudjer Boskovic School
+SL | 1 |
+SB | 1 |
+SO | 1 | Hilal International Academy
+ZA | 12 | IES Hout Bay International School; Mokopane Destiny Academy; Redhill School
+LK | 1 | The Overseas School of Colombo (OSC)
+SD | 0 |
+TZ | 5 | Dar es Salaam International Academy; International School of Tanganyika Ltd.; United World College East Africa
+TH | 42 | American Pacific International School; Ascot International School; British Columbia International School Bangkok; Canadian International School of Thailand; Concordian International School; KIS International School; KIS International School Reignwood Park; Magic Years International School; NIST International School; Pan-Asia International School; Phuket Thaihua ASEAN Wittaya School; Prem Tinsulanonda International School; Roong Aroon International School; Udon Thani International School; UWC Thailand International School; Wesley International School
+TL | 1 |
+TG | 4 | Ecole Internationale Arc-en-Ciel
+TN | 10 | Advanced For Education - British Academy of Tunis; College et Lycee l'Ideale El Ghazela; Ecole Canadienne de Tunis; Groupe Scolaire International Les Nouvelles Generations; IDEALE LYCEE SECONDAIRE PRIVE; Takiacademy International School of Sousse
+TR | 130 | PAGE1: Adapazari ENKA Schools; AREL Primary School; Ari Private Anatolian High School; Bilkent Laboratory and International School; Burcak Eyuboglu Bati Atasehir Primary and Middle School; Cakir Schools; Enka Schools; EYUBOGLU KEMERBURGAZ SCHOOL; Eyuboglu Schools; Gaziantep Kolej Vakfi Cemil Alevli College; Irmak Schools; ISIKKENT ANADOLU LISESI; Istanbul International Community School; Kultur2000; Nilufer Anadolu Imam Hatip Lisesi; NUN Okullari; Ozel Bilkent Schools; Ozel Istanbul Akademik Sistem Okullari; TED ANKARA COLLEGE FOUNDATION SCHOOLS; YUCE Schools (+ pending pages)
+UG | 6 | Acorns International School (AIS); International School of Uganda; KABOJJA INTERNATIONAL SCHOOL
+UA | 5 | Pechersk School International
+UZ | 10 | International Talent Academy; Invento The Uzbek International School; Mirzo Ulugbek Specialized School; Muhammad al-Khwarizmi Specialized School; Oxbridge International School - Mirzo Ulugbek Campus; Tashkent International School
+VE | 13 | Colegio Internacional de Caracas; Unidad Educativa Privada (UEP) Academia Washington
+VN | 28 | Dwight School Hanoi; European International School; Hanoi International School Co. Ltd; International School Ho Chi Minh City; International Schools of North America; Renaissance International School Saigon; Tesla Education; The Dewey Schools Tay Ho Tay; United Nations International School of Hanoi; Westlink International School
+ZM | 3 | American International School of Lusaka
+ZW | ? | (Cloudflare challenge; retry)
+## CONTINUATION PAGES (MYP-first sort; later pages complete these countries)
+IN_FULL(85 MYP) | 10 X International School; Aarth Universal School; aLphabet internationaL schooL; Amrita International Vidyalayam; Apeejay School International Panchsheel Park; Ascend International School; Bihani Children's Academy; BLISS International School; Bloomingdale International School; Calorx Olive International School; Chaman Bhartiya School; Chinmaya International Vidyalaya; Choithram International; DPS International; DRS International School; Ecole Mondiale World School; Edubridge International School; Ela Green School; Finland International School Race Course; Focus High School; Fountainhead School Kunkni; Fountainhead Wockhardt Global School; Gateway International School; Genesis Global School; Good Shepherd International School; Harvest International School; Hiranandani Upscale School (HUS); Indus International School Pune; Indus International School Bangalore; Indus International School Hyderabad; Jamnabai Narsee International School; Jayshree Periwal International School; K.R. MANGALAM GLOBAL SCHOOL; Kanakia International School; Kodaikanal International School; Krishna Vikash Global School; Kunskapsskolan Gurgaon; Lady Andal School; Lancers International School; Mahindra International School; Manav Rachna International school; Manchester Global School; Manchester International School - Coimbatore; Mount Litera School International; Mussoorie International School; Navrachana International School Vadodara; Neev Academy; NES International School Mumbai; NEXT School; Nita Mukesh Ambani Junior School; Oakridge International School; Oakridge International School Bengaluru; Oberoi International School; Oberoi International School - JVLR Campus; One World International School Sarjapur; One World International School Whitefield; Pathways School Noida; Pathways World School Gurgaon; Podar ORT International School Worli; Prometheus School; PSG-Clifton International School; Sharanya Narayani International School; Shiv Nadar School Faridabad; SHIV NADAR SCHOOL GURUGRAM; Shiv Nadar School Noida; Shiv Nadar School Chennai; Silver Oaks International School Oakwinds Campus; SKILL STORK INTERNATIONAL SCHOOL; Sreenidhi International School; Stonehill International School; SVB's International School Dombivli; Symbiosis International School; The Aga Khan Academy Hyderabad; THE CHOICE SCHOOL; The Gaudium School; The International Village School Chennai; The Pupil; THE SCHOOL OF RAYA; The Shri Ram Academy; The White School International; Velammal Global School Madurai; Victorious Kidss Educares; Vidya Global School Bagpat Road Meerut; Vishwashanti Gurukul World School; Woodstock School
+BR_FULL(24 MYP) | (page1 list above) + St Nicholas School Alphaville; St Nicholas School Pinheiros; St. Francis College; The American School of Belo Horizonte
+CO_FULL(22 MYP) | (page1 list above) + The Victoria School; TILATA SAS
+EC_FULL(27 MYP) | (page1 list above) + Unidad Educativa Particular Bilingue Ecomundo; Unidad Educativa Particular Bilingue Liceo Panamericano; Unidad Educativa Particular Bilingue Liceo Panamericano Centenario; Unidad Educativa Particular Terranova; Unidad Educativa Politecnico (COPOL); Unidad Educativa Santana; Unidad Educativa Tomas Moro
+EG_FULL(24 MYP) | (page1 list above) + Princeton International School; Salahaldin International School; The Egyptian International School in El Marag; Uptown International School
+ID_FULL(31 MYP) | (page1 list above) + Sekolah Ciputra Surabaya; Sekolah Monte Sienna; Sekolah Pelita Harapan Sentul City; Sekolah Pelita Harapan Lippo Village; Sekolah Victory Plus; Sekolah Yayasan Pendidikan Jayawijaya Kuala Kencana; Sinarmas World Academy; Tunas Muda School Meruya; Tzu Chi School; Yayasan Pendidikan Jayawijaya Tembagapura; Yogyakarta Independent School
+MX_FULL(50 MYP) | (page1 list above) + Colegio Vista Hermosa; Colegio Williams; Colegio Williams de Cuernavaca; Colegio Xail; Escuela Ameyalli S. C.; Escuela John F. Kennedy; ETON School; FORMUS; Fundacion Colegio Americano de Puebla; Greenville International School; Harmony School; Instituto Anglo Britanico Campus Cumbres S.C.; Instituto Anglo Britanico S.C; Instituto Bilingue Rudyard Kipling SC; Instituto Cervantes A.C.; Instituto D'Amicis S.C.; Instituto Educativo Olinca; Instituto Ibero; Instituto Kipling de Irapuato SC; Instituto Kipling Esmeralda; Instituto Ovalle Monday Plantel Secundaria; JEFFERSON INTERNACIONAL; Liceo de Apodaca Centro Educativo; Liceo de Monterrey Blueridge; Liceo de Monterrey Redwood; Madison International School; Madison International School - Campus Country Merida; Noordwijk International College; The Churchill School; Westhill Institute S.C.
+CN page1 (of 312 IB schools; 20+ MYP/page): Affiliated School of JNU; American International School of Guangzhou; Beanstalk International Bilingual School - Shunyi Campus; Beanstalk International Bilingual School Kunming; Beijing City International School (BCIS); Beijing Huijia Private School; Beijing International Bilingual Academy; Beijing No. 55 High School; Beijing Royal Experimental School; Beijing World Youth Academy; Beijing Xin Fuxue International Academy; Boston International School; Canadian Foreign Language School-Cambridgeshire; Canadian International School Kunshan; Canadian International School of Beijing; Canadian International School of Hefei; Canadian International School of Shenyang; CBIS Bilingual International School; Changchun American International School; Changwai Bilingual School
+# PENDING countries: TR p2+, CN p2+, ZW NI (retry after Cloudflare) + continuation pages for IN BR CO EC EG ID MX TR. (list below is stale)
+# OLD PENDING countries: MN ME MA MZ MM NA NP NI NE NG MK PK PS PA PG PY PE PH RW SN RS SL SB SO ZA LK SD TZ TH TL TG TN TR UG UA UZ VE VN ZM ZW CN + continuation pages for IN BR CO EC EG ID MX CR(no: complete)

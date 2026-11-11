@@ -1,0 +1,1293 @@
+[
+ {
+  "id": "EXT-PP-001",
+  "subject": "Extended Mathematics",
+  "topic": "Number",
+  "subtopic": "A-SET",
+  "difficulty": "EASY",
+  "qType": "STRUCTURED",
+  "maxMarks": 6,
+  "title": "Number: A nanotechnology lab grows silicon nanowires. Each nanowire has a diam",
+  "text": "A nanotechnology lab grows silicon nanowires. Each nanowire has a diameter of 8.5 × 10⁻⁸ m and a length of 3.4 × 10⁻⁵ m.\n\n(a) Select the number written correctly in standard form.  A: 85 × 10⁻⁹   B: 8.5 × 10⁻⁸   C: 0.85 × 10⁻⁷   D: 8.5 × 10⁸.  Justify your choice. [2]\n(b) Work out how many diameters fit along the length of one nanowire. Give your answer in standard form. [2]\n(c) 2.5 × 10⁴ nanowires are laid end to end. Calculate the total length in metres, in standard form. [2]",
+  "answer": "(a) B\n(b) 4 × 10²\n(c) 8.5 × 10⁻¹ m",
+  "markScheme": "(a) BP1 (1): Selects B\nBP2 (1): Justification: 8.5 is between 1 and 10 and the power of 10 is an integer; A and C have a first number outside 1 ≤ a < 10, D has the wrong sign of power\n(b) BP1 (1): 3.4 × 10⁻⁵ ÷ 8.5 × 10⁻⁸\nBP2 (1): 4 × 10² (accept 400)\n(c) BP1 (1): 3.4 × 10⁻⁵ × 2.5 × 10⁴\nBP2 (1): 8.5 × 10⁻¹ m (accept 0.85 m)",
+  "commandTerms": [
+   "Calculate",
+   "Select"
+  ],
+  "criterion": "A",
+  "criteria": {
+   "A": 6
+  },
+  "calculator": false,
+  "format": "A-SET",
+  "tags": [
+   "pp",
+   "A-SET"
+  ]
+ },
+ {
+  "id": "EXT-PP-002",
+  "subject": "Extended Mathematics",
+  "topic": "Algebra",
+  "subtopic": "A-SET",
+  "difficulty": "EASY",
+  "qType": "STRUCTURED",
+  "maxMarks": 7,
+  "title": "Algebra: A glass-blowing studio reheats a vase in an annealing oven. The oven t",
+  "text": "A glass-blowing studio reheats a vase in an annealing oven. The oven temperature T (°C) after t minutes is modelled by T = 20 + 15t, until the target temperature is reached.\n\n(a) The vase must reach 305 °C. Select the correct equation.  A: 20 + 15t = 305   B: 15 + 20t = 305   C: 35t = 305   D: 20t = 305 + 15.  Justify your choice. [2]\n(b) Solve your equation to find the time needed. [2]\n(c) Rearrange T = 20 + 15t to make t the subject. [2]\n(d) Hence calculate the time needed to reach 650 °C. [1]",
+  "answer": "(a) A\n(b) 19 minutes\n(c) t = (T − 20)/15\n(d) 42 minutes",
+  "markScheme": "(a) BP1 (1): Selects A\nBP2 (1): Starts at 20 °C and rises 15 °C per minute so T = 20 + 15t\n(b) BP1 (1): 15t = 285\nBP2 (1): t = 19 minutes\n(c) BP1 (1): 15t = T − 20\nBP2 (1): t = (T − 20)/15\n(d) BP1 (1): t = 630/15 = 42 minutes",
+  "commandTerms": [
+   "Calculate",
+   "Rearrange",
+   "Select",
+   "Solve"
+  ],
+  "criterion": "A",
+  "criteria": {
+   "A": 7
+  },
+  "calculator": false,
+  "format": "A-SET",
+  "tags": [
+   "pp",
+   "A-SET"
+  ]
+ },
+ {
+  "id": "EXT-PP-003",
+  "subject": "Extended Mathematics",
+  "topic": "Number",
+  "subtopic": "A-SET",
+  "difficulty": "EASY",
+  "qType": "STRUCTURED",
+  "maxMarks": 6,
+  "title": "Number: A bakery keeps a sourdough starter. The number of yeast cells N, in th",
+  "text": "A bakery keeps a sourdough starter. The number of yeast cells N, in thousands, after t hours is modelled by N = 500 × 2ᵗ.\n\n(a) Calculate N when t = 6. [1]\n(b) Select the expression equal to 2⁵ × 2³.  A: 2⁸   B: 2¹⁵   C: 4⁸   D: 4¹⁵.  Justify your choice. [2]\n(c) Find t when N = 64 000. [2]\n(d) Write 2⁻³ as a fraction. [1]",
+  "answer": "(a) 32 000\n(b) A\n(c) 7 hours\n(d) 1/8",
+  "markScheme": "(a) BP1 (1): 500 × 64 = 32 000\n(b) BP1 (1): Selects A\nBP2 (1): Add the powers when multiplying with the same base: 5 + 3 = 8\n(c) BP1 (1): 2ᵗ = 128\nBP2 (1): t = 7\n(d) BP1 (1): 1/8",
+  "commandTerms": [
+   "Calculate",
+   "Select",
+   "Solve",
+   "Write"
+  ],
+  "criterion": "A",
+  "criteria": {
+   "A": 6
+  },
+  "calculator": false,
+  "format": "A-SET",
+  "tags": [
+   "pp",
+   "A-SET"
+  ]
+ },
+ {
+  "id": "EXT-PP-004",
+  "subject": "Extended Mathematics",
+  "topic": "Algebra",
+  "subtopic": "A-SET",
+  "difficulty": "EASY",
+  "qType": "STRUCTURED",
+  "maxMarks": 6,
+  "title": "Algebra: A community garden group builds a rectangular raised bed. Its area is ",
+  "text": "A community garden group builds a rectangular raised bed. Its area is (x² + 7x + 12) m², where x is a positive number in metres.\n\n(a) Factorise x² + 7x + 12. [2]\n(b) The length of the bed is (x + 4) m. Write down its width. [1]\n(c) Show that the perimeter of the bed is (4x + 14) m. [2]\n(d) Calculate the area when x = 5. [1]",
+  "answer": "(a) (x + 3)(x + 4)\n(b) (x + 3) m\n(c) 4x + 14\n(d) 72 m²",
+  "markScheme": "(a) BP1 (1): Factors with product 12 and sum 7: 3 and 4\nBP2 (1): (x + 3)(x + 4)\n(b) BP1 (1): (x + 3) m\n(c) BP1 (1): 2[(x + 4) + (x + 3)]\nBP2 (1): = 2(2x + 7) = 4x + 14\n(d) BP1 (1): 8 × 9 = 72 m²",
+  "commandTerms": [
+   "Calculate",
+   "Factorise",
+   "Show",
+   "Write"
+  ],
+  "criterion": "A",
+  "criteria": {
+   "A": 6
+  },
+  "calculator": false,
+  "format": "A-SET",
+  "tags": [
+   "pp",
+   "A-SET"
+  ]
+ },
+ {
+  "id": "EXT-PP-005",
+  "subject": "Extended Mathematics",
+  "topic": "Number",
+  "subtopic": "A-SET",
+  "difficulty": "EASY",
+  "qType": "STRUCTURED",
+  "maxMarks": 6,
+  "title": "Number: A craft club cuts square origami sheets of side 9 cm. For a design the",
+  "text": "A craft club cuts square origami sheets of side 9 cm. For a design they fold along a diagonal of the sheet and want its exact length.\n\n(a) Show that the diagonal of the sheet is 9√2 cm. [2]\n(b) Simplify √50 + √8, giving your answer in the form a√2. [2]\n(c) Select the rational number.  A: √50   B: (√2)²   C: √2 + √3   D: √8.  Justify your choice. [2]",
+  "answer": "(a) 9√2\n(b) 7√2\n(c) B",
+  "markScheme": "(a) BP1 (1): d² = 9² + 9² = 162\nBP2 (1): d = √162 = √81 × √2 = 9√2\n(b) BP1 (1): 5√2 + 2√2\nBP2 (1): 7√2\n(c) BP1 (1): Selects B\nBP2 (1): (√2)² = 2, which is an integer (rational); the others are irrational",
+  "commandTerms": [
+   "Select",
+   "Show",
+   "Simplify"
+  ],
+  "criterion": "A",
+  "criteria": {
+   "A": 4,
+   "C": 2
+  },
+  "calculator": false,
+  "format": "A-SET",
+  "tags": [
+   "pp",
+   "A-SET"
+  ]
+ },
+ {
+  "id": "EXT-PP-006",
+  "subject": "Extended Mathematics",
+  "topic": "Algebra",
+  "subtopic": "A-SET",
+  "difficulty": "EASY",
+  "qType": "STRUCTURED",
+  "maxMarks": 6,
+  "title": "Algebra: A climbing gym charges $p for a day pass and $r to rent shoes. Two day",
+  "text": "A climbing gym charges $p for a day pass and $r to rent shoes. Two day passes with three pairs of rented shoes cost $41. One day pass with two pairs of rented shoes costs $23.\n\n(a) Write two equations in p and r. [2]\n(b) Solve the equations to find p and r. [3]\n(c) Calculate the cost of three day passes and four pairs of rented shoes. [1]",
+  "answer": "(a) 2p + 3r = 41; p + 2r = 23\n(b) p = 13, r = 5\n(c) $59",
+  "markScheme": "(a) BP1 (1): 2p + 3r = 41\nBP2 (1): p + 2r = 23\n(b) BP1 (1): Eliminate or substitute, e.g. p = 23 − 2r\nBP2 (1): r = 5\nBP3 (1): p = 13\n(c) BP1 (1): 3×13 + 4×5 = $59",
+  "commandTerms": [
+   "Calculate",
+   "Solve",
+   "Write"
+  ],
+  "criterion": "A",
+  "criteria": {
+   "A": 6
+  },
+  "calculator": false,
+  "format": "A-SET",
+  "tags": [
+   "pp",
+   "A-SET"
+  ]
+ },
+ {
+  "id": "EXT-PP-007",
+  "subject": "Extended Mathematics",
+  "topic": "Algebra",
+  "subtopic": "A-SET",
+  "difficulty": "EASY",
+  "qType": "STRUCTURED",
+  "maxMarks": 7,
+  "title": "Algebra: A 3D printer uses 24 g of filament for every 40 minutes of printing. T",
+  "text": "A 3D printer uses 24 g of filament for every 40 minutes of printing. The amount of filament used is directly proportional to the printing time.\n\n(a) Calculate the mass of filament used in 150 minutes. [2]\n(b) A spool holds 1.2 kg of filament. Calculate how many hours of printing it lasts. Give your answer in hours and minutes. [3]\n(c) Select the graph of filament used against time.  A: straight line through the origin   B: straight line not through the origin   C: curve getting steeper   D: horizontal line.  Justify your choice. [2]",
+  "answer": "(a) 90 g\n(b) 33 h 20 min\n(c) A",
+  "markScheme": "(a) BP1 (1): 24 ÷ 40 = 0.6 g per minute\nBP2 (1): 0.6 × 150 = 90 g\n(b) BP1 (1): 1200 ÷ 0.6\nBP2 (1): 2000 minutes\nBP3 (1): 33 hours 20 minutes\n(c) BP1 (1): Selects A\nBP2 (1): Direct proportion: doubling the time doubles the mass, so zero time gives zero mass",
+  "commandTerms": [
+   "Calculate",
+   "Select"
+  ],
+  "criterion": "A",
+  "criteria": {
+   "A": 5,
+   "C": 2
+  },
+  "calculator": false,
+  "format": "A-SET",
+  "tags": [
+   "pp",
+   "A-SET"
+  ]
+ },
+ {
+  "id": "EXT-PP-008",
+  "subject": "Extended Mathematics",
+  "topic": "Algebra",
+  "subtopic": "A-SET",
+  "difficulty": "EASY",
+  "qType": "STRUCTURED",
+  "maxMarks": 6,
+  "title": "Algebra: A warehouse freight lift can carry at most 650 kg. A trolley of mass 8",
+  "text": "A warehouse freight lift can carry at most 650 kg. A trolley of mass 80 kg is loaded with n identical boxes, each of mass 12 kg.\n\n(a) Write an inequality in n for the total mass the lift can carry. [1]\n(b) Solve your inequality. [2]\n(c) State the greatest number of boxes that can be loaded. [1]\n(d) The lift only operates if the load is at least 100 kg. Hence find how many different numbers of boxes are possible. [2]",
+  "answer": "(a) 80 + 12n ≤ 650\n(b) n ≤ 47.5\n(c) 47\n(d) 46",
+  "markScheme": "(a) BP1 (1): 80 + 12n ≤ 650\n(b) BP1 (1): 12n ≤ 570\nBP2 (1): n ≤ 47.5\n(c) BP1 (1): 47\n(d) BP1 (1): 80 + 12n ≥ 100 gives n ≥ 1.67, so n ≥ 2\nBP2 (1): 2 to 47 inclusive: 46 values",
+  "commandTerms": [
+   "Determine",
+   "Solve",
+   "State",
+   "Write"
+  ],
+  "criterion": "A",
+  "criteria": {
+   "A": 6
+  },
+  "calculator": false,
+  "format": "A-SET",
+  "tags": [
+   "pp",
+   "A-SET"
+  ]
+ },
+ {
+  "id": "EXT-PP-009",
+  "subject": "Extended Mathematics",
+  "topic": "Algebra",
+  "subtopic": "A-SET",
+  "difficulty": "EASY",
+  "qType": "STRUCTURED",
+  "maxMarks": 6,
+  "title": "Algebra: A stunt scooter rider leaves a ramp. The rider's kinetic energy E (jou",
+  "text": "A stunt scooter rider leaves a ramp. The rider's kinetic energy E (joules) is given by E = ½mv², where m is the total mass in kg and v is the speed in m/s.\n\n(a) Make m the subject of the formula. [2]\n(b) Calculate m when E = 900 and v = 10. [1]\n(c) Make v the subject of the formula. [2]\n(d) Calculate v when E = 1250 and m = 25. [1]",
+  "answer": "(a) m = 2E/v²\n(b) 18 kg\n(c) v = √(2E/m)\n(d) 10 m/s",
+  "markScheme": "(a) BP1 (1): 2E = mv²\nBP2 (1): m = 2E/v²\n(b) BP1 (1): m = 1800/100 = 18 kg\n(c) BP1 (1): v² = 2E/m\nBP2 (1): v = √(2E/m)\n(d) BP1 (1): √100 = 10 m/s",
+  "commandTerms": [
+   "Calculate",
+   "Rearrange"
+  ],
+  "criterion": "A",
+  "criteria": {
+   "A": 6
+  },
+  "calculator": false,
+  "format": "A-SET",
+  "tags": [
+   "pp",
+   "A-SET"
+  ]
+ },
+ {
+  "id": "EXT-PP-010",
+  "subject": "Extended Mathematics",
+  "topic": "Number",
+  "subtopic": "A-SET",
+  "difficulty": "EASY",
+  "qType": "STRUCTURED",
+  "maxMarks": 6,
+  "title": "Number: A gardener tests soil for hydrangeas. The pH of soil is defined by pH ",
+  "text": "A gardener tests soil for hydrangeas. The pH of soil is defined by pH = −log₁₀[H⁺], where [H⁺] is the hydrogen ion concentration in mol/dm³.\n\n(a) Evaluate log₁₀ 1000. [1]\n(b) Find the pH of soil with [H⁺] = 10⁻⁴. [1]\n(c) Write log₁₀ 2 + log₁₀ 5 as a single number. [2]\n(d) Soil A has pH 3 and soil B has pH 5. Select the correct statement.  A: [H⁺] in A is 2 times that in B   B: [H⁺] in A is 100 times that in B   C: [H⁺] in A is 1/100 of that in B   D: [H⁺] is equal.  Justify your choice. [2]",
+  "answer": "(a) 3\n(b) 4\n(c) 1\n(d) B",
+  "markScheme": "(a) BP1 (1): 3\n(b) BP1 (1): pH = 4\n(c) BP1 (1): log₁₀(2 × 5) = log₁₀ 10\nBP2 (1): 1\n(d) BP1 (1): Selects B\nBP2 (1): [H⁺] = 10⁻³ in A and 10⁻⁵ in B; 10⁻³ ÷ 10⁻⁵ = 10² = 100",
+  "commandTerms": [
+   "Calculate",
+   "Evaluate",
+   "Select",
+   "Simplify"
+  ],
+  "criterion": "A",
+  "criteria": {
+   "A": 4,
+   "C": 2
+  },
+  "calculator": false,
+  "format": "A-SET",
+  "tags": [
+   "pp",
+   "A-SET"
+  ]
+ },
+ {
+  "id": "EXT-PP-011",
+  "subject": "Extended Mathematics",
+  "topic": "Algebra",
+  "subtopic": "A-SET",
+  "difficulty": "EASY",
+  "qType": "STRUCTURED",
+  "maxMarks": 6,
+  "title": "Algebra: A school hires a coach for a field trip. The total cost is $(x² + 5x),",
+  "text": "A school hires a coach for a field trip. The total cost is $(x² + 5x), shared equally between x students.\n\n(a) Show that the cost per student is $(x + 5). [2]\n(b) Calculate the cost per student when x = 12. [1]\n(c) A fixed extra charge of $10 is also shared between the x students. Write the new cost per student as a single fraction. [2]\n(d) Calculate this cost when x = 20. [1]",
+  "answer": "(a) x + 5\n(b) $17\n(c) (x² + 5x + 10)/x\n(d) $25.50",
+  "markScheme": "(a) BP1 (1): (x² + 5x)/x = x(x + 5)/x\nBP2 (1): = x + 5\n(b) BP1 (1): $17\n(c) BP1 (1): x + 5 + 10/x\nBP2 (1): (x² + 5x + 10)/x\n(d) BP1 (1): 510/20 = $25.50",
+  "commandTerms": [
+   "Calculate",
+   "Simplify",
+   "Write"
+  ],
+  "criterion": "A",
+  "criteria": {
+   "A": 6
+  },
+  "calculator": false,
+  "format": "A-SET",
+  "tags": [
+   "pp",
+   "A-SET"
+  ]
+ },
+ {
+  "id": "EXT-PP-012",
+  "subject": "Extended Mathematics",
+  "topic": "Number",
+  "subtopic": "A-SET",
+  "difficulty": "EASY",
+  "qType": "STRUCTURED",
+  "maxMarks": 6,
+  "title": "Number: A chess federation runs a knockout tournament that starts with 64 play",
+  "text": "A chess federation runs a knockout tournament that starts with 64 players. After each round, half of the remaining players are eliminated.\n\n(a) Write 64 as a power of 2. [1]\n(b) Find the number of players left after 4 rounds. [1]\n(c) Simplify (3x²)(4x⁵). [2]\n(d) Evaluate 8^(2/3) without a calculator. [2]",
+  "answer": "(a) 2⁶\n(b) 4\n(c) 12x⁷\n(d) 4",
+  "markScheme": "(a) BP1 (1): 2⁶\n(b) BP1 (1): 64 ÷ 2⁴ = 4\n(c) BP1 (1): 12\nBP2 (1): x⁷\n(d) BP1 (1): Cube root of 8 is 2\nBP2 (1): 2² = 4",
+  "commandTerms": [
+   "Calculate",
+   "Evaluate",
+   "Simplify",
+   "Write"
+  ],
+  "criterion": "A",
+  "criteria": {
+   "A": 6
+  },
+  "calculator": false,
+  "format": "A-SET",
+  "tags": [
+   "pp",
+   "A-SET"
+  ]
+ },
+ {
+  "id": "EXT-PP-013",
+  "subject": "Extended Mathematics",
+  "topic": "Algebra",
+  "subtopic": "A-SET",
+  "difficulty": "EASY",
+  "qType": "STRUCTURED",
+  "maxMarks": 6,
+  "title": "Algebra: A rectangular banner for a robotics fair is 3 m longer than it is wide",
+  "text": "A rectangular banner for a robotics fair is 3 m longer than it is wide. Its area is 28 m². Let the width be w metres.\n\n(a) Show that w² + 3w − 28 = 0. [2]\n(b) Solve the equation by factorising. [2]\n(c) Justify which solution is not possible. [1]\n(d) Calculate the perimeter of the banner. [1]",
+  "answer": "(a) w² + 3w − 28 = 0\n(b) w = 4 or −7\n(c) w = −7 rejected\n(d) 22 m",
+  "markScheme": "(a) BP1 (1): w(w + 3) = 28\nBP2 (1): w² + 3w − 28 = 0\n(b) BP1 (1): (w + 7)(w − 4) = 0\nBP2 (1): w = −7 or w = 4\n(c) BP1 (1): w = −7 is rejected because a length cannot be negative\n(d) BP1 (1): 2(4 + 7) = 22 m",
+  "commandTerms": [
+   "Calculate",
+   "Justify",
+   "Show",
+   "Solve"
+  ],
+  "criterion": "A",
+  "criteria": {
+   "A": 5,
+   "C": 1
+  },
+  "calculator": false,
+  "format": "A-SET",
+  "tags": [
+   "pp",
+   "A-SET"
+  ]
+ },
+ {
+  "id": "EXT-PP-014",
+  "subject": "Extended Mathematics",
+  "topic": "Algebra",
+  "subtopic": "A-SET",
+  "difficulty": "EASY",
+  "qType": "STRUCTURED",
+  "maxMarks": 6,
+  "title": "Algebra: Six volunteers take 10 days to paint a long community mural. All volun",
+  "text": "Six volunteers take 10 days to paint a long community mural. All volunteers work at the same rate, so the number of days d is inversely proportional to the number of volunteers v.\n\n(a) Calculate the total number of volunteer-days needed to finish the mural. [1]\n(b) Calculate how many days 8 volunteers would take. [2]\n(c) Select the relationship between d and v.  A: d = kv   B: d = k/v   C: d = k + v   D: d = kv².  Justify your choice. [2]\n(d) The mural must be finished in 4 days. Find the number of volunteers needed. [1]",
+  "answer": "(a) 60\n(b) 7.5 days\n(c) B\n(d) 15",
+  "markScheme": "(a) BP1 (1): 6 × 10 = 60\n(b) BP1 (1): 60 ÷ 8\nBP2 (1): 7.5 days\n(c) BP1 (1): Selects B\nBP2 (1): More volunteers means fewer days and the product dv is constant\n(d) BP1 (1): 60 ÷ 4 = 15",
+  "commandTerms": [
+   "Calculate",
+   "Select"
+  ],
+  "criterion": "A",
+  "criteria": {
+   "A": 4,
+   "C": 2
+  },
+  "calculator": false,
+  "format": "A-SET",
+  "tags": [
+   "pp",
+   "A-SET"
+  ]
+ },
+ {
+  "id": "EXT-PP-015",
+  "subject": "Extended Mathematics",
+  "topic": "Number",
+  "subtopic": "A-SET",
+  "difficulty": "EASY",
+  "qType": "STRUCTURED",
+  "maxMarks": 6,
+  "title": "Number: A builder mixes mortar from cement, sand and gravel in the ratio 1 : 2",
+  "text": "A builder mixes mortar from cement, sand and gravel in the ratio 1 : 2 : 4 by mass. A second mix, used for foundations, has the ratio 2 : 5 : 9.\n\n(a) Write the fraction of the first mix that is cement. [1]\n(b) The builder needs 280 kg of the first mix. Calculate the mass of each material. [2]\n(c) The builder has 50 kg of cement. Calculate the mass of sand needed for the first mix. [1]\n(d) Select the mix with the greater proportion of cement.  A: the first mix   B: the second mix   C: they are equal.  Justify your choice. [2]",
+  "answer": "(a) 1/7\n(b) 40, 80, 160 kg\n(c) 100 kg\n(d) A",
+  "markScheme": "(a) BP1 (1): 1/7\n(b) BP1 (1): Share 280 in 7 parts, 1 part = 40 kg\nBP2 (1): Cement 40 kg, sand 80 kg, gravel 160 kg\n(c) BP1 (1): 100 kg\n(d) BP1 (1): Selects A\nBP2 (1): 1/7 ≈ 0.143 is greater than 2/16 = 0.125",
+  "commandTerms": [
+   "Calculate",
+   "Select",
+   "Write"
+  ],
+  "criterion": "A",
+  "criteria": {
+   "A": 4,
+   "C": 2
+  },
+  "calculator": false,
+  "format": "A-SET",
+  "tags": [
+   "pp",
+   "A-SET"
+  ]
+ },
+ {
+  "id": "EXT-PP-016",
+  "subject": "Extended Mathematics",
+  "topic": "Number",
+  "subtopic": "A-SET",
+  "difficulty": "MEDIUM",
+  "qType": "STRUCTURED",
+  "maxMarks": 7,
+  "title": "Number: A hiker's pedometer shows 8400 steps for a mountain trail, correct to ",
+  "text": "A hiker's pedometer shows 8400 steps for a mountain trail, correct to the nearest 100 steps. The hiker's average step length is 0.7 m, correct to 1 decimal place.\n\n(a) Write down the lower bound and the upper bound for the number of steps. [2]\n(b) Calculate the upper bound for the length of the trail in metres. [2]\n(c) Calculate the lower bound for the length of the trail. [1]\n(d) The trail guide says it is 6 km long. Select the correct statement.  A: the hiker's data show it must be shorter   B: the data are consistent with 6 km   C: the data show it must be longer.  Justify your choice. [2]",
+  "answer": "(a) 8350 ≤ steps < 8450\n(b) 6337.5 m\n(c) 5427.5 m\n(d) B",
+  "markScheme": "(a) BP1 (1): Lower bound 8350\nBP2 (1): Upper bound 8450\n(b) BP1 (1): Step length upper bound 0.75\nBP2 (1): 8450 × 0.75 = 6337.5 m\n(c) BP1 (1): 8350 × 0.65 = 5427.5 m\n(d) BP1 (1): Selects B\nBP2 (1): 5427.5 ≤ 6000 ≤ 6337.5 so 6 km lies within the possible range",
+  "commandTerms": [
+   "Calculate",
+   "Select",
+   "State"
+  ],
+  "criterion": "A",
+  "criteria": {
+   "A": 5,
+   "C": 2
+  },
+  "calculator": false,
+  "format": "A-SET",
+  "tags": [
+   "pp",
+   "A-SET"
+  ]
+ },
+ {
+  "id": "EXT-PP-017",
+  "subject": "Extended Mathematics",
+  "topic": "Number",
+  "subtopic": "A-SET",
+  "difficulty": "MEDIUM",
+  "qType": "STRUCTURED",
+  "maxMarks": 8,
+  "title": "Number: A pharmacist models the amount of a drug in a patient's blood. After t",
+  "text": "A pharmacist models the amount of a drug in a patient's blood. After t hours, the amount C, in mg, is C = 80 × 0.85ᵗ. The drug stops being effective when C falls below 20 mg.\n\n(a) Calculate C when t = 3. Give your answer to 2 decimal places. [2]\n(b) Select the equation to find when C = 20.  A: 0.85ᵗ = 0.25   B: 0.85ᵗ = 4   C: 0.15ᵗ = 0.25   D: 0.85ᵗ = 60.  Justify your choice. [2]\n(c) Use logarithms to solve your equation. Give t to 2 decimal places. [3]\n(d) Write your answer to part (c) in hours and minutes, to the nearest minute. [1]",
+  "answer": "(a) 49.13 mg\n(b) A\n(c) t ≈ 8.53 hours\n(d) 8 h 32 min",
+  "markScheme": "(a) BP1 (1): 80 × 0.85³\nBP2 (1): 49.13 mg\n(b) BP1 (1): Selects A\nBP2 (1): 80 × 0.85ᵗ = 20 so 0.85ᵗ = 20/80 = 0.25\n(c) BP1 (1): t = log 0.25 / log 0.85\nBP2 (1): Evaluation\nBP3 (1): 8.53 hours\n(d) BP1 (1): 8 hours 32 minutes",
+  "commandTerms": [
+   "Calculate",
+   "Convert",
+   "Select",
+   "Solve"
+  ],
+  "criterion": "A",
+  "criteria": {
+   "A": 6,
+   "C": 2
+  },
+  "calculator": false,
+  "format": "A-SET",
+  "tags": [
+   "pp",
+   "A-SET"
+  ]
+ },
+ {
+  "id": "EXT-PP-018",
+  "subject": "Extended Mathematics",
+  "topic": "Number",
+  "subtopic": "A-SET",
+  "difficulty": "MEDIUM",
+  "qType": "STRUCTURED",
+  "maxMarks": 8,
+  "title": "Number: A glazier fits a ceramic backsplash with rectangular tiles. One tile h",
+  "text": "A glazier fits a ceramic backsplash with rectangular tiles. One tile has length (2 + √5) cm and width (3 − √5) cm.\n\n(a) Show that the area of the tile is (1 + √5) cm². [2]\n(b) Show that the perimeter of the tile is a whole number and find it. [2]\n(c) Rationalise the denominator of 6/√3. [2]\n(d) Write 1/(√5 − 1) in the form (a + √5)/b. [2]",
+  "answer": "(a) 1 + √5\n(b) 10 cm\n(c) 2√3\n(d) (1 + √5)/4",
+  "markScheme": "(a) BP1 (1): (2 + √5)(3 − √5) = 6 − 2√5 + 3√5 − 5\nBP2 (1): = 1 + √5\n(b) BP1 (1): Sum of length and width = 5\nBP2 (1): Perimeter = 10 cm\n(c) BP1 (1): 6√3/3\nBP2 (1): 2√3\n(d) BP1 (1): Multiply by (√5 + 1)/(√5 + 1): (√5 + 1)/(5 − 1)\nBP2 (1): (1 + √5)/4",
+  "commandTerms": [
+   "Rationalise",
+   "Show",
+   "Simplify"
+  ],
+  "criterion": "A",
+  "criteria": {
+   "A": 8
+  },
+  "calculator": false,
+  "format": "A-SET",
+  "tags": [
+   "pp",
+   "A-SET"
+  ]
+ },
+ {
+  "id": "EXT-PP-019",
+  "subject": "Extended Mathematics",
+  "topic": "Algebra",
+  "subtopic": "A-SET",
+  "difficulty": "MEDIUM",
+  "qType": "STRUCTURED",
+  "maxMarks": 8,
+  "title": "Algebra: Two e-scooter companies rent scooters. Company A charges $3 plus $1.60",
+  "text": "Two e-scooter companies rent scooters. Company A charges $3 plus $1.60 per kilometre. Company B charges $5 plus $1.20 per kilometre. The cost for d kilometres is $C.\n\n(a) Write an equation for C in terms of d for each company. [2]\n(b) Solve the equations simultaneously to find the distance at which both companies charge the same. [3]\n(c) A rider travels 8 km. Select the cheaper company.  A: Company A   B: Company B   C: the same.  Justify your choice. [2]\n(d) State the distances for which Company B is cheaper. [1]",
+  "answer": "(a) C = 3 + 1.6d; C = 5 + 1.2d\n(b) 5 km, $11\n(c) B\n(d) d > 5",
+  "markScheme": "(a) BP1 (1): A: C = 3 + 1.6d\nBP2 (1): B: C = 5 + 1.2d\n(b) BP1 (1): 3 + 1.6d = 5 + 1.2d\nBP2 (1): 0.4d = 2, d = 5 km\nBP3 (1): C = $11\n(c) BP1 (1): Selects B\nBP2 (1): A costs $15.80 and B costs $14.60\n(d) BP1 (1): d > 5 km",
+  "commandTerms": [
+   "Select",
+   "Solve",
+   "State",
+   "Write"
+  ],
+  "criterion": "A",
+  "criteria": {
+   "A": 6,
+   "C": 2
+  },
+  "calculator": false,
+  "format": "A-SET",
+  "tags": [
+   "pp",
+   "A-SET"
+  ]
+ },
+ {
+  "id": "EXT-PP-020",
+  "subject": "Extended Mathematics",
+  "topic": "Algebra",
+  "subtopic": "A-SET",
+  "difficulty": "MEDIUM",
+  "qType": "STRUCTURED",
+  "maxMarks": 8,
+  "title": "Algebra: Two e-bike couriers deliver along the same 24 km coastal route. Courie",
+  "text": "Two e-bike couriers deliver along the same 24 km coastal route. Courier A rides at x km/h. Courier B rides at 4 km/h faster than A and arrives 30 minutes (0.5 h) earlier.\n\n(a) Complete the table.  Courier A: speed x km/h, time ___ h.  Courier B: speed ___ km/h, time ___ h. [2]\n(b) Show that x² + 4x − 192 = 0. [3]\n(c) Solve the equation and state the speed of each courier. [3]",
+  "answer": "(a) 24/x; x + 4; 24/(x + 4)\n(b) x² + 4x − 192 = 0\n(c) 12 and 16 km/h",
+  "markScheme": "(a) BP1 (1): Time for A = 24/x\nBP2 (1): Speed of B = x + 4 and time = 24/(x + 4)\n(b) BP1 (1): 24/x − 24/(x + 4) = 0.5\nBP2 (1): 48(x + 4) − 48x = x(x + 4)\nBP3 (1): 192 = x² + 4x, so x² + 4x − 192 = 0\n(c) BP1 (1): (x + 16)(x − 12) = 0\nBP2 (1): x = 12 (reject −16)\nBP3 (1): A 12 km/h, B 16 km/h",
+  "commandTerms": [
+   "Complete",
+   "Show",
+   "Solve"
+  ],
+  "criterion": "A",
+  "criteria": {
+   "A": 8
+  },
+  "calculator": false,
+  "format": "A-SET",
+  "tags": [
+   "pp",
+   "A-SET"
+  ]
+ },
+ {
+  "id": "EXT-PP-021",
+  "subject": "Extended Mathematics",
+  "topic": "Algebra",
+  "subtopic": "A-SET",
+  "difficulty": "MEDIUM",
+  "qType": "STRUCTURED",
+  "maxMarks": 8,
+  "title": "Algebra: A camera lens obeys the formula 1/f = 1/u + 1/v, where f is the focal ",
+  "text": "A camera lens obeys the formula 1/f = 1/u + 1/v, where f is the focal length, u is the distance from the lens to the object and v is the distance from the lens to the image, all in cm.\n\n(a) Calculate v when f = 20 and u = 30. [2]\n(b) Rearrange the formula to make v the subject. [3]\n(c) Use your formula to find v when u = 45 and f = 15. [1]\n(d) Suggest what happens to v as the object distance u gets very close to f (u > f). Use your formula. [2]",
+  "answer": "(a) 60 cm\n(b) v = uf/(u − f)\n(c) 22.5 cm\n(d) v becomes very large",
+  "markScheme": "(a) BP1 (1): 1/v = 1/20 − 1/30 = 1/60\nBP2 (1): v = 60 cm\n(b) BP1 (1): 1/v = 1/f − 1/u = (u − f)/(uf)\nBP2 (1): v = uf/(u − f)\nBP3 (1): Correct combination of fractions shown\n(c) BP1 (1): 675/30 = 22.5 cm\n(d) BP1 (1): Denominator u − f approaches 0\nBP2 (1): v becomes very large (image very far away)",
+  "commandTerms": [
+   "Calculate",
+   "Rearrange",
+   "Suggest"
+  ],
+  "criterion": "A",
+  "criteria": {
+   "A": 6,
+   "C": 2
+  },
+  "calculator": false,
+  "format": "A-SET",
+  "tags": [
+   "pp",
+   "A-SET"
+  ]
+ },
+ {
+  "id": "EXT-PP-022",
+  "subject": "Extended Mathematics",
+  "topic": "Algebra",
+  "subtopic": "A-SET",
+  "difficulty": "MEDIUM",
+  "qType": "STRUCTURED",
+  "maxMarks": 7,
+  "title": "Algebra: A greenhouse grow-lamp gives a light intensity I (lux) at distance d (",
+  "text": "A greenhouse grow-lamp gives a light intensity I (lux) at distance d (m) that obeys an inverse square law, I = k/d². At a distance of 2 m the intensity is 64 lux.\n\n(a) Find the value of k. [2]\n(b) Calculate the intensity at 4 m. [1]\n(c) Find the distance at which the intensity is 4 lux. [2]\n(d) The distance is tripled. Select the effect on I.  A: I ÷ 3   B: I ÷ 9   C: I × 3   D: I × 9.  Justify your choice. [2]",
+  "answer": "(a) 256\n(b) 16 lux\n(c) 8 m\n(d) B",
+  "markScheme": "(a) BP1 (1): 64 = k/4\nBP2 (1): k = 256\n(b) BP1 (1): 256/16 = 16 lux\n(c) BP1 (1): d² = 256/4 = 64\nBP2 (1): d = 8 m\n(d) BP1 (1): Selects B\nBP2 (1): d becomes 3d so I = k/(9d²), one ninth of the original",
+  "commandTerms": [
+   "Calculate",
+   "Select"
+  ],
+  "criterion": "A",
+  "criteria": {
+   "A": 5,
+   "C": 2
+  },
+  "calculator": false,
+  "format": "A-SET",
+  "tags": [
+   "pp",
+   "A-SET"
+  ]
+ },
+ {
+  "id": "EXT-PP-023",
+  "subject": "Extended Mathematics",
+  "topic": "Algebra",
+  "subtopic": "A-SET",
+  "difficulty": "MEDIUM",
+  "qType": "STRUCTURED",
+  "maxMarks": 7,
+  "title": "Algebra: A rooftop padel court charges x dollars per booking. The daily profit,",
+  "text": "A rooftop padel court charges x dollars per booking. The daily profit, in hundreds of dollars, is modelled by P = −x² + 12x − 20. The court makes a profit when P > 0.\n\n(a) Show that P > 0 leads to x² − 12x + 20 < 0 and factorise x² − 12x + 20. [2]\n(b) Solve the inequality to find the prices that give a profit. [3]\n(c) The best price is halfway between the critical values. Calculate the greatest daily profit in dollars. [2]",
+  "answer": "(a) (x − 2)(x − 10)\n(b) 2 < x < 10\n(c) $1600",
+  "markScheme": "(a) BP1 (1): −x² + 12x − 20 > 0 so x² − 12x + 20 < 0\nBP2 (1): (x − 2)(x − 10)\n(b) BP1 (1): Critical values 2 and 10\nBP2 (1): Parabola opens upward so product is negative between them\nBP3 (1): 2 < x < 10\n(c) BP1 (1): x = 6, P = −36 + 72 − 20 = 16\nBP2 (1): $1600",
+  "commandTerms": [
+   "Calculate",
+   "Factorise",
+   "Solve"
+  ],
+  "criterion": "A",
+  "criteria": {
+   "A": 7
+  },
+  "calculator": false,
+  "format": "A-SET",
+  "tags": [
+   "pp",
+   "A-SET"
+  ]
+ },
+ {
+  "id": "EXT-PP-024",
+  "subject": "Extended Mathematics",
+  "topic": "Number",
+  "subtopic": "A-SET",
+  "difficulty": "MEDIUM",
+  "qType": "STRUCTURED",
+  "maxMarks": 8,
+  "title": "Number: Biologists track an invasive carp population in a reservoir. After t y",
+  "text": "Biologists track an invasive carp population in a reservoir. After t years the number of fish is modelled by N = 50 × 3^(t/2).\n\n(a) Calculate N when t = 4. [1]\n(b) Find t when N = 1350. [3]\n(c) Solve 27ˣ = 9^(x + 1). [2]\n(d) Select the expression equal to 3^(t/2).  A: (√3)ᵗ   B: 3ᵗ/2   C: 1.5ᵗ   D: 9ᵗ.  Justify your choice. [2]",
+  "answer": "(a) 450\n(b) t = 6\n(c) x = 2\n(d) A",
+  "markScheme": "(a) BP1 (1): 50 × 9 = 450\n(b) BP1 (1): 3^(t/2) = 27\nBP2 (1): 3^(t/2) = 3³\nBP3 (1): t = 6\n(c) BP1 (1): 3^(3x) = 3^(2x + 2)\nBP2 (1): x = 2\n(d) BP1 (1): Selects A\nBP2 (1): 3^(t/2) = (3^(1/2))ᵗ = (√3)ᵗ",
+  "commandTerms": [
+   "Calculate",
+   "Select",
+   "Solve"
+  ],
+  "criterion": "A",
+  "criteria": {
+   "A": 6,
+   "C": 2
+  },
+  "calculator": false,
+  "format": "A-SET",
+  "tags": [
+   "pp",
+   "A-SET"
+  ]
+ },
+ {
+  "id": "EXT-PP-025",
+  "subject": "Extended Mathematics",
+  "topic": "Number",
+  "subtopic": "A-SET",
+  "difficulty": "MEDIUM",
+  "qType": "STRUCTURED",
+  "maxMarks": 6,
+  "title": "Number: A spacecraft designer compares travel to the nearest star, which is 4.",
+  "text": "A spacecraft designer compares travel to the nearest star, which is 4.0 × 10¹³ km away, with a probe that travels at 2.4 × 10⁴ km/h. Light travels 9.46 × 10¹² km in one year.\n\n(a) Calculate the probe's travel time in hours. Give your answer in standard form to 3 significant figures. [2]\n(b) Convert your answer to years, using 1 year = 8760 hours. Give the answer to 2 significant figures in standard form. [2]\n(c) Calculate the distance to the star in light-years, to 3 significant figures. [2]",
+  "answer": "(a) 1.67 × 10⁹ h\n(b) 1.9 × 10⁵ years\n(c) 4.23",
+  "markScheme": "(a) BP1 (1): 4.0 × 10¹³ ÷ 2.4 × 10⁴\nBP2 (1): 1.67 × 10⁹ hours\n(b) BP1 (1): 1.667 × 10⁹ ÷ 8760\nBP2 (1): 1.9 × 10⁵ years\n(c) BP1 (1): 4.0 × 10¹³ ÷ 9.46 × 10¹²\nBP2 (1): 4.23 light-years",
+  "commandTerms": [
+   "Calculate"
+  ],
+  "criterion": "A",
+  "criteria": {
+   "A": 6
+  },
+  "calculator": false,
+  "format": "A-SET",
+  "tags": [
+   "pp",
+   "A-SET"
+  ]
+ },
+ {
+  "id": "EXT-PP-026",
+  "subject": "Extended Mathematics",
+  "topic": "Algebra",
+  "subtopic": "A-SET",
+  "difficulty": "MEDIUM",
+  "qType": "STRUCTURED",
+  "maxMarks": 7,
+  "title": "Algebra: A boutique designer laser-cuts acrylic panels. The panel dimensions in",
+  "text": "A boutique designer laser-cuts acrylic panels. The panel dimensions involve the quadratic 2x² + 7x + 3 and the expression 9x² − 16, where x is in cm.\n\n(a) Factorise 2x² + 7x + 3. [2]\n(b) Hence solve 2x² + 7x + 3 = 0. [1]\n(c) Select the correct factorisation of 9x² − 16.  A: (3x − 4)²   B: (3x − 4)(3x + 4)   C: (9x − 4)(x + 4)   D: (3x − 16)(3x + 1).  Justify your choice. [2]\n(d) Factorise fully ax + ay + 3x + 3y. [2]",
+  "answer": "(a) (2x + 1)(x + 3)\n(b) x = −0.5 or −3\n(c) B\n(d) (a + 3)(x + y)",
+  "markScheme": "(a) BP1 (1): (2x + 1) or (x + 3) found\nBP2 (1): (2x + 1)(x + 3)\n(b) BP1 (1): x = −1/2 or x = −3\n(c) BP1 (1): Selects B\nBP2 (1): Difference of two squares: (3x)² − 4²\n(d) BP1 (1): a(x + y) + 3(x + y)\nBP2 (1): (a + 3)(x + y)",
+  "commandTerms": [
+   "Factorise",
+   "Select",
+   "Solve"
+  ],
+  "criterion": "A",
+  "criteria": {
+   "A": 5,
+   "C": 2
+  },
+  "calculator": false,
+  "format": "A-SET",
+  "tags": [
+   "pp",
+   "A-SET"
+  ]
+ },
+ {
+  "id": "EXT-PP-027",
+  "subject": "Extended Mathematics",
+  "topic": "Algebra",
+  "subtopic": "A-SET",
+  "difficulty": "MEDIUM",
+  "qType": "STRUCTURED",
+  "maxMarks": 8,
+  "title": "Algebra: A zip-line cable crosses a canyon. On a grid in metres, the zip-line i",
+  "text": "A zip-line cable crosses a canyon. On a grid in metres, the zip-line is the line y = x + 2 and the canyon floor profile is the curve y = x² − 4.\n\n(a) Show that the x-coordinates where the line meets the curve satisfy x² − x − 6 = 0. [2]\n(b) Solve x² − x − 6 = 0. [2]\n(c) Find the coordinates of the two points of intersection. [2]\n(d) Calculate the exact distance between the two points. [2]",
+  "answer": "(a) x² − x − 6 = 0\n(b) 3 or −2\n(c) (3, 5), (−2, 0)\n(d) 5√2 m",
+  "markScheme": "(a) BP1 (1): x² − 4 = x + 2\nBP2 (1): x² − x − 6 = 0\n(b) BP1 (1): (x − 3)(x + 2) = 0\nBP2 (1): x = 3 or x = −2\n(c) BP1 (1): (3, 5)\nBP2 (1): (−2, 0)\n(d) BP1 (1): √(5² + 5²) = √50\nBP2 (1): 5√2 m",
+  "commandTerms": [
+   "Calculate",
+   "Find",
+   "Show",
+   "Solve"
+  ],
+  "criterion": "A",
+  "criteria": {
+   "A": 8
+  },
+  "calculator": false,
+  "format": "A-SET",
+  "tags": [
+   "pp",
+   "A-SET"
+  ]
+ },
+ {
+  "id": "EXT-PP-028",
+  "subject": "Extended Mathematics",
+  "topic": "Number",
+  "subtopic": "A-SET",
+  "difficulty": "MEDIUM",
+  "qType": "STRUCTURED",
+  "maxMarks": 8,
+  "title": "Number: A museum weighs a bronze statue. Its mass is 245 kg, correct to the ne",
+  "text": "A museum weighs a bronze statue. Its mass is 245 kg, correct to the nearest kilogram, and its volume is 0.028 m³, correct to 2 significant figures. Density = mass ÷ volume.\n\n(a) Write down the lower and upper bounds of the mass and of the volume. [2]\n(b) Calculate the upper bound of the density in kg/m³. [2]\n(c) Calculate the lower bound of the density in kg/m³. [2]\n(d) The museum states the density as 9000 kg/m³ to 1 significant figure. Justify that this is the only value it can give to 1 significant figure. [2]",
+  "answer": "(a) 244.5, 245.5; 0.0275, 0.0285\n(b) 8927 kg/m³\n(c) 8579 kg/m³\n(d) Both bounds round to 9000",
+  "markScheme": "(a) BP1 (1): Mass 244.5 ≤ m < 245.5\nBP2 (1): Volume 0.0275 ≤ V < 0.0285\n(b) BP1 (1): 245.5 ÷ 0.0275\nBP2 (1): 8927 kg/m³ (accept 8930)\n(c) BP1 (1): 244.5 ÷ 0.0285\nBP2 (1): 8579 kg/m³ (accept 8580)\n(d) BP1 (1): Lower bound 8579 rounds to 9000\nBP2 (1): Upper bound 8927 rounds to 9000, so every possible value rounds to 9000",
+  "commandTerms": [
+   "Calculate",
+   "Justify",
+   "State"
+  ],
+  "criterion": "A",
+  "criteria": {
+   "A": 6,
+   "C": 2
+  },
+  "calculator": false,
+  "format": "A-SET",
+  "tags": [
+   "pp",
+   "A-SET"
+  ]
+ },
+ {
+  "id": "EXT-PP-029",
+  "subject": "Extended Mathematics",
+  "topic": "Algebra",
+  "subtopic": "A-SET",
+  "difficulty": "MEDIUM",
+  "qType": "STRUCTURED",
+  "maxMarks": 9,
+  "title": "Algebra: A school robotics arena is a rectangle with sides x m and (x + 3) m. S",
+  "text": "A school robotics arena is a rectangle with sides x m and (x + 3) m. Safety rules say the perimeter of the fence must be at least 30 m and at most 54 m.\n\n(a) Write a compound inequality in x for the perimeter. [1]\n(b) Solve the compound inequality. [3]\n(c) State the number of whole-number values of x that are possible. [1]\n(d) Select the number line for the solution.  A: open circles at 6 and 12, line between   B: closed circles at 6 and 12, line between   C: closed circles at 6 and 12, lines outwards   D: open circles at 6 and 12, lines outwards.  Justify your choice. [2]\n(e) Calculate the greatest possible area of the arena. [2]",
+  "answer": "(a) 30 ≤ 4x + 6 ≤ 54\n(b) 6 ≤ x ≤ 12\n(c) 7\n(d) B\n(e) 180 m²",
+  "markScheme": "(a) BP1 (1): 30 ≤ 4x + 6 ≤ 54\n(b) BP1 (1): 24 ≤ 4x\nBP2 (1): 4x ≤ 48\nBP3 (1): 6 ≤ x ≤ 12\n(c) BP1 (1): 7\n(d) BP1 (1): Selects B\nBP2 (1): ≤ includes the end values (closed circles) and x lies between them\n(e) BP1 (1): x = 12\nBP2 (1): 12 × 15 = 180 m²",
+  "commandTerms": [
+   "Calculate",
+   "Select",
+   "Solve",
+   "State",
+   "Write"
+  ],
+  "criterion": "A",
+  "criteria": {
+   "A": 7,
+   "C": 2
+  },
+  "calculator": false,
+  "format": "A-SET",
+  "tags": [
+   "pp",
+   "A-SET"
+  ]
+ },
+ {
+  "id": "EXT-PP-030",
+  "subject": "Extended Mathematics",
+  "topic": "Algebra",
+  "subtopic": "A-SET",
+  "difficulty": "MEDIUM",
+  "qType": "STRUCTURED",
+  "maxMarks": 7,
+  "title": "Algebra: A stone-oven pizzeria sets the price of a pizza proportional to the sq",
+  "text": "A stone-oven pizzeria sets the price of a pizza proportional to the square of its diameter d (cm). The 20 cm pizza costs $9.\n\n(a) Write the price as p = kd² and find k. [2]\n(b) Find the price of a 30 cm pizza. [1]\n(c) A 30 cm pizza is also sold at $19. Select the correct statement.  A: it is cheaper than the pricing rule   B: it is dearer than the pricing rule   C: it follows the rule exactly.  Justify your choice. [2]\n(d) Find the diameter of a pizza that costs $36. [2]",
+  "answer": "(a) k = 0.0225\n(b) $20.25\n(c) A\n(d) 40 cm",
+  "markScheme": "(a) BP1 (1): 9 = k × 400\nBP2 (1): k = 0.0225\n(b) BP1 (1): 0.0225 × 900 = $20.25\n(c) BP1 (1): Selects A\nBP2 (1): The rule gives $20.25 and $19 < $20.25\n(d) BP1 (1): d² = 36/0.0225 = 1600\nBP2 (1): d = 40 cm",
+  "commandTerms": [
+   "Calculate",
+   "Select"
+  ],
+  "criterion": "A",
+  "criteria": {
+   "A": 5,
+   "C": 2
+  },
+  "calculator": false,
+  "format": "A-SET",
+  "tags": [
+   "pp",
+   "A-SET"
+  ]
+ },
+ {
+  "id": "EXT-PP-031",
+  "subject": "Extended Mathematics",
+  "topic": "Number",
+  "subtopic": "A-SET",
+  "difficulty": "HARD",
+  "qType": "STRUCTURED",
+  "maxMarks": 7,
+  "title": "Number: A synthesizer uses octaves: each octave doubles the frequency. For a n",
+  "text": "A synthesizer uses octaves: each octave doubles the frequency. For a note of frequency f Hz, the number of octaves above the base note of 55 Hz is n = log₂(f/55).\n\n(a) Find n for a note of 880 Hz. [1]\n(b) Find n for a note of 1000 Hz, to 2 decimal places. [2]\n(c) A filter setting x satisfies log₂(x + 2) + log₂(x − 2) = 5. Show that x² = 36 and solve, giving the valid solution. [4]",
+  "answer": "(a) 4\n(b) 4.18\n(c) x = 6",
+  "markScheme": "(a) BP1 (1): 880/55 = 16 = 2⁴ so n = 4\n(b) BP1 (1): log₂(1000/55)\nBP2 (1): 4.18\n(c) BP1 (1): log₂[(x + 2)(x − 2)] = 5\nBP2 (1): x² − 4 = 2⁵ = 32\nBP3 (1): x² = 36 so x = ±6\nBP4 (1): x = 6; −6 rejected because log₂(x − 2) is undefined",
+  "commandTerms": [
+   "Calculate",
+   "Solve"
+  ],
+  "criterion": "A",
+  "criteria": {
+   "A": 7
+  },
+  "calculator": false,
+  "format": "A-SET",
+  "tags": [
+   "pp",
+   "A-SET"
+  ]
+ },
+ {
+  "id": "EXT-PP-032",
+  "subject": "Extended Mathematics",
+  "topic": "Number",
+  "subtopic": "A-SET",
+  "difficulty": "HARD",
+  "qType": "STRUCTURED",
+  "maxMarks": 9,
+  "title": "Number: A stained-glass maker cuts a rectangular pane with width (5 + 2√3) cm ",
+  "text": "A stained-glass maker cuts a rectangular pane with width (5 + 2√3) cm and height (5 − 2√3) cm.\n\n(a) Show that the area of the pane is 13 cm². [2]\n(b) Find the exact length of the diagonal of the pane. [2]\n(c) Another pane has area 13 cm² and width (5 + 2√3) cm. Show, by rationalising, that its height is (5 − 2√3) cm. [3]\n(d) Expand and simplify (5 + 2√3)². [2]",
+  "answer": "(a) 13\n(b) √74 cm\n(c) 5 − 2√3\n(d) 37 + 20√3",
+  "markScheme": "(a) BP1 (1): 25 − (2√3)² = 25 − 12\nBP2 (1): 13\n(b) BP1 (1): (5 + 2√3)² + (5 − 2√3)² = 2(25 + 12) = 74\nBP2 (1): √74 cm\n(c) BP1 (1): 13/(5 + 2√3)\nBP2 (1): Multiply by (5 − 2√3)/(5 − 2√3): 13(5 − 2√3)/(25 − 12)\nBP3 (1): = 5 − 2√3\n(d) BP1 (1): 25 + 20√3 + 12\nBP2 (1): 37 + 20√3",
+  "commandTerms": [
+   "Calculate",
+   "Expand",
+   "Show"
+  ],
+  "criterion": "A",
+  "criteria": {
+   "A": 9
+  },
+  "calculator": false,
+  "format": "A-SET",
+  "tags": [
+   "pp",
+   "A-SET"
+  ]
+ },
+ {
+  "id": "EXT-PP-033",
+  "subject": "Extended Mathematics",
+  "topic": "Number",
+  "subtopic": "A-SET",
+  "difficulty": "HARD",
+  "qType": "STRUCTURED",
+  "maxMarks": 8,
+  "title": "Number: A research vessel's library has a shelf of width 2.4 m, correct to 1 d",
+  "text": "A research vessel's library has a shelf of width 2.4 m, correct to 1 decimal place. Each book is 3.2 cm thick, correct to the nearest millimetre.\n\n(a) Write down the bounds for the shelf width in cm and for the thickness of a book in cm. [2]\n(b) Calculate the greatest number of books that could possibly fit on the shelf. [3]\n(c) The librarian plans to put 70 books on the shelf. Justify whether 70 books will certainly fit. [3]",
+  "answer": "(a) 235–245 cm; 3.15–3.25 cm\n(b) 77\n(c) Yes, at least 72 fit",
+  "markScheme": "(a) BP1 (1): 235 ≤ width < 245\nBP2 (1): 3.15 ≤ thickness < 3.25\n(b) BP1 (1): 245 ÷ 3.15\nBP2 (1): 77.8\nBP3 (1): 77 books\n(c) BP1 (1): Least space needed per book is for the lower bound; the worst case is 235 cm shelf and 3.25 cm books\nBP2 (1): 235 ÷ 3.25 = 72.3 so at least 72 books fit\nBP3 (1): 70 < 72, so 70 books will certainly fit",
+  "commandTerms": [
+   "Calculate",
+   "Justify",
+   "State"
+  ],
+  "criterion": "A",
+  "criteria": {
+   "A": 5,
+   "C": 3
+  },
+  "calculator": false,
+  "format": "A-SET",
+  "tags": [
+   "pp",
+   "A-SET"
+  ]
+ },
+ {
+  "id": "EXT-PP-034",
+  "subject": "Extended Mathematics",
+  "topic": "Algebra",
+  "subtopic": "A-SET",
+  "difficulty": "HARD",
+  "qType": "STRUCTURED",
+  "maxMarks": 9,
+  "title": "Algebra: A dog-agility club builds a rectangular pen. Its perimeter is 34 m and",
+  "text": "A dog-agility club builds a rectangular pen. Its perimeter is 34 m and its diagonal is 13 m. Let the length be x m and the width y m.\n\n(a) Write two equations connecting x and y. [2]\n(b) Show that y² − 17y + 60 = 0. [3]\n(c) Solve the equation and state the dimensions of the pen. [3]\n(d) Calculate the area of the pen. [1]",
+  "answer": "(a) x + y = 17; x² + y² = 169\n(b) y² − 17y + 60 = 0\n(c) 12 m by 5 m\n(d) 60 m²",
+  "markScheme": "(a) BP1 (1): x + y = 17\nBP2 (1): x² + y² = 169\n(b) BP1 (1): x = 17 − y substituted\nBP2 (1): (17 − y)² + y² = 169 gives 289 − 34y + 2y² = 169\nBP3 (1): 2y² − 34y + 120 = 0 so y² − 17y + 60 = 0\n(c) BP1 (1): (y − 5)(y − 12) = 0\nBP2 (1): y = 5 or 12\nBP3 (1): Dimensions 12 m by 5 m\n(d) BP1 (1): 60 m²",
+  "commandTerms": [
+   "Calculate",
+   "Show",
+   "Solve",
+   "Write"
+  ],
+  "criterion": "A",
+  "criteria": {
+   "A": 9
+  },
+  "calculator": false,
+  "format": "A-SET",
+  "tags": [
+   "pp",
+   "A-SET"
+  ]
+ },
+ {
+  "id": "EXT-PP-035",
+  "subject": "Extended Mathematics",
+  "topic": "Algebra",
+  "subtopic": "A-SET",
+  "difficulty": "HARD",
+  "qType": "STRUCTURED",
+  "maxMarks": 8,
+  "title": "Algebra: Pipe A alone can refill a koi pond in x hours. Pipe B alone takes 3 ho",
+  "text": "Pipe A alone can refill a koi pond in x hours. Pipe B alone takes 3 hours longer than pipe A. Together the two pipes refill the pond in 2 hours.\n\n(a) Write the fraction of the pond each pipe fills in one hour. [1]\n(b) Show that x² − x − 6 = 0. [4]\n(c) Solve the equation and state the time each pipe takes alone. [3]",
+  "answer": "(a) 1/x; 1/(x + 3)\n(b) x² − x − 6 = 0\n(c) 3 h and 6 h",
+  "markScheme": "(a) BP1 (1): A: 1/x and B: 1/(x + 3)\n(b) BP1 (1): 1/x + 1/(x + 3) = 1/2\nBP2 (1): Common denominator, e.g. (2x + 3)/(x(x + 3)) = 1/2 or 2(x + 3) + 2x = x(x + 3)\nBP3 (1): 4x + 6 = x² + 3x\nBP4 (1): x² − x − 6 = 0\n(c) BP1 (1): (x − 3)(x + 2) = 0\nBP2 (1): x = 3, reject −2\nBP3 (1): A takes 3 hours, B takes 6 hours",
+  "commandTerms": [
+   "Show",
+   "Solve",
+   "Write"
+  ],
+  "criterion": "A",
+  "criteria": {
+   "A": 8
+  },
+  "calculator": false,
+  "format": "A-SET",
+  "tags": [
+   "pp",
+   "A-SET"
+  ]
+ },
+ {
+  "id": "EXT-PP-036",
+  "subject": "Extended Mathematics",
+  "topic": "Algebra",
+  "subtopic": "A-SET",
+  "difficulty": "HARD",
+  "qType": "STRUCTURED",
+  "maxMarks": 8,
+  "title": "Algebra: An electronics student connects two resistors R₁ and R₂ (in ohms) in p",
+  "text": "An electronics student connects two resistors R₁ and R₂ (in ohms) in parallel for an LED strip. The combined resistance R is given by R = R₁R₂/(R₁ + R₂).\n\n(a) Calculate R when R₁ = 6 and R₂ = 3. [1]\n(b) Make R₁ the subject of the formula. [4]\n(c) Calculate R₁ when R = 4 and R₂ = 12. [1]\n(d) Explain, using your formula, why R₂ must be greater than R. [2]",
+  "answer": "(a) 2 ohms\n(b) R₁ = RR₂/(R₂ − R)\n(c) 6 ohms\n(d) R₂ > R",
+  "markScheme": "(a) BP1 (1): 18/9 = 2 ohms\n(b) BP1 (1): R(R₁ + R₂) = R₁R₂\nBP2 (1): RR₁ + RR₂ = R₁R₂\nBP3 (1): RR₂ = R₁R₂ − RR₁ = R₁(R₂ − R)\nBP4 (1): R₁ = RR₂/(R₂ − R)\n(c) BP1 (1): 48/8 = 6 ohms\n(d) BP1 (1): R₂ − R must be positive for R₁ to be positive\nBP2 (1): In parallel the combined resistance is always smaller than either resistor",
+  "commandTerms": [
+   "Calculate",
+   "Explain",
+   "Rearrange"
+  ],
+  "criterion": "A",
+  "criteria": {
+   "A": 6,
+   "C": 2
+  },
+  "calculator": false,
+  "format": "A-SET",
+  "tags": [
+   "pp",
+   "A-SET"
+  ]
+ },
+ {
+  "id": "EXT-PP-037",
+  "subject": "Extended Mathematics",
+  "topic": "Algebra",
+  "subtopic": "A-SET",
+  "difficulty": "HARD",
+  "qType": "STRUCTURED",
+  "maxMarks": 8,
+  "title": "Algebra: The power P (kW) produced by a wind turbine is directly proportional t",
+  "text": "The power P (kW) produced by a wind turbine is directly proportional to the cube of the wind speed v (m/s). At a wind speed of 10 m/s the turbine produces 1200 kW.\n\n(a) Find the formula P = kv³ by finding k. [2]\n(b) Calculate the power at 14 m/s. [1]\n(c) Find the wind speed that produces 2400 kW. Give your answer to 3 significant figures. [2]\n(d) The wind speed increases by 20%. Calculate the percentage increase in power. [3]",
+  "answer": "(a) P = 1.2v³\n(b) 3292.8 kW\n(c) 12.6 m/s\n(d) 72.8%",
+  "markScheme": "(a) BP1 (1): 1200 = k × 1000\nBP2 (1): k = 1.2\n(b) BP1 (1): 1.2 × 2744 = 3292.8 kW\n(c) BP1 (1): v³ = 2000\nBP2 (1): v = 12.6 m/s\n(d) BP1 (1): New speed 1.2v\nBP2 (1): Power factor 1.2³ = 1.728\nBP3 (1): 72.8% increase",
+  "commandTerms": [
+   "Calculate"
+  ],
+  "criterion": "A",
+  "criteria": {
+   "A": 5,
+   "D": 3
+  },
+  "calculator": false,
+  "format": "A-SET",
+  "tags": [
+   "pp",
+   "A-SET"
+  ]
+ },
+ {
+  "id": "EXT-PP-038",
+  "subject": "Extended Mathematics",
+  "topic": "Algebra",
+  "subtopic": "A-SET",
+  "difficulty": "HARD",
+  "qType": "STRUCTURED",
+  "maxMarks": 8,
+  "title": "Algebra: A mosque courtyard measures 10 m by 7 m. Gardeners lay a lawn in the m",
+  "text": "A mosque courtyard measures 10 m by 7 m. Gardeners lay a lawn in the middle and pave a border of uniform width w metres all round it. The lawn area is 40 m².\n\n(a) Show that 2w² − 17w + 15 = 0. [3]\n(b) Solve the equation. [2]\n(c) Justify which solution is not valid. [1]\n(d) Paving costs $42 per m². Calculate the cost of paving the border. [2]",
+  "answer": "(a) 2w² − 17w + 15 = 0\n(b) w = 1 or 7.5\n(c) w = 7.5 invalid\n(d) $1260",
+  "markScheme": "(a) BP1 (1): Lawn dimensions (10 − 2w) and (7 − 2w)\nBP2 (1): (10 − 2w)(7 − 2w) = 40 gives 70 − 34w + 4w² = 40\nBP3 (1): 4w² − 34w + 30 = 0 so 2w² − 17w + 15 = 0\n(b) BP1 (1): (2w − 15)(w − 1) = 0\nBP2 (1): w = 7.5 or w = 1\n(c) BP1 (1): w = 7.5 is invalid because 7 − 2w would be negative (the border cannot be wider than the courtyard)\n(d) BP1 (1): Border area 70 − 40 = 30 m²\nBP2 (1): 30 × 42 = $1260",
+  "commandTerms": [
+   "Calculate",
+   "Justify",
+   "Show",
+   "Solve"
+  ],
+  "criterion": "A",
+  "criteria": {
+   "A": 7,
+   "C": 1
+  },
+  "calculator": false,
+  "format": "A-SET",
+  "tags": [
+   "pp",
+   "A-SET"
+  ]
+ },
+ {
+  "id": "EXT-PP-039",
+  "subject": "Extended Mathematics",
+  "topic": "Algebra",
+  "subtopic": "A-SET",
+  "difficulty": "HARD",
+  "qType": "STRUCTURED",
+  "maxMarks": 8,
+  "title": "Algebra: A lab culture grows with the number of cells doubling every hour. A bi",
+  "text": "A lab culture grows with the number of cells doubling every hour. A biologist models the net change in cells, in thousands, after x hours by D = 4ˣ − 5(2ˣ) + 4.\n\n(a) Show that, with y = 2ˣ, D = y² − 5y + 4. [2]\n(b) Factorise y² − 5y + 4. [2]\n(c) Hence solve D = 0. [3]\n(d) Explain what the solution x = 0 means in this context. [1]",
+  "answer": "(a) y² − 5y + 4\n(b) (y − 1)(y − 4)\n(c) x = 0 or 2\n(d) Start of experiment",
+  "markScheme": "(a) BP1 (1): 4ˣ = (2ˣ)² = y²\nBP2 (1): D = y² − 5y + 4\n(b) BP1 (1): Factors −1 and −4\nBP2 (1): (y − 1)(y − 4)\n(c) BP1 (1): y = 1 or y = 4\nBP2 (1): 2ˣ = 1 gives x = 0\nBP3 (1): 2ˣ = 4 gives x = 2\n(d) BP1 (1): At the start of the experiment the net change is zero",
+  "commandTerms": [
+   "Explain",
+   "Factorise",
+   "Show",
+   "Solve"
+  ],
+  "criterion": "A",
+  "criteria": {
+   "A": 7,
+   "C": 1
+  },
+  "calculator": false,
+  "format": "A-SET",
+  "tags": [
+   "pp",
+   "A-SET"
+  ]
+ },
+ {
+  "id": "EXT-PP-040",
+  "subject": "Extended Mathematics",
+  "topic": "Number",
+  "subtopic": "A-SET",
+  "difficulty": "HARD",
+  "qType": "STRUCTURED",
+  "maxMarks": 7,
+  "title": "Number: A gold-plating firm studies a 1.0 kg gold bar. The mass of one gold at",
+  "text": "A gold-plating firm studies a 1.0 kg gold bar. The mass of one gold atom is 3.27 × 10⁻²⁵ kg and each atom has diameter 2.9 × 10⁻¹⁰ m. Light travels 3.0 × 10⁸ m each second.\n\n(a) Calculate the number of atoms in the bar. Give your answer in standard form to 3 significant figures. [2]\n(b) If all the atoms were placed in a straight line, touching, calculate its length in metres, in standard form to 3 significant figures. [2]\n(c) Calculate the time light takes to travel this length, in seconds, to 3 significant figures in standard form. [2]\n(d) Convert this time to days, to 1 decimal place. [1]",
+  "answer": "(a) 3.06 × 10²⁴\n(b) 8.87 × 10¹⁴ m\n(c) 2.96 × 10⁶ s\n(d) 34.2 days",
+  "markScheme": "(a) BP1 (1): 1.0 ÷ 3.27 × 10⁻²⁵\nBP2 (1): 3.06 × 10²⁴\n(b) BP1 (1): 3.06 × 10²⁴ × 2.9 × 10⁻¹⁰\nBP2 (1): 8.87 × 10¹⁴ m\n(c) BP1 (1): 8.87 × 10¹⁴ ÷ 3.0 × 10⁸\nBP2 (1): 2.96 × 10⁶ s\n(d) BP1 (1): 2.96 × 10⁶ ÷ 86 400 = 34.2 days",
+  "commandTerms": [
+   "Calculate",
+   "Convert"
+  ],
+  "criterion": "A",
+  "criteria": {
+   "A": 7
+  },
+  "calculator": false,
+  "format": "A-SET",
+  "tags": [
+   "pp",
+   "A-SET"
+  ]
+ },
+ {
+  "id": "EXT-PP-041",
+  "subject": "Extended Mathematics",
+  "topic": "Number",
+  "subtopic": "A-SET",
+  "difficulty": "HARD",
+  "qType": "STRUCTURED",
+  "maxMarks": 8,
+  "title": "Number: A cloud-storage company offers tier n with a capacity of 2ⁿ gigabytes.",
+  "text": "A cloud-storage company offers tier n with a capacity of 2ⁿ gigabytes. A customer compares tier (n + 3) with tier n.\n\n(a) Show that 2^(n + 3) − 2ⁿ = 7 × 2ⁿ. [2]\n(b) Hence evaluate (2⁴³ − 2⁴⁰)/7 without a calculator. [2]\n(c) Simplify (27a⁶)^(2/3). [2]\n(d) Solve 8^(x − 1) = 1/16. [2]",
+  "answer": "(a) 7 × 2ⁿ\n(b) 2⁴⁰\n(c) 9a⁴\n(d) x = −1/3",
+  "markScheme": "(a) BP1 (1): 2^(n + 3) = 8 × 2ⁿ\nBP2 (1): 8 × 2ⁿ − 2ⁿ = 7 × 2ⁿ\n(b) BP1 (1): Use n = 40: 2⁴³ − 2⁴⁰ = 7 × 2⁴⁰\nBP2 (1): 2⁴⁰\n(c) BP1 (1): 27^(2/3) = 9\nBP2 (1): 9a⁴\n(d) BP1 (1): 2^(3x − 3) = 2⁻⁴\nBP2 (1): x = −1/3",
+  "commandTerms": [
+   "Evaluate",
+   "Show",
+   "Simplify",
+   "Solve"
+  ],
+  "criterion": "A",
+  "criteria": {
+   "A": 8
+  },
+  "calculator": false,
+  "format": "A-SET",
+  "tags": [
+   "pp",
+   "A-SET"
+  ]
+ },
+ {
+  "id": "EXT-PP-042",
+  "subject": "Extended Mathematics",
+  "topic": "Algebra",
+  "subtopic": "A-SET",
+  "difficulty": "HARD",
+  "qType": "STRUCTURED",
+  "maxMarks": 8,
+  "title": "Algebra: A firework shell is launched from a platform 25 m above the ground. It",
+  "text": "A firework shell is launched from a platform 25 m above the ground. Its height h metres after t seconds is h = −5t² + 20t + 25.\n\n(a) Write h in the form a(t − p)² + q. [3]\n(b) Hence state the greatest height reached and when it occurs. [2]\n(c) Solve h = 0 to find when the shell lands. [3]",
+  "answer": "(a) −5(t − 2)² + 45\n(b) 45 m at t = 2 s\n(c) t = 5 s",
+  "markScheme": "(a) BP1 (1): −5(t² − 4t) + 25\nBP2 (1): −5(t − 2)² + 20 + 25\nBP3 (1): h = −5(t − 2)² + 45\n(b) BP1 (1): 45 m\nBP2 (1): t = 2 s\n(c) BP1 (1): −5(t² − 4t − 5) = 0\nBP2 (1): (t − 5)(t + 1) = 0\nBP3 (1): t = 5 s (reject −1)",
+  "commandTerms": [
+   "Solve",
+   "State",
+   "Write"
+  ],
+  "criterion": "A",
+  "criteria": {
+   "A": 8
+  },
+  "calculator": false,
+  "format": "A-SET",
+  "tags": [
+   "pp",
+   "A-SET"
+  ]
+ },
+ {
+  "id": "EXT-PP-043",
+  "subject": "Extended Mathematics",
+  "topic": "Algebra",
+  "subtopic": "A-SET",
+  "difficulty": "HARD",
+  "qType": "STRUCTURED",
+  "maxMarks": 8,
+  "title": "Algebra: A coffee roaster blends Arabica beans costing $9 per kg with Robusta b",
+  "text": "A coffee roaster blends Arabica beans costing $9 per kg with Robusta beans costing $5 per kg. She makes 24 kg of blend with a total ingredient cost of $156.\n\n(a) Let x be the mass of Arabica and y the mass of Robusta. Write two equations. [2]\n(b) Solve the equations. [3]\n(c) She sells the blend at a 20% mark-up on cost. Calculate the selling price per kg. [1]\n(d) A customer asks for a blend costing $4.50 per kg. Justify whether this is possible. [2]",
+  "answer": "(a) x + y = 24; 9x + 5y = 156\n(b) 9 kg Arabica, 15 kg Robusta\n(c) $7.80\n(d) Not possible",
+  "markScheme": "(a) BP1 (1): x + y = 24\nBP2 (1): 9x + 5y = 156\n(b) BP1 (1): 9x + 5(24 − x) = 156\nBP2 (1): 4x = 36, x = 9\nBP3 (1): y = 15\n(c) BP1 (1): 156/24 × 1.2 = $7.80\n(d) BP1 (1): The cheapest bean costs $5 per kg\nBP2 (1): Any mixture costs at least $5 per kg, so $4.50 is impossible",
+  "commandTerms": [
+   "Calculate",
+   "Justify",
+   "Solve",
+   "Write"
+  ],
+  "criterion": "A",
+  "criteria": {
+   "A": 5,
+   "D": 1,
+   "C": 2
+  },
+  "calculator": false,
+  "format": "A-SET",
+  "tags": [
+   "pp",
+   "A-SET"
+  ]
+ },
+ {
+  "id": "EXT-PP-044",
+  "subject": "Extended Mathematics",
+  "topic": "Algebra",
+  "subtopic": "A-SET",
+  "difficulty": "HARD",
+  "qType": "STRUCTURED",
+  "maxMarks": 7,
+  "title": "Algebra: In a pressure cooker the gas pressure P (kPa) is directly proportional",
+  "text": "In a pressure cooker the gas pressure P (kPa) is directly proportional to the temperature T (kelvin) and inversely proportional to the volume V (litres), so P = kT/V. When T = 300 K and V = 2 L, P = 100 kPa.\n\n(a) Find the value of k. [2]\n(b) Calculate P when T = 360 K and V = 1.5 L. [2]\n(c) The volume is halved and the temperature is doubled. Calculate the new pressure when the starting pressure is 100 kPa. [2]\n(d) Make T the subject of P = kT/V. [1]",
+  "answer": "(a) k = 2/3\n(b) 160 kPa\n(c) 400 kPa\n(d) T = PV/k",
+  "markScheme": "(a) BP1 (1): 100 = k × 300/2\nBP2 (1): k = 2/3 (accept 0.667)\n(b) BP1 (1): (2/3) × 360/1.5\nBP2 (1): 160 kPa\n(c) BP1 (1): Pressure is multiplied by 2 ÷ 0.5 = 4\nBP2 (1): 400 kPa\n(d) BP1 (1): T = PV/k",
+  "commandTerms": [
+   "Calculate",
+   "Rearrange"
+  ],
+  "criterion": "A",
+  "criteria": {
+   "A": 5,
+   "D": 2
+  },
+  "calculator": false,
+  "format": "A-SET",
+  "tags": [
+   "pp",
+   "A-SET"
+  ]
+ },
+ {
+  "id": "EXT-PP-045",
+  "subject": "Extended Mathematics",
+  "topic": "Algebra",
+  "subtopic": "A-SET",
+  "difficulty": "HARD",
+  "qType": "STRUCTURED",
+  "maxMarks": 8,
+  "title": "Algebra: A bicycle workshop assembles x road bikes and y e-bikes each week. The",
+  "text": "A bicycle workshop assembles x road bikes and y e-bikes each week. There are 50 work bays, so x + y ≤ 50. Technician time gives the constraint 3x + 2y ≤ 120. Profit is $400 per road bike and $300 per e-bike.\n\n(a) Find the values of x and y where the lines x + y = 50 and 3x + 2y = 120 meet. [3]\n(b) Calculate the weekly profit at this point. [1]\n(c) The other corners of the feasible region are (0, 0), (40, 0) and (0, 50). Determine which corner gives the greatest profit. [2]\n(d) The manager proposes 35 road bikes and 10 e-bikes. Select the correct statement.  A: it satisfies both constraints   B: it breaks the bay constraint only   C: it breaks the technician-time constraint only   D: it breaks both.  Justify your choice. [2]",
+  "answer": "(a) (20, 30)\n(b) $17 000\n(c) (20, 30)\n(d) C",
+  "markScheme": "(a) BP1 (1): 3x + 2(50 − x) = 120\nBP2 (1): x = 20\nBP3 (1): y = 30\n(b) BP1 (1): 8000 + 9000 = $17 000\n(c) BP1 (1): Profits: $0, $16 000, $15 000 and $17 000\nBP2 (1): (20, 30) gives the greatest profit\n(d) BP1 (1): Selects C\nBP2 (1): 35 + 10 = 45 ≤ 50 but 3(35) + 2(10) = 125 > 120",
+  "commandTerms": [
+   "Calculate",
+   "Determine",
+   "Select",
+   "Solve"
+  ],
+  "criterion": "A",
+  "criteria": {
+   "A": 3,
+   "D": 3,
+   "C": 2
+  },
+  "calculator": false,
+  "format": "A-SET",
+  "tags": [
+   "pp",
+   "A-SET"
+  ]
+ }
+]

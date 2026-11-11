@@ -1,0 +1,10 @@
+import {readFileSync,writeFileSync} from 'node:fs';
+const p=JSON.parse(readFileSync('plates.json','utf8'));
+const pal=JSON.parse(readFileSync('palette.json','utf8'));
+let t=readFileSync('template.html','utf8');
+t=t.replace(/<!--PLATE:(\w+)-->/g,(_,k)=>{if(!p[k])throw new Error('missing '+k);return p[k]});
+t=t.replace(/#[0-9A-Fa-f]{6}\b/g,h=>pal[h.toUpperCase()]||h);
+const m=JSON.parse(readFileSync('mascot.json','utf8'));
+t=t.replace(/<!--MASCOT:(\w+)-->/g,(_,k)=>m[k]);
+writeFileSync('index.html',t);
+console.log('index.html',t.length);

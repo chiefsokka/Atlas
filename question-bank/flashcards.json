@@ -1,0 +1,1630 @@
+[
+ {
+  "subject": "Standard Mathematics",
+  "title": "Number",
+  "cards": [
+   {
+    "front": "How do you find a percentage increase?",
+    "back": "(new − old) ÷ old × 100. Multiplier method: ×(1 + p/100)."
+   },
+   {
+    "front": "How do you find a percentage decrease multiplier for a 15% fall?",
+    "back": "Multiply by 0.85 (1 − 0.15)."
+   },
+   {
+    "front": "What is a reverse percentage problem and how do you solve it?",
+    "back": "Given the final value after a % change; divide by the multiplier (e.g. after +20%, original = final ÷ 1.2)."
+   },
+   {
+    "front": "Write 0.00047 in standard form.",
+    "back": "4.7 × 10⁻⁴"
+   },
+   {
+    "front": "State the compound interest formula.",
+    "back": "A = P(1 + r/100)ⁿ"
+   },
+   {
+    "front": "What does a ratio of 3 : 5 mean for a total of 40?",
+    "back": "8 parts; 1 part = 5; shares are 15 and 25."
+   },
+   {
+    "front": "What are upper and lower bounds of 7.4 (to 1 d.p.)?",
+    "back": "Lower 7.35, upper 7.45 (exclusive)."
+   },
+   {
+    "front": "What is x⁰ ?",
+    "back": "1 (for x ≠ 0)"
+   },
+   {
+    "front": "Simplify aᵐ × aⁿ and aᵐ ÷ aⁿ.",
+    "back": "aᵐ⁺ⁿ and aᵐ⁻ⁿ"
+   },
+   {
+    "front": "What does a⁻ⁿ equal?",
+    "back": "1/aⁿ"
+   },
+   {
+    "front": "What does a^(1/2) equal? a^(1/3)?",
+    "back": "√a and ∛a"
+   },
+   {
+    "front": "Formula linking speed, distance and time?",
+    "back": "speed = distance ÷ time"
+   },
+   {
+    "front": "Formula for density?",
+    "back": "density = mass ÷ volume"
+   }
+  ]
+ },
+ {
+  "subject": "Standard Mathematics",
+  "title": "Algebra",
+  "cards": [
+   {
+    "front": "How do you expand (x + a)(x + b)?",
+    "back": "x² + (a + b)x + ab"
+   },
+   {
+    "front": "Factorise the difference of two squares a² − b².",
+    "back": "(a − b)(a + b)"
+   },
+   {
+    "front": "State the quadratic formula.",
+    "back": "x = (−b ± √(b² − 4ac)) / 2a"
+   },
+   {
+    "front": "What does the discriminant b² − 4ac tell you?",
+    "back": "> 0 two real roots; = 0 one repeated root; < 0 no real roots."
+   },
+   {
+    "front": "How do you complete the square for x² + bx + c?",
+    "back": "(x + b/2)² − (b/2)² + c"
+   },
+   {
+    "front": "What is the equation of a straight line?",
+    "back": "y = mx + c (m gradient, c y-intercept)"
+   },
+   {
+    "front": "Gradient between (x₁, y₁) and (x₂, y₂)?",
+    "back": "(y₂ − y₁) ÷ (x₂ − x₁)"
+   },
+   {
+    "front": "Gradient of a line perpendicular to gradient m?",
+    "back": "−1/m"
+   },
+   {
+    "front": "What is the nth term of an arithmetic sequence?",
+    "back": "a + (n − 1)d"
+   },
+   {
+    "front": "What is the nth term of a geometric sequence?",
+    "back": "a·rⁿ⁻¹"
+   },
+   {
+    "front": "How do you solve a linear inequality when multiplying by a negative?",
+    "back": "Reverse the inequality sign."
+   },
+   {
+    "front": "What does f⁻¹(x) mean?",
+    "back": "The inverse function, which reverses f; swap x and y and rearrange."
+   },
+   {
+    "front": "What does fg(x) mean?",
+    "back": "f(g(x)): apply g first, then f."
+   },
+   {
+    "front": "What is direct proportion?",
+    "back": "y = kx: y increases at a constant ratio with x."
+   },
+   {
+    "front": "What is inverse proportion?",
+    "back": "y = k/x: y decreases as x increases; xy is constant."
+   }
+  ]
+ },
+ {
+  "subject": "Standard Mathematics",
+  "title": "Geometry and trigonometry",
+  "cards": [
+   {
+    "front": "State Pythagoras' theorem.",
+    "back": "a² + b² = c² (c is the hypotenuse)."
+   },
+   {
+    "front": "What do SOH CAH TOA stand for?",
+    "back": "sin = opp/hyp, cos = adj/hyp, tan = opp/adj."
+   },
+   {
+    "front": "State the sine rule.",
+    "back": "a/sin A = b/sin B = c/sin C"
+   },
+   {
+    "front": "State the cosine rule.",
+    "back": "a² = b² + c² − 2bc cos A"
+   },
+   {
+    "front": "Area of a triangle using two sides and the included angle?",
+    "back": "½ab sin C"
+   },
+   {
+    "front": "Circumference and area of a circle?",
+    "back": "C = 2πr; A = πr²"
+   },
+   {
+    "front": "Arc length and sector area?",
+    "back": "θ/360 × 2πr; θ/360 × πr²"
+   },
+   {
+    "front": "Volume of a cylinder / cone / sphere?",
+    "back": "πr²h; ⅓πr²h; 4/3 πr³"
+   },
+   {
+    "front": "Curved surface area of a cone / sphere?",
+    "back": "πrl (l = slant height); 4πr²"
+   },
+   {
+    "front": "Angle sum of an n-sided polygon?",
+    "back": "(n − 2) × 180°"
+   },
+   {
+    "front": "Each exterior angle of a regular n-gon?",
+    "back": "360° ÷ n"
+   },
+   {
+    "front": "If lengths scale by k, what happens to area and volume?",
+    "back": "Area × k²; volume × k³."
+   },
+   {
+    "front": "State the angle in a semicircle theorem.",
+    "back": "The angle in a semicircle is 90°."
+   },
+   {
+    "front": "State the angle at the centre theorem.",
+    "back": "The angle at the centre is twice the angle at the circumference on the same arc."
+   },
+   {
+    "front": "What are the cyclic quadrilateral angles?",
+    "back": "Opposite angles sum to 180°."
+   },
+   {
+    "front": "What does a tangent make with the radius?",
+    "back": "90° at the point of contact."
+   },
+   {
+    "front": "Midpoint of (x₁, y₁) and (x₂, y₂)?",
+    "back": "((x₁ + x₂)/2, (y₁ + y₂)/2)"
+   },
+   {
+    "front": "Distance between two points?",
+    "back": "√((x₂ − x₁)² + (y₂ − y₁)²)"
+   }
+  ]
+ },
+ {
+  "subject": "Standard Mathematics",
+  "title": "Statistics and probability",
+  "cards": [
+   {
+    "front": "How do you calculate a mean from a frequency table?",
+    "back": "Σ(f × x) ÷ Σf"
+   },
+   {
+    "front": "What is the median?",
+    "back": "The middle value when data are ordered."
+   },
+   {
+    "front": "What is the interquartile range?",
+    "back": "Upper quartile − lower quartile (spread of the middle 50%)."
+   },
+   {
+    "front": "What does a positive correlation look like?",
+    "back": "As x increases, y increases; line of best fit slopes up."
+   },
+   {
+    "front": "What is P(A or B) for mutually exclusive events?",
+    "back": "P(A) + P(B)"
+   },
+   {
+    "front": "What is P(A and B) for independent events?",
+    "back": "P(A) × P(B)"
+   },
+   {
+    "front": "How do tree diagrams work?",
+    "back": "Multiply along branches; add the outcomes you want."
+   },
+   {
+    "front": "What is relative frequency?",
+    "back": "frequency of event ÷ total trials (estimates probability)."
+   },
+   {
+    "front": "What is P(not A)?",
+    "back": "1 − P(A)"
+   },
+   {
+    "front": "What is stratified sampling?",
+    "back": "Sampling in proportion to the size of each group in the population."
+   },
+   {
+    "front": "Why is extrapolation unreliable?",
+    "back": "The relationship may not continue outside the data range."
+   }
+  ]
+ },
+ {
+  "subject": "Extended Mathematics",
+  "title": "Number",
+  "cards": [
+   {
+    "front": "How do you find a percentage increase?",
+    "back": "(new − old) ÷ old × 100. Multiplier method: ×(1 + p/100)."
+   },
+   {
+    "front": "How do you find a percentage decrease multiplier for a 15% fall?",
+    "back": "Multiply by 0.85 (1 − 0.15)."
+   },
+   {
+    "front": "What is a reverse percentage problem and how do you solve it?",
+    "back": "Given the final value after a % change; divide by the multiplier (e.g. after +20%, original = final ÷ 1.2)."
+   },
+   {
+    "front": "Write 0.00047 in standard form.",
+    "back": "4.7 × 10⁻⁴"
+   },
+   {
+    "front": "State the compound interest formula.",
+    "back": "A = P(1 + r/100)ⁿ"
+   },
+   {
+    "front": "What does a ratio of 3 : 5 mean for a total of 40?",
+    "back": "8 parts; 1 part = 5; shares are 15 and 25."
+   },
+   {
+    "front": "What are upper and lower bounds of 7.4 (to 1 d.p.)?",
+    "back": "Lower 7.35, upper 7.45 (exclusive)."
+   },
+   {
+    "front": "What is x⁰ ?",
+    "back": "1 (for x ≠ 0)"
+   },
+   {
+    "front": "Simplify aᵐ × aⁿ and aᵐ ÷ aⁿ.",
+    "back": "aᵐ⁺ⁿ and aᵐ⁻ⁿ"
+   },
+   {
+    "front": "What does a⁻ⁿ equal?",
+    "back": "1/aⁿ"
+   },
+   {
+    "front": "What does a^(1/2) equal? a^(1/3)?",
+    "back": "√a and ∛a"
+   },
+   {
+    "front": "Formula linking speed, distance and time?",
+    "back": "speed = distance ÷ time"
+   },
+   {
+    "front": "Formula for density?",
+    "back": "density = mass ÷ volume"
+   }
+  ]
+ },
+ {
+  "subject": "Extended Mathematics",
+  "title": "Algebra",
+  "cards": [
+   {
+    "front": "How do you expand (x + a)(x + b)?",
+    "back": "x² + (a + b)x + ab"
+   },
+   {
+    "front": "Factorise the difference of two squares a² − b².",
+    "back": "(a − b)(a + b)"
+   },
+   {
+    "front": "State the quadratic formula.",
+    "back": "x = (−b ± √(b² − 4ac)) / 2a"
+   },
+   {
+    "front": "What does the discriminant b² − 4ac tell you?",
+    "back": "> 0 two real roots; = 0 one repeated root; < 0 no real roots."
+   },
+   {
+    "front": "How do you complete the square for x² + bx + c?",
+    "back": "(x + b/2)² − (b/2)² + c"
+   },
+   {
+    "front": "What is the equation of a straight line?",
+    "back": "y = mx + c (m gradient, c y-intercept)"
+   },
+   {
+    "front": "Gradient between (x₁, y₁) and (x₂, y₂)?",
+    "back": "(y₂ − y₁) ÷ (x₂ − x₁)"
+   },
+   {
+    "front": "Gradient of a line perpendicular to gradient m?",
+    "back": "−1/m"
+   },
+   {
+    "front": "What is the nth term of an arithmetic sequence?",
+    "back": "a + (n − 1)d"
+   },
+   {
+    "front": "What is the nth term of a geometric sequence?",
+    "back": "a·rⁿ⁻¹"
+   },
+   {
+    "front": "How do you solve a linear inequality when multiplying by a negative?",
+    "back": "Reverse the inequality sign."
+   },
+   {
+    "front": "What does f⁻¹(x) mean?",
+    "back": "The inverse function, which reverses f; swap x and y and rearrange."
+   },
+   {
+    "front": "What does fg(x) mean?",
+    "back": "f(g(x)): apply g first, then f."
+   },
+   {
+    "front": "What is direct proportion?",
+    "back": "y = kx: y increases at a constant ratio with x."
+   },
+   {
+    "front": "What is inverse proportion?",
+    "back": "y = k/x: y decreases as x increases; xy is constant."
+   }
+  ]
+ },
+ {
+  "subject": "Extended Mathematics",
+  "title": "Geometry and trigonometry",
+  "cards": [
+   {
+    "front": "State Pythagoras' theorem.",
+    "back": "a² + b² = c² (c is the hypotenuse)."
+   },
+   {
+    "front": "What do SOH CAH TOA stand for?",
+    "back": "sin = opp/hyp, cos = adj/hyp, tan = opp/adj."
+   },
+   {
+    "front": "State the sine rule.",
+    "back": "a/sin A = b/sin B = c/sin C"
+   },
+   {
+    "front": "State the cosine rule.",
+    "back": "a² = b² + c² − 2bc cos A"
+   },
+   {
+    "front": "Area of a triangle using two sides and the included angle?",
+    "back": "½ab sin C"
+   },
+   {
+    "front": "Circumference and area of a circle?",
+    "back": "C = 2πr; A = πr²"
+   },
+   {
+    "front": "Arc length and sector area?",
+    "back": "θ/360 × 2πr; θ/360 × πr²"
+   },
+   {
+    "front": "Volume of a cylinder / cone / sphere?",
+    "back": "πr²h; ⅓πr²h; 4/3 πr³"
+   },
+   {
+    "front": "Curved surface area of a cone / sphere?",
+    "back": "πrl (l = slant height); 4πr²"
+   },
+   {
+    "front": "Angle sum of an n-sided polygon?",
+    "back": "(n − 2) × 180°"
+   },
+   {
+    "front": "Each exterior angle of a regular n-gon?",
+    "back": "360° ÷ n"
+   },
+   {
+    "front": "If lengths scale by k, what happens to area and volume?",
+    "back": "Area × k²; volume × k³."
+   },
+   {
+    "front": "State the angle in a semicircle theorem.",
+    "back": "The angle in a semicircle is 90°."
+   },
+   {
+    "front": "State the angle at the centre theorem.",
+    "back": "The angle at the centre is twice the angle at the circumference on the same arc."
+   },
+   {
+    "front": "What are the cyclic quadrilateral angles?",
+    "back": "Opposite angles sum to 180°."
+   },
+   {
+    "front": "What does a tangent make with the radius?",
+    "back": "90° at the point of contact."
+   },
+   {
+    "front": "Midpoint of (x₁, y₁) and (x₂, y₂)?",
+    "back": "((x₁ + x₂)/2, (y₁ + y₂)/2)"
+   },
+   {
+    "front": "Distance between two points?",
+    "back": "√((x₂ − x₁)² + (y₂ − y₁)²)"
+   }
+  ]
+ },
+ {
+  "subject": "Extended Mathematics",
+  "title": "Statistics and probability",
+  "cards": [
+   {
+    "front": "How do you calculate a mean from a frequency table?",
+    "back": "Σ(f × x) ÷ Σf"
+   },
+   {
+    "front": "What is the median?",
+    "back": "The middle value when data are ordered."
+   },
+   {
+    "front": "What is the interquartile range?",
+    "back": "Upper quartile − lower quartile (spread of the middle 50%)."
+   },
+   {
+    "front": "What does a positive correlation look like?",
+    "back": "As x increases, y increases; line of best fit slopes up."
+   },
+   {
+    "front": "What is P(A or B) for mutually exclusive events?",
+    "back": "P(A) + P(B)"
+   },
+   {
+    "front": "What is P(A and B) for independent events?",
+    "back": "P(A) × P(B)"
+   },
+   {
+    "front": "How do tree diagrams work?",
+    "back": "Multiply along branches; add the outcomes you want."
+   },
+   {
+    "front": "What is relative frequency?",
+    "back": "frequency of event ÷ total trials (estimates probability)."
+   },
+   {
+    "front": "What is P(not A)?",
+    "back": "1 − P(A)"
+   },
+   {
+    "front": "What is stratified sampling?",
+    "back": "Sampling in proportion to the size of each group in the population."
+   },
+   {
+    "front": "Why is extrapolation unreliable?",
+    "back": "The relationship may not continue outside the data range."
+   }
+  ]
+ },
+ {
+  "subject": "Extended Mathematics",
+  "title": "Number (extended)",
+  "cards": [
+   {
+    "front": "How do you rationalise 1/√a?",
+    "back": "Multiply top and bottom by √a: √a / a."
+   },
+   {
+    "front": "State the log laws.",
+    "back": "log a + log b = log(ab); log a − log b = log(a/b); n log a = log(aⁿ)."
+   },
+   {
+    "front": "How do you solve aˣ = b?",
+    "back": "Take logs: x = log b ÷ log a."
+   },
+   {
+    "front": "What does log_a b mean?",
+    "back": "The power you raise a to in order to get b."
+   },
+   {
+    "front": "What is log_a a?",
+    "back": "1"
+   }
+  ]
+ },
+ {
+  "subject": "Extended Mathematics",
+  "title": "Algebra (extended)",
+  "cards": [
+   {
+    "front": "How do you find an inverse function?",
+    "back": "Write y = f(x), swap x and y, then rearrange for y."
+   },
+   {
+    "front": "State the sum of an arithmetic series.",
+    "back": "Sₙ = n/2 (2a + (n − 1)d)"
+   },
+   {
+    "front": "State the sum of a geometric series.",
+    "back": "Sₙ = a(rⁿ − 1)/(r − 1)"
+   },
+   {
+    "front": "What is the vertex form of a quadratic?",
+    "back": "y = a(x − h)² + k with vertex (h, k)."
+   },
+   {
+    "front": "How do transformations f(x) + a, f(x + a), −f(x) and f(−x) act?",
+    "back": "Up a; left a; reflect in x-axis; reflect in y-axis."
+   },
+   {
+    "front": "What does the graph of y = 1/x look like?",
+    "back": "Two curves (hyperbola) with asymptotes x = 0 and y = 0."
+   },
+   {
+    "front": "How do exponential graphs y = aˣ behave?",
+    "back": "Pass through (0, 1); grow fast for a > 1; asymptote y = 0."
+   }
+  ]
+ },
+ {
+  "subject": "Extended Mathematics",
+  "title": "Geometry and trigonometry (extended)",
+  "cards": [
+   {
+    "front": "What are exact values for sin 30°, cos 60°, tan 45°?",
+    "back": "1/2, 1/2, 1"
+   },
+   {
+    "front": "State sin²x + cos²x.",
+    "back": "1"
+   },
+   {
+    "front": "What is tan x in terms of sin and cos?",
+    "back": "sin x ÷ cos x"
+   },
+   {
+    "front": "What is the amplitude and period of y = a sin(bx)?",
+    "back": "Amplitude |a|; period 360°/b."
+   },
+   {
+    "front": "How do you find the magnitude of a vector (a, b)?",
+    "back": "√(a² + b²)"
+   },
+   {
+    "front": "What does it mean if two vectors are parallel?",
+    "back": "One is a scalar multiple of the other."
+   },
+   {
+    "front": "How do you find the angle between a line and a plane in a cuboid?",
+    "back": "Use right-angled triangles: the height and the projection of the line on the base."
+   }
+  ]
+ },
+ {
+  "subject": "Extended Mathematics",
+  "title": "Statistics and probability (extended)",
+  "cards": [
+   {
+    "front": "How do you calculate frequency density?",
+    "back": "frequency ÷ class width"
+   },
+   {
+    "front": "What does the height of a histogram bar show?",
+    "back": "Frequency density (area = frequency)."
+   },
+   {
+    "front": "How do you identify an outlier using the IQR?",
+    "back": "Beyond Q1 − 1.5×IQR or Q3 + 1.5×IQR."
+   },
+   {
+    "front": "What is conditional probability P(A | B)?",
+    "back": "P(A ∩ B) ÷ P(B)"
+   },
+   {
+    "front": "How do you know if events are independent?",
+    "back": "P(A ∩ B) = P(A) × P(B)."
+   }
+  ]
+ },
+ {
+  "subject": "Physics",
+  "title": "Forces and motion",
+  "cards": [
+   {
+    "front": "Equation for speed?",
+    "back": "speed = distance ÷ time"
+   },
+   {
+    "front": "Equation for acceleration?",
+    "back": "a = (v − u) ÷ t"
+   },
+   {
+    "front": "State Newton's second law.",
+    "back": "F = ma: resultant force = mass × acceleration."
+   },
+   {
+    "front": "State Newton's third law.",
+    "back": "Every action has an equal and opposite reaction (on a different object)."
+   },
+   {
+    "front": "What is the difference between mass and weight?",
+    "back": "Mass is amount of matter (kg); weight is gravitational force (N) = mg."
+   },
+   {
+    "front": "What does the gradient of a distance-time graph show?",
+    "back": "Speed."
+   },
+   {
+    "front": "What does the area under a speed-time graph show?",
+    "back": "Distance travelled."
+   },
+   {
+    "front": "What is terminal velocity?",
+    "back": "Constant speed when air resistance equals weight."
+   },
+   {
+    "front": "Equation for moments?",
+    "back": "moment = force × perpendicular distance from the pivot."
+   },
+   {
+    "front": "Equation for pressure?",
+    "back": "p = F ÷ A"
+   },
+   {
+    "front": "State Hooke's law.",
+    "back": "Extension is proportional to force up to the limit of proportionality."
+   },
+   {
+    "front": "Equation for momentum?",
+    "back": "p = mv"
+   }
+  ]
+ },
+ {
+  "subject": "Physics",
+  "title": "Energy and thermal physics",
+  "cards": [
+   {
+    "front": "Equation for kinetic energy?",
+    "back": "KE = ½mv²"
+   },
+   {
+    "front": "Equation for gravitational potential energy?",
+    "back": "GPE = mgh"
+   },
+   {
+    "front": "Equation for power?",
+    "back": "P = E ÷ t (or W ÷ t)"
+   },
+   {
+    "front": "Equation for efficiency?",
+    "back": "useful energy out ÷ total energy in × 100%"
+   },
+   {
+    "front": "Principle of conservation of energy?",
+    "back": "Energy cannot be created or destroyed, only transferred."
+   },
+   {
+    "front": "Equation for thermal energy change?",
+    "back": "Q = mcΔθ"
+   },
+   {
+    "front": "What is specific heat capacity?",
+    "back": "Energy needed to raise 1 kg of a substance by 1°C."
+   },
+   {
+    "front": "What are the three methods of heat transfer?",
+    "back": "Conduction, convection and radiation."
+   },
+   {
+    "front": "Why can't conduction happen in a vacuum?",
+    "back": "There are no particles to pass on vibrations."
+   },
+   {
+    "front": "Name three renewable energy sources.",
+    "back": "Solar, wind, hydroelectric (also tidal, geothermal)."
+   }
+  ]
+ },
+ {
+  "subject": "Physics",
+  "title": "Waves, light and sound",
+  "cards": [
+   {
+    "front": "Wave equation?",
+    "back": "v = fλ"
+   },
+   {
+    "front": "Relationship between frequency and period?",
+    "back": "f = 1/T"
+   },
+   {
+    "front": "What is the difference between transverse and longitudinal waves?",
+    "back": "Transverse: oscillations perpendicular to travel (light). Longitudinal: parallel (sound)."
+   },
+   {
+    "front": "What is the law of reflection?",
+    "back": "Angle of incidence = angle of reflection."
+   },
+   {
+    "front": "Define refractive index.",
+    "back": "n = sin i ÷ sin r"
+   },
+   {
+    "front": "What is total internal reflection?",
+    "back": "Light reflects fully inside a denser medium when the angle exceeds the critical angle."
+   },
+   {
+    "front": "Order of the electromagnetic spectrum (long to short wavelength)?",
+    "back": "Radio, microwave, infrared, visible, ultraviolet, X-ray, gamma."
+   },
+   {
+    "front": "What range of sound can humans hear?",
+    "back": "About 20 Hz to 20 000 Hz."
+   },
+   {
+    "front": "What is an echo?",
+    "back": "Sound reflected from a surface."
+   },
+   {
+    "front": "What is diffraction?",
+    "back": "Waves spreading out when passing a gap or edge; greatest when the gap ≈ wavelength."
+   }
+  ]
+ },
+ {
+  "subject": "Physics",
+  "title": "Electricity and magnetism",
+  "cards": [
+   {
+    "front": "Ohm's law?",
+    "back": "V = IR"
+   },
+   {
+    "front": "Electrical power equations?",
+    "back": "P = IV and P = I²R"
+   },
+   {
+    "front": "Charge equation?",
+    "back": "Q = It"
+   },
+   {
+    "front": "How do you add resistors in series?",
+    "back": "R = R₁ + R₂ + …"
+   },
+   {
+    "front": "How do you add two resistors in parallel?",
+    "back": "1/R = 1/R₁ + 1/R₂"
+   },
+   {
+    "front": "What is the current in a series circuit?",
+    "back": "The same everywhere."
+   },
+   {
+    "front": "What is the voltage across parallel branches?",
+    "back": "The same across each branch."
+   },
+   {
+    "front": "What does a fuse do?",
+    "back": "Melts when the current is too high, breaking the circuit."
+   },
+   {
+    "front": "What are the colours of the live, neutral and earth wires?",
+    "back": "Brown, blue, green/yellow."
+   },
+   {
+    "front": "What is the transformer equation?",
+    "back": "Vs/Vp = Ns/Np"
+   },
+   {
+    "front": "What does electromagnetic induction produce?",
+    "back": "A voltage when a conductor cuts magnetic field lines."
+   }
+  ]
+ },
+ {
+  "subject": "Physics",
+  "title": "Atomic physics and space",
+  "cards": [
+   {
+    "front": "What are protons, neutrons and electrons' charges?",
+    "back": "+1, 0 and −1."
+   },
+   {
+    "front": "What is an isotope?",
+    "back": "Atoms with the same protons but different neutrons."
+   },
+   {
+    "front": "Describe alpha, beta and gamma radiation.",
+    "back": "Alpha: helium nucleus, stopped by paper. Beta: electron, stopped by aluminium. Gamma: EM wave, reduced by lead."
+   },
+   {
+    "front": "What is half-life?",
+    "back": "Time for half of the radioactive nuclei (or activity) to decay."
+   },
+   {
+    "front": "Name two sources of background radiation.",
+    "back": "Radon gas from rocks and cosmic rays."
+   },
+   {
+    "front": "What is nuclear fusion?",
+    "back": "Light nuclei join to form a heavier one, releasing energy (in stars)."
+   },
+   {
+    "front": "What is nuclear fission?",
+    "back": "A heavy nucleus splits into smaller nuclei, releasing energy."
+   },
+   {
+    "front": "What is red-shift?",
+    "back": "Light from receding galaxies shifts to longer wavelengths; evidence the universe expands."
+   },
+   {
+    "front": "Life cycle of a star like the Sun?",
+    "back": "Nebula → main sequence → red giant → white dwarf."
+   }
+  ]
+ },
+ {
+  "subject": "Chemistry",
+  "title": "Atomic structure and the periodic table",
+  "cards": [
+   {
+    "front": "What is the charge and mass of a proton, neutron, electron?",
+    "back": "Proton +1, 1; neutron 0, 1; electron −1, almost 0."
+   },
+   {
+    "front": "What does atomic number tell you?",
+    "back": "The number of protons."
+   },
+   {
+    "front": "What does mass number tell you?",
+    "back": "Protons + neutrons."
+   },
+   {
+    "front": "Electronic configuration of sodium?",
+    "back": "2,8,1"
+   },
+   {
+    "front": "What are isotopes?",
+    "back": "Atoms of the same element with different numbers of neutrons."
+   },
+   {
+    "front": "Why are Group 1 metals stored in oil?",
+    "back": "They react with air and water."
+   },
+   {
+    "front": "Trend in reactivity down Group 1?",
+    "back": "Increases: the outer electron is lost more easily."
+   },
+   {
+    "front": "Trend in reactivity down Group 7?",
+    "back": "Decreases: it is harder to gain an electron."
+   },
+   {
+    "front": "Why are noble gases unreactive?",
+    "back": "They have full outer shells."
+   },
+   {
+    "front": "Three properties of transition metals?",
+    "back": "High density, coloured compounds, catalysts."
+   }
+  ]
+ },
+ {
+  "subject": "Chemistry",
+  "title": "Bonding and structure",
+  "cards": [
+   {
+    "front": "How are ionic bonds formed?",
+    "back": "Electron transfer between a metal and non-metal giving oppositely charged ions."
+   },
+   {
+    "front": "How are covalent bonds formed?",
+    "back": "Atoms share pairs of electrons."
+   },
+   {
+    "front": "What is metallic bonding?",
+    "back": "Positive ions in a sea of delocalised electrons."
+   },
+   {
+    "front": "Why do ionic compounds have high melting points?",
+    "back": "Strong electrostatic attractions between ions in a lattice."
+   },
+   {
+    "front": "Why do simple molecules have low melting points?",
+    "back": "Weak intermolecular forces."
+   },
+   {
+    "front": "Why does graphite conduct electricity?",
+    "back": "It has delocalised electrons."
+   },
+   {
+    "front": "Why is diamond very hard?",
+    "back": "Each carbon forms four strong covalent bonds in a giant lattice."
+   },
+   {
+    "front": "What is an alloy and why is it harder?",
+    "back": "A mixture of metals; different sized atoms disrupt layers."
+   }
+  ]
+ },
+ {
+  "subject": "Chemistry",
+  "title": "Chemical calculations",
+  "cards": [
+   {
+    "front": "Equation for moles from mass?",
+    "back": "n = m ÷ Mr"
+   },
+   {
+    "front": "Equation for concentration?",
+    "back": "c = n ÷ V (mol/dm³; V in dm³)"
+   },
+   {
+    "front": "Molar volume of gas at RTP?",
+    "back": "24 dm³/mol"
+   },
+   {
+    "front": "How do you calculate percentage yield?",
+    "back": "actual yield ÷ theoretical yield × 100"
+   },
+   {
+    "front": "What is Avogadro's constant?",
+    "back": "6.0 × 10²³ per mole"
+   },
+   {
+    "front": "How do you find an empirical formula?",
+    "back": "Divide masses by Ar to get moles, then the simplest whole-number ratio."
+   },
+   {
+    "front": "What is the limiting reactant?",
+    "back": "The reactant that is used up first and determines the product amount."
+   },
+   {
+    "front": "What is relative formula mass?",
+    "back": "Sum of the relative atomic masses in a formula."
+   }
+  ]
+ },
+ {
+  "subject": "Chemistry",
+  "title": "Reactions, rates and energy",
+  "cards": [
+   {
+    "front": "What is collision theory?",
+    "back": "Reactions need particles to collide with enough energy (≥ activation energy)."
+   },
+   {
+    "front": "Four ways to increase the rate of reaction?",
+    "back": "Higher temperature, concentration, surface area or a catalyst."
+   },
+   {
+    "front": "What does a catalyst do?",
+    "back": "Lowers the activation energy and is not used up."
+   },
+   {
+    "front": "What is an exothermic reaction?",
+    "back": "Releases energy; temperature of surroundings rises."
+   },
+   {
+    "front": "What is an endothermic reaction?",
+    "back": "Absorbs energy; temperature of surroundings falls."
+   },
+   {
+    "front": "Energy change calculation using bond energies?",
+    "back": "Energy in (bonds broken) − energy out (bonds formed)."
+   },
+   {
+    "front": "What happens at the cathode in electrolysis?",
+    "back": "Positive ions gain electrons (reduction)."
+   },
+   {
+    "front": "What does OIL RIG stand for?",
+    "back": "Oxidation Is Loss of electrons; Reduction Is Gain."
+   },
+   {
+    "front": "What does ⇌ mean?",
+    "back": "A reversible reaction that can reach equilibrium."
+   }
+  ]
+ },
+ {
+  "subject": "Chemistry",
+  "title": "Acids, bases and salts",
+  "cards": [
+   {
+    "front": "What ion do acids produce in water?",
+    "back": "H⁺"
+   },
+   {
+    "front": "What ion do alkalis produce in water?",
+    "back": "OH⁻"
+   },
+   {
+    "front": "Acid + metal → ?",
+    "back": "Salt + hydrogen"
+   },
+   {
+    "front": "Acid + base → ?",
+    "back": "Salt + water"
+   },
+   {
+    "front": "Acid + carbonate → ?",
+    "back": "Salt + water + carbon dioxide"
+   },
+   {
+    "front": "Test for hydrogen?",
+    "back": "Lighted splint: squeaky pop."
+   },
+   {
+    "front": "Test for carbon dioxide?",
+    "back": "Limewater turns milky."
+   },
+   {
+    "front": "Test for oxygen?",
+    "back": "Glowing splint relights."
+   },
+   {
+    "front": "Test for chlorine?",
+    "back": "Damp blue litmus paper is bleached white."
+   },
+   {
+    "front": "What is the difference between strong and weak acids?",
+    "back": "Strong acids fully ionise; weak acids partly ionise."
+   }
+  ]
+ },
+ {
+  "subject": "Chemistry",
+  "title": "Metals and organic chemistry",
+  "cards": [
+   {
+    "front": "Reactivity series (most to least reactive)?",
+    "back": "K, Na, Ca, Mg, Al, (C), Zn, Fe, (H), Cu, Ag, Au"
+   },
+   {
+    "front": "How are unreactive metals extracted?",
+    "back": "Reduction with carbon (below carbon in the series)."
+   },
+   {
+    "front": "How are reactive metals extracted?",
+    "back": "Electrolysis of molten ore (above carbon)."
+   },
+   {
+    "front": "Two conditions for rusting?",
+    "back": "Oxygen and water."
+   },
+   {
+    "front": "What is cracking?",
+    "back": "Breaking long-chain alkanes into shorter alkanes and alkenes using heat and a catalyst."
+   },
+   {
+    "front": "General formula of alkanes / alkenes?",
+    "back": "CₙH₂ₙ₊₂; CₙH₂ₙ"
+   },
+   {
+    "front": "Test for an alkene?",
+    "back": "Bromine water turns from orange to colourless."
+   },
+   {
+    "front": "What is fermentation?",
+    "back": "Yeast converts glucose to ethanol and carbon dioxide (no oxygen)."
+   },
+   {
+    "front": "What is a polymer?",
+    "back": "A long chain made of many repeating monomer units."
+   },
+   {
+    "front": "What causes acid rain?",
+    "back": "Sulfur dioxide and nitrogen oxides dissolving in rainwater."
+   }
+  ]
+ },
+ {
+  "subject": "Biology",
+  "title": "Cells and transport",
+  "cards": [
+   {
+    "front": "Function of the nucleus?",
+    "back": "Contains DNA and controls the cell."
+   },
+   {
+    "front": "Function of mitochondria?",
+    "back": "Site of aerobic respiration."
+   },
+   {
+    "front": "Function of chloroplasts?",
+    "back": "Site of photosynthesis."
+   },
+   {
+    "front": "What does a cell wall do?",
+    "back": "Supports the plant cell; made of cellulose."
+   },
+   {
+    "front": "Formula for magnification?",
+    "back": "magnification = image size ÷ real size"
+   },
+   {
+    "front": "Define diffusion.",
+    "back": "Net movement of particles from high to low concentration."
+   },
+   {
+    "front": "Define osmosis.",
+    "back": "Diffusion of water through a partially permeable membrane."
+   },
+   {
+    "front": "What is active transport?",
+    "back": "Movement against a concentration gradient using energy."
+   },
+   {
+    "front": "What happens to an animal cell in pure water?",
+    "back": "It swells and may burst."
+   },
+   {
+    "front": "What happens to a plant cell in pure water?",
+    "back": "It becomes turgid (firm)."
+   },
+   {
+    "front": "Why is a large surface area to volume ratio useful?",
+    "back": "Faster exchange of materials per unit volume."
+   }
+  ]
+ },
+ {
+  "subject": "Biology",
+  "title": "Enzymes, nutrition and digestion",
+  "cards": [
+   {
+    "front": "What is an enzyme?",
+    "back": "A protein that acts as a biological catalyst."
+   },
+   {
+    "front": "What does denatured mean?",
+    "back": "The enzyme's active site has changed shape so it no longer works."
+   },
+   {
+    "front": "Which enzyme digests starch?",
+    "back": "Amylase (to maltose/glucose)."
+   },
+   {
+    "front": "Which enzyme digests protein?",
+    "back": "Protease (to amino acids)."
+   },
+   {
+    "front": "Which enzyme digests fat?",
+    "back": "Lipase (to fatty acids and glycerol)."
+   },
+   {
+    "front": "Function of bile?",
+    "back": "Neutralises acid and emulsifies fat."
+   },
+   {
+    "front": "Test for starch?",
+    "back": "Iodine turns blue-black."
+   },
+   {
+    "front": "Test for reducing sugars?",
+    "back": "Benedict's solution and heat: blue to orange/brick-red."
+   },
+   {
+    "front": "Test for protein?",
+    "back": "Biuret: blue to purple."
+   },
+   {
+    "front": "How are villi adapted for absorption?",
+    "back": "Large surface area, thin walls and rich blood supply."
+   }
+  ]
+ },
+ {
+  "subject": "Biology",
+  "title": "Circulation, respiration and gas exchange",
+  "cards": [
+   {
+    "front": "Equation for aerobic respiration?",
+    "back": "glucose + oxygen → carbon dioxide + water (+ energy)"
+   },
+   {
+    "front": "Equation for anaerobic respiration in muscles?",
+    "back": "glucose → lactic acid (+ small energy)"
+   },
+   {
+    "front": "Equation for anaerobic respiration in yeast?",
+    "back": "glucose → ethanol + carbon dioxide"
+   },
+   {
+    "front": "Which side of the heart carries oxygenated blood?",
+    "back": "The left side."
+   },
+   {
+    "front": "Why is the left ventricle wall thicker?",
+    "back": "It pumps blood around the whole body at higher pressure."
+   },
+   {
+    "front": "What do arteries do?",
+    "back": "Carry blood away from the heart at high pressure."
+   },
+   {
+    "front": "What do veins have that arteries do not?",
+    "back": "Valves to prevent backflow."
+   },
+   {
+    "front": "What are alveoli adapted for?",
+    "back": "Gas exchange: thin walls, moist, large surface, good blood supply."
+   },
+   {
+    "front": "What happens to the diaphragm during inhalation?",
+    "back": "It contracts and flattens, increasing chest volume."
+   },
+   {
+    "front": "Function of red blood cells / platelets?",
+    "back": "Carry oxygen / help clotting."
+   }
+  ]
+ },
+ {
+  "subject": "Biology",
+  "title": "Plants and photosynthesis",
+  "cards": [
+   {
+    "front": "Equation for photosynthesis?",
+    "back": "carbon dioxide + water → glucose + oxygen (light, chlorophyll)"
+   },
+   {
+    "front": "Name three limiting factors for photosynthesis.",
+    "back": "Light intensity, CO₂ concentration, temperature."
+   },
+   {
+    "front": "Where does photosynthesis occur?",
+    "back": "In chloroplasts, mostly in palisade cells."
+   },
+   {
+    "front": "What is transpiration?",
+    "back": "Loss of water vapour from leaves through stomata."
+   },
+   {
+    "front": "What carries water up a plant?",
+    "back": "Xylem."
+   },
+   {
+    "front": "What carries sugars in a plant?",
+    "back": "Phloem (translocation)."
+   },
+   {
+    "front": "Why do plants need nitrate and magnesium?",
+    "back": "Nitrate for proteins; magnesium for chlorophyll."
+   },
+   {
+    "front": "What do guard cells do?",
+    "back": "Open and close the stomata."
+   }
+  ]
+ },
+ {
+  "subject": "Biology",
+  "title": "Coordination, reproduction and genetics",
+  "cards": [
+   {
+    "front": "What is a reflex action?",
+    "back": "A fast, automatic response that avoids the brain's decision."
+   },
+   {
+    "front": "Reflex arc order?",
+    "back": "Receptor → sensory → relay → motor neurone → effector."
+   },
+   {
+    "front": "What does insulin do?",
+    "back": "Lowers blood glucose by helping glucose enter cells and be stored as glycogen."
+   },
+   {
+    "front": "What does ADH do?",
+    "back": "Increases water reabsorption in the kidneys."
+   },
+   {
+    "front": "Structure of DNA?",
+    "back": "A double helix of two strands; A–T and C–G base pairs."
+   },
+   {
+    "front": "What is an allele?",
+    "back": "A version of a gene."
+   },
+   {
+    "front": "What is a genotype versus phenotype?",
+    "back": "Genotype: alleles present. Phenotype: observable characteristics."
+   },
+   {
+    "front": "Heterozygous × heterozygous cross ratio?",
+    "back": "3 dominant : 1 recessive."
+   },
+   {
+    "front": "Which sex chromosomes do males and females have?",
+    "back": "Male XY; female XX."
+   },
+   {
+    "front": "Sexual vs asexual reproduction?",
+    "back": "Sexual: two parents, variation. Asexual: one parent, clones."
+   },
+   {
+    "front": "What is mitosis?",
+    "back": "Cell division producing two identical cells for growth and repair."
+   }
+  ]
+ },
+ {
+  "subject": "Biology",
+  "title": "Evolution, ecology and health",
+  "cards": [
+   {
+    "front": "Steps of natural selection?",
+    "back": "Variation → competition → survival of the fittest → pass on alleles."
+   },
+   {
+    "front": "What is a mutation?",
+    "back": "A random change in DNA."
+   },
+   {
+    "front": "Why do bacteria become resistant to antibiotics?",
+    "back": "Resistant bacteria survive, reproduce and pass on resistance."
+   },
+   {
+    "front": "What is a producer?",
+    "back": "An organism that makes its own food by photosynthesis."
+   },
+   {
+    "front": "About what percentage of energy passes between trophic levels?",
+    "back": "About 10%."
+   },
+   {
+    "front": "What causes eutrophication?",
+    "back": "Fertiliser run-off leading to algal bloom, oxygen depletion and death of fish."
+   },
+   {
+    "front": "What is biodiversity?",
+    "back": "The variety of living organisms in an ecosystem."
+   },
+   {
+    "front": "How does a vaccine work?",
+    "back": "Introduces a harmless antigen so memory cells are made."
+   },
+   {
+    "front": "What are pathogens?",
+    "back": "Microorganisms that cause disease."
+   },
+   {
+    "front": "Name the carbon cycle processes.",
+    "back": "Photosynthesis, respiration, decomposition and combustion."
+   }
+  ]
+ },
+ {
+  "subject": "Integrated Sciences",
+  "title": "Working scientifically",
+  "cards": [
+   {
+    "front": "What is an independent variable?",
+    "back": "The variable you change."
+   },
+   {
+    "front": "What is a dependent variable?",
+    "back": "The variable you measure."
+   },
+   {
+    "front": "What is a control variable?",
+    "back": "A variable kept the same to make the test fair."
+   },
+   {
+    "front": "What makes a test valid?",
+    "back": "It measures what it claims to and controls other variables."
+   },
+   {
+    "front": "What does reliable mean?",
+    "back": "Repeating gives similar results."
+   },
+   {
+    "front": "Accuracy versus precision?",
+    "back": "Accuracy: close to the true value. Precision: results close to each other."
+   },
+   {
+    "front": "What is an anomaly?",
+    "back": "A result that does not fit the pattern; check and exclude with reason."
+   },
+   {
+    "front": "Name the SI unit for length, mass, time.",
+    "back": "Metre, kilogram, second."
+   },
+   {
+    "front": "What should a conclusion include?",
+    "back": "A link back to the hypothesis supported by data."
+   },
+   {
+    "front": "Random vs systematic error?",
+    "back": "Random: unpredictable scatter. Systematic: consistent offset."
+   }
+  ]
+ },
+ {
+  "subject": "Integrated Sciences",
+  "title": "Matter and chemical change",
+  "cards": [
+   {
+    "front": "Describe particles in a solid, liquid and gas.",
+    "back": "Solid: fixed, vibrate. Liquid: close, flow. Gas: far apart, random."
+   },
+   {
+    "front": "Difference between element, compound and mixture?",
+    "back": "Element: one type of atom. Compound: bonded atoms. Mixture: not bonded."
+   },
+   {
+    "front": "What is a chemical change?",
+    "back": "A new substance forms and is usually hard to reverse."
+   },
+   {
+    "front": "What is conserved in every reaction?",
+    "back": "Mass (atoms are rearranged, not lost)."
+   },
+   {
+    "front": "Name the pH colours of universal indicator.",
+    "back": "Red (acid), green (neutral), purple (alkali)."
+   },
+   {
+    "front": "Acid + alkali gives?",
+    "back": "Salt + water (neutralisation)."
+   },
+   {
+    "front": "Four ways to speed up a reaction?",
+    "back": "Heat, concentration, surface area, catalyst."
+   },
+   {
+    "front": "Separation methods for insoluble solids / soluble solids?",
+    "back": "Filtration; evaporation or crystallisation."
+   },
+   {
+    "front": "What is density?",
+    "back": "mass ÷ volume."
+   },
+   {
+    "front": "Fire triangle?",
+    "back": "Fuel, oxygen and heat."
+   }
+  ]
+ },
+ {
+  "subject": "Integrated Sciences",
+  "title": "Energy, forces and waves",
+  "cards": [
+   {
+    "front": "Law of conservation of energy?",
+    "back": "Energy cannot be created or destroyed, only transferred."
+   },
+   {
+    "front": "Equation for kinetic energy?",
+    "back": "½mv²"
+   },
+   {
+    "front": "Equation for gravitational potential energy?",
+    "back": "mgh"
+   },
+   {
+    "front": "Equation for speed?",
+    "back": "distance ÷ time"
+   },
+   {
+    "front": "Newton's second law?",
+    "back": "F = ma"
+   },
+   {
+    "front": "Weight formula?",
+    "back": "W = mg"
+   },
+   {
+    "front": "Wave speed formula?",
+    "back": "v = fλ"
+   },
+   {
+    "front": "Ohm's law?",
+    "back": "V = IR"
+   },
+   {
+    "front": "Name three renewable energy resources.",
+    "back": "Solar, wind, hydro."
+   },
+   {
+    "front": "How does light behave at a mirror?",
+    "back": "It reflects; angle of incidence = angle of reflection."
+   },
+   {
+    "front": "What does an ammeter measure and how is it connected?",
+    "back": "Current; in series."
+   }
+  ]
+ },
+ {
+  "subject": "Integrated Sciences",
+  "title": "Living systems and ecosystems",
+  "cards": [
+   {
+    "front": "Levels of organisation?",
+    "back": "Cell → tissue → organ → organ system → organism."
+   },
+   {
+    "front": "Equation for photosynthesis?",
+    "back": "carbon dioxide + water → glucose + oxygen"
+   },
+   {
+    "front": "Equation for aerobic respiration?",
+    "back": "glucose + oxygen → carbon dioxide + water"
+   },
+   {
+    "front": "What do enzymes do?",
+    "back": "Speed up reactions; they are proteins."
+   },
+   {
+    "front": "Where does most absorption of digested food happen?",
+    "back": "Small intestine."
+   },
+   {
+    "front": "Define a producer, consumer and decomposer.",
+    "back": "Makes food; eats others; breaks down dead matter."
+   },
+   {
+    "front": "What is a food web?",
+    "back": "Interlinked food chains in an ecosystem."
+   },
+   {
+    "front": "How are dominant and recessive alleles different?",
+    "back": "Dominant shows with one copy; recessive needs two."
+   },
+   {
+    "front": "What is biodiversity?",
+    "back": "The variety of species in a habitat."
+   },
+   {
+    "front": "Why are quadrats used?",
+    "back": "To sample populations in a small area for estimation."
+   }
+  ]
+ },
+ {
+  "subject": "Integrated Sciences",
+  "title": "Earth, space and society",
+  "cards": [
+   {
+    "front": "Why do we have seasons?",
+    "back": "The Earth's axis is tilted as it orbits the Sun."
+   },
+   {
+    "front": "What causes the Moon's phases?",
+    "back": "How much of the Moon's lit side faces Earth."
+   },
+   {
+    "front": "Order of the inner planets?",
+    "back": "Mercury, Venus, Earth, Mars."
+   },
+   {
+    "front": "Types of rock?",
+    "back": "Igneous, sedimentary, metamorphic."
+   },
+   {
+    "front": "What causes earthquakes?",
+    "back": "Movement of tectonic plates at their boundaries."
+   },
+   {
+    "front": "Main greenhouse gases?",
+    "back": "Carbon dioxide, methane, water vapour."
+   },
+   {
+    "front": "Stages of the water cycle?",
+    "back": "Evaporation, condensation, precipitation, collection."
+   },
+   {
+    "front": "What is a light-year?",
+    "back": "Distance light travels in one year."
+   },
+   {
+    "front": "Why does burning fossil fuels cause global warming?",
+    "back": "It releases CO₂ that traps heat."
+   },
+   {
+    "front": "What is sustainable development?",
+    "back": "Meeting present needs without compromising the future."
+   }
+  ]
+ }
+]

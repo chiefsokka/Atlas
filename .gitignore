@@ -1,0 +1,29 @@
+node_modules
+.next
+out
+.env
+.env.local
+uploads/
+*.tsbuildinfo
+next-env.d.ts
+.DS_Store
+
+# Cloudflare tunnel publishing
+cloudflared.exe
+tunnel.log
+.neon
+
+.vercel
+.env*
+
+# local-only clutter (not for the shared repo)
+*.log
+_backup-*/
+_restore*/
+RESTORE-*.bat
+.claude/
+.vercel
+.vercelignore
+neon-live-*.txt
+ship-*.log
+*.tsbuildinfo

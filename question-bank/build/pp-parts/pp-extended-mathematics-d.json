@@ -1,0 +1,1132 @@
+[
+ {
+  "id": "EXT-PP-001",
+  "subject": "Extended Mathematics",
+  "topic": "Statistics and probability",
+  "subtopic": "D-REALLIFE",
+  "difficulty": "EASY",
+  "qType": "STRUCTURED",
+  "maxMarks": 15,
+  "title": "Statistics and probability: A class of 40 students in Year 10 recorded the time t minutes they spe",
+  "text": "A class of 40 students in Year 10 recorded the time t minutes they spent on social media in one day. The class is investigating how screen time affects friendships.\nTime t (minutes) | 0 ≤ t < 30 | 30 ≤ t < 60 | 60 ≤ t < 90 | 90 ≤ t < 120 | 120 ≤ t < 180\nNumber of students | 6 | 11 | 13 | 7 | 3\n\n(a) Write down the modal class. [1]\n(b) Calculate an estimate of the mean time spent on social media. [3]\n(c) Explain why your answer to part (b) is only an estimate. [1]\n(d) A student is chosen at random. Find the probability that they spent at least 90 minutes on social media. [2]\n(e) State the class that contains the median time. [1]\n(f) Ana says, \"More than half of our class spends less than one hour on social media.\" Comment on Ana's claim using the data. [3]\n(g) The class wants to tell the school how long a typical student spends online. Justify whether the mean or the modal class is the better summary here. [4]",
+  "answer": "(a) 60 ≤ t < 90\n(b) 68.625 minutes\n(c) Grouped data\n(d) 0.25\n(e) 60 ≤ t < 90\n(f) Not supported: 42.5%\n(g) Mean, with reasons",
+  "markScheme": "(a) BP1 (1): 60 ≤ t < 90\n(b) BP1 (1): Uses midpoints 15, 45, 75, 105, 150\nBP2 (1): Σfx = 2745\nBP3 (1): 2745 ÷ 40 = 68.625 minutes\n(c) BP1 (1): Data is grouped, so exact values are unknown; midpoints are assumed\n(d) BP1 (1): 6+11+13 = 30, so 10 students\nBP2 (1): 10/40 = 1/4 = 0.25\n(e) BP1 (1): Cumulative frequencies 6, 17, 30: 20th value is in 60 ≤ t < 90\n(f) BP1 (1): Students under 60 minutes: 6 + 11 = 17\nBP2 (1): 17/40 = 42.5%\nBP3 (1): This is less than 50%, so the claim is not supported\n(g) BP1 (1): Chooses one measure\nBP2 (1): Mean uses all the data / reflects the three students in the long upper class\nBP3 (1): Modal class ignores how spread the data is OR is easy to read\nBP4 (1): Conclusion linked to context, e.g. mean ≈ 68.625 min is more informative; accept modal class if justified",
+  "commandTerms": [
+   "Calculate",
+   "Comment",
+   "Explain",
+   "Justify",
+   "State"
+  ],
+  "criterion": "C",
+  "criteria": {
+   "D": 7,
+   "C": 8
+  },
+  "calculator": true,
+  "format": "D-REALLIFE",
+  "tags": [
+   "pp",
+   "D-REALLIFE",
+   "gc:identities and relationships"
+  ]
+ },
+ {
+  "id": "EXT-PP-002",
+  "subject": "Extended Mathematics",
+  "topic": "Number",
+  "subtopic": "D-REALLIFE",
+  "difficulty": "EASY",
+  "qType": "STRUCTURED",
+  "maxMarks": 15,
+  "title": "Number: Imani travels from Kenya to a school exchange in Germany. A currency b",
+  "text": "Imani travels from Kenya to a school exchange in Germany. A currency bureau exchanges US dollars (USD) to euros (EUR) at 1 USD = 0.92 EUR and then charges 2.5% commission on the euro amount converted. At the end of the trip, unspent euros are changed back at 1 EUR = 1.05 USD with no commission.\n\n(a) Imani exchanges 850 USD. Calculate the amount in euros before commission is taken. [1]\n(b) Calculate the commission, in euros. [2]\n(c) Write down the amount Imani receives after commission. [1]\n(d) Imani spends 700 EUR in Germany. Calculate how many USD she receives when she changes the rest back. [3]\n(e) A second bureau charges a fixed fee of 12 USD instead of commission. Show that the commission at the first bureau equals 12 USD when 480 USD is exchanged (to the nearest dollar). [3]\n(f) Imani's friend plans to exchange 300 USD. Justify which bureau she should choose. [3]\n(g) Suggest one reason why the real exchange rate may change during the trip. [2]",
+  "answer": "(a) 782.0 EUR\n(b) 19.55 EUR\n(c) 762.45 EUR\n(d) 65.57 USD\n(e) 12 USD\n(f) Commission bureau\n(g) Rates float",
+  "markScheme": "(a) BP1 (1): 850 × 0.92 = 782.0 EUR\n(b) BP1 (1): 2.5% of 782\nBP2 (1): 19.55 EUR\n(c) BP1 (1): 762.45 EUR (accept ECF)\n(d) BP1 (1): Remaining 62.45 EUR\nBP2 (1): 62.45 × 1.05\nBP3 (1): 65.57 USD\n(e) BP1 (1): 480 × 0.92 = 441.6 EUR\nBP2 (1): 2.5% = 11.04 EUR\nBP3 (1): 11.04 ÷ 0.92 = 12 USD\n(f) BP1 (1): Commission bureau cost ≈ 300 × 0.025 = 7.50 USD\nBP2 (1): Fixed fee 12 USD is larger\nBP3 (1): Choose the commission bureau, since it is cheaper below 480 USD\n(g) BP1 (1): Rates float with supply and demand / economic events\nBP2 (1): So the returning rate would not stay 1.05",
+  "commandTerms": [
+   "Calculate",
+   "Justify",
+   "Show that",
+   "Suggest"
+  ],
+  "criterion": "D",
+  "criteria": {
+   "D": 10,
+   "C": 5
+  },
+  "calculator": true,
+  "format": "D-REALLIFE",
+  "tags": [
+   "pp",
+   "D-REALLIFE",
+   "gc:identities and relationships"
+  ]
+ },
+ {
+  "id": "EXT-PP-003",
+  "subject": "Extended Mathematics",
+  "topic": "Algebra",
+  "subtopic": "D-REALLIFE",
+  "difficulty": "EASY",
+  "qType": "STRUCTURED",
+  "maxMarks": 17,
+  "title": "Algebra: A village in a dry region stores drinking water in one tank. The counc",
+  "text": "A village in a dry region stores drinking water in one tank. The council models the volume V litres in the tank t days after it is filled by V = 1200 − 15t, for 0 ≤ t ≤ 80. Each day, the whole village uses the same amount of water.\n\n(a) State what the numbers 1200 and 15 represent in the model. [2]\n(b) Find V when t = 10, t = 25 and t = 40. [3]\n(c) Find the day on which there are 300 litres left. [2]\n(d) Show that the tank empties on day 80. [2]\n(e) Suggest one limitation of the model. [2]\n(f) The council orders a tanker as soon as the tank first drops below 400 litres. The delivery takes 10 days. Justify whether the tank will reach 200 litres before the tanker arrives. [4]\n(g) Find the gradient of the graph of V against t and explain its sign. [2]",
+  "answer": "(a) 1200 start, 15 L/day\n(b) 1050, 825, 600\n(c) t = 60\n(d) t = 80\n(e) Constant use assumed\n(f) No: 240 L on day 64\n(g) −15",
+  "markScheme": "(a) BP1 (1): 1200 is the starting volume in litres\nBP2 (1): 15 is the litres used per day\n(b) BP1 (1): V(10) = 1050\nBP2 (1): V(25) = 825\nBP3 (1): V(40) = 600\n(c) BP1 (1): 1200 − 15t = 300\nBP2 (1): t = 60\n(d) BP1 (1): 1200 − 15t = 0\nBP2 (1): t = 80\n(e) BP1 (1): Assumes the same use every day\nBP2 (1): Use changes with weather, population or leaks\n(f) BP1 (1): V < 400 gives t > 53.3, so ordered on day 54\nBP2 (1): Arrives on day 64\nBP3 (1): V(64) = 240 litres\nBP4 (1): 240 > 200, so the tank does not reach 200 litres\n(g) BP1 (1): Gradient −15\nBP2 (1): Negative because the volume is decreasing",
+  "commandTerms": [
+   "Calculate",
+   "Complete",
+   "Explain",
+   "Justify",
+   "Show that",
+   "Suggest"
+  ],
+  "criterion": "D",
+  "criteria": {
+   "D": 11,
+   "C": 6
+  },
+  "calculator": true,
+  "format": "D-REALLIFE",
+  "tags": [
+   "pp",
+   "D-REALLIFE",
+   "gc:fairness and development"
+  ]
+ },
+ {
+  "id": "EXT-PP-004",
+  "subject": "Extended Mathematics",
+  "topic": "Algebra",
+  "subtopic": "D-REALLIFE",
+  "difficulty": "EASY",
+  "qType": "STRUCTURED",
+  "maxMarks": 15,
+  "title": "Algebra: A street festival offers two ticket plans for its ride area. Plan A co",
+  "text": "A street festival offers two ticket plans for its ride area. Plan A costs 5 dollars entry plus 2.50 dollars per ride. Plan B costs 15 dollars entry plus 1.50 dollars per ride. Let n be the number of rides taken by one visitor.\n\n(a) Write an expression for the total cost of Plan A and of Plan B in terms of n. [2]\n(b) Find the cost of each plan for 6 rides. [2]\n(c) Find the number of rides for which both plans cost the same. [3]\n(d) Write down the plan that is cheaper for 14 rides and the saving. [2]\n(e) Explain what the number 1.5 tells you about Plan B. [1]\n(f) A group of friends usually take between 8 and 12 rides each. Justify which plan you would recommend to them. [4]\n(g) State one assumption made in this comparison. [1]",
+  "answer": "(a) A = 5 + 2.5n; B = 15 + 1.5n\n(b) A $20, B $24\n(c) 10 rides, $30\n(d) B by $4\n(e) $1.50 per ride\n(f) Depends; break-even at 10\n(g) Fixed prices",
+  "markScheme": "(a) BP1 (1): A = 5 + 2.5n\nBP2 (1): B = 15 + 1.5n\n(b) BP1 (1): A = 20\nBP2 (1): B = 24\n(c) BP1 (1): 5 + 2.5n = 15 + 1.5n\nBP2 (1): n = 10\nBP3 (1): Cost $30\n(d) BP1 (1): A = 40, B = 36\nBP2 (1): Plan B cheaper by $4\n(e) BP1 (1): Each extra ride costs $1.50\n(f) BP1 (1): For 8 rides A = 25, B = 27\nBP2 (1): For 12 rides A = 35, B = 33\nBP3 (1): Costs are close; B saves at higher numbers\nBP4 (1): Reasoned recommendation, e.g. B if they expect more than 10 rides, A if fewer\n(g) BP1 (1): Prices stay fixed / no extra fees or discounts",
+  "commandTerms": [
+   "Calculate",
+   "Formulate",
+   "Interpret",
+   "Justify",
+   "State"
+  ],
+  "criterion": "D",
+  "criteria": {
+   "D": 10,
+   "C": 5
+  },
+  "calculator": true,
+  "format": "D-REALLIFE",
+  "tags": [
+   "pp",
+   "D-REALLIFE",
+   "gc:personal and cultural expression"
+  ]
+ },
+ {
+  "id": "EXT-PP-005",
+  "subject": "Extended Mathematics",
+  "topic": "Statistics and probability",
+  "subtopic": "D-REALLIFE",
+  "difficulty": "EASY",
+  "qType": "STRUCTURED",
+  "maxMarks": 15,
+  "title": "Statistics and probability: A biology club tests how much fertiliser x grams a tomato plant needs.",
+  "text": "A biology club tests how much fertiliser x grams a tomato plant needs. After six weeks the height y centimetres of each plant is measured.\nx | 0 | 2 | 4 | 6 | 8 | 10\ny | 13 | 17 | 19 | 24 | 26 | 31\nThe club draws the line of best fit y = 1.8x + 12.\n\n(a) Describe the correlation between fertiliser and height. [1]\n(b) State the meaning of the number 12 and the number 1.8 in the equation. [2]\n(c) Use the line to predict the height when 7 grams of fertiliser are used. [2]\n(d) Find the amount of fertiliser that the line predicts for a plant of height 30 cm. [2]\n(e) For x = 6 the measured height is 24 cm. Find the difference between the measured and predicted heights. [2]\n(f) A club member uses the line to predict the height for 40 grams of fertiliser. Comment on the reliability of this prediction. [3]\n(g) The club claims, \"More fertiliser always makes tomato plants grow taller.\" Justify whether the data supports this claim. [3]",
+  "answer": "(a) Strong positive\n(b) 12 cm; 1.8 cm/g\n(c) 24.6 cm\n(d) 10 g\n(e) 1.2 cm\n(f) Unreliable\n(g) Not fully supported",
+  "markScheme": "(a) BP1 (1): Strong positive correlation\n(b) BP1 (1): 12: predicted height with no fertiliser\nBP2 (1): 1.8: extra cm per gram of fertiliser\n(c) BP1 (1): 1.8 × 7 + 12\nBP2 (1): 24.6 cm\n(d) BP1 (1): 1.8x + 12 = 30\nBP2 (1): x = 10 g\n(e) BP1 (1): Predicted = 22.8\nBP2 (1): Difference 1.2 cm\n(f) BP1 (1): 40 is outside the range 0–10 (extrapolation)\nBP2 (1): Prediction would be 84 cm\nBP3 (1): Too much fertiliser may harm the plant, so the trend may not continue\n(g) BP1 (1): Data show an increase over 0–10 g\nBP2 (1): Only six plants and a limited range tested\nBP3 (1): Claim says \"always\", which the data cannot show",
+  "commandTerms": [
+   "Calculate",
+   "Comment",
+   "Describe",
+   "Interpret",
+   "Justify"
+  ],
+  "criterion": "D",
+  "criteria": {
+   "D": 9,
+   "C": 6
+  },
+  "calculator": true,
+  "format": "D-REALLIFE",
+  "tags": [
+   "pp",
+   "D-REALLIFE",
+   "gc:scientific and technical innovation"
+  ]
+ },
+ {
+  "id": "EXT-PP-006",
+  "subject": "Extended Mathematics",
+  "topic": "Geometry and trigonometry",
+  "subtopic": "D-REALLIFE",
+  "difficulty": "EASY",
+  "qType": "STRUCTURED",
+  "maxMarks": 16,
+  "title": "Geometry and trigonometry: A company ships 12 cylindrical tins of tomatoes in a cardboard box. Ea",
+  "text": "A company ships 12 cylindrical tins of tomatoes in a cardboard box. Each tin has radius 3.5 cm and height 11 cm. The box is a cuboid, 28 cm long, 21 cm wide and 11 cm high, and the tins stand upright in 4 rows of 3.\n\n(a) Calculate the volume of one tin. Give your answer to the nearest cm³. [3]\n(b) Calculate the volume of the box. [1]\n(c) Calculate the percentage of the box volume that is filled by tins. Give your answer to 1 decimal place. [3]\n(d) Calculate the area of cardboard in the box, ignoring flaps and overlaps. [2]\n(e) Explain why the tins cannot fill the whole box. [1]\n(f) Suggest one way the company could reduce packaging waste. [2]\n(g) The company considers a box that holds 12 tins in 2 rows of 6. Justify whether this box needs more or less cardboard, using calculations. [4]",
+  "answer": "(a) 423 cm³\n(b) 6468 cm³\n(c) 78.5%\n(d) 2254 cm²\n(e) Gaps\n(f) Tray packaging\n(g) More cardboard",
+  "markScheme": "(a) BP1 (1): V = πr²h\nBP2 (1): π × 3.5² × 11\nBP3 (1): 423 cm³\n(b) BP1 (1): 28 × 21 × 11 = 6468 cm³\n(c) BP1 (1): 12 tins = 5080 cm³\nBP2 (1): 5080 ÷ 6468 × 100\nBP3 (1): 78.5%\n(d) BP1 (1): 2(28×21 + 28×11 + 21×11)\nBP2 (1): 2254 cm²\n(e) BP1 (1): Circles/cylinders leave gaps between them\n(f) BP1 (1): Valid suggestion, e.g. a box shaped to fit tins / shrink wrap in a tray\nBP2 (1): Linked to less cardboard or less space\n(g) BP1 (1): Dimensions 42 cm × 14 cm × 11 cm\nBP2 (1): Surface area 2(42×14 + 42×11 + 14×11) = 2408 cm²\nBP3 (1): Compared with 2254 cm²\nBP4 (1): More cardboard, so the 4 by 3 arrangement is better",
+  "commandTerms": [
+   "Calculate",
+   "Explain",
+   "Justify",
+   "Suggest"
+  ],
+  "criterion": "D",
+  "criteria": {
+   "D": 9,
+   "C": 7
+  },
+  "calculator": true,
+  "format": "D-REALLIFE",
+  "tags": [
+   "pp",
+   "D-REALLIFE",
+   "gc:globalization and sustainability"
+  ]
+ },
+ {
+  "id": "EXT-PP-007",
+  "subject": "Extended Mathematics",
+  "topic": "Sequences and series",
+  "subtopic": "D-REALLIFE",
+  "difficulty": "EASY",
+  "qType": "STRUCTURED",
+  "maxMarks": 15,
+  "title": "Sequences and series: An open-air theatre in the shape of a half-circle has seats in rows. T",
+  "text": "An open-air theatre in the shape of a half-circle has seats in rows. The first row has 18 seats and each following row has 4 more seats than the row before. The theatre has 20 rows. A local dance troupe will perform there.\n\n(a) Write down the number of seats in the second and third rows. [1]\n(b) Write an expression for the number of seats in row n. [2]\n(c) Find the number of seats in the last row. [1]\n(d) Calculate the total number of seats in the theatre. [3]\n(e) Tickets cost 12 dollars. Find the income if every seat is sold. [2]\n(f) The troupe wants a theatre with at least 1500 seats using the same pattern. Find the smallest number of rows needed. [3]\n(g) The designer suggests keeping 20 rows but adding 6 seats per row instead of 4. Justify whether this would give at least 1400 seats. [3]",
+  "answer": "(a) 22, 26\n(b) 4n + 14\n(c) 94\n(d) 1120\n(e) 13440 dollars\n(f) 24 rows\n(g) Yes, 1500 seats",
+  "markScheme": "(a) BP1 (1): 22 and 26\n(b) BP1 (1): u_n = 18 + 4(n − 1)\nBP2 (1): = 4n + 14\n(c) BP1 (1): 94\n(d) BP1 (1): S = n/2 (first + last)\nBP2 (1): 10 × (18 + 94)\nBP3 (1): 1120\n(e) BP1 (1): 1120 × 12\nBP2 (1): 13440 dollars\n(f) BP1 (1): S_n = n(2n + 16) ≥ 1500 formed\nBP2 (1): Tests n = 23: 1426 (too few); n = 24: 1536\nBP3 (1): 24 rows\n(g) BP1 (1): u_20 = 18 + 19×6 = 132\nBP2 (1): S = 10 × (18 + 132) = 1500\nBP3 (1): 1500 ≥ 1400, so yes",
+  "commandTerms": [
+   "Calculate",
+   "Formulate",
+   "Justify",
+   "State"
+  ],
+  "criterion": "D",
+  "criteria": {
+   "D": 12,
+   "C": 3
+  },
+  "calculator": true,
+  "format": "D-REALLIFE",
+  "tags": [
+   "pp",
+   "D-REALLIFE",
+   "gc:personal and cultural expression"
+  ]
+ },
+ {
+  "id": "EXT-PP-008",
+  "subject": "Extended Mathematics",
+  "topic": "Number",
+  "subtopic": "D-REALLIFE",
+  "difficulty": "EASY",
+  "qType": "STRUCTURED",
+  "maxMarks": 18,
+  "title": "Number: A research station uses a satellite link to send data. The link transf",
+  "text": "A research station uses a satellite link to send data. The link transfers 2.5 × 10⁸ bits every second. A weather data file has a size of 4.6 × 10⁹ bits. A second, older link transfers 8 × 10⁷ bits per second.\n\n(a) Calculate the time, in seconds, to send the weather file on the satellite link. [2]\n(b) Calculate the time for the older link to send the same file. Give your answer to 3 significant figures. [2]\n(c) How many times faster is the satellite link than the older link? [2]\n(d) The station sends 30 files each day. Find the total data sent per day. Give your answer in standard form. [2]\n(e) The satellite link can only be used for 4 hours each day. Calculate the number of whole files it can send in that time. [3]\n(f) Comment on whether 30 files per day is a reasonable load for the link. [2]\n(g) Suggest one reason why actual transfer times may be longer than calculated. [2]\n(h) The station can pay to upgrade the older link to 3 × 10⁸ bits per second. Justify whether it should keep the satellite link. [3]",
+  "answer": "(a) 18.4 s\n(b) 57.5 s\n(c) 3.125 times\n(d) 1.38 × 10¹¹ bits\n(e) 782 files\n(f) Easily copes\n(g) Interference\n(h) Depends on cost",
+  "markScheme": "(a) BP1 (1): 4.6×10⁹ ÷ 2.5×10⁸\nBP2 (1): 18.4 seconds\n(b) BP1 (1): 4.6×10⁹ ÷ 8×10⁷\nBP2 (1): 57.5 seconds\n(c) BP1 (1): 2.5×10⁸ ÷ 8×10⁷\nBP2 (1): 3.125 (accept 3.13)\n(d) BP1 (1): 30 × 4.6×10⁹\nBP2 (1): 1.38 × 10¹¹ bits\n(e) BP1 (1): 4 × 3600 = 14400 s\nBP2 (1): 14400 × 2.5×10⁸ = 3.6×10¹² bits\nBP3 (1): 3.6×10¹² ÷ 4.6×10⁹ = 782.6, so 782 files\n(f) BP1 (1): 30 files is far below 782\nBP2 (1): So the link easily copes, with spare capacity\n(g) BP1 (1): Weather/interference, shared bandwidth, or error correction\nBP2 (1): Link speed is not constant\n(h) BP1 (1): New speed 3×10⁸ > 2.5×10⁸\nBP2 (1): Time = 15.3 s vs 18.4 s\nBP3 (1): Conclusion with cost or reliability considered",
+  "commandTerms": [
+   "Calculate",
+   "Comment",
+   "Justify",
+   "Suggest"
+  ],
+  "criterion": "D",
+  "criteria": {
+   "D": 11,
+   "C": 7
+  },
+  "calculator": true,
+  "format": "D-REALLIFE",
+  "tags": [
+   "pp",
+   "D-REALLIFE",
+   "gc:scientific and technical innovation"
+  ]
+ },
+ {
+  "id": "EXT-PP-009",
+  "subject": "Extended Mathematics",
+  "topic": "Algebra",
+  "subtopic": "D-REALLIFE",
+  "difficulty": "EASY",
+  "qType": "STRUCTURED",
+  "maxMarks": 15,
+  "title": "Algebra: Kofi cycles from his home to a market and back. Distance is measured f",
+  "text": "Kofi cycles from his home to a market and back. Distance is measured from home. He leaves at 8:00 and cycles at a steady speed for 30 minutes to reach a market 9 km away. He stays for 20 minutes, then cycles home at a steady speed, arriving at 9:30.\n\n(a) Calculate Kofi's speed on the way to the market in km/h. [2]\n(b) Write down the time when Kofi leaves the market. [1]\n(c) Calculate the time Kofi takes to cycle home and his speed on the way home. [3]\n(d) Calculate Kofi's average speed for the whole trip, including the stop. [3]\n(e) Explain why the average speed is lower than both cycling speeds. [1]\n(f) Write an equation for the distance d km from home t hours after 8:00 for 0 ≤ t ≤ 0.5. [2]\n(g) Kofi's sister leaves home at 8:30 by bus at 36 km/h along the same road to the market. Justify whether she arrives before Kofi leaves the market. [3]",
+  "answer": "(a) 18 km/h\n(b) 8:50\n(c) 40 min; 13.5 km/h\n(d) 12 km/h\n(e) Includes stop\n(f) d = 18t\n(g) Yes: 8:45 vs 8:50",
+  "markScheme": "(a) BP1 (1): 9 km in 0.5 h\nBP2 (1): 18 km/h\n(b) BP1 (1): 8:50\n(c) BP1 (1): Home journey 8:50 to 9:30 = 40 min\nBP2 (1): 9 ÷ (40/60)\nBP3 (1): 13.5 km/h\n(d) BP1 (1): Total distance 18 km\nBP2 (1): Total time 1.5 h\nBP3 (1): 12 km/h\n(e) BP1 (1): The 20-minute stop counts as time with no distance\n(f) BP1 (1): d = 18t\nBP2 (1): Valid domain / units\n(g) BP1 (1): Bus time 9 ÷ 36 = 0.25 h = 15 min\nBP2 (1): Arrives 8:45\nBP3 (1): 8:45 is before 8:50, so yes",
+  "commandTerms": [
+   "Calculate",
+   "Explain",
+   "Formulate",
+   "Justify",
+   "State"
+  ],
+  "criterion": "D",
+  "criteria": {
+   "D": 11,
+   "C": 4
+  },
+  "calculator": true,
+  "format": "D-REALLIFE",
+  "tags": [
+   "pp",
+   "D-REALLIFE",
+   "gc:orientation in space and time"
+  ]
+ },
+ {
+  "id": "EXT-PP-010",
+  "subject": "Extended Mathematics",
+  "topic": "Statistics and probability",
+  "subtopic": "D-REALLIFE",
+  "difficulty": "EASY",
+  "qType": "STRUCTURED",
+  "maxMarks": 16,
+  "title": "Statistics and probability: A community clinic wants fair access to care. It recorded the waiting ",
+  "text": "A community clinic wants fair access to care. It recorded the waiting time of 90 patients on one day. The table shows the cumulative frequency.\nWaiting time (minutes), less than | 10 | 20 | 30 | 40 | 50 | 60\nCumulative frequency | 8 | 25 | 52 | 74 | 86 | 90\n\n(a) Write down the number of patients who waited between 20 and 30 minutes. [1]\n(b) Complete the frequency for 40 to 50 minutes and 50 to 60 minutes. [2]\n(c) Use the cumulative frequency graph to estimate the median waiting time. State which value on the cumulative frequency axis you used. [3]\n(d) Estimate the number of patients who waited more than 45 minutes. [2]\n(e) The clinic aims for 80% of patients to wait under 40 minutes. Determine whether the aim was met. [3]\n(f) Patients who wait over 50 minutes are from the poorest district. Comment on what the clinic should do with this information. [2]\n(g) Another clinic says, \"The median is a better measure of waiting time than the maximum.\" Justify this statement. [3]",
+  "answer": "(a) 27\n(b) 12 and 4\n(c) ≈ 27.4 minutes\n(d) 10\n(e) Yes, 82.2%\n(f) Investigate\n(g) Median is typical",
+  "markScheme": "(a) BP1 (1): 52 − 25 = 27\n(b) BP1 (1): 12\nBP2 (1): 4\n(c) BP1 (1): Uses 45\nBP2 (1): Interpolates in 20 – 30 class: 20 + (20/27)×10\nBP3 (1): ≈ 27.4 minutes (accept 27 – 28)\n(d) BP1 (1): Interpolation between 74 at 40 and 86 at 50: 80 at 45\nBP2 (1): 90 − 80 = 10 patients\n(e) BP1 (1): 74 ÷ 90\nBP2 (1): 82.2%\nBP3 (1): ≥ 80%, so aim met\n(f) BP1 (1): Only 4 patients, may be a pattern\nBP2 (1): Suggests investigating or adding staff in a way that is fair\n(g) BP1 (1): Median is not affected by extreme values\nBP2 (1): Maximum depends on one patient\nBP3 (1): Median represents the typical patient",
+  "commandTerms": [
+   "Calculate",
+   "Comment",
+   "Complete",
+   "Estimate",
+   "Justify"
+  ],
+  "criterion": "D",
+  "criteria": {
+   "D": 11,
+   "C": 5
+  },
+  "calculator": true,
+  "format": "D-REALLIFE",
+  "tags": [
+   "pp",
+   "D-REALLIFE",
+   "gc:fairness and development"
+  ]
+ },
+ {
+  "id": "EXT-PP-011",
+  "subject": "Extended Mathematics",
+  "topic": "Geometry and trigonometry",
+  "subtopic": "D-REALLIFE",
+  "difficulty": "EASY",
+  "qType": "STRUCTURED",
+  "maxMarks": 16,
+  "title": "Geometry and trigonometry: A public library is building a wheelchair ramp to a doorway that is 0.",
+  "text": "A public library is building a wheelchair ramp to a doorway that is 0.9 m above the ground. Accessibility rules say that the ramp must rise at an angle of at most 4.8° above the horizontal. The ramp is a straight slope, with a flat landing at the top.\n\n(a) Calculate the minimum length of the sloping surface of the ramp. Give your answer to 2 decimal places. [3]\n(b) Calculate the horizontal distance from the bottom of the ramp to the wall. [3]\n(c) The ramp is 1.5 m wide. Calculate the volume of the concrete in the triangular prism that forms the ramp. [3]\n(d) The designer has only 9 m of horizontal space. Calculate the angle of the ramp if it fits exactly into 9 m. [2]\n(e) State whether this ramp meets the rule. [1]\n(f) Suggest and justify a change that allows the ramp to meet the rule in 9 m of space. [3]\n(g) Explain why accessibility rules limit the angle of ramps. [1]",
+  "answer": "(a) 10.76 m\n(b) 10.72 m\n(c) 7.24 m³\n(d) 5.7°\n(e) No\n(f) Switchback ramp\n(g) Safety",
+  "markScheme": "(a) BP1 (1): sin 4.8° = 0.9 ÷ L\nBP2 (1): L = 0.9 ÷ sin 4.8°\nBP3 (1): 10.76 m\n(b) BP1 (1): tan 4.8° = 0.9 ÷ x\nBP2 (1): x = 0.9 ÷ tan 4.8°\nBP3 (1): 10.72 m\n(c) BP1 (1): V = ½ × base × height × width\nBP2 (1): ½ × 10.72 × 0.9 × 1.5\nBP3 (1): 7.24 m³\n(d) BP1 (1): tan θ = 0.9 ÷ 9\nBP2 (1): 5.7°\n(e) BP1 (1): No, 5.7° is above 4.8°\n(f) BP1 (1): Idea e.g. add a landing and turn the ramp / raise nothing / switch-back\nBP2 (1): Reduces the angle or lengthens the slope\nBP3 (1): Link to rule or calculation\n(g) BP1 (1): Steeper ramps are hard for wheelchair users to climb safely",
+  "commandTerms": [
+   "Calculate",
+   "Comment",
+   "Justify",
+   "State"
+  ],
+  "criterion": "D",
+  "criteria": {
+   "D": 12,
+   "C": 4
+  },
+  "calculator": true,
+  "format": "D-REALLIFE",
+  "tags": [
+   "pp",
+   "D-REALLIFE",
+   "gc:fairness and development"
+  ]
+ },
+ {
+  "id": "EXT-PP-012",
+  "subject": "Extended Mathematics",
+  "topic": "Algebra",
+  "subtopic": "D-REALLIFE",
+  "difficulty": "EASY",
+  "qType": "STRUCTURED",
+  "maxMarks": 15,
+  "title": "Algebra: Mei is choosing a mobile data plan. Plan X costs 20 dollars per month ",
+  "text": "Mei is choosing a mobile data plan. Plan X costs 20 dollars per month and includes 5 GB of data. Each extra GB beyond 5 GB costs 4 dollars. Plan Y costs a fixed 34 dollars per month with unlimited data. Let g be the number of GB Mei uses in a month, with g > 5.\n\n(a) Write an expression for the monthly cost of Plan X in dollars. [2]\n(b) Find the cost of Plan X when Mei uses 7.5 GB. [1]\n(c) Mei has a budget of 35 dollars. Solve an inequality to find the greatest amount of data she can use on Plan X. [3]\n(d) Find the amount of data at which Plan X and Plan Y cost the same. [2]\n(e) Select the statement that is true. A: Plan X is cheaper for all values of g. B: Plan X is cheaper when g < 8.5. C: Plan Y is cheaper when g < 8.5. D: Both plans always cost the same. Give a reason for your choice. [2]\n(f) Mei uses 6, 7, 9 and 10 GB in four consecutive months. Justify which plan is cheaper overall. [4]\n(g) Suggest one factor, other than cost, that Mei should consider. [1]",
+  "answer": "(a) C = 20 + 4(g − 5) = 4g\n(b) 30.0 dollars\n(c) 8.75 GB\n(d) 8.5 GB\n(e) B\n(f) X, 128 vs 136\n(g) Coverage",
+  "markScheme": "(a) BP1 (1): Extra data = g − 5\nBP2 (1): C = 20 + 4(g − 5) (accept 4g)\n(b) BP1 (1): 30.0 dollars\n(c) BP1 (1): 20 + 4(g − 5) ≤ 35\nBP2 (1): 4g ≤ 35\nBP3 (1): g ≤ 8.75 GB\n(d) BP1 (1): 4g = 34\nBP2 (1): g = 8.5 GB\n(e) BP1 (1): B\nBP2 (1): Plan X cost 4g is below 34 when g < 8.5\n(f) BP1 (1): Plan X costs 24 + 28 + 36 + 40 = 128\nBP2 (1): Plan Y costs 4 × 34 = 136\nBP3 (1): X is cheaper by 8 dollars\nBP4 (1): Conclusion, noting the risk of higher use\n(g) BP1 (1): e.g. network coverage or contract length",
+  "commandTerms": [
+   "Calculate",
+   "Formulate",
+   "Justify",
+   "Select",
+   "Solve",
+   "Suggest"
+  ],
+  "criterion": "D",
+  "criteria": {
+   "D": 8,
+   "C": 7
+  },
+  "calculator": true,
+  "format": "D-REALLIFE",
+  "tags": [
+   "pp",
+   "D-REALLIFE",
+   "gc:identities and relationships"
+  ]
+ },
+ {
+  "id": "EXT-PP-013",
+  "subject": "Extended Mathematics",
+  "topic": "Functions and graphs",
+  "subtopic": "D-REALLIFE",
+  "difficulty": "MEDIUM",
+  "qType": "STRUCTURED",
+  "maxMarks": 16,
+  "title": "Functions and graphs: Phone batteries lose capacity as they age. A manufacturer models the c",
+  "text": "Phone batteries lose capacity as they age. A manufacturer models the capacity C in mAh of a certain battery after n years by C = 4300 × 0.85ⁿ. A phone is thought to need a battery replacement when the capacity drops below 60% of the original. Reducing electronic waste is a goal for the company.\n\n(a) Write down the initial capacity and the percentage lost each year. [2]\n(b) Calculate the capacity after 3 years, to the nearest mAh. [2]\n(c) Find the capacity after 1, 2, 4 and 5 years, to the nearest mAh. [2]\n(d) Use the table of values to find the first whole year in which a replacement is needed. Show your working. [3]\n(e) Solve 4300 × 0.85ⁿ = 2580 to find the exact time in years, to 2 decimal places. [2]\n(f) Comment on one limitation of the exponential model. [2]\n(g) The company says: \"Our batteries last at least three years before replacement.\" Justify whether the model supports this statement. [3]",
+  "answer": "(a) 4300 mAh; 15%\n(b) 2641 mAh\n(c) 3655, 3107, 2245, 1908\n(d) Year 4\n(e) 3.14 years\n(f) Constant rate assumed\n(g) Supported: 3.14 years",
+  "markScheme": "(a) BP1 (1): 4300 mAh\nBP2 (1): 15%\n(b) BP1 (1): 4300 × 0.85³\nBP2 (1): 2641 mAh\n(c) BP1 (1): 3655 and 3107\nBP2 (1): 2245 and 1908\n(d) BP1 (1): 60% of 4300 = 2580 mAh\nBP2 (1): C(3) = 2641 (above), C(4) = 2245\nBP3 (1): Year 4\n(e) BP1 (1): n = log 0.6 ÷ log 0.85\nBP2 (1): 3.14 years\n(f) BP1 (1): Battery wear depends on charging habits and temperature\nBP2 (1): Model assumes a constant percentage loss each year\n(g) BP1 (1): C(3) above 2580\nBP2 (1): 3.14 > 3 years\nBP3 (1): Statement is supported by the model",
+  "commandTerms": [
+   "Calculate",
+   "Comment",
+   "Complete",
+   "Justify",
+   "State"
+  ],
+  "criterion": "D",
+  "criteria": {
+   "D": 11,
+   "C": 5
+  },
+  "calculator": true,
+  "format": "D-REALLIFE",
+  "tags": [
+   "pp",
+   "D-REALLIFE",
+   "gc:globalization and sustainability"
+  ]
+ },
+ {
+  "id": "EXT-PP-014",
+  "subject": "Extended Mathematics",
+  "topic": "Number",
+  "subtopic": "D-REALLIFE",
+  "difficulty": "MEDIUM",
+  "qType": "STRUCTURED",
+  "maxMarks": 18,
+  "title": "Number: A woman starting a small bakery borrows 2000 dollars. Lender A charges",
+  "text": "A woman starting a small bakery borrows 2000 dollars. Lender A charges 12% annual interest compounded monthly (1% each month), and charges no repayments until the loan ends after 18 months. Lender B, a community group, charges 14% simple interest per year for the 18 months.\n\n(a) Calculate the amount to repay to Lender A after 18 months, to the nearest dollar. [3]\n(b) Calculate the amount to repay to Lender B after 18 months. [3]\n(c) State which lender is cheaper and by how much, to the nearest dollar. [2]\n(d) Find the percentage increase in the amount owed to Lender A over the 18 months, to 1 decimal place. [2]\n(e) Explain why 12% annual interest compounded monthly is not the same as 12% simple interest. [2]\n(f) Lender B's loan lasts 3 years instead. Show that the amount owed to Lender A is then more than the amount owed to Lender B. [3]\n(g) Justify which lender she should choose if she expects to repay after 18 months, and one reason she might choose the other. [3]",
+  "answer": "(a) 2392 dollars\n(b) 2420 dollars\n(c) A by about 28 dollars\n(d) 19.6%\n(e) Interest on interest\n(f) 2862 vs 2840\n(g) Lender A on cost",
+  "markScheme": "(a) BP1 (1): 2000 × 1.01^18\nBP2 (1): 2392.29\nBP3 (1): 2392 dollars\n(b) BP1 (1): Interest = 2000 × 0.14 × 1.5\nBP2 (1): 420 dollars\nBP3 (1): Total 2420 dollars\n(c) BP1 (1): Lender A\nBP2 (1): 28 dollars\n(d) BP1 (1): (2392.29 − 2000) ÷ 2000\nBP2 (1): 19.6%\n(e) BP1 (1): Interest is added to the balance each month\nBP2 (1): Later interest is earned on previous interest\n(f) BP1 (1): A: 2000 × 1.01^36 = 2861.54\nBP2 (1): B: 2000 × (1 + 0.14×3) = 2840\nBP3 (1): A is larger\n(g) BP1 (1): Lender A cheaper by figure above\nBP2 (1): Lender B is a community group: perhaps flexible/trust\nBP3 (1): Consistent final decision",
+  "commandTerms": [
+   "Calculate",
+   "Explain",
+   "Justify",
+   "State"
+  ],
+  "criterion": "D",
+  "criteria": {
+   "D": 13,
+   "C": 5
+  },
+  "calculator": true,
+  "format": "D-REALLIFE",
+  "tags": [
+   "pp",
+   "D-REALLIFE",
+   "gc:fairness and development"
+  ]
+ },
+ {
+  "id": "EXT-PP-015",
+  "subject": "Extended Mathematics",
+  "topic": "Functions and graphs",
+  "subtopic": "D-REALLIFE",
+  "difficulty": "MEDIUM",
+  "qType": "STRUCTURED",
+  "maxMarks": 15,
+  "title": "Functions and graphs: An engineer designs the braking system of an autonomous bus. She model",
+  "text": "An engineer designs the braking system of an autonomous bus. She models the stopping distance d metres at speed v km/h by d = 0.2v + 0.006v². The bus must be able to stop within the 30 m gap that its sensors detect in a school zone.\n\n(a) Find the stopping distance at 30 km/h and at 50 km/h. [2]\n(b) By what percentage does the stopping distance increase when the speed rises from 30 km/h to 50 km/h? [2]\n(c) Show that the stopping distance is 30 m when 0.006v² + 0.2v − 30 = 0. [1]\n(d) Solve the equation in part (c) to find the greatest speed, to 1 decimal place, at which the bus can stop within 30 m. [3]\n(e) Explain why the negative solution is rejected. [1]\n(f) Explain why the stopping distance is not directly proportional to speed. [2]\n(g) The school zone speed limit is 40 km/h. Justify whether the bus can safely stop within the 30 m gap at this limit. [3]\n(h) Suggest one real-life factor that would make the true stopping distance longer than the model predicts. [1]",
+  "answer": "(a) 11.4 m; 25.0 m\n(b) 119%\n(c) Rearranged\n(d) 56.0 km/h\n(e) Speed ≥ 0\n(f) v² term\n(g) Yes: 17.6 m\n(h) Wet road",
+  "markScheme": "(a) BP1 (1): 11.4 m\nBP2 (1): 25.0 m\n(b) BP1 (1): (25.0 − 11.4) ÷ 11.4\nBP2 (1): 119%\n(c) BP1 (1): Set d = 30 and rearrange\n(d) BP1 (1): Formula with a = 0.006, b = 0.2, c = −30\nBP2 (1): v = (−0.2 + √0.76) ÷ 0.012\nBP3 (1): 56.0 km/h (negative root rejected)\n(e) BP1 (1): Speed cannot be negative\n(f) BP1 (1): v² term means distance grows faster than speed\nBP2 (1): Doubling speed more than doubles distance\n(g) BP1 (1): d(40) = 17.6 m\nBP2 (1): 17.6 < 30\nBP3 (1): Yes, with a margin of 12.4 m (accept ECF)\n(h) BP1 (1): Wet road / worn brakes / heavy load",
+  "commandTerms": [
+   "Calculate",
+   "Explain",
+   "Interpret",
+   "Justify",
+   "Show that",
+   "Solve",
+   "Suggest"
+  ],
+  "criterion": "D",
+  "criteria": {
+   "D": 8,
+   "C": 7
+  },
+  "calculator": true,
+  "format": "D-REALLIFE",
+  "tags": [
+   "pp",
+   "D-REALLIFE",
+   "gc:scientific and technical innovation"
+  ]
+ },
+ {
+  "id": "EXT-PP-016",
+  "subject": "Extended Mathematics",
+  "topic": "Functions and graphs",
+  "subtopic": "D-REALLIFE",
+  "difficulty": "MEDIUM",
+  "qType": "STRUCTURED",
+  "maxMarks": 16,
+  "title": "Functions and graphs: For a cultural festival, a town square has a fountain whose jet of wat",
+  "text": "For a cultural festival, a town square has a fountain whose jet of water leaves a nozzle and falls into a pool. The height h metres of the water at a horizontal distance x metres from the nozzle is modelled by h = 0.6 + 4x − 0.8x². A performer will stand 4.5 m from the nozzle.\n\n(a) Write down the height of the nozzle above the ground. [1]\n(b) Find the height of the jet at x = 1. [1]\n(c) Find the maximum height of the jet and the horizontal distance at which it occurs. [3]\n(d) Find the distance from the nozzle at which the water lands in the pool (h = 0). Give your answer to 2 decimal places. [3]\n(e) Find the values of x, to 2 decimal places, for which the jet is higher than 4 m. [3]\n(f) The performer is 1.8 m tall and stands 4.5 m from the nozzle. Justify whether the performer will get wet. [3]\n(g) Suggest one reason why the real jet may differ from the model on a windy day. [2]",
+  "answer": "(a) 0.6 m\n(b) 3.8 m\n(c) 5.6 m at x = 2.5 m\n(d) 5.15 m\n(e) 1.09 < x < 3.91\n(f) Water above 1.8 m: dry\n(g) Wind",
+  "markScheme": "(a) BP1 (1): 0.6 m\n(b) BP1 (1): 3.8 m\n(c) BP1 (1): Axis of symmetry x = 4 ÷ (2×0.8)\nBP2 (1): x = 2.5 m\nBP3 (1): h = 5.6 m\n(d) BP1 (1): 0.8x² − 4x − 0.6 = 0\nBP2 (1): Quadratic formula substitution\nBP3 (1): x = 5.15 m\n(e) BP1 (1): 0.8x² − 4x + 3.4 = 0\nBP2 (1): x = 1.09 and x = 3.91\nBP3 (1): 1.09 < x < 3.91\n(f) BP1 (1): h(4.5) = 2.4 m\nBP2 (1): 2.4 > 1.8\nBP3 (1): The jet is above head height at the performer's position, so the performer is not hit\n(g) BP1 (1): Wind pushes the water sideways\nBP2 (1): Landing distance and shape change",
+  "commandTerms": [
+   "Calculate",
+   "Justify",
+   "State",
+   "Suggest"
+  ],
+  "criterion": "D",
+  "criteria": {
+   "D": 11,
+   "C": 5
+  },
+  "calculator": true,
+  "format": "D-REALLIFE",
+  "tags": [
+   "pp",
+   "D-REALLIFE",
+   "gc:personal and cultural expression"
+  ]
+ },
+ {
+  "id": "EXT-PP-017",
+  "subject": "Extended Mathematics",
+  "topic": "Functions and graphs",
+  "subtopic": "D-REALLIFE",
+  "difficulty": "MEDIUM",
+  "qType": "STRUCTURED",
+  "maxMarks": 17,
+  "title": "Functions and graphs: The depth h metres of water at the entrance of a harbour is modelled b",
+  "text": "The depth h metres of water at the entrance of a harbour is modelled by h = 3.1 + 2.4 sin(30t), where t is the number of hours after midnight and the angle is in degrees. A cargo ship needs a depth of at least 4 m to enter the harbour channel safely.\n\n(a) Write down the maximum and minimum depths of water in the model. [2]\n(b) Find the time between two consecutive high tides. [2]\n(c) Find the depth of water at 02:00. [2]\n(d) At what time does the first high tide occur? [1]\n(e) Solve 3.1 + 2.4 sin(30t) = 4 for 0 ≤ t ≤ 6 to find the two times when the depth is 4 m. Give times to 2 decimal places. [4]\n(f) Find the length of time, in hours and minutes, for which the depth exceeds 4 m in this first tide. [2]\n(g) The ship's crossing of the channel takes 4 hours and 40 minutes and needs at least 4 m of water throughout. Justify whether the crossing can be made safely during this first tide. [3]\n(h) Suggest one reason why the real depth might differ from the model. [1]",
+  "answer": "(a) 5.5 m; 0.7 m\n(b) 12 hours\n(c) 5.18 m\n(d) 03:00\n(e) t = 0.73 and t = 5.27\n(f) 4 h 32 min\n(g) No\n(h) Weather",
+  "markScheme": "(a) BP1 (1): Maximum 5.5 m\nBP2 (1): Minimum 0.7 m\n(b) BP1 (1): Period = 360 ÷ 30\nBP2 (1): 12 hours\n(c) BP1 (1): 3.1 + 2.4 sin 60°\nBP2 (1): 5.18 m\n(d) BP1 (1): t = 3, which is 03:00\n(e) BP1 (1): sin(30t) = 0.375\nBP2 (1): 30t = 22.0°\nBP3 (1): t = 0.73\nBP4 (1): Second solution 180° − 22.0° gives t = 5.27\n(f) BP1 (1): 5.27 − 0.73 ≈ 4.53 h (accept 4.53 or 4.54)\nBP2 (1): 271 min approx: 4 h 32 min\n(g) BP1 (1): Safe window is 4.53 h\nBP2 (1): Crossing needs 4.67 h\nBP3 (1): 4.67 > 4.53, so it cannot be completed safely\n(h) BP1 (1): Weather / air pressure / seasonal tides",
+  "commandTerms": [
+   "Calculate",
+   "Justify",
+   "Solve",
+   "State",
+   "Suggest"
+  ],
+  "criterion": "D",
+  "criteria": {
+   "D": 13,
+   "C": 4
+  },
+  "calculator": true,
+  "format": "D-REALLIFE",
+  "tags": [
+   "pp",
+   "D-REALLIFE",
+   "gc:orientation in space and time"
+  ]
+ },
+ {
+  "id": "EXT-PP-018",
+  "subject": "Extended Mathematics",
+  "topic": "Statistics and probability",
+  "subtopic": "D-REALLIFE",
+  "difficulty": "MEDIUM",
+  "qType": "STRUCTURED",
+  "maxMarks": 17,
+  "title": "Statistics and probability: Two schools, one in a city centre (School A) and one in a rural area (",
+  "text": "Two schools, one in a city centre (School A) and one in a rural area (School B), surveyed students on the length of their journey to school in minutes. The five-number summaries are shown.\nSchool | Minimum | Lower quartile | Median | Upper quartile | Maximum\nA | 5 | 12 | 20 | 28 | 55\nB | 4 | 10 | 16 | 35 | 48\nEach school surveyed 240 students. An outlier is any value above Q3 + 1.5 × IQR.\n\n(a) Find the interquartile range for each school. [2]\n(b) Find the range for each school. [2]\n(c) Show that the maximum for School A is an outlier but that School B has no outlier. [3]\n(d) Estimate the number of students in School B whose journey is longer than 35 minutes. [2]\n(e) State which school has the more consistent journey times and give a reason using a statistic. [2]\n(f) Compare the journey times of the two schools using the median and the spread. [3]\n(g) A transport planner says, \"Both schools need extra bus routes.\" Justify one policy choice based on the data. [3]",
+  "answer": "(a) A 16; B 25\n(b) A 50; B 44\n(c) A outlier; B none\n(d) 60\n(e) A, smaller IQR\n(f) B shorter median, A more consistent\n(g) B upper quartile",
+  "markScheme": "(a) BP1 (1): A: 16\nBP2 (1): B: 25\n(b) BP1 (1): A: 50\nBP2 (1): B: 44\n(c) BP1 (1): A: 28 + 1.5×16 = 52\nBP2 (1): 55 > 52, so outlier\nBP3 (1): B: 35 + 37.5 = 72.5 > 48, no outlier\n(d) BP1 (1): 25% of 240\nBP2 (1): 60 students\n(e) BP1 (1): School A\nBP2 (1): IQR 16 is less than 25\n(f) BP1 (1): Median A 20 > B 16\nBP2 (1): B has larger IQR / spread of upper half\nBP3 (1): Conclusion in context, e.g. typical journey shorter at B but some very long\n(g) BP1 (1): Chooses a school or both\nBP2 (1): Uses upper quartile 35 min at B (a quarter above) or the outlier at A\nBP3 (1): Reasoned conclusion",
+  "commandTerms": [
+   "Calculate",
+   "Compare",
+   "Estimate",
+   "Justify",
+   "State"
+  ],
+  "criterion": "D",
+  "criteria": {
+   "D": 11,
+   "C": 6
+  },
+  "calculator": true,
+  "format": "D-REALLIFE",
+  "tags": [
+   "pp",
+   "D-REALLIFE",
+   "gc:globalization and sustainability"
+  ]
+ },
+ {
+  "id": "EXT-PP-019",
+  "subject": "Extended Mathematics",
+  "topic": "Geometry and trigonometry",
+  "subtopic": "D-REALLIFE",
+  "difficulty": "MEDIUM",
+  "qType": "STRUCTURED",
+  "maxMarks": 18,
+  "title": "Geometry and trigonometry: A juice company wants to reduce the card it uses for one-litre cartons",
+  "text": "A juice company wants to reduce the card it uses for one-litre cartons (1 litre = 1000 cm³). Design 1 is a square-based cuboid with a base of 8 cm by 8 cm. Design 2 is a closed cylinder with radius 4 cm. Card costs 0.0012 dollars per cm², and both designs must hold exactly 1000 cm³.\n\n(a) Find the height of Design 1. [2]\n(b) Find the total surface area of Design 1. [3]\n(c) Find the height of Design 2 to 2 decimal places. [2]\n(d) Find the total surface area of Design 2 to 1 decimal place. [3]\n(e) The company makes 500 000 cartons a year. Find the annual saving in card cost by using Design 2 rather than Design 1. [3]\n(f) Suggest one practical reason why the company might still choose the cuboid. [2]\n(g) Justify which design you would recommend to the company. [3]",
+  "answer": "(a) 15.625 cm\n(b) 628 cm²\n(c) 19.89 cm\n(d) 600.5 cm²\n(e) About 16481 dollars\n(f) Packs without gaps\n(g) Cylinder on material; cuboid on packing",
+  "markScheme": "(a) BP1 (1): 8 × 8 × h = 1000\nBP2 (1): h = 15.625 cm\n(b) BP1 (1): Base and top 2 × 64 = 128\nBP2 (1): Sides 4 × 8 × 15.625 = 500\nBP3 (1): 628 cm²\n(c) BP1 (1): π × 4² × h = 1000\nBP2 (1): h = 19.89 cm\n(d) BP1 (1): 2πr² = 100.5\nBP2 (1): 2πrh = 500.0\nBP3 (1): 600.5 cm²\n(e) BP1 (1): Saving per carton 27.5 cm²\nBP2 (1): × 0.0012 × 500000\nBP3 (1): 16481 dollars (accept ± 50)\n(f) BP1 (1): Cuboids stack/pack with no gaps in boxes or are easier to print/grip\nBP2 (1): Explained link to storage/transport\n(g) BP1 (1): Compares surface area/cost\nBP2 (1): Mentions sustainability or cost saving\nBP3 (1): Considers one practical factor and gives a conclusion",
+  "commandTerms": [
+   "Calculate",
+   "Justify",
+   "Suggest"
+  ],
+  "criterion": "D",
+  "criteria": {
+   "D": 13,
+   "C": 5
+  },
+  "calculator": true,
+  "format": "D-REALLIFE",
+  "tags": [
+   "pp",
+   "D-REALLIFE",
+   "gc:globalization and sustainability"
+  ]
+ },
+ {
+  "id": "EXT-PP-020",
+  "subject": "Extended Mathematics",
+  "topic": "Statistics and probability",
+  "subtopic": "D-REALLIFE",
+  "difficulty": "MEDIUM",
+  "qType": "STRUCTURED",
+  "maxMarks": 16,
+  "title": "Statistics and probability: At a football stadium, the number y of cold drinks sold during a match",
+  "text": "At a football stadium, the number y of cold drinks sold during a match depends on the temperature x °C. Vendors draw a line of best fit on a scatter graph. The line passes through the points (10, 120) and (30, 320). The matches in the data all took place when the temperature was between 8 °C and 34 °C.\n\n(a) Find the gradient of the line of best fit. [2]\n(b) Find the equation of the line in the form y = mx + c. [2]\n(c) State what the gradient tells the vendors about drink sales. [1]\n(d) Predict the number of drinks sold on a day with a temperature of 27 °C. [2]\n(e) On one day the vendors sold 410 drinks. Find the temperature predicted by the line. [2]\n(f) Comment on the reliability of your answer to part (e). [2]\n(g) Explain the meaning of the value 20 in the equation, and say whether it makes sense. [2]\n(h) The vendors have 300 drinks in stock and the forecast is 28 °C. Justify whether they should order more. [3]",
+  "answer": "(a) 10\n(b) y = 10x + 20\n(c) 10 drinks per °C\n(d) 290\n(e) 39 °C\n(f) Extrapolation\n(g) Sales at 0 °C\n(h) Order extra",
+  "markScheme": "(a) BP1 (1): (320 − 120) ÷ (30 − 10)\nBP2 (1): 10\n(b) BP1 (1): y − 120 = 10(x − 10) or c from substitution\nBP2 (1): y = 10x + 20\n(c) BP1 (1): Each 1 °C rise adds about 10 drinks\n(d) BP1 (1): 10 × 27 + 20\nBP2 (1): 290\n(e) BP1 (1): 10x + 20 = 410\nBP2 (1): 39 °C\n(f) BP1 (1): 39 is outside the 8–34 °C range of the data (extrapolation)\nBP2 (1): Sales may level off in extreme heat or stock may run out\n(g) BP1 (1): Predicted sales at 0 °C\nBP2 (1): Plausible but outside the data so less reliable\n(h) BP1 (1): 10 × 28 + 20 = 300\nBP2 (1): Stock exactly equals prediction, no buffer\nBP3 (1): Recommends ordering extra, since the model is only an estimate",
+  "commandTerms": [
+   "Calculate",
+   "Comment",
+   "Formulate",
+   "Interpret",
+   "Justify"
+  ],
+  "criterion": "D",
+  "criteria": {
+   "D": 9,
+   "C": 7
+  },
+  "calculator": true,
+  "format": "D-REALLIFE",
+  "tags": [
+   "pp",
+   "D-REALLIFE",
+   "gc:personal and cultural expression"
+  ]
+ },
+ {
+  "id": "EXT-PP-021",
+  "subject": "Extended Mathematics",
+  "topic": "Sequences and series",
+  "subtopic": "D-REALLIFE",
+  "difficulty": "MEDIUM",
+  "qType": "STRUCTURED",
+  "maxMarks": 18,
+  "title": "Sequences and series: A student posts a video online. In the first hour 5 people share it. I",
+  "text": "A student posts a video online. In the first hour 5 people share it. In each following hour, the number of new shares is three times the number of new shares in the previous hour. Let u_n be the number of new shares in hour n.\n\n(a) Write down the number of new shares in each of the first four hours. [1]\n(b) Write a formula for u_n, and find the number of new shares in hour 8. [3]\n(c) Find the total number of shares after 8 hours. [3]\n(d) Find the first hour in which the total number of shares exceeds one million. [3]\n(e) A second model says the video gets a constant 2500 new shares each hour. Find the total after 9 hours in each model. [3]\n(f) Suggest one reason why the geometric model cannot continue indefinitely. [2]\n(g) Justify which model is more realistic for the first 3 hours, giving a reason. [3]",
+  "answer": "(a) [5, 15, 45, 135]\n(b) u_n = 5·3^(n−1); 10935\n(c) 16400\n(d) Hour 12\n(e) 49205 vs 22500\n(f) Finite audience\n(g) Geometric early on",
+  "markScheme": "(a) BP1 (1): 5, 15, 45, 135\n(b) BP1 (1): u_n = 5 × 3^(n−1)\nBP2 (1): u_8 = 5 × 3⁷\nBP3 (1): 10935\n(c) BP1 (1): S_n = 5(3ⁿ − 1) ÷ (3 − 1)\nBP2 (1): 5 × 6560 ÷ 2\nBP3 (1): 16400\n(d) BP1 (1): 5(3ⁿ − 1) ÷ 2 > 1 000 000\nBP2 (1): n = 11 gives 442865 (too small)\nBP3 (1): n = 12 gives 1328600\n(e) BP1 (1): Constant: 22500\nBP2 (1): Geometric: 49205\nBP3 (1): Geometric model is much larger\n(f) BP1 (1): The number of people online is finite\nBP2 (1): Interest fades / audience overlaps\n(g) BP1 (1): Choose a model\nBP2 (1): Evidence: viral spreading multiplies as each sharer reaches new people\nBP3 (1): Acknowledge which fits later times",
+  "commandTerms": [
+   "Calculate",
+   "Compare",
+   "Formulate",
+   "Justify",
+   "State",
+   "Suggest"
+  ],
+  "criterion": "D",
+  "criteria": {
+   "D": 13,
+   "C": 5
+  },
+  "calculator": true,
+  "format": "D-REALLIFE",
+  "tags": [
+   "pp",
+   "D-REALLIFE",
+   "gc:identities and relationships"
+  ]
+ },
+ {
+  "id": "EXT-PP-022",
+  "subject": "Extended Mathematics",
+  "topic": "Algebra",
+  "subtopic": "D-REALLIFE",
+  "difficulty": "MEDIUM",
+  "qType": "STRUCTURED",
+  "maxMarks": 16,
+  "title": "Algebra: A food bank gives volunteers credits that can be exchanged for groceri",
+  "text": "A food bank gives volunteers credits that can be exchanged for groceries. Credits are given for each hour of volunteering and for each food item collected. Ana did 3 hours and collected 4 items and earned 36 credits. Ben did 5 hours and collected 2 items and earned 46 credits. A rival charity gives 6 credits per hour and 5 credits per item.\n\n(a) Let x be the credits per hour and y the credits per item. Write two equations. [2]\n(b) Solve the equations to find x and y. [4]\n(c) Sam volunteers for 7 hours and collects 4 items. Find the credits Sam earns at the food bank and at the rival charity. [3]\n(d) Lee volunteers for 2 hours and collects 10 items. Find the credits earned at each organisation. [2]\n(e) Compare the two organisations' credit schemes in terms of what they reward. [2]\n(f) A new volunteer is able to give mostly time (several hours) and cannot carry many items. Justify which organisation she should choose. [3]",
+  "answer": "(a) 3x+4y=36; 5x+2y=46\n(b) x = 8, y = 3\n(c) 68; 62\n(d) 46; 62\n(e) FB rewards time; rival items\n(f) Food bank",
+  "markScheme": "(a) BP1 (1): 3x + 4y = 36\nBP2 (1): 5x + 2y = 46\n(b) BP1 (1): Doubling second: 10x + 4y = 92\nBP2 (1): Subtract: 7x = 56\nBP3 (1): x = 8\nBP4 (1): y = 3\n(c) BP1 (1): Food bank 56 + 12 = 68\nBP2 (1): Rival 42 + 20 = 62\nBP3 (1): Both values correct\n(d) BP1 (1): Food bank 16 + 30 = 46\nBP2 (1): Rival 12 + 50 = 62\n(e) BP1 (1): Food bank rewards time more (8 vs 6 per hour)\nBP2 (1): Rival rewards collecting items more (5 vs 3)\n(f) BP1 (1): Chooses food bank\nBP2 (1): 8 > 6 credits per hour\nBP3 (1): Example calculation, e.g. 6 hours, 1 item: 51 vs 41",
+  "commandTerms": [
+   "Calculate",
+   "Compare",
+   "Formulate",
+   "Justify",
+   "Solve"
+  ],
+  "criterion": "D",
+  "criteria": {
+   "D": 11,
+   "C": 5
+  },
+  "calculator": true,
+  "format": "D-REALLIFE",
+  "tags": [
+   "pp",
+   "D-REALLIFE",
+   "gc:fairness and development"
+  ]
+ },
+ {
+  "id": "EXT-PP-023",
+  "subject": "Extended Mathematics",
+  "topic": "Geometry and trigonometry",
+  "subtopic": "D-REALLIFE",
+  "difficulty": "MEDIUM",
+  "qType": "STRUCTURED",
+  "maxMarks": 18,
+  "title": "Geometry and trigonometry: A drone surveys a coastline. It flies from A to B, a distance of 3.2 k",
+  "text": "A drone surveys a coastline. It flies from A to B, a distance of 3.2 km, on a bearing of 060°. It then flies from B to C, a distance of 2.1 km, on a bearing of 130°. Finally it flies straight back from C to A.\n\n(a) Show that angle ABC is 110°. [2]\n(b) Calculate the length AC to 2 decimal places. [3]\n(c) Calculate angle BAC, to 1 decimal place. [3]\n(d) Find the bearing on which the drone must fly from C to A, to the nearest degree. [3]\n(e) Calculate the area enclosed by the flight path, to 1 decimal place. [2]\n(f) The drone flies at 40 km/h and has battery for 16 minutes of flight. Determine whether it can complete the route. [3]\n(g) The pilot wants a safety margin of 25% of the battery time. Justify whether the route still meets this requirement. [2]",
+  "answer": "(a) 110°\n(b) 4.39 km\n(c) 26.7°\n(d) 267°\n(e) 3.2 km²\n(f) Yes, about 14.5 min\n(g) No: 14.5 > 12",
+  "markScheme": "(a) BP1 (1): Bearing of A from B is 240°\nBP2 (1): 240° − 130° = 110°\n(b) BP1 (1): Cosine rule AC² = 3.2² + 2.1² − 2(3.2)(2.1)cos 110°\nBP2 (1): AC² = 19.25\nBP3 (1): AC = 4.39 km\n(c) BP1 (1): Sine rule sin A ÷ 2.1 = sin 110° ÷ AC\nBP2 (1): sin A = 2.1 sin 110° ÷ AC\nBP3 (1): A = 26.7°\n(d) BP1 (1): Bearing of C from A = 60° + 26.7° = 86.7°\nBP2 (1): Back bearing is +180°\nBP3 (1): 267°\n(e) BP1 (1): ½ × 3.2 × 2.1 × sin 110°\nBP2 (1): 3.2 km²\n(f) BP1 (1): Total distance 9.69 km\nBP2 (1): Time = 14.5 minutes\nBP3 (1): 14.5 is less than 16 minutes, so the route can be completed\n(g) BP1 (1): Usable time 75% of 16 = 12 minutes\nBP2 (1): Route time 14.5 min is more than 12, so it fails the requirement",
+  "commandTerms": [
+   "Calculate",
+   "Justify",
+   "Show that"
+  ],
+  "criterion": "D",
+  "criteria": {
+   "D": 16,
+   "C": 2
+  },
+  "calculator": true,
+  "format": "D-REALLIFE",
+  "tags": [
+   "pp",
+   "D-REALLIFE",
+   "gc:orientation in space and time"
+  ]
+ },
+ {
+  "id": "EXT-PP-024",
+  "subject": "Extended Mathematics",
+  "topic": "Statistics and probability",
+  "subtopic": "D-REALLIFE",
+  "difficulty": "MEDIUM",
+  "qType": "STRUCTURED",
+  "maxMarks": 18,
+  "title": "Statistics and probability: A city starts a recycling campaign. Each household is checked in two c",
+  "text": "A city starts a recycling campaign. Each household is checked in two consecutive weeks to see whether its bin was sorted correctly. In week 1 the probability that a bin is sorted correctly is 0.7. If it was sorted correctly in week 1, the probability that it is sorted correctly in week 2 is 0.85. If it was not sorted correctly in week 1, this probability is 0.4.\n\n(a) State the probability that a bin is sorted correctly and the probability it is not sorted correctly in week 2, given it was NOT sorted correctly in week 1. [2]\n(b) Find the probability that a household sorts correctly in both weeks. [2]\n(c) Find the probability that a household sorts correctly in exactly one of the two weeks. [3]\n(d) Find the probability that a household sorts correctly in at least one of the two weeks. [2]\n(e) There are 600 households. Estimate how many sort correctly in week 2. [3]\n(f) A bin is found to be sorted correctly in week 2. Find the probability that it was also correct in week 1, to 3 decimal places. [3]\n(g) The council says the campaign is working because the proportion sorting correctly rose from week 1 to week 2. Justify whether the data support this claim. [3]",
+  "answer": "(a) 0.4; 0.6\n(b) 0.595\n(c) 0.225\n(d) 0.82\n(e) 429\n(f) 0.832\n(g) Weak support",
+  "markScheme": "(a) BP1 (1): Correct 0.4\nBP2 (1): Not correct 0.6\n(b) BP1 (1): 0.7 × 0.85\nBP2 (1): 0.595\n(c) BP1 (1): 0.7 × 0.15 = 0.105\nBP2 (1): 0.3 × 0.4 = 0.12\nBP3 (1): 0.225\n(d) BP1 (1): 1 − 0.3 × 0.6\nBP2 (1): 0.82\n(e) BP1 (1): P(correct in week 2) = 0.595 + 0.12\nBP2 (1): = 0.715\nBP3 (1): 429 households\n(f) BP1 (1): Conditional probability, numerator 0.595\nBP2 (1): Denominator 0.715\nBP3 (1): 0.832\n(g) BP1 (1): Week 1 0.7, week 2 0.715\nBP2 (1): Increase is small\nBP3 (1): Only two weeks and an estimate, so conclusion is weak; also the same households",
+  "commandTerms": [
+   "Calculate",
+   "Justify",
+   "State"
+  ],
+  "criterion": "D",
+  "criteria": {
+   "D": 15,
+   "C": 3
+  },
+  "calculator": true,
+  "format": "D-REALLIFE",
+  "tags": [
+   "pp",
+   "D-REALLIFE",
+   "gc:globalization and sustainability"
+  ]
+ },
+ {
+  "id": "EXT-PP-025",
+  "subject": "Extended Mathematics",
+  "topic": "Functions and graphs",
+  "subtopic": "D-REALLIFE",
+  "difficulty": "HARD",
+  "qType": "STRUCTURED",
+  "maxMarks": 18,
+  "title": "Functions and graphs: A patient is given a medicine and the concentration in the blood is mo",
+  "text": "A patient is given a medicine and the concentration in the blood is modelled by C = 80 × 0.5^(t/6), where C is in mg per litre and t is the time in hours since the dose. The medicine is effective only while C is at least 20 mg per litre. The body is considered to have cleared the medicine once C falls to 5 mg per litre.\n\n(a) Write down the half-life of the medicine. [1]\n(b) Calculate the concentration after 15 hours, to 1 decimal place. [2]\n(c) Calculate how many hours it takes for the concentration to fall to 20 mg per litre. [3]\n(d) Calculate the time for the concentration to fall to 5 mg per litre. [3]\n(e) Another medicine has the concentration C = 80 × 0.7ᵗ. Solve to find when it falls to 20 mg per litre, to 2 decimal places. [3]\n(f) Compare how quickly the two medicines lose effectiveness, and state which lasts longer. [2]\n(g) The patient takes a second dose after 12 hours, which adds 80 mg per litre to whatever concentration remains. Evaluate whether the concentration just before the second dose is high enough to remain effective, and state one limitation of the model. [4]",
+  "answer": "(a) 6 hours\n(b) 14.1 mg/L\n(c) 12 hours\n(d) 24 hours\n(e) 3.89 hours\n(f) First lasts longer\n(g) Just effective at 20 mg/L",
+  "markScheme": "(a) BP1 (1): 6 hours\n(b) BP1 (1): 80 × 0.5^(15/6)\nBP2 (1): 14.1 mg/L\n(c) BP1 (1): 0.5^(t/6) = 0.25\nBP2 (1): t/6 = 2\nBP3 (1): t = 12 hours\n(d) BP1 (1): 0.5^(t/6) = 1/16\nBP2 (1): t/6 = 4\nBP3 (1): t = 24 hours\n(e) BP1 (1): 0.7ᵗ = 0.25\nBP2 (1): t = ln 0.25 ÷ ln 0.7\nBP3 (1): 3.89 hours\n(f) BP1 (1): First 12 h vs second 3.89 h\nBP2 (1): First medicine lasts longer\n(g) BP1 (1): Concentration at 12 h is 20\nBP2 (1): 20 ≥ 20 so just effective\nBP3 (1): Just after second dose 20 + 80 = 100\nBP4 (1): Limitation e.g. rate of removal depends on the patient",
+  "commandTerms": [
+   "Calculate",
+   "Compare",
+   "Evaluate",
+   "State"
+  ],
+  "criterion": "D",
+  "criteria": {
+   "D": 12,
+   "C": 6
+  },
+  "calculator": true,
+  "format": "D-REALLIFE",
+  "tags": [
+   "pp",
+   "D-REALLIFE",
+   "gc:scientific and technical innovation"
+  ]
+ },
+ {
+  "id": "EXT-PP-026",
+  "subject": "Extended Mathematics",
+  "topic": "Algebra",
+  "subtopic": "D-REALLIFE",
+  "difficulty": "HARD",
+  "qType": "STRUCTURED",
+  "maxMarks": 18,
+  "title": "Algebra: A community group has 60 m of fencing to make a rectangular vegetable ",
+  "text": "A community group has 60 m of fencing to make a rectangular vegetable garden for local families. One side of the garden is against a wall and needs no fence. The two sides at right angles to the wall each have length x metres, and the side parallel to the wall has length (60 − 2x) metres.\n\n(a) Find the area of the garden when x = 10. [2]\n(b) Show that the area A m² is given by A = 60x − 2x². [1]\n(c) Complete the square (or use symmetry) to find the value of x that gives the greatest area, and the greatest area. [4]\n(d) The group needs an area of at least 400 m². Solve 60x − 2x² ≥ 400 to find the possible values of x. [3]\n(e) The wall is only 25 m long, so 60 − 2x ≤ 25. Find the smallest allowed value of x and the area for that value. [3]\n(f) Explain why the greatest area in part (c) cannot be used when the wall is 25 m long. [2]\n(g) Justify the value of x the group should choose, and state the dimensions of the garden. [3]",
+  "answer": "(a) 400 m²\n(b) Expanded\n(c) x = 15; 450 m²\n(d) 10 ≤ x ≤ 20\n(e) x = 17.5; 437.5 m²\n(f) 30 m > 25 m\n(g) 17.5 m by 25 m",
+  "markScheme": "(a) BP1 (1): 10 × (60 − 20)\nBP2 (1): 400 m²\n(b) BP1 (1): A = x(60 − 2x) = 60x − 2x²\n(c) BP1 (1): A = −2(x² − 30x)\nBP2 (1): A = −2(x − 15)² + 450\nBP3 (1): x = 15\nBP4 (1): Maximum 450 m²\n(d) BP1 (1): 2x² − 60x + 400 ≤ 0\nBP2 (1): Roots x = 10 and x = 20\nBP3 (1): 10 ≤ x ≤ 20\n(e) BP1 (1): x ≥ 17.5\nBP2 (1): 17.5 × 25\nBP3 (1): 437.5 m²\n(f) BP1 (1): At x = 15 the side along the wall is 30 m\nBP2 (1): 30 > 25 so the wall is too short\n(g) BP1 (1): Maximises area within the constraint: x = 17.5\nBP2 (1): Dimensions 17.5 m by 25 m\nBP3 (1): Link to the graph: area decreases beyond x = 15 so the smallest x ≥ 17.5 is best",
+  "commandTerms": [
+   "Calculate",
+   "Explain",
+   "Justify",
+   "Show that",
+   "Solve"
+  ],
+  "criterion": "D",
+  "criteria": {
+   "D": 13,
+   "C": 5
+  },
+  "calculator": true,
+  "format": "D-REALLIFE",
+  "tags": [
+   "pp",
+   "D-REALLIFE",
+   "gc:fairness and development"
+  ]
+ },
+ {
+  "id": "EXT-PP-027",
+  "subject": "Extended Mathematics",
+  "topic": "Calculus",
+  "subtopic": "D-REALLIFE",
+  "difficulty": "HARD",
+  "qType": "STRUCTURED",
+  "maxMarks": 17,
+  "title": "Calculus: An autonomous delivery cart in a warehouse starts from rest and moves ",
+  "text": "An autonomous delivery cart in a warehouse starts from rest and moves along a straight aisle. Its distance s metres from the start after t seconds is s = 0.6t² − 0.04t³, for 0 ≤ t ≤ 10. At t = 10 the cart stops.\n\n(a) Find the distance of the cart from the start when t = 5. [2]\n(b) Differentiate s to find an expression for the velocity v. [2]\n(c) Find the velocity when t = 2. [1]\n(d) Show that the cart is at rest when t = 10. [2]\n(e) Find the time at which the velocity is greatest, and the greatest velocity. [4]\n(f) Calculate the average speed over the 10 seconds. [2]\n(g) The aisle is 22 m long and a barrier stands at its end. Justify whether the cart will reach the barrier, and state one limitation of the model. [4]",
+  "answer": "(a) 10 m\n(b) v = 1.2t − 0.12t²\n(c) 1.92 m/s\n(d) t = 10\n(e) t = 5 s, 3.0 m/s\n(f) 2 m/s\n(g) Stops 2 m short",
+  "markScheme": "(a) BP1 (1): 0.6×25 − 0.04×125\nBP2 (1): 10 m\n(b) BP1 (1): ds/dt\nBP2 (1): v = 1.2t − 0.12t²\n(c) BP1 (1): 1.92 m/s\n(d) BP1 (1): 1.2t − 0.12t² = 0\nBP2 (1): t(1.2 − 0.12t) = 0, t = 10\n(e) BP1 (1): Acceleration a = 1.2 − 0.24t\nBP2 (1): a = 0 at t = 5\nBP3 (1): v(5) = 3.0\nBP4 (1): m/s\n(f) BP1 (1): s(10) = 20 m\nBP2 (1): 20 ÷ 10 = 2 m/s\n(g) BP1 (1): Total distance s(10) = 20 m\nBP2 (1): 20 < 22 so it stops 2 m before the barrier\nBP3 (1): Model only valid for 0 ≤ t ≤ 10\nBP4 (1): Real carts load-dependent / friction",
+  "commandTerms": [
+   "Calculate",
+   "Justify",
+   "Show that"
+  ],
+  "criterion": "D",
+  "criteria": {
+   "D": 13,
+   "C": 4
+  },
+  "calculator": true,
+  "format": "D-REALLIFE",
+  "tags": [
+   "pp",
+   "D-REALLIFE",
+   "gc:scientific and technical innovation"
+  ]
+ },
+ {
+  "id": "EXT-PP-028",
+  "subject": "Extended Mathematics",
+  "topic": "Functions and graphs",
+  "subtopic": "D-REALLIFE",
+  "difficulty": "HARD",
+  "qType": "STRUCTURED",
+  "maxMarks": 20,
+  "title": "Functions and graphs: The tip of one blade of a wind turbine moves in a circle. Its height h",
+  "text": "The tip of one blade of a wind turbine moves in a circle. Its height h metres above the ground at time t seconds is modelled by h = 60 + 35 sin(90t), where the angle is in degrees. A wildlife group is worried about birds flying at heights between 80 m and 95 m near the turbine.\n\n(a) Write down the lowest and highest heights of the blade tip. [2]\n(b) Find the time for one complete revolution and hence the number of revolutions per minute. [3]\n(c) Find the height of the blade tip when t = 1.5. [2]\n(d) Solve 60 + 35 sin(90t) = 80 for 0 ≤ t ≤ 4. Give both times to 2 decimal places. [4]\n(e) Find the percentage of each revolution for which the tip is above 80 m, to 1 decimal place. [3]\n(f) Find the first time after t = 0 when the tip is at 50 m, to 2 decimal places. [3]\n(g) Justify whether the turbine's blade tip is in the birds' flight band (80 m to 95 m) for more than a quarter of the time. [3]",
+  "answer": "(a) 25 m; 95 m\n(b) 4 s; 15 rpm\n(c) 84.75 m\n(d) 0.39 s and 1.61 s\n(e) 30.6%\n(f) 2.18 s\n(g) Yes, about 30.6%",
+  "markScheme": "(a) BP1 (1): Lowest 25 m\nBP2 (1): Highest 95 m\n(b) BP1 (1): Period = 360 ÷ 90 = 4 s\nBP2 (1): 60 ÷ 4\nBP3 (1): 15 revolutions per minute\n(c) BP1 (1): 60 + 35 sin 135°\nBP2 (1): 84.75 m\n(d) BP1 (1): sin(90t) = 20/35\nBP2 (1): 90t = 34.8°\nBP3 (1): t = 0.39\nBP4 (1): t = 1.61\n(e) BP1 (1): Time above 80 m = 1.613 − 0.387\nBP2 (1): 1.23 s\nBP3 (1): 30.6%\n(f) BP1 (1): sin(90t) = −10/35\nBP2 (1): 90t = 196.6°\nBP3 (1): t = 2.18 s\n(g) BP1 (1): Fraction 30.6%\nBP2 (1): More than 25%\nBP3 (1): Concludes yes; model assumes a constant speed",
+  "commandTerms": [
+   "Calculate",
+   "Justify",
+   "Solve",
+   "State"
+  ],
+  "criterion": "D",
+  "criteria": {
+   "D": 17,
+   "C": 3
+  },
+  "calculator": true,
+  "format": "D-REALLIFE",
+  "tags": [
+   "pp",
+   "D-REALLIFE",
+   "gc:orientation in space and time"
+  ]
+ },
+ {
+  "id": "EXT-PP-029",
+  "subject": "Extended Mathematics",
+  "topic": "Sequences and series",
+  "subtopic": "D-REALLIFE",
+  "difficulty": "HARD",
+  "qType": "STRUCTURED",
+  "maxMarks": 19,
+  "title": "Sequences and series: A village association starts a scholarship fund. In year 1 it deposits",
+  "text": "A village association starts a scholarship fund. In year 1 it deposits 500 dollars. Plan G increases each year's deposit by 6% of the previous year's deposit. Plan A increases each year's deposit by a fixed 40 dollars. Interest on the fund is ignored. The goal is to reach a total of at least 10 000 dollars.\n\n(a) Find the deposit in year 2 and in year 3 under Plan G. [2]\n(b) Find the deposit in year 10 under Plan A. [2]\n(c) Find the total deposited after 10 years under Plan G. Give your answer to the nearest dollar. [3]\n(d) Find the total deposited after 10 years under Plan A. [2]\n(e) Find the first year in which each plan has a total of at least 10 000 dollars. [4]\n(f) Find the totals under each plan after 20 years. [3]\n(g) The association expects to continue for at least 25 years. Justify which plan it should choose. [3]",
+  "answer": "(a) 530; 561.80\n(b) 860\n(c) 6590 dollars\n(d) 6800\n(e) Both year 14\n(f) G 18393; A 17600\n(g) Plan G long-term",
+  "markScheme": "(a) BP1 (1): 530\nBP2 (1): 561.80\n(b) BP1 (1): 500 + 9 × 40\nBP2 (1): 860 dollars\n(c) BP1 (1): S = 500(1.06ⁿ − 1) ÷ 0.06\nBP2 (1): n = 10 substitution\nBP3 (1): 6590 dollars\n(d) BP1 (1): 10/2 × (500 + 860)\nBP2 (1): 6800 dollars\n(e) BP1 (1): Plan G n = 13: 9441 (too low)\nBP2 (1): Plan G n = 14: 10508\nBP3 (1): Plan A n = 13: 9620, n = 14: 10640\nBP4 (1): Both reach the goal in year 14\n(f) BP1 (1): Plan G 18393\nBP2 (1): Plan A 17600\nBP3 (1): Plan G larger after 20 years\n(g) BP1 (1): Plan G total larger from year 16 onwards\nBP2 (1): Geometric growth overtakes arithmetic in the long term\nBP3 (1): Mention risk: larger later deposits may be hard to sustain",
+  "commandTerms": [
+   "Calculate",
+   "Justify"
+  ],
+  "criterion": "D",
+  "criteria": {
+   "D": 16,
+   "C": 3
+  },
+  "calculator": true,
+  "format": "D-REALLIFE",
+  "tags": [
+   "pp",
+   "D-REALLIFE",
+   "gc:fairness and development"
+  ]
+ },
+ {
+  "id": "EXT-PP-030",
+  "subject": "Extended Mathematics",
+  "topic": "Number",
+  "subtopic": "D-REALLIFE",
+  "difficulty": "HARD",
+  "qType": "STRUCTURED",
+  "maxMarks": 16,
+  "title": "Number: A bag of fair-trade coffee costs 12.60 dollars in a shop, and this inc",
+  "text": "A bag of fair-trade coffee costs 12.60 dollars in a shop, and this includes 5% sales tax. Without tax, farmers receive 18% of the price. A new fair-trade scheme raises the amount paid to farmers by 25%. The shop passes the whole increase on to customers.\n\n(a) Calculate the price of the bag before sales tax. [2]\n(b) Calculate the amount received by the farmers per bag at present. [2]\n(c) Calculate the new amount received by farmers per bag after the 25% increase. [2]\n(d) Calculate the new price in the shop, including 5% sales tax. Give your answer to the nearest cent. [3]\n(e) Calculate the percentage increase in the shop price, to 1 decimal place. [2]\n(f) Calculate the new percentage of the pre-tax price that goes to farmers, to 1 decimal place. [2]\n(g) A shopper says, \"Farmers' pay rose by 25% but the shop price rose by far less, so it is good value.\" Justify whether this statement is fair, referring to your answers. [3]",
+  "answer": "(a) 12.0 dollars\n(b) 2.16 dollars\n(c) 2.7 dollars\n(d) 13.17 dollars\n(e) 4.5%\n(f) 21.5%\n(g) Fair on value, farmers' share still small",
+  "markScheme": "(a) BP1 (1): 12.60 ÷ 1.05\nBP2 (1): 12.0 dollars\n(b) BP1 (1): 18% of 12.00\nBP2 (1): 2.16 dollars\n(c) BP1 (1): 2.16 × 1.25\nBP2 (1): 2.7 dollars\n(d) BP1 (1): Increase 0.54 dollars\nBP2 (1): New price before tax 12.54\nBP3 (1): × 1.05 = 13.17 dollars\n(e) BP1 (1): (13.17 − 12.60) ÷ 12.60\nBP2 (1): 4.5%\n(f) BP1 (1): 2.7 ÷ 12.54\nBP2 (1): 21.5%\n(g) BP1 (1): Compares 25% with the shop-price percentage rise\nBP2 (1): Farmers' share is still only about 21.5%\nBP3 (1): Balanced conclusion linked to fairness",
+  "commandTerms": [
+   "Calculate",
+   "Justify"
+  ],
+  "criterion": "D",
+  "criteria": {
+   "D": 13,
+   "C": 3
+  },
+  "calculator": true,
+  "format": "D-REALLIFE",
+  "tags": [
+   "pp",
+   "D-REALLIFE",
+   "gc:globalization and sustainability"
+  ]
+ },
+ {
+  "id": "EXT-PP-031",
+  "subject": "Extended Mathematics",
+  "topic": "Statistics and probability",
+  "subtopic": "D-REALLIFE",
+  "difficulty": "HARD",
+  "qType": "STRUCTURED",
+  "maxMarks": 17,
+  "title": "Statistics and probability: A school surveyed 200 students on whether they speak a language other ",
+  "text": "A school surveyed 200 students on whether they speak a language other than the school language at home (bilingual) and whether they belong to a school club.\n | In a club | Not in a club | Total\nBilingual | 48 | 32 | 80\nNot bilingual | 40 | 80 | 120\nTotal | 88 | 112 | 200\n\n(a) A student is chosen at random. Find the probability that the student is bilingual. [1]\n(b) Find the probability that a student chosen at random is in a club given that they are bilingual. [2]\n(c) Find the probability that a student chosen at random is in a club given that they are not bilingual. [2]\n(d) Show that being bilingual and being in a club are not independent events. [3]\n(e) Two students are chosen at random without replacement. Find the probability that both are bilingual, to 3 decimal places. [3]\n(f) Two students are chosen without replacement from those in a club. Find the probability that exactly one is bilingual, to 3 decimal places. [3]\n(g) The head teacher says, \"Bilingual students are more likely to join clubs, so we should put on more clubs that use home languages.\" Justify whether the data support the first part of this statement, and comment on the conclusion. [3]",
+  "answer": "(a) 0.4\n(b) 0.6\n(c) 1/3\n(d) 0.176 ≠ 0.24\n(e) 0.159\n(f) 0.502\n(g) Supports association only",
+  "markScheme": "(a) BP1 (1): 80/200 = 0.4\n(b) BP1 (1): 48/80\nBP2 (1): 0.6\n(c) BP1 (1): 40/120\nBP2 (1): 1/3 ≈ 0.333\n(d) BP1 (1): P(bilingual) × P(club) = 0.4 × 0.44 = 0.176\nBP2 (1): P(both) = 48/200 = 0.24\nBP3 (1): 0.176 ≠ 0.24, so not independent\n(e) BP1 (1): 80/200 × 79/199\nBP2 (1): Correct substitution\nBP3 (1): 0.159\n(f) BP1 (1): 48/88 × 40/87 + 40/88 × 48/87\nBP2 (1): Two arrangements\nBP3 (1): 0.502\n(g) BP1 (1): 0.6 > 1/3 supports the claim\nBP2 (1): Association does not prove cause\nBP3 (1): Suggestion needs more evidence, e.g. which clubs they join",
+  "commandTerms": [
+   "Calculate",
+   "Justify",
+   "Show that"
+  ],
+  "criterion": "D",
+  "criteria": {
+   "D": 14,
+   "C": 3
+  },
+  "calculator": true,
+  "format": "D-REALLIFE",
+  "tags": [
+   "pp",
+   "D-REALLIFE",
+   "gc:identities and relationships"
+  ]
+ },
+ {
+  "id": "EXT-PP-032",
+  "subject": "Extended Mathematics",
+  "topic": "Geometry and trigonometry",
+  "subtopic": "D-REALLIFE",
+  "difficulty": "HARD",
+  "qType": "STRUCTURED",
+  "maxMarks": 17,
+  "title": "Geometry and trigonometry: A grain store in a farming cooperative holds a pile of maize in the sh",
+  "text": "A grain store in a farming cooperative holds a pile of maize in the shape of a cone. The pile has base radius 3.0 m and perpendicular height 2.4 m. Maize has a density of 750 kg per cubic metre. A second, smaller pile has the same shape and a height of 1.2 m.\n\n(a) Calculate the volume of the large pile, to 2 decimal places. [2]\n(b) Calculate the mass of maize in the large pile, to the nearest kilogram. [2]\n(c) Calculate the slant height of the pile. [2]\n(d) Calculate the area of tarpaulin needed to cover the curved surface of the large pile, to 1 decimal place. [2]\n(e) The smaller pile is mathematically similar to the large pile. Find the volume of the small pile and its mass. [4]\n(f) Find the ratio of the curved surface area of the small pile to that of the large pile. [2]\n(g) The cooperative has a tarpaulin of area 40 m² and wants a 10% overlap for tying down. Justify whether it can cover the large pile. [3]",
+  "answer": "(a) 22.62 m³\n(b) 16965 kg\n(c) 3.84 m\n(d) 36.2 m²\n(e) 2.83 m³; 2121 kg\n(f) 1 : 4\n(g) Yes, narrowly",
+  "markScheme": "(a) BP1 (1): V = ⅓πr²h\nBP2 (1): 22.62 m³\n(b) BP1 (1): 22.62 × 750\nBP2 (1): 16965 kg (accept 16 965 to 16 970)\n(c) BP1 (1): √(3² + 2.4²)\nBP2 (1): 3.84 m\n(d) BP1 (1): πrl\nBP2 (1): 36.2 m²\n(e) BP1 (1): Scale factor 1/2\nBP2 (1): Volume ratio 1/8\nBP3 (1): Volume 2.83 m³\nBP4 (1): Mass 2121 kg\n(f) BP1 (1): Area scale factor (1/2)²\nBP2 (1): 1 : 4\n(g) BP1 (1): Required 39.8 m²\nBP2 (1): 39.8 < 40\nBP3 (1): Yes, with about 0.2 m² spare, so little margin for wind",
+  "commandTerms": [
+   "Calculate",
+   "Justify"
+  ],
+  "criterion": "D",
+  "criteria": {
+   "D": 14,
+   "C": 3
+  },
+  "calculator": true,
+  "format": "D-REALLIFE",
+  "tags": [
+   "pp",
+   "D-REALLIFE",
+   "gc:fairness and development"
+  ]
+ },
+ {
+  "id": "EXT-PP-033",
+  "subject": "Extended Mathematics",
+  "topic": "Functions and graphs",
+  "subtopic": "D-REALLIFE",
+  "difficulty": "HARD",
+  "qType": "STRUCTURED",
+  "maxMarks": 16,
+  "title": "Functions and graphs: A school technician studies the strength S of a wireless signal at a d",
+  "text": "A school technician studies the strength S of a wireless signal at a distance d metres from a router. The strength is inversely proportional to the square of the distance. At d = 4 m, S = 0.5 in the units used by the meter. Lessons need S of at least 0.15.\n\n(a) Show that S = 8 ÷ d². [2]\n(b) Find the strength at d = 10 m. [1]\n(c) Find the distance at which the strength is 0.2, to 2 decimal places. [2]\n(d) Describe what happens to the strength when the distance is doubled. [2]\n(e) Find the greatest distance at which lessons can be held, to 2 decimal places. [3]\n(f) Comment on one limitation of the model in a real classroom. [2]\n(g) A classroom has desks up to 8 m from the router. Justify whether students at the back can use the network for lessons and suggest one solution. [4]",
+  "answer": "(a) k = 8\n(b) 0.08\n(c) 6.32 m\n(d) Quarter\n(e) 7.3 m\n(f) Obstacles\n(g) No; S = 0.125",
+  "markScheme": "(a) BP1 (1): S = k ÷ d² and 0.5 = k ÷ 16\nBP2 (1): k = 8\n(b) BP1 (1): 0.08\n(c) BP1 (1): 8 ÷ d² = 0.2, d² = 40\nBP2 (1): 6.32 m\n(d) BP1 (1): S is divided by 4\nBP2 (1): Since 1/(2d)² = 1/(4d²)\n(e) BP1 (1): 8 ÷ d² ≥ 0.15\nBP2 (1): d² ≤ 53.3\nBP3 (1): d ≤ 7.3 m\n(f) BP1 (1): Walls/furniture/people block the signal\nBP2 (1): So the strength falls faster than the model predicts\n(g) BP1 (1): S(8) = 0.125\nBP2 (1): 0.125 < 0.15\nBP3 (1): Cannot use the network reliably\nBP4 (1): Solution e.g. move the router or add a second one, with reason",
+  "commandTerms": [
+   "Calculate",
+   "Comment",
+   "Describe",
+   "Justify",
+   "Show that"
+  ],
+  "criterion": "D",
+  "criteria": {
+   "D": 10,
+   "C": 6
+  },
+  "calculator": true,
+  "format": "D-REALLIFE",
+  "tags": [
+   "pp",
+   "D-REALLIFE",
+   "gc:scientific and technical innovation"
+  ]
+ },
+ {
+  "id": "EXT-PP-034",
+  "subject": "Extended Mathematics",
+  "topic": "Algebra",
+  "subtopic": "D-REALLIFE",
+  "difficulty": "HARD",
+  "qType": "STRUCTURED",
+  "maxMarks": 18,
+  "title": "Algebra: A river ferry travels 24 km upstream and then 24 km downstream between",
+  "text": "A river ferry travels 24 km upstream and then 24 km downstream between two towns. The river flows at 3 km/h. The speed of the ferry in still water is v km/h, where v > 3. The whole round trip takes 6 hours, not including stops.\n\n(a) Write an expression for the speed of the ferry upstream and downstream. [1]\n(b) Write an equation for the total time of the trip in hours. [2]\n(c) Show that the equation can be written as v² − 8v − 9 = 0. [3]\n(d) Solve the equation and state the speed of the ferry in still water. [3]\n(e) Find the time taken upstream and the time taken downstream. [2]\n(f) Calculate the average speed for the whole round trip. [2]\n(g) The company upgrades the engine so that v = 11 km/h. Justify whether the round trip can now be completed in under 5 hours. [3]\n(h) Explain why the average speed is lower than the still-water speed of 9 km/h. [2]",
+  "answer": "(a) v − 3 and v + 3\n(b) 24/(v−3) + 24/(v+3) = 6\n(c) v² − 8v − 9 = 0\n(d) 9 km/h\n(e) 4 h; 2 h\n(f) 8 km/h\n(g) Yes: 4.71 h\n(h) More time upstream",
+  "markScheme": "(a) BP1 (1): Upstream v − 3, downstream v + 3\n(b) BP1 (1): Time = distance ÷ speed\nBP2 (1): 24/(v − 3) + 24/(v + 3) = 6\n(c) BP1 (1): 24(v + 3) + 24(v − 3) = 6(v² − 9)\nBP2 (1): 48v = 6v² − 54\nBP3 (1): v² − 8v − 9 = 0\n(d) BP1 (1): (v − 9)(v + 1) = 0\nBP2 (1): v = 9 or −1\nBP3 (1): 9 km/h, negative rejected\n(e) BP1 (1): 24 ÷ 6 = 4 h\nBP2 (1): 24 ÷ 12 = 2 h\n(f) BP1 (1): 48 ÷ 6\nBP2 (1): 8 km/h\n(g) BP1 (1): 24 ÷ 8 = 3 h\nBP2 (1): 24 ÷ 14 ≈ 1.71 h\nBP3 (1): Total 4.71 h < 5 h, so yes\n(h) BP1 (1): More time is spent going slowly against the current\nBP2 (1): Than gained travelling with it",
+  "commandTerms": [
+   "Calculate",
+   "Explain",
+   "Formulate",
+   "Justify",
+   "Show that",
+   "Solve"
+  ],
+  "criterion": "D",
+  "criteria": {
+   "D": 13,
+   "C": 5
+  },
+  "calculator": true,
+  "format": "D-REALLIFE",
+  "tags": [
+   "pp",
+   "D-REALLIFE",
+   "gc:orientation in space and time"
+  ]
+ },
+ {
+  "id": "EXT-PP-035",
+  "subject": "Extended Mathematics",
+  "topic": "Statistics and probability",
+  "subtopic": "D-REALLIFE",
+  "difficulty": "HARD",
+  "qType": "STRUCTURED",
+  "maxMarks": 19,
+  "title": "Statistics and probability: A museum records the ages of 180 visitors to an exhibition of traditio",
+  "text": "A museum records the ages of 180 visitors to an exhibition of traditional textiles. The data are grouped in classes of different width and will be shown in a histogram.\nAge a (years) | 0 ≤ a < 10 | 10 ≤ a < 20 | 20 ≤ a < 40 | 40 ≤ a < 60 | 60 ≤ a < 90\nNumber of visitors | 12 | 30 | 66 | 48 | 24\n\n(a) Calculate the frequency density for each class. [3]\n(b) State the class with the greatest frequency density and explain why frequency density, rather than frequency, is used for the heights of bars in a histogram. [2]\n(c) Calculate an estimate of the mean age. Give your answer to 1 decimal place. [3]\n(d) Estimate the median age, to 1 decimal place. [3]\n(e) Estimate the number of visitors aged 30 to 50. [3]\n(f) Entry is free for visitors under 18 years. Estimate the number of free visitors. [2]\n(g) A museum guide says, \"Our exhibition mainly appeals to young adults.\" Justify whether the data support this, using the histogram. [3]",
+  "answer": "(a) 1.2, 3, 3.3, 2.4, 0.8\n(b) 20–40; area represents frequency\n(c) 37.2 years\n(d) 34.5 years\n(e) 57\n(f) 36\n(g) Partly supported",
+  "markScheme": "(a) BP1 (1): Frequency density = frequency ÷ class width\nBP2 (1): 1.2, 3, 3.3\nBP3 (1): 2.4, 0.8\n(b) BP1 (1): 20 ≤ a < 40 (density 3.3)\nBP2 (1): Class widths differ, so the area of a bar (not its height) represents the frequency\n(c) BP1 (1): Midpoints 5, 15, 30, 50, 75\nBP2 (1): Σfx = 6690\nBP3 (1): 37.2 years\n(d) BP1 (1): 90th value, cumulative 42 before the 20–40 class\nBP2 (1): 20 + (48/66) × 20\nBP3 (1): 34.5 years\n(e) BP1 (1): Half of the 20–40 class: 33\nBP2 (1): Half of the 40–60 class: 24\nBP3 (1): 57 visitors\n(f) BP1 (1): 12 + 0.8 × 30\nBP2 (1): 36 visitors\n(g) BP1 (1): Highest density at 20–40 (3.3)\nBP2 (1): But the 40–60 class also has a high density 2.4\nBP3 (1): Conclusion: partly supported; also depends on exhibition location/sample",
+  "commandTerms": [
+   "Calculate",
+   "Estimate",
+   "Explain",
+   "Justify"
+  ],
+  "criterion": "D",
+  "criteria": {
+   "D": 14,
+   "C": 5
+  },
+  "calculator": true,
+  "format": "D-REALLIFE",
+  "tags": [
+   "pp",
+   "D-REALLIFE",
+   "gc:personal and cultural expression"
+  ]
+ },
+ {
+  "id": "EXT-PP-036",
+  "subject": "Extended Mathematics",
+  "topic": "Functions and graphs",
+  "subtopic": "D-REALLIFE",
+  "difficulty": "HARD",
+  "qType": "STRUCTURED",
+  "maxMarks": 17,
+  "title": "Functions and graphs: A country records its yearly sales of electric motorbikes, in thousand",
+  "text": "A country records its yearly sales of electric motorbikes, in thousands. Let t be the number of years after 2019.\nt | 0 | 3\nSales y (thousands) | 15 | 50.6\nAnalysts fit the exponential model y = a × bᵗ to these two data points. The country has about 1 200 thousand motorbikes registered in total, and a plan to replace petrol bikes.\n\n(a) Write down the value of a. [1]\n(b) Find the value of b, to 2 decimal places. [3]\n(c) Using b = 1.5, state the yearly percentage growth that the model predicts. [1]\n(d) Using y = 15 × 1.5ᵗ, find the predicted sales in 2025 (t = 6), to the nearest thousand. [2]\n(e) Find the first year in which the model predicts sales above 1 000 thousand. [3]\n(f) A second model is linear through the same two points, y = 15 + 11.87t. Actual sales in 2025 were 120 thousand. Find the predicted value for 2025 from the linear model and say which model is closer. [3]\n(g) Evaluate the exponential model, referring to the actual 2025 sales and to the total number of registered motorbikes. [3]\n(h) Suggest one reason why growth in sales might slow down. [1]",
+  "answer": "(a) 15\n(b) 1.5\n(c) 50%\n(d) 171 thousand\n(e) 2030\n(f) 86 thousand; linear closer\n(g) Overestimates; ignores market limit\n(h) Saturation",
+  "markScheme": "(a) BP1 (1): a = 15\n(b) BP1 (1): 15 × b³ = 50.6\nBP2 (1): b³ = 3.373\nBP3 (1): b = 1.5\n(c) BP1 (1): 50%\n(d) BP1 (1): 15 × 1.5⁶\nBP2 (1): 171 thousand\n(e) BP1 (1): 15 × 1.5ᵗ > 1000\nBP2 (1): t > ln(66.7) ÷ ln 1.5 = 10.36\nBP3 (1): t = 11, so 2030\n(f) BP1 (1): 15 + 11.87 × 6 = 86.2 thousand\nBP2 (1): Exponential error 51, linear error about 34\nBP3 (1): Linear is closer for 2025\n(g) BP1 (1): It overestimates 2025 (171 vs 120)\nBP2 (1): Exponential growth cannot continue as the market has a limit of 1 200 thousand\nBP3 (1): Suggests a model with an upper limit (e.g. logistic) is better in the long term\n(h) BP1 (1): Market saturation / cost of batteries / charging infrastructure",
+  "commandTerms": [
+   "Calculate",
+   "Compare",
+   "Evaluate",
+   "Interpret",
+   "State",
+   "Suggest"
+  ],
+  "criterion": "D",
+  "criteria": {
+   "D": 13,
+   "C": 4
+  },
+  "calculator": true,
+  "format": "D-REALLIFE",
+  "tags": [
+   "pp",
+   "D-REALLIFE",
+   "gc:globalization and sustainability"
+  ]
+ }
+]

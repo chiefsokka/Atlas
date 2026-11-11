@@ -1,0 +1,3965 @@
+[
+ {
+  "id": "ISC-001",
+  "subject": "Integrated Sciences",
+  "topic": "Scientific inquiry and measurement",
+  "subtopic": "Variables",
+  "difficulty": "EASY",
+  "qType": "STRUCTURED",
+  "maxMarks": 3,
+  "title": "Variables: A student tests how the mass added to a spring affects its length. Sta",
+  "text": "A student tests how the mass added to a spring affects its length. State the independent variable, dependent variable and one control variable. [3]",
+  "answer": "see mark scheme",
+  "markScheme": "BP1 (1): IV = mass added\nBP2 (1): DV = length of spring\nBP3 (1): CV = same spring / same ruler / same start position",
+  "commandTerms": [
+   "State"
+  ],
+  "criterion": "B",
+  "calculator": false,
+  "criteria": {
+   "B": 3
+  }
+ },
+ {
+  "id": "ISC-002",
+  "subject": "Integrated Sciences",
+  "topic": "Scientific inquiry and measurement",
+  "subtopic": "Hypotheses",
+  "difficulty": "MEDIUM",
+  "qType": "STRUCTURED",
+  "maxMarks": 3,
+  "title": "Hypotheses: Write a testable hypothesis for an investigation into how light colour",
+  "text": "Write a testable hypothesis for an investigation into how light colour affects plant growth, with a scientific explanation. [3]",
+  "answer": "see mark scheme",
+  "markScheme": "BP1 (1): statement linking IV and DV (e.g. plants under red light grow taller)\nBP2 (1): measurable prediction\nBP3 (1): scientific reasoning (chlorophyll absorbs red/blue light for photosynthesis)",
+  "commandTerms": [
+   "Write"
+  ],
+  "criterion": "B",
+  "calculator": false,
+  "criteria": {
+   "B": 3
+  }
+ },
+ {
+  "id": "ISC-003",
+  "subject": "Integrated Sciences",
+  "topic": "Scientific inquiry and measurement",
+  "subtopic": "Measurement",
+  "difficulty": "EASY",
+  "qType": "SHORT",
+  "maxMarks": 3,
+  "title": "Measurement: State the SI unit and typical measuring instrument for (a) mass (b) le",
+  "text": "State the SI unit and typical measuring instrument for (a) mass [1] (b) length [1] (c) time. [1]",
+  "answer": "see mark scheme",
+  "markScheme": "(a) BP1 (1): kg, balance\n(b) BP1 (1): m, ruler/tape\n(c) BP1 (1): s, stopwatch",
+  "commandTerms": [
+   "State"
+  ],
+  "criterion": "A",
+  "calculator": false,
+  "criteria": {
+   "A": 3
+  }
+ },
+ {
+  "id": "ISC-004",
+  "subject": "Integrated Sciences",
+  "topic": "Scientific inquiry and measurement",
+  "subtopic": "Accuracy and precision",
+  "difficulty": "MEDIUM",
+  "qType": "STRUCTURED",
+  "maxMarks": 4,
+  "title": "Accuracy and precision: A student measures a 20.0 cm rod five times: 20.1, 20.0, 20.2, 19.9, 2",
+  "text": "A student measures a 20.0 cm rod five times: 20.1, 20.0, 20.2, 19.9, 20.1 cm. Calculate the mean and state what the small spread shows. [4]",
+  "answer": "20.1 cm",
+  "markScheme": "BP1 (1): sum = 100.3\nBP2 (1): mean = 20.06 ≈ 20.1 cm\nBP3 (1): small spread → results are precise (repeatable)\nBP4 (1): close to the true value → accurate",
+  "commandTerms": [
+   "Calculate",
+   "State"
+  ],
+  "criterion": "A",
+  "calculator": false,
+  "criteria": {
+   "A": 4
+  }
+ },
+ {
+  "id": "ISC-005",
+  "subject": "Integrated Sciences",
+  "topic": "Scientific inquiry and measurement",
+  "subtopic": "Graphs",
+  "difficulty": "MEDIUM",
+  "qType": "STRUCTURED",
+  "maxMarks": 4,
+  "title": "Graphs: The table shows the extension (cm) of a spring for loads (N): 0 → 0, 2",
+  "text": "The table shows the extension (cm) of a spring for loads (N): 0 → 0, 2 → 1.1, 4 → 2.0, 6 → 3.1, 8 → 3.9. Describe the relationship and estimate the extension at 5 N. [4]",
+  "answer": "about 2.5 cm",
+  "markScheme": "BP1 (1): extension increases steadily with load\nBP2 (1): directly proportional (straight line through origin)\nBP3 (1): 5 N between 2.0 and 3.1\nBP4 (1): about 2.5 cm",
+  "commandTerms": [
+   "Describe",
+   "Estimate"
+  ],
+  "criterion": "A",
+  "calculator": false,
+  "criteria": {
+   "A": 4
+  }
+ },
+ {
+  "id": "ISC-006",
+  "subject": "Integrated Sciences",
+  "topic": "Scientific inquiry and measurement",
+  "subtopic": "Evaluating methods",
+  "difficulty": "HARD",
+  "qType": "STRUCTURED",
+  "maxMarks": 5,
+  "title": "Evaluating methods: A student concludes 'heavier objects fall faster' after dropping a sto",
+  "text": "A student concludes 'heavier objects fall faster' after dropping a stone and a leaf. Evaluate this conclusion. [5]",
+  "answer": "see mark scheme",
+  "markScheme": "BP1 (1): air resistance affects the leaf more\nBP2 (1): not a fair test - shape/surface area differ\nBP3 (1): should compare objects of equal shape\nBP4 (1): repeat and measure times\nBP5 (1): in a vacuum all fall at the same rate",
+  "commandTerms": [
+   "Evaluate"
+  ],
+  "criterion": "D",
+  "calculator": false,
+  "criteria": {
+   "D": 5
+  }
+ },
+ {
+  "id": "ISC-007",
+  "subject": "Integrated Sciences",
+  "topic": "Scientific inquiry and measurement",
+  "subtopic": "Safety",
+  "difficulty": "EASY",
+  "qType": "SHORT",
+  "maxMarks": 3,
+  "title": "Safety: List three safety precautions when heating a liquid in a test tube.",
+  "text": "List three safety precautions when heating a liquid in a test tube. [3]",
+  "answer": "see mark scheme",
+  "markScheme": "BP1 (1): wear eye protection\nBP2 (1): point the tube away from people\nBP3 (1): use a holder / do not fill more than a third",
+  "commandTerms": [
+   "List"
+  ],
+  "criterion": "B",
+  "calculator": false,
+  "criteria": {
+   "B": 3
+  }
+ },
+ {
+  "id": "ISC-008",
+  "subject": "Integrated Sciences",
+  "topic": "Scientific inquiry and measurement",
+  "subtopic": "Data analysis",
+  "difficulty": "HARD",
+  "qType": "STRUCTURED",
+  "maxMarks": 4,
+  "title": "Data analysis: A graph of plant height against days is a straight line with gradient ",
+  "text": "A graph of plant height against days is a straight line with gradient 0.8 cm/day. Plant height on day 0 is 3 cm. Write the equation, and predict the height on day 20. [4]",
+  "answer": "19 cm",
+  "markScheme": "BP1 (1): h = 0.8d + 3\nBP2 (1): substitute d = 20\nBP3 (1): 19 cm\nBP4 (1): note extrapolation may be unreliable",
+  "commandTerms": [
+   "Write",
+   "Predict"
+  ],
+  "criterion": "C",
+  "calculator": false,
+  "criteria": {
+   "C": 4
+  }
+ },
+ {
+  "id": "ISC-009",
+  "subject": "Integrated Sciences",
+  "topic": "Scientific inquiry and measurement",
+  "subtopic": "Sources of error",
+  "difficulty": "MEDIUM",
+  "qType": "STRUCTURED",
+  "maxMarks": 3,
+  "title": "Sources of error: Distinguish between a random error and a systematic error with one exa",
+  "text": "Distinguish between a random error and a systematic error with one example of each. [3]",
+  "answer": "see mark scheme",
+  "markScheme": "BP1 (1): random - unpredictable variation, e.g. reaction time\nBP2 (1): systematic - same direction every time, e.g. balance not zeroed\nBP3 (1): random reduced by repeating; systematic needs calibration",
+  "commandTerms": [
+   "Distinguish"
+  ],
+  "criterion": "A",
+  "calculator": false,
+  "criteria": {
+   "A": 3
+  }
+ },
+ {
+  "id": "ISC-010",
+  "subject": "Integrated Sciences",
+  "topic": "Scientific inquiry and measurement",
+  "subtopic": "Measurement",
+  "difficulty": "EASY",
+  "qType": "MCQ",
+  "maxMarks": 1,
+  "title": "Measurement: Which instrument is best to measure the volume of 25 cm³ of liquid acc",
+  "text": "Which instrument is best to measure the volume of 25 cm³ of liquid accurately?",
+  "options": [
+   "A. beaker",
+   "B. measuring cylinder",
+   "C. conical flask",
+   "D. test tube"
+  ],
+  "answer": "B",
+  "markScheme": "BP1 (1): B",
+  "explanation": "Measuring cylinder is graduated.",
+  "commandTerms": [
+   "Select"
+  ],
+  "criterion": "A",
+  "calculator": false,
+  "criteria": {
+   "A": 1
+  }
+ },
+ {
+  "id": "ISC-011",
+  "subject": "Integrated Sciences",
+  "topic": "Matter and the particle model",
+  "subtopic": "States of matter",
+  "difficulty": "EASY",
+  "qType": "STRUCTURED",
+  "maxMarks": 4,
+  "title": "States of matter: Describe the arrangement and motion of particles in a solid, a liquid ",
+  "text": "Describe the arrangement and motion of particles in a solid, a liquid and a gas. [4]",
+  "answer": "see mark scheme",
+  "markScheme": "BP1 (1): solid - regular, close, vibrate\nBP2 (1): liquid - close, irregular, slide past\nBP3 (1): gas - far apart, random, fast\nBP4 (1): comparison of spacing/energy",
+  "commandTerms": [
+   "Describe"
+  ],
+  "criterion": "A",
+  "calculator": false,
+  "criteria": {
+   "A": 4
+  }
+ },
+ {
+  "id": "ISC-012",
+  "subject": "Integrated Sciences",
+  "topic": "Matter and the particle model",
+  "subtopic": "Changes of state",
+  "difficulty": "MEDIUM",
+  "qType": "STRUCTURED",
+  "maxMarks": 4,
+  "title": "Changes of state: A solid is heated steadily. The temperature stays constant at 80°C for",
+  "text": "A solid is heated steadily. The temperature stays constant at 80°C for several minutes. Explain this. [4]",
+  "answer": "see mark scheme",
+  "markScheme": "BP1 (1): solid is melting\nBP2 (1): energy goes into breaking bonds/forces\nBP3 (1): not increasing particle kinetic energy\nBP4 (1): temperature rises again once melted",
+  "commandTerms": [
+   "Explain"
+  ],
+  "criterion": "A",
+  "calculator": false,
+  "criteria": {
+   "A": 4
+  }
+ },
+ {
+  "id": "ISC-013",
+  "subject": "Integrated Sciences",
+  "topic": "Matter and the particle model",
+  "subtopic": "Density",
+  "difficulty": "MEDIUM",
+  "qType": "STRUCTURED",
+  "maxMarks": 3,
+  "title": "Density: A block of volume 40 cm³ has mass 108 g. Calculate its density and sta",
+  "text": "A block of volume 40 cm³ has mass 108 g. Calculate its density and state whether it will float in water (1.0 g/cm³). [3]",
+  "answer": "2.7 g/cm³",
+  "markScheme": "BP1 (1): 108/40 = 2.7 g/cm³\nBP2 (1): greater than 1.0\nBP3 (1): sinks",
+  "commandTerms": [
+   "Calculate",
+   "State"
+  ],
+  "criterion": "A",
+  "calculator": false,
+  "criteria": {
+   "A": 3
+  }
+ },
+ {
+  "id": "ISC-014",
+  "subject": "Integrated Sciences",
+  "topic": "Matter and the particle model",
+  "subtopic": "Elements, compounds, mixtures",
+  "difficulty": "EASY",
+  "qType": "SHORT",
+  "maxMarks": 3,
+  "title": "Elements, compounds, mixtures: State the difference between an element, a compound and a mixture, wit",
+  "text": "State the difference between an element, a compound and a mixture, with one example of each. [3]",
+  "answer": "see mark scheme",
+  "markScheme": "BP1 (1): element - one type of atom, e.g. oxygen\nBP2 (1): compound - chemically bonded, e.g. water\nBP3 (1): mixture - not bonded, e.g. air",
+  "commandTerms": [
+   "State"
+  ],
+  "criterion": "A",
+  "calculator": false,
+  "criteria": {
+   "A": 3
+  }
+ },
+ {
+  "id": "ISC-015",
+  "subject": "Integrated Sciences",
+  "topic": "Matter and the particle model",
+  "subtopic": "Atoms",
+  "difficulty": "MEDIUM",
+  "qType": "STRUCTURED",
+  "maxMarks": 4,
+  "title": "Atoms: An atom has 17 protons and 18 neutrons. State its atomic number, mass ",
+  "text": "An atom has 17 protons and 18 neutrons. State its atomic number, mass number and electron configuration. [4]",
+  "answer": "17; 35; 2,8,7",
+  "markScheme": "BP1 (1): atomic number 17\nBP2 (1): mass number 35\nBP3 (1): 2,8,7\nBP4 (1): neutral atom has 17 electrons",
+  "commandTerms": [
+   "State"
+  ],
+  "criterion": "A",
+  "calculator": false,
+  "criteria": {
+   "A": 4
+  }
+ },
+ {
+  "id": "ISC-016",
+  "subject": "Integrated Sciences",
+  "topic": "Matter and the particle model",
+  "subtopic": "Separation",
+  "difficulty": "MEDIUM",
+  "qType": "STRUCTURED",
+  "maxMarks": 4,
+  "title": "Separation: A mixture contains sand, salt and iron filings. Describe how to separa",
+  "text": "A mixture contains sand, salt and iron filings. Describe how to separate all three. [4]",
+  "answer": "see mark scheme",
+  "markScheme": "BP1 (1): use a magnet to remove iron\nBP2 (1): add water and stir to dissolve salt\nBP3 (1): filter to remove sand\nBP4 (1): evaporate filtrate to obtain salt",
+  "commandTerms": [
+   "Describe"
+  ],
+  "criterion": "B",
+  "calculator": false,
+  "criteria": {
+   "B": 4
+  }
+ },
+ {
+  "id": "ISC-017",
+  "subject": "Integrated Sciences",
+  "topic": "Matter and the particle model",
+  "subtopic": "Gas pressure",
+  "difficulty": "HARD",
+  "qType": "STRUCTURED",
+  "maxMarks": 4,
+  "title": "Gas pressure: A gas syringe contains 50 cm³ of air at 100 kPa. The plunger is pushed",
+  "text": "A gas syringe contains 50 cm³ of air at 100 kPa. The plunger is pushed until the volume is 20 cm³ at constant temperature. Calculate the new pressure and explain using particles. [4]",
+  "answer": "250 kPa",
+  "markScheme": "BP1 (1): p₁V₁ = p₂V₂\nBP2 (1): 250 kPa\nBP3 (1): particles closer together\nBP4 (1): more frequent collisions with walls",
+  "commandTerms": [
+   "Calculate",
+   "Explain"
+  ],
+  "criterion": "A",
+  "calculator": false,
+  "criteria": {
+   "A": 4
+  }
+ },
+ {
+  "id": "ISC-018",
+  "subject": "Integrated Sciences",
+  "topic": "Matter and the particle model",
+  "subtopic": "Diffusion",
+  "difficulty": "MEDIUM",
+  "qType": "STRUCTURED",
+  "maxMarks": 3,
+  "title": "Diffusion: Explain why the smell of perfume spreads faster in a warm room than a ",
+  "text": "Explain why the smell of perfume spreads faster in a warm room than a cold room. [3]",
+  "answer": "see mark scheme",
+  "markScheme": "BP1 (1): particles gain kinetic energy when warm\nBP2 (1): move faster\nBP3 (1): faster random mixing/diffusion",
+  "commandTerms": [
+   "Explain"
+  ],
+  "criterion": "A",
+  "calculator": false,
+  "criteria": {
+   "A": 3
+  }
+ },
+ {
+  "id": "ISC-019",
+  "subject": "Integrated Sciences",
+  "topic": "Matter and the particle model",
+  "subtopic": "States of matter",
+  "difficulty": "EASY",
+  "qType": "MCQ",
+  "maxMarks": 1,
+  "title": "States of matter: Which change of state is called sublimation?",
+  "text": "Which change of state is called sublimation?",
+  "options": [
+   "A. solid to liquid",
+   "B. liquid to gas",
+   "C. solid directly to gas",
+   "D. gas to liquid"
+  ],
+  "answer": "C",
+  "markScheme": "BP1 (1): C",
+  "explanation": "Sublimation skips the liquid.",
+  "commandTerms": [
+   "Select"
+  ],
+  "criterion": "A",
+  "calculator": false,
+  "criteria": {
+   "A": 1
+  }
+ },
+ {
+  "id": "ISC-020",
+  "subject": "Integrated Sciences",
+  "topic": "Chemical change",
+  "subtopic": "Physical vs chemical",
+  "difficulty": "EASY",
+  "qType": "SHORT",
+  "maxMarks": 3,
+  "title": "Physical vs chemical: State whether each is a physical or chemical change: (a) ice melting (",
+  "text": "State whether each is a physical or chemical change: (a) ice melting [1] (b) iron rusting [1] (c) burning wood. [1]",
+  "answer": "physical, chemical, chemical",
+  "markScheme": "(a) BP1 (1): physical\n(b) BP1 (1): chemical\n(c) BP1 (1): chemical",
+  "commandTerms": [
+   "State"
+  ],
+  "criterion": "A",
+  "calculator": false,
+  "criteria": {
+   "A": 3
+  }
+ },
+ {
+  "id": "ISC-021",
+  "subject": "Integrated Sciences",
+  "topic": "Chemical change",
+  "subtopic": "Conservation of mass",
+  "difficulty": "MEDIUM",
+  "qType": "STRUCTURED",
+  "maxMarks": 4,
+  "title": "Conservation of mass: A student burns magnesium in a crucible and finds the mass increases f",
+  "text": "A student burns magnesium in a crucible and finds the mass increases from 0.24 g to 0.40 g. Explain this. [4]",
+  "answer": "see mark scheme",
+  "markScheme": "BP1 (1): magnesium reacts with oxygen from air\nBP2 (1): forms magnesium oxide\nBP3 (1): mass of oxygen added = 0.16 g\nBP4 (1): mass is conserved overall",
+  "commandTerms": [
+   "Explain"
+  ],
+  "criterion": "A",
+  "calculator": false,
+  "criteria": {
+   "A": 4
+  }
+ },
+ {
+  "id": "ISC-022",
+  "subject": "Integrated Sciences",
+  "topic": "Chemical change",
+  "subtopic": "Balancing equations",
+  "difficulty": "MEDIUM",
+  "qType": "STRUCTURED",
+  "maxMarks": 3,
+  "title": "Balancing equations: Balance: (a) Na + Cl₂ → NaCl (b) CH₄ + O₂ → CO₂ + H₂O (c) Al + O₂ → Al",
+  "text": "Balance: (a) Na + Cl₂ → NaCl [1] (b) CH₄ + O₂ → CO₂ + H₂O [1] (c) Al + O₂ → Al₂O₃ [1]",
+  "answer": "see mark scheme",
+  "markScheme": "(a) BP1 (1): 2Na + Cl₂ → 2NaCl\n(b) BP1 (1): CH₄ + 2O₂ → CO₂ + 2H₂O\n(c) BP1 (1): 4Al + 3O₂ → 2Al₂O₃",
+  "commandTerms": [
+   "Balance"
+  ],
+  "criterion": "A",
+  "calculator": false,
+  "criteria": {
+   "A": 3
+  }
+ },
+ {
+  "id": "ISC-023",
+  "subject": "Integrated Sciences",
+  "topic": "Chemical change",
+  "subtopic": "Acids and alkalis",
+  "difficulty": "EASY",
+  "qType": "SHORT",
+  "maxMarks": 3,
+  "title": "Acids and alkalis: State the colour of universal indicator in (a) a strong acid (b) a neu",
+  "text": "State the colour of universal indicator in (a) a strong acid [1] (b) a neutral solution [1] (c) a strong alkali. [1]",
+  "answer": "red, green, purple",
+  "markScheme": "(a) BP1 (1): red\n(b) BP1 (1): green\n(c) BP1 (1): purple/violet",
+  "commandTerms": [
+   "State"
+  ],
+  "criterion": "A",
+  "calculator": false,
+  "criteria": {
+   "A": 3
+  }
+ },
+ {
+  "id": "ISC-024",
+  "subject": "Integrated Sciences",
+  "topic": "Chemical change",
+  "subtopic": "Neutralisation",
+  "difficulty": "MEDIUM",
+  "qType": "STRUCTURED",
+  "maxMarks": 4,
+  "title": "Neutralisation: Describe an experiment to find the volume of acid needed to neutralise",
+  "text": "Describe an experiment to find the volume of acid needed to neutralise an alkali, including how you know when the reaction is complete. [4]",
+  "answer": "see mark scheme",
+  "markScheme": "BP1 (1): use a burette and a pipette\nBP2 (1): add indicator to alkali\nBP3 (1): add acid slowly with swirling\nBP4 (1): colour change shows the end-point; repeat",
+  "commandTerms": [
+   "Describe"
+  ],
+  "criterion": "B",
+  "calculator": false,
+  "criteria": {
+   "B": 4
+  }
+ },
+ {
+  "id": "ISC-025",
+  "subject": "Integrated Sciences",
+  "topic": "Chemical change",
+  "subtopic": "Reactivity",
+  "difficulty": "MEDIUM",
+  "qType": "STRUCTURED",
+  "maxMarks": 4,
+  "title": "Reactivity: A student adds metals to dilute acid: magnesium fizzes quickly, zinc s",
+  "text": "A student adds metals to dilute acid: magnesium fizzes quickly, zinc slowly, copper not at all. Suggest an order of reactivity and explain. [4]",
+  "answer": "Mg > Zn > Cu",
+  "markScheme": "BP1 (1): magnesium > zinc > copper\nBP2 (1): faster hydrogen production = more reactive\nBP3 (1): no reaction = unreactive\nBP4 (1): link to rate/observations",
+  "commandTerms": [
+   "Suggest",
+   "Explain"
+  ],
+  "criterion": "A",
+  "calculator": false,
+  "criteria": {
+   "A": 4
+  }
+ },
+ {
+  "id": "ISC-026",
+  "subject": "Integrated Sciences",
+  "topic": "Chemical change",
+  "subtopic": "Rates of reaction",
+  "difficulty": "HARD",
+  "qType": "STRUCTURED",
+  "maxMarks": 5,
+  "title": "Rates of reaction: A reaction goes faster when the reactant is a powder than a lump. Expl",
+  "text": "A reaction goes faster when the reactant is a powder than a lump. Explain, and state two other ways to increase the rate. [5]",
+  "answer": "see mark scheme",
+  "markScheme": "BP1 (1): powder has larger surface area\nBP2 (1): more particles exposed to collisions\nBP3 (1): more frequent collisions\nBP4 (1): increase temperature\nBP5 (1): increase concentration or add a catalyst",
+  "commandTerms": [
+   "Explain",
+   "State"
+  ],
+  "criterion": "A",
+  "calculator": false,
+  "criteria": {
+   "A": 5
+  }
+ },
+ {
+  "id": "ISC-027",
+  "subject": "Integrated Sciences",
+  "topic": "Chemical change",
+  "subtopic": "Combustion",
+  "difficulty": "MEDIUM",
+  "qType": "STRUCTURED",
+  "maxMarks": 3,
+  "title": "Combustion: State the three things needed for fire (the fire triangle) and explain",
+  "text": "State the three things needed for fire (the fire triangle) and explain how a fire blanket extinguishes a fire. [3]",
+  "answer": "see mark scheme",
+  "markScheme": "BP1 (1): fuel, oxygen, heat\nBP2 (1): blanket removes oxygen\nBP3 (1): fire cannot continue",
+  "commandTerms": [
+   "State",
+   "Explain"
+  ],
+  "criterion": "A",
+  "calculator": false,
+  "criteria": {
+   "A": 3
+  }
+ },
+ {
+  "id": "ISC-028",
+  "subject": "Integrated Sciences",
+  "topic": "Chemical change",
+  "subtopic": "Salts",
+  "difficulty": "MEDIUM",
+  "qType": "STRUCTURED",
+  "maxMarks": 3,
+  "title": "Salts: Write a word equation for the reaction of hydrochloric acid with sodiu",
+  "text": "Write a word equation for the reaction of hydrochloric acid with sodium hydroxide and name the type of reaction. [3]",
+  "answer": "see mark scheme",
+  "markScheme": "BP1 (1): hydrochloric acid + sodium hydroxide → sodium chloride + water\nBP2 (1): neutralisation\nBP3 (1): products correctly named",
+  "commandTerms": [
+   "Write",
+   "Name"
+  ],
+  "criterion": "A",
+  "calculator": false,
+  "criteria": {
+   "A": 3
+  }
+ },
+ {
+  "id": "ISC-029",
+  "subject": "Integrated Sciences",
+  "topic": "Chemical change",
+  "subtopic": "Mole calculation",
+  "difficulty": "HARD",
+  "qType": "STRUCTURED",
+  "maxMarks": 4,
+  "title": "Mole calculation: Calculate the mass of water formed when 4.0 g of hydrogen burns: 2H₂ +",
+  "text": "Calculate the mass of water formed when 4.0 g of hydrogen burns: 2H₂ + O₂ → 2H₂O (Ar: H = 1, O = 16). [4]",
+  "answer": "36 g",
+  "markScheme": "BP1 (1): moles H₂ = 4.0/2 = 2.0\nBP2 (1): 1:1 ratio so 2.0 mol H₂O\nBP3 (1): 2.0 × 18\nBP4 (1): 36 g",
+  "commandTerms": [
+   "Calculate"
+  ],
+  "criterion": "A",
+  "calculator": false,
+  "criteria": {
+   "A": 4
+  }
+ },
+ {
+  "id": "ISC-030",
+  "subject": "Integrated Sciences",
+  "topic": "Chemical change",
+  "subtopic": "Acids and alkalis",
+  "difficulty": "EASY",
+  "qType": "MCQ",
+  "maxMarks": 1,
+  "title": "Acids and alkalis: Which pH value is neutral?",
+  "text": "Which pH value is neutral?",
+  "options": [
+   "A. 1",
+   "B. 5",
+   "C. 7",
+   "D. 14"
+  ],
+  "answer": "C",
+  "markScheme": "BP1 (1): C",
+  "explanation": "pH 7.",
+  "commandTerms": [
+   "Select"
+  ],
+  "criterion": "A",
+  "calculator": false,
+  "criteria": {
+   "A": 1
+  }
+ },
+ {
+  "id": "ISC-031",
+  "subject": "Integrated Sciences",
+  "topic": "Energy",
+  "subtopic": "Energy stores",
+  "difficulty": "EASY",
+  "qType": "SHORT",
+  "maxMarks": 3,
+  "title": "Energy stores: Name the energy stores or transfers in (a) a stretched spring (b) a mo",
+  "text": "Name the energy stores or transfers in (a) a stretched spring [1] (b) a moving car [1] (c) a hot cup of tea. [1]",
+  "answer": "see mark scheme",
+  "markScheme": "(a) BP1 (1): elastic potential\n(b) BP1 (1): kinetic\n(c) BP1 (1): thermal",
+  "commandTerms": [
+   "Name"
+  ],
+  "criterion": "A",
+  "calculator": false,
+  "criteria": {
+   "A": 3
+  }
+ },
+ {
+  "id": "ISC-032",
+  "subject": "Integrated Sciences",
+  "topic": "Energy",
+  "subtopic": "Conservation",
+  "difficulty": "MEDIUM",
+  "qType": "STRUCTURED",
+  "maxMarks": 4,
+  "title": "Conservation: A 0.20 kg ball is dropped from 5.0 m (g = 10 N/kg). Calculate its grav",
+  "text": "A 0.20 kg ball is dropped from 5.0 m (g = 10 N/kg). Calculate its gravitational potential energy and its speed just before impact. [4]",
+  "answer": "10 J; 10 m/s",
+  "markScheme": "BP1 (1): GPE = 0.20 × 10 × 5.0 = 10 J\nBP2 (1): KE = 10 J\nBP3 (1): ½ × 0.20 × v² = 10\nBP4 (1): v = 10 m/s",
+  "commandTerms": [
+   "Calculate"
+  ],
+  "criterion": "A",
+  "calculator": false,
+  "criteria": {
+   "A": 4
+  }
+ },
+ {
+  "id": "ISC-033",
+  "subject": "Integrated Sciences",
+  "topic": "Energy",
+  "subtopic": "Efficiency",
+  "difficulty": "MEDIUM",
+  "qType": "STRUCTURED",
+  "maxMarks": 3,
+  "title": "Efficiency: A lamp transfers 100 J of electrical energy into 8 J of light. Calcula",
+  "text": "A lamp transfers 100 J of electrical energy into 8 J of light. Calculate the efficiency and state where the rest goes. [3]",
+  "answer": "8%",
+  "markScheme": "BP1 (1): 8/100 = 8%\nBP2 (1): 92 J wasted\nBP3 (1): as heat (thermal) to surroundings",
+  "commandTerms": [
+   "Calculate",
+   "State"
+  ],
+  "criterion": "A",
+  "calculator": false,
+  "criteria": {
+   "A": 3
+  }
+ },
+ {
+  "id": "ISC-034",
+  "subject": "Integrated Sciences",
+  "topic": "Energy",
+  "subtopic": "Renewable energy",
+  "difficulty": "MEDIUM",
+  "qType": "STRUCTURED",
+  "maxMarks": 4,
+  "title": "Renewable energy: Evaluate solar panels as an energy source for a remote village.",
+  "text": "Evaluate solar panels as an energy source for a remote village. [4]",
+  "answer": "balanced",
+  "markScheme": "BP1 (1): renewable, no fuel cost\nBP2 (1): no grid connection needed\nBP3 (1): depends on sunshine, need batteries\nBP4 (1): high initial cost - reasoned conclusion",
+  "commandTerms": [
+   "Evaluate"
+  ],
+  "criterion": "D",
+  "calculator": false,
+  "criteria": {
+   "D": 4
+  }
+ },
+ {
+  "id": "ISC-035",
+  "subject": "Integrated Sciences",
+  "topic": "Energy",
+  "subtopic": "Power",
+  "difficulty": "MEDIUM",
+  "qType": "STRUCTURED",
+  "maxMarks": 4,
+  "title": "Power: A 2.4 kW kettle runs for 3.0 minutes. Calculate the energy transferred",
+  "text": "A 2.4 kW kettle runs for 3.0 minutes. Calculate the energy transferred in joules and kWh. [4]",
+  "answer": "432 000 J; 0.12 kWh",
+  "markScheme": "BP1 (1): E = Pt = 2400 × 180\nBP2 (1): 432 000 J\nBP3 (1): 2.4 × 0.05 h\nBP4 (1): 0.12 kWh",
+  "commandTerms": [
+   "Calculate"
+  ],
+  "criterion": "A",
+  "calculator": false,
+  "criteria": {
+   "A": 4
+  }
+ },
+ {
+  "id": "ISC-036",
+  "subject": "Integrated Sciences",
+  "topic": "Energy",
+  "subtopic": "Heat transfer",
+  "difficulty": "MEDIUM",
+  "qType": "STRUCTURED",
+  "maxMarks": 4,
+  "title": "Heat transfer: Explain why a vacuum flask keeps drinks hot.",
+  "text": "Explain why a vacuum flask keeps drinks hot. [4]",
+  "answer": "see mark scheme",
+  "markScheme": "BP1 (1): vacuum stops conduction and convection\nBP2 (1): silvered walls reflect radiation\nBP3 (1): plastic stopper reduces conduction\nBP4 (1): trapped heat so temperature maintained",
+  "commandTerms": [
+   "Explain"
+  ],
+  "criterion": "A",
+  "calculator": false,
+  "criteria": {
+   "A": 4
+  }
+ },
+ {
+  "id": "ISC-037",
+  "subject": "Integrated Sciences",
+  "topic": "Energy",
+  "subtopic": "Specific heat",
+  "difficulty": "HARD",
+  "qType": "STRUCTURED",
+  "maxMarks": 4,
+  "title": "Specific heat: Calculate the temperature rise when 126 kJ heats 2.0 kg of water (c = ",
+  "text": "Calculate the temperature rise when 126 kJ heats 2.0 kg of water (c = 4200 J/kg°C). [4]",
+  "answer": "15°C",
+  "markScheme": "BP1 (1): Q = mcΔθ\nBP2 (1): 126 000 = 2.0 × 4200 × Δθ\nBP3 (1): Δθ = 15\nBP4 (1): °C",
+  "commandTerms": [
+   "Calculate"
+  ],
+  "criterion": "A",
+  "calculator": false,
+  "criteria": {
+   "A": 4
+  }
+ },
+ {
+  "id": "ISC-038",
+  "subject": "Integrated Sciences",
+  "topic": "Energy",
+  "subtopic": "Fossil fuels",
+  "difficulty": "EASY",
+  "qType": "SHORT",
+  "maxMarks": 3,
+  "title": "Fossil fuels: State two disadvantages of using fossil fuels.",
+  "text": "State two disadvantages of using fossil fuels. [3]",
+  "answer": "see mark scheme",
+  "markScheme": "BP1 (1): release CO₂ causing global warming\nBP2 (1): non-renewable\nBP3 (1): acid rain/pollution (any two)",
+  "commandTerms": [
+   "State"
+  ],
+  "criterion": "D",
+  "calculator": false,
+  "criteria": {
+   "D": 3
+  }
+ },
+ {
+  "id": "ISC-039",
+  "subject": "Integrated Sciences",
+  "topic": "Energy",
+  "subtopic": "Energy",
+  "difficulty": "EASY",
+  "qType": "MCQ",
+  "maxMarks": 1,
+  "title": "Energy: What is the unit of energy?",
+  "text": "What is the unit of energy?",
+  "options": [
+   "A. watt",
+   "B. newton",
+   "C. joule",
+   "D. volt"
+  ],
+  "answer": "C",
+  "markScheme": "BP1 (1): C",
+  "explanation": "Joule.",
+  "commandTerms": [
+   "Select"
+  ],
+  "criterion": "A",
+  "calculator": false,
+  "criteria": {
+   "A": 1
+  }
+ },
+ {
+  "id": "ISC-040",
+  "subject": "Integrated Sciences",
+  "topic": "Forces and motion",
+  "subtopic": "Speed",
+  "difficulty": "EASY",
+  "qType": "STRUCTURED",
+  "maxMarks": 3,
+  "title": "Speed: A runner completes 400 m in 50 s. Calculate her average speed and the ",
+  "text": "A runner completes 400 m in 50 s. Calculate her average speed and the distance she covers in 2 minutes at this speed. [3]",
+  "answer": "8 m/s; 960 m",
+  "markScheme": "BP1 (1): 400/50 = 8 m/s\nBP2 (1): 2 min = 120 s\nBP3 (1): 8 × 120 = 960 m",
+  "commandTerms": [
+   "Calculate"
+  ],
+  "criterion": "A",
+  "calculator": false,
+  "criteria": {
+   "A": 3
+  }
+ },
+ {
+  "id": "ISC-041",
+  "subject": "Integrated Sciences",
+  "topic": "Forces and motion",
+  "subtopic": "Distance-time graphs",
+  "difficulty": "MEDIUM",
+  "qType": "STRUCTURED",
+  "maxMarks": 4,
+  "title": "Distance-time graphs: A distance-time graph shows a cyclist moving at constant speed from 0 ",
+  "text": "A distance-time graph shows a cyclist moving at constant speed from 0 to 100 m in 20 s, stopping for 10 s, then returning to the start in 20 s. Describe the motion in each stage and calculate the speed in the first stage. [4]",
+  "answer": "5 m/s",
+  "markScheme": "BP1 (1): stage 1 constant speed\nBP2 (1): 100/20 = 5 m/s\nBP3 (1): stage 2 stationary\nBP4 (1): stage 3 returning at 5 m/s",
+  "commandTerms": [
+   "Describe",
+   "Calculate"
+  ],
+  "criterion": "C",
+  "calculator": false,
+  "criteria": {
+   "C": 4
+  }
+ },
+ {
+  "id": "ISC-042",
+  "subject": "Integrated Sciences",
+  "topic": "Forces and motion",
+  "subtopic": "Newton's laws",
+  "difficulty": "MEDIUM",
+  "qType": "STRUCTURED",
+  "maxMarks": 4,
+  "title": "Newton's laws: A 60 kg skater is pushed with a 90 N force. Calculate her acceleration",
+  "text": "A 60 kg skater is pushed with a 90 N force. Calculate her acceleration and, if friction is 30 N, the new acceleration. [4]",
+  "answer": "1.5; 1.0 m/s²",
+  "markScheme": "BP1 (1): a = 90/60 = 1.5 m/s²\nBP2 (1): resultant 60 N\nBP3 (1): a = 60/60\nBP4 (1): 1.0 m/s²",
+  "commandTerms": [
+   "Calculate"
+  ],
+  "criterion": "A",
+  "calculator": false,
+  "criteria": {
+   "A": 4
+  }
+ },
+ {
+  "id": "ISC-043",
+  "subject": "Integrated Sciences",
+  "topic": "Forces and motion",
+  "subtopic": "Gravity",
+  "difficulty": "EASY",
+  "qType": "STRUCTURED",
+  "maxMarks": 3,
+  "title": "Gravity: Explain why astronauts weigh less on the Moon than on Earth but have t",
+  "text": "Explain why astronauts weigh less on the Moon than on Earth but have the same mass. [3]",
+  "answer": "see mark scheme",
+  "markScheme": "BP1 (1): Moon's gravitational field strength is smaller\nBP2 (1): weight = mass × g\nBP3 (1): mass is the amount of matter so does not change",
+  "commandTerms": [
+   "Explain"
+  ],
+  "criterion": "A",
+  "calculator": false,
+  "criteria": {
+   "A": 3
+  }
+ },
+ {
+  "id": "ISC-044",
+  "subject": "Integrated Sciences",
+  "topic": "Forces and motion",
+  "subtopic": "Pressure",
+  "difficulty": "MEDIUM",
+  "qType": "STRUCTURED",
+  "maxMarks": 4,
+  "title": "Pressure: A 75 kg person stands on snow with total foot area 0.050 m². Calculate",
+  "text": "A 75 kg person stands on snow with total foot area 0.050 m². Calculate the pressure (g = 10 N/kg) and explain why skis help. [4]",
+  "answer": "15 000 Pa",
+  "markScheme": "BP1 (1): weight 750 N\nBP2 (1): p = 750/0.050 = 15 000 Pa\nBP3 (1): skis increase area\nBP4 (1): reduce pressure so less sinking",
+  "commandTerms": [
+   "Calculate",
+   "Explain"
+  ],
+  "criterion": "A",
+  "calculator": false,
+  "criteria": {
+   "A": 4
+  }
+ },
+ {
+  "id": "ISC-045",
+  "subject": "Integrated Sciences",
+  "topic": "Forces and motion",
+  "subtopic": "Moments",
+  "difficulty": "MEDIUM",
+  "qType": "STRUCTURED",
+  "maxMarks": 4,
+  "title": "Moments: A see-saw is balanced with a 400 N child 1.5 m from the pivot. Calcula",
+  "text": "A see-saw is balanced with a 400 N child 1.5 m from the pivot. Calculate the distance of a 300 N child on the other side. [4]",
+  "answer": "2.0 m",
+  "markScheme": "BP1 (1): 400 × 1.5 = 600 N m\nBP2 (1): 300 × d = 600\nBP3 (1): d = 2.0 m\nBP4 (1): moments equal for balance",
+  "commandTerms": [
+   "Calculate"
+  ],
+  "criterion": "A",
+  "calculator": false,
+  "criteria": {
+   "A": 4
+  }
+ },
+ {
+  "id": "ISC-046",
+  "subject": "Integrated Sciences",
+  "topic": "Forces and motion",
+  "subtopic": "Stopping distance",
+  "difficulty": "HARD",
+  "qType": "STRUCTURED",
+  "maxMarks": 4,
+  "title": "Stopping distance: Explain how wet roads and worn tyres change the stopping distance of a",
+  "text": "Explain how wet roads and worn tyres change the stopping distance of a car. [4]",
+  "answer": "see mark scheme",
+  "markScheme": "BP1 (1): less friction between tyres and road\nBP2 (1): braking force reduced\nBP3 (1): braking distance increases\nBP4 (1): thinking distance unaffected",
+  "commandTerms": [
+   "Explain"
+  ],
+  "criterion": "A",
+  "calculator": false,
+  "criteria": {
+   "A": 4
+  }
+ },
+ {
+  "id": "ISC-047",
+  "subject": "Integrated Sciences",
+  "topic": "Forces and motion",
+  "subtopic": "Terminal velocity",
+  "difficulty": "HARD",
+  "qType": "STRUCTURED",
+  "maxMarks": 4,
+  "title": "Terminal velocity: Explain why a falling raindrop reaches a constant speed.",
+  "text": "Explain why a falling raindrop reaches a constant speed. [4]",
+  "answer": "see mark scheme",
+  "markScheme": "BP1 (1): weight constant\nBP2 (1): air resistance increases with speed\nBP3 (1): forces balance\nBP4 (1): no resultant force so no acceleration",
+  "commandTerms": [
+   "Explain"
+  ],
+  "criterion": "A",
+  "calculator": false,
+  "criteria": {
+   "A": 4
+  }
+ },
+ {
+  "id": "ISC-048",
+  "subject": "Integrated Sciences",
+  "topic": "Forces and motion",
+  "subtopic": "Forces",
+  "difficulty": "MEDIUM",
+  "qType": "MCQ",
+  "maxMarks": 1,
+  "title": "Forces: A force of 10 N acts on a 2 kg object. Its acceleration is",
+  "text": "A force of 10 N acts on a 2 kg object. Its acceleration is",
+  "options": [
+   "A. 0.2 m/s²",
+   "B. 5 m/s²",
+   "C. 20 m/s²",
+   "D. 12 m/s²"
+  ],
+  "answer": "B",
+  "markScheme": "BP1 (1): B",
+  "explanation": "a = F/m = 5.",
+  "commandTerms": [
+   "Select"
+  ],
+  "criterion": "A",
+  "calculator": false,
+  "criteria": {
+   "A": 1
+  }
+ },
+ {
+  "id": "ISC-049",
+  "subject": "Integrated Sciences",
+  "topic": "Living systems",
+  "subtopic": "Cells",
+  "difficulty": "EASY",
+  "qType": "SHORT",
+  "maxMarks": 4,
+  "title": "Cells: State one function of each: (a) nucleus (b) mitochondria (c) chloropla",
+  "text": "State one function of each: (a) nucleus [1] (b) mitochondria [1] (c) chloroplast [1] (d) cell wall. [1]",
+  "answer": "see mark scheme",
+  "markScheme": "(a) BP1 (1): controls cell / holds DNA\n(b) BP1 (1): respiration\n(c) BP1 (1): photosynthesis\n(d) BP1 (1): support / shape",
+  "commandTerms": [
+   "State"
+  ],
+  "criterion": "A",
+  "calculator": false,
+  "criteria": {
+   "A": 4
+  }
+ },
+ {
+  "id": "ISC-050",
+  "subject": "Integrated Sciences",
+  "topic": "Living systems",
+  "subtopic": "Organisation",
+  "difficulty": "EASY",
+  "qType": "SHORT",
+  "maxMarks": 3,
+  "title": "Organisation: Arrange in order of size from smallest: organ, cell, tissue, organism.",
+  "text": "Arrange in order of size from smallest: organ, cell, tissue, organism. [3]",
+  "answer": "cell, tissue, organ, organism",
+  "markScheme": "BP1 (1): cell\nBP2 (1): tissue, organ\nBP3 (1): organism",
+  "commandTerms": [
+   "Arrange"
+  ],
+  "criterion": "A",
+  "calculator": false,
+  "criteria": {
+   "A": 3
+  }
+ },
+ {
+  "id": "ISC-051",
+  "subject": "Integrated Sciences",
+  "topic": "Living systems",
+  "subtopic": "Photosynthesis",
+  "difficulty": "MEDIUM",
+  "qType": "STRUCTURED",
+  "maxMarks": 4,
+  "title": "Photosynthesis: Describe the inputs and outputs of photosynthesis and explain why it i",
+  "text": "Describe the inputs and outputs of photosynthesis and explain why it is important to living things. [4]",
+  "answer": "see mark scheme",
+  "markScheme": "BP1 (1): inputs - carbon dioxide, water, light\nBP2 (1): outputs - glucose, oxygen\nBP3 (1): produces food for the food chain\nBP4 (1): produces oxygen for respiration",
+  "commandTerms": [
+   "Describe",
+   "Explain"
+  ],
+  "criterion": "A",
+  "calculator": false,
+  "criteria": {
+   "A": 4
+  }
+ },
+ {
+  "id": "ISC-052",
+  "subject": "Integrated Sciences",
+  "topic": "Living systems",
+  "subtopic": "Respiration",
+  "difficulty": "MEDIUM",
+  "qType": "STRUCTURED",
+  "maxMarks": 3,
+  "title": "Respiration: Write the word equation for aerobic respiration and state where it tak",
+  "text": "Write the word equation for aerobic respiration and state where it takes place. [3]",
+  "answer": "see mark scheme",
+  "markScheme": "BP1 (1): glucose + oxygen → carbon dioxide + water\nBP2 (1): energy released\nBP3 (1): in the mitochondria",
+  "commandTerms": [
+   "Write",
+   "State"
+  ],
+  "criterion": "A",
+  "calculator": false,
+  "criteria": {
+   "A": 3
+  }
+ },
+ {
+  "id": "ISC-053",
+  "subject": "Integrated Sciences",
+  "topic": "Living systems",
+  "subtopic": "Digestion",
+  "difficulty": "MEDIUM",
+  "qType": "STRUCTURED",
+  "maxMarks": 4,
+  "title": "Digestion: Describe the path of food through the human digestive system and name ",
+  "text": "Describe the path of food through the human digestive system and name where absorption mainly happens. [4]",
+  "answer": "small intestine",
+  "markScheme": "BP1 (1): mouth → oesophagus → stomach\nBP2 (1): small intestine\nBP3 (1): large intestine → rectum\nBP4 (1): absorption mainly in small intestine",
+  "commandTerms": [
+   "Describe",
+   "Name"
+  ],
+  "criterion": "A",
+  "calculator": false,
+  "criteria": {
+   "A": 4
+  }
+ },
+ {
+  "id": "ISC-054",
+  "subject": "Integrated Sciences",
+  "topic": "Living systems",
+  "subtopic": "Circulation",
+  "difficulty": "MEDIUM",
+  "qType": "STRUCTURED",
+  "maxMarks": 3,
+  "title": "Circulation: State the function of (a) red blood cells (b) white blood cells (c) th",
+  "text": "State the function of (a) red blood cells [1] (b) white blood cells [1] (c) the heart. [1]",
+  "answer": "see mark scheme",
+  "markScheme": "(a) BP1 (1): carry oxygen\n(b) BP1 (1): defend against disease\n(c) BP1 (1): pump blood",
+  "commandTerms": [
+   "State"
+  ],
+  "criterion": "A",
+  "calculator": false,
+  "criteria": {
+   "A": 3
+  }
+ },
+ {
+  "id": "ISC-055",
+  "subject": "Integrated Sciences",
+  "topic": "Living systems",
+  "subtopic": "Genetics",
+  "difficulty": "HARD",
+  "qType": "STRUCTURED",
+  "maxMarks": 4,
+  "title": "Genetics: In a cross between two heterozygous brown-eyed parents (Bb), brown is ",
+  "text": "In a cross between two heterozygous brown-eyed parents (Bb), brown is dominant. Calculate the probability of a blue-eyed child. [4]",
+  "answer": "1/4",
+  "markScheme": "BP1 (1): Punnett square\nBP2 (1): BB, Bb, Bb, bb\nBP3 (1): 1 in 4\nBP4 (1): 25%",
+  "commandTerms": [
+   "Calculate"
+  ],
+  "criterion": "A",
+  "calculator": false,
+  "criteria": {
+   "A": 4
+  }
+ },
+ {
+  "id": "ISC-056",
+  "subject": "Integrated Sciences",
+  "topic": "Living systems",
+  "subtopic": "Variation",
+  "difficulty": "MEDIUM",
+  "qType": "STRUCTURED",
+  "maxMarks": 3,
+  "title": "Variation: Explain why identical twins raised in different places may still diffe",
+  "text": "Explain why identical twins raised in different places may still differ. [3]",
+  "answer": "see mark scheme",
+  "markScheme": "BP1 (1): same genes\nBP2 (1): different environments (diet, exercise)\nBP3 (1): affect characteristics such as height/weight",
+  "commandTerms": [
+   "Explain"
+  ],
+  "criterion": "A",
+  "calculator": false,
+  "criteria": {
+   "A": 3
+  }
+ },
+ {
+  "id": "ISC-057",
+  "subject": "Integrated Sciences",
+  "topic": "Living systems",
+  "subtopic": "Microscopes",
+  "difficulty": "HARD",
+  "qType": "STRUCTURED",
+  "maxMarks": 4,
+  "title": "Microscopes: A cell is observed at ×400. The image is 8 mm wide. Calculate the real",
+  "text": "A cell is observed at ×400. The image is 8 mm wide. Calculate the real width in micrometres. [4]",
+  "answer": "20 μm",
+  "markScheme": "BP1 (1): 8 mm ÷ 400 = 0.02 mm\nBP2 (1): × 1000\nBP3 (1): 20 μm\nBP4 (1): units",
+  "commandTerms": [
+   "Calculate"
+  ],
+  "criterion": "A",
+  "calculator": false,
+  "criteria": {
+   "A": 4
+  }
+ },
+ {
+  "id": "ISC-058",
+  "subject": "Integrated Sciences",
+  "topic": "Living systems",
+  "subtopic": "Body systems",
+  "difficulty": "MEDIUM",
+  "qType": "STRUCTURED",
+  "maxMarks": 4,
+  "title": "Body systems: Explain how the respiratory and circulatory systems work together to s",
+  "text": "Explain how the respiratory and circulatory systems work together to supply muscles with oxygen. [4]",
+  "answer": "see mark scheme",
+  "markScheme": "BP1 (1): oxygen diffuses into blood in alveoli\nBP2 (1): carried by red blood cells\nBP3 (1): heart pumps blood to muscles\nBP4 (1): oxygen diffuses into muscle cells for respiration",
+  "commandTerms": [
+   "Explain"
+  ],
+  "criterion": "A",
+  "calculator": false,
+  "criteria": {
+   "A": 4
+  }
+ },
+ {
+  "id": "ISC-059",
+  "subject": "Integrated Sciences",
+  "topic": "Living systems",
+  "subtopic": "Cells",
+  "difficulty": "EASY",
+  "qType": "MCQ",
+  "maxMarks": 1,
+  "title": "Cells: Which organelle is the site of photosynthesis?",
+  "text": "Which organelle is the site of photosynthesis?",
+  "options": [
+   "A. nucleus",
+   "B. mitochondrion",
+   "C. chloroplast",
+   "D. vacuole"
+  ],
+  "answer": "C",
+  "markScheme": "BP1 (1): C",
+  "explanation": "Chloroplast.",
+  "commandTerms": [
+   "Select"
+  ],
+  "criterion": "A",
+  "calculator": false,
+  "criteria": {
+   "A": 1
+  }
+ },
+ {
+  "id": "ISC-060",
+  "subject": "Integrated Sciences",
+  "topic": "Ecosystems and the environment",
+  "subtopic": "Food webs",
+  "difficulty": "EASY",
+  "qType": "STRUCTURED",
+  "maxMarks": 4,
+  "title": "Food webs: In the food chain algae → shrimp → fish → heron, name the producer and",
+  "text": "In the food chain algae → shrimp → fish → heron, name the producer and the apex predator and predict what happens if shrimp die out. [4]",
+  "answer": "see mark scheme",
+  "markScheme": "BP1 (1): producer - algae\nBP2 (1): apex predator - heron\nBP3 (1): fish decrease (less food)\nBP4 (1): algae increase / heron decrease",
+  "commandTerms": [
+   "Name",
+   "Predict"
+  ],
+  "criterion": "A",
+  "calculator": false,
+  "criteria": {
+   "A": 4
+  }
+ },
+ {
+  "id": "ISC-061",
+  "subject": "Integrated Sciences",
+  "topic": "Ecosystems and the environment",
+  "subtopic": "Energy transfer",
+  "difficulty": "MEDIUM",
+  "qType": "STRUCTURED",
+  "maxMarks": 3,
+  "title": "Energy transfer: Only 10% of energy passes to the next trophic level. A producer stores",
+  "text": "Only 10% of energy passes to the next trophic level. A producer stores 50 000 kJ. Calculate the energy reaching the secondary consumer. [3]",
+  "answer": "500 kJ",
+  "markScheme": "BP1 (1): primary consumer 5000 kJ\nBP2 (1): secondary consumer 500 kJ\nBP3 (1): method for two steps",
+  "commandTerms": [
+   "Calculate"
+  ],
+  "criterion": "A",
+  "calculator": false,
+  "criteria": {
+   "A": 3
+  }
+ },
+ {
+  "id": "ISC-062",
+  "subject": "Integrated Sciences",
+  "topic": "Ecosystems and the environment",
+  "subtopic": "Sampling",
+  "difficulty": "MEDIUM",
+  "qType": "STRUCTURED",
+  "maxMarks": 4,
+  "title": "Sampling: Describe how to estimate the population of a plant species in a field ",
+  "text": "Describe how to estimate the population of a plant species in a field using quadrats. [4]",
+  "answer": "see mark scheme",
+  "markScheme": "BP1 (1): place quadrats randomly\nBP2 (1): count plants in each\nBP3 (1): calculate the mean per quadrat\nBP4 (1): multiply by total area ÷ quadrat area",
+  "commandTerms": [
+   "Describe"
+  ],
+  "criterion": "B",
+  "calculator": false,
+  "criteria": {
+   "B": 4
+  }
+ },
+ {
+  "id": "ISC-063",
+  "subject": "Integrated Sciences",
+  "topic": "Ecosystems and the environment",
+  "subtopic": "Climate change",
+  "difficulty": "MEDIUM",
+  "qType": "STRUCTURED",
+  "maxMarks": 4,
+  "title": "Climate change: Explain how burning fossil fuels contributes to climate change.",
+  "text": "Explain how burning fossil fuels contributes to climate change. [4]",
+  "answer": "see mark scheme",
+  "markScheme": "BP1 (1): releases carbon dioxide\nBP2 (1): CO₂ is a greenhouse gas\nBP3 (1): traps heat from the Earth\nBP4 (1): global temperatures rise",
+  "commandTerms": [
+   "Explain"
+  ],
+  "criterion": "A",
+  "calculator": false,
+  "criteria": {
+   "A": 4
+  }
+ },
+ {
+  "id": "ISC-064",
+  "subject": "Integrated Sciences",
+  "topic": "Ecosystems and the environment",
+  "subtopic": "Pollution",
+  "difficulty": "MEDIUM",
+  "qType": "STRUCTURED",
+  "maxMarks": 4,
+  "title": "Pollution: Describe how sewage or fertiliser can damage a river ecosystem.",
+  "text": "Describe how sewage or fertiliser can damage a river ecosystem. [4]",
+  "answer": "see mark scheme",
+  "markScheme": "BP1 (1): nutrients cause algae growth\nBP2 (1): blocks light\nBP3 (1): bacteria use oxygen as algae die\nBP4 (1): fish and other animals die",
+  "commandTerms": [
+   "Describe"
+  ],
+  "criterion": "A",
+  "calculator": false,
+  "criteria": {
+   "A": 4
+  }
+ },
+ {
+  "id": "ISC-065",
+  "subject": "Integrated Sciences",
+  "topic": "Ecosystems and the environment",
+  "subtopic": "Conservation",
+  "difficulty": "HARD",
+  "qType": "STRUCTURED",
+  "maxMarks": 5,
+  "title": "Conservation: Evaluate the creation of a protected nature reserve for an endangered ",
+  "text": "Evaluate the creation of a protected nature reserve for an endangered species. [5]",
+  "answer": "balanced",
+  "markScheme": "BP1 (1): protects habitat and breeding sites\nBP2 (1): allows population recovery\nBP3 (1): cost and land use\nBP4 (1): impact on local people\nBP5 (1): reasoned conclusion",
+  "commandTerms": [
+   "Evaluate"
+  ],
+  "criterion": "D",
+  "calculator": false,
+  "criteria": {
+   "D": 5
+  }
+ },
+ {
+  "id": "ISC-066",
+  "subject": "Integrated Sciences",
+  "topic": "Ecosystems and the environment",
+  "subtopic": "Recycling",
+  "difficulty": "EASY",
+  "qType": "SHORT",
+  "maxMarks": 3,
+  "title": "Recycling: State three benefits of recycling aluminium cans.",
+  "text": "State three benefits of recycling aluminium cans. [3]",
+  "answer": "see mark scheme",
+  "markScheme": "BP1 (1): saves energy\nBP2 (1): conserves raw materials\nBP3 (1): reduces landfill/pollution",
+  "commandTerms": [
+   "State"
+  ],
+  "criterion": "D",
+  "calculator": false,
+  "criteria": {
+   "D": 3
+  }
+ },
+ {
+  "id": "ISC-067",
+  "subject": "Integrated Sciences",
+  "topic": "Ecosystems and the environment",
+  "subtopic": "Interdependence",
+  "difficulty": "HARD",
+  "qType": "STRUCTURED",
+  "maxMarks": 4,
+  "title": "Interdependence: Explain why the loss of bees could affect both plants and animals.",
+  "text": "Explain why the loss of bees could affect both plants and animals. [4]",
+  "answer": "see mark scheme",
+  "markScheme": "BP1 (1): bees pollinate plants\nBP2 (1): fewer fruits and seeds\nBP3 (1): herbivores lose food\nBP4 (1): effects pass up the food chain",
+  "commandTerms": [
+   "Explain"
+  ],
+  "criterion": "A",
+  "calculator": false,
+  "criteria": {
+   "A": 4
+  }
+ },
+ {
+  "id": "ISC-068",
+  "subject": "Integrated Sciences",
+  "topic": "Ecosystems and the environment",
+  "subtopic": "Ecosystems",
+  "difficulty": "EASY",
+  "qType": "MCQ",
+  "maxMarks": 1,
+  "title": "Ecosystems: Which organisms break down dead material?",
+  "text": "Which organisms break down dead material?",
+  "options": [
+   "A. producers",
+   "B. consumers",
+   "C. decomposers",
+   "D. predators"
+  ],
+  "answer": "C",
+  "markScheme": "BP1 (1): C",
+  "explanation": "Decomposers.",
+  "commandTerms": [
+   "Select"
+  ],
+  "criterion": "A",
+  "calculator": false,
+  "criteria": {
+   "A": 1
+  }
+ },
+ {
+  "id": "ISC-069",
+  "subject": "Integrated Sciences",
+  "topic": "Earth and space",
+  "subtopic": "Seasons",
+  "difficulty": "EASY",
+  "qType": "STRUCTURED",
+  "maxMarks": 3,
+  "title": "Seasons: Explain why the Earth has seasons.",
+  "text": "Explain why the Earth has seasons. [3]",
+  "answer": "see mark scheme",
+  "markScheme": "BP1 (1): Earth's axis is tilted\nBP2 (1): hemisphere tilted towards the Sun receives more direct light\nBP3 (1): longer days and more heating in summer",
+  "commandTerms": [
+   "Explain"
+  ],
+  "criterion": "A",
+  "calculator": false,
+  "criteria": {
+   "A": 3
+  }
+ },
+ {
+  "id": "ISC-070",
+  "subject": "Integrated Sciences",
+  "topic": "Earth and space",
+  "subtopic": "Moon phases",
+  "difficulty": "MEDIUM",
+  "qType": "STRUCTURED",
+  "maxMarks": 3,
+  "title": "Moon phases: Describe why we see different phases of the Moon.",
+  "text": "Describe why we see different phases of the Moon. [3]",
+  "answer": "see mark scheme",
+  "markScheme": "BP1 (1): Moon orbits Earth about every 28 days\nBP2 (1): half of Moon always lit by the Sun\nBP3 (1): different amounts of the lit side face us",
+  "commandTerms": [
+   "Describe"
+  ],
+  "criterion": "A",
+  "calculator": false,
+  "criteria": {
+   "A": 3
+  }
+ },
+ {
+  "id": "ISC-071",
+  "subject": "Integrated Sciences",
+  "topic": "Earth and space",
+  "subtopic": "Solar system",
+  "difficulty": "EASY",
+  "qType": "SHORT",
+  "maxMarks": 3,
+  "title": "Solar system: List the four inner (rocky) planets in order from the Sun.",
+  "text": "List the four inner (rocky) planets in order from the Sun. [3]",
+  "answer": "Mercury, Venus, Earth, Mars",
+  "markScheme": "BP1 (1): Mercury, Venus\nBP2 (1): Earth\nBP3 (1): Mars",
+  "commandTerms": [
+   "List"
+  ],
+  "criterion": "A",
+  "calculator": false,
+  "criteria": {
+   "A": 3
+  }
+ },
+ {
+  "id": "ISC-072",
+  "subject": "Integrated Sciences",
+  "topic": "Earth and space",
+  "subtopic": "Rocks",
+  "difficulty": "MEDIUM",
+  "qType": "STRUCTURED",
+  "maxMarks": 4,
+  "title": "Rocks: Describe how igneous, sedimentary and metamorphic rocks form.",
+  "text": "Describe how igneous, sedimentary and metamorphic rocks form. [4]",
+  "answer": "see mark scheme",
+  "markScheme": "BP1 (1): igneous - cooling magma/lava\nBP2 (1): sedimentary - compaction/cementing of sediments\nBP3 (1): metamorphic - heat and pressure change rock\nBP4 (1): link to rock cycle",
+  "commandTerms": [
+   "Describe"
+  ],
+  "criterion": "A",
+  "calculator": false,
+  "criteria": {
+   "A": 4
+  }
+ },
+ {
+  "id": "ISC-073",
+  "subject": "Integrated Sciences",
+  "topic": "Earth and space",
+  "subtopic": "Plate tectonics",
+  "difficulty": "HARD",
+  "qType": "STRUCTURED",
+  "maxMarks": 4,
+  "title": "Plate tectonics: Explain how the movement of tectonic plates causes earthquakes and vol",
+  "text": "Explain how the movement of tectonic plates causes earthquakes and volcanoes. [4]",
+  "answer": "see mark scheme",
+  "markScheme": "BP1 (1): plates move slowly on the mantle\nBP2 (1): at boundaries plates collide or slide past\nBP3 (1): stress builds then releases as earthquakes\nBP4 (1): magma rises at subduction/divergent boundaries",
+  "commandTerms": [
+   "Explain"
+  ],
+  "criterion": "A",
+  "calculator": false,
+  "criteria": {
+   "A": 4
+  }
+ },
+ {
+  "id": "ISC-074",
+  "subject": "Integrated Sciences",
+  "topic": "Earth and space",
+  "subtopic": "Light-years",
+  "difficulty": "HARD",
+  "qType": "STRUCTURED",
+  "maxMarks": 3,
+  "title": "Light-years: A star is 4.3 light-years away. Explain what a light-year measures and",
+  "text": "A star is 4.3 light-years away. Explain what a light-year measures and why we see the star as it was in the past. [3]",
+  "answer": "see mark scheme",
+  "markScheme": "BP1 (1): distance light travels in one year\nBP2 (1): light takes 4.3 years to reach us\nBP3 (1): so we see it as it was 4.3 years ago",
+  "commandTerms": [
+   "Explain"
+  ],
+  "criterion": "A",
+  "calculator": false,
+  "criteria": {
+   "A": 3
+  }
+ },
+ {
+  "id": "ISC-075",
+  "subject": "Integrated Sciences",
+  "topic": "Earth and space",
+  "subtopic": "Weather",
+  "difficulty": "MEDIUM",
+  "qType": "STRUCTURED",
+  "maxMarks": 4,
+  "title": "Weather: Describe how rain forms in the water cycle.",
+  "text": "Describe how rain forms in the water cycle. [4]",
+  "answer": "see mark scheme",
+  "markScheme": "BP1 (1): evaporation from seas by the Sun\nBP2 (1): warm moist air rises and cools\nBP3 (1): condensation forms clouds\nBP4 (1): droplets grow and fall as precipitation",
+  "commandTerms": [
+   "Describe"
+  ],
+  "criterion": "A",
+  "calculator": false,
+  "criteria": {
+   "A": 4
+  }
+ },
+ {
+  "id": "ISC-076",
+  "subject": "Integrated Sciences",
+  "topic": "Earth and space",
+  "subtopic": "Gravity and orbits",
+  "difficulty": "MEDIUM",
+  "qType": "STRUCTURED",
+  "maxMarks": 3,
+  "title": "Gravity and orbits: Explain why planets farther from the Sun take longer to orbit it.",
+  "text": "Explain why planets farther from the Sun take longer to orbit it. [3]",
+  "answer": "see mark scheme",
+  "markScheme": "BP1 (1): longer orbit path\nBP2 (1): weaker gravitational pull so slower speed\nBP3 (1): so longer orbital period",
+  "commandTerms": [
+   "Explain"
+  ],
+  "criterion": "A",
+  "calculator": false,
+  "criteria": {
+   "A": 3
+  }
+ },
+ {
+  "id": "ISC-077",
+  "subject": "Integrated Sciences",
+  "topic": "Earth and space",
+  "subtopic": "Solar system",
+  "difficulty": "EASY",
+  "qType": "MCQ",
+  "maxMarks": 1,
+  "title": "Solar system: Which planet is known as the Red Planet?",
+  "text": "Which planet is known as the Red Planet?",
+  "options": [
+   "A. Venus",
+   "B. Mars",
+   "C. Jupiter",
+   "D. Mercury"
+  ],
+  "answer": "B",
+  "markScheme": "BP1 (1): B",
+  "explanation": "Mars.",
+  "commandTerms": [
+   "Select"
+  ],
+  "criterion": "A",
+  "calculator": false,
+  "criteria": {
+   "A": 1
+  }
+ },
+ {
+  "id": "ISC-078",
+  "subject": "Integrated Sciences",
+  "topic": "Waves, light and electricity",
+  "subtopic": "Wave equation",
+  "difficulty": "MEDIUM",
+  "qType": "STRUCTURED",
+  "maxMarks": 3,
+  "title": "Wave equation: A sound wave has frequency 440 Hz and wavelength 0.77 m. Calculate the",
+  "text": "A sound wave has frequency 440 Hz and wavelength 0.77 m. Calculate the speed. [3]",
+  "answer": "339 m/s",
+  "markScheme": "BP1 (1): v = fλ\nBP2 (1): 440 × 0.77\nBP3 (1): 338.8 ≈ 339 m/s",
+  "commandTerms": [
+   "Calculate"
+  ],
+  "criterion": "A",
+  "calculator": false,
+  "criteria": {
+   "A": 3
+  }
+ },
+ {
+  "id": "ISC-079",
+  "subject": "Integrated Sciences",
+  "topic": "Waves, light and electricity",
+  "subtopic": "Reflection and refraction",
+  "difficulty": "MEDIUM",
+  "qType": "STRUCTURED",
+  "maxMarks": 4,
+  "title": "Reflection and refraction: Describe what happens to light when it passes from air into glass at a",
+  "text": "Describe what happens to light when it passes from air into glass at an angle. [4]",
+  "answer": "see mark scheme",
+  "markScheme": "BP1 (1): it slows down\nBP2 (1): it bends towards the normal\nBP3 (1): speed and direction change\nBP4 (1): wavelength decreases, frequency same",
+  "commandTerms": [
+   "Describe"
+  ],
+  "criterion": "A",
+  "calculator": false,
+  "criteria": {
+   "A": 4
+  }
+ },
+ {
+  "id": "ISC-080",
+  "subject": "Integrated Sciences",
+  "topic": "Waves, light and electricity",
+  "subtopic": "Colour",
+  "difficulty": "EASY",
+  "qType": "STRUCTURED",
+  "maxMarks": 3,
+  "title": "Colour: Explain why a red shirt appears red in white light.",
+  "text": "Explain why a red shirt appears red in white light. [3]",
+  "answer": "see mark scheme",
+  "markScheme": "BP1 (1): white light contains all colours\nBP2 (1): red shirt reflects red light\nBP3 (1): absorbs other colours",
+  "commandTerms": [
+   "Explain"
+  ],
+  "criterion": "A",
+  "calculator": false,
+  "criteria": {
+   "A": 3
+  }
+ },
+ {
+  "id": "ISC-081",
+  "subject": "Integrated Sciences",
+  "topic": "Waves, light and electricity",
+  "subtopic": "Series circuits",
+  "difficulty": "MEDIUM",
+  "qType": "STRUCTURED",
+  "maxMarks": 4,
+  "title": "Series circuits: Two bulbs are in series with a 6 V battery and the current is 0.50 A. ",
+  "text": "Two bulbs are in series with a 6 V battery and the current is 0.50 A. Calculate the total resistance and the voltage across each bulb if identical. [4]",
+  "answer": "12 Ω; 3 V",
+  "markScheme": "BP1 (1): R = V/I = 6/0.50\nBP2 (1): 12 Ω\nBP3 (1): voltage shared equally\nBP4 (1): 3 V each",
+  "commandTerms": [
+   "Calculate"
+  ],
+  "criterion": "A",
+  "calculator": false,
+  "criteria": {
+   "A": 4
+  }
+ },
+ {
+  "id": "ISC-082",
+  "subject": "Integrated Sciences",
+  "topic": "Waves, light and electricity",
+  "subtopic": "Electrical safety",
+  "difficulty": "EASY",
+  "qType": "SHORT",
+  "maxMarks": 3,
+  "title": "Electrical safety: State two safety features in a household plug and the purpose of each.",
+  "text": "State two safety features in a household plug and the purpose of each. [3]",
+  "answer": "see mark scheme",
+  "markScheme": "BP1 (1): fuse - breaks circuit if current too high\nBP2 (1): earth wire - carries fault current to the ground\nBP3 (1): plastic casing insulates",
+  "commandTerms": [
+   "State"
+  ],
+  "criterion": "B",
+  "calculator": false,
+  "criteria": {
+   "B": 3
+  }
+ },
+ {
+  "id": "ISC-083",
+  "subject": "Integrated Sciences",
+  "topic": "Waves, light and electricity",
+  "subtopic": "Magnets",
+  "difficulty": "MEDIUM",
+  "qType": "STRUCTURED",
+  "maxMarks": 3,
+  "title": "Magnets: Describe how to make an electromagnet stronger.",
+  "text": "Describe how to make an electromagnet stronger. [3]",
+  "answer": "see mark scheme",
+  "markScheme": "BP1 (1): increase current\nBP2 (1): more turns of wire\nBP3 (1): add an iron core",
+  "commandTerms": [
+   "Describe"
+  ],
+  "criterion": "B",
+  "calculator": false,
+  "criteria": {
+   "B": 3
+  }
+ },
+ {
+  "id": "ISC-084",
+  "subject": "Integrated Sciences",
+  "topic": "Waves, light and electricity",
+  "subtopic": "Energy costs",
+  "difficulty": "HARD",
+  "qType": "STRUCTURED",
+  "maxMarks": 4,
+  "title": "Energy costs: A 1.2 kW hair dryer is used for 15 minutes each day for 30 days. Elect",
+  "text": "A 1.2 kW hair dryer is used for 15 minutes each day for 30 days. Electricity costs $0.20 per kWh. Calculate the cost. [4]",
+  "answer": "$1.80",
+  "markScheme": "BP1 (1): 1.2 × 0.25 = 0.30 kWh per day\nBP2 (1): × 30 = 9.0 kWh\nBP3 (1): × 0.20\nBP4 (1): $1.80",
+  "commandTerms": [
+   "Calculate"
+  ],
+  "criterion": "A",
+  "calculator": false,
+  "criteria": {
+   "A": 4
+  }
+ },
+ {
+  "id": "ISC-085",
+  "subject": "Integrated Sciences",
+  "topic": "Waves, light and electricity",
+  "subtopic": "Sound",
+  "difficulty": "MEDIUM",
+  "qType": "STRUCTURED",
+  "maxMarks": 3,
+  "title": "Sound: Explain how loudness and pitch relate to amplitude and frequency.",
+  "text": "Explain how loudness and pitch relate to amplitude and frequency. [3]",
+  "answer": "see mark scheme",
+  "markScheme": "BP1 (1): larger amplitude means louder sound\nBP2 (1): higher frequency means higher pitch\nBP3 (1): both can be seen on an oscilloscope trace",
+  "commandTerms": [
+   "Explain"
+  ],
+  "criterion": "A",
+  "calculator": false,
+  "criteria": {
+   "A": 3
+  }
+ },
+ {
+  "id": "ISC-086",
+  "subject": "Integrated Sciences",
+  "topic": "Waves, light and electricity",
+  "subtopic": "Circuits",
+  "difficulty": "EASY",
+  "qType": "MCQ",
+  "maxMarks": 1,
+  "title": "Circuits: Which component measures current?",
+  "text": "Which component measures current?",
+  "options": [
+   "A. voltmeter",
+   "B. ammeter",
+   "C. resistor",
+   "D. switch"
+  ],
+  "answer": "B",
+  "markScheme": "BP1 (1): B",
+  "explanation": "Ammeter, in series.",
+  "commandTerms": [
+   "Select"
+  ],
+  "criterion": "A",
+  "calculator": false,
+  "criteria": {
+   "A": 1
+  }
+ },
+ {
+  "id": "ISC-087",
+  "subject": "Integrated Sciences",
+  "topic": "Science, health and society",
+  "subtopic": "Vaccination",
+  "difficulty": "MEDIUM",
+  "qType": "STRUCTURED",
+  "maxMarks": 4,
+  "title": "Vaccination: Explain how vaccination protects a population from an infectious disea",
+  "text": "Explain how vaccination protects a population from an infectious disease. [4]",
+  "answer": "see mark scheme",
+  "markScheme": "BP1 (1): vaccine triggers antibody production\nBP2 (1): memory cells provide fast response\nBP3 (1): fewer people infected\nBP4 (1): herd immunity protects those unvaccinated",
+  "commandTerms": [
+   "Explain"
+  ],
+  "criterion": "A",
+  "calculator": false,
+  "criteria": {
+   "A": 4
+  }
+ },
+ {
+  "id": "ISC-088",
+  "subject": "Integrated Sciences",
+  "topic": "Science, health and society",
+  "subtopic": "Antibiotic resistance",
+  "difficulty": "HARD",
+  "qType": "STRUCTURED",
+  "maxMarks": 4,
+  "title": "Antibiotic resistance: Explain why doctors should not overprescribe antibiotics.",
+  "text": "Explain why doctors should not overprescribe antibiotics. [4]",
+  "answer": "see mark scheme",
+  "markScheme": "BP1 (1): bacteria mutate\nBP2 (1): resistant bacteria survive\nBP3 (1): reproduce and pass on resistance\nBP4 (1): antibiotics become ineffective",
+  "commandTerms": [
+   "Explain"
+  ],
+  "criterion": "D",
+  "calculator": false,
+  "criteria": {
+   "D": 4
+  }
+ },
+ {
+  "id": "ISC-089",
+  "subject": "Integrated Sciences",
+  "topic": "Science, health and society",
+  "subtopic": "Diet",
+  "difficulty": "EASY",
+  "qType": "SHORT",
+  "maxMarks": 3,
+  "title": "Diet: State the function of (a) protein (b) carbohydrates (c) vitamin C in t",
+  "text": "State the function of (a) protein [1] (b) carbohydrates [1] (c) vitamin C in the diet. [1]",
+  "answer": "see mark scheme",
+  "markScheme": "(a) BP1 (1): growth and repair\n(b) BP1 (1): energy\n(c) BP1 (1): healthy skin/prevents scurvy",
+  "commandTerms": [
+   "State"
+  ],
+  "criterion": "A",
+  "calculator": false,
+  "criteria": {
+   "A": 3
+  }
+ },
+ {
+  "id": "ISC-090",
+  "subject": "Integrated Sciences",
+  "topic": "Science, health and society",
+  "subtopic": "Technology",
+  "difficulty": "MEDIUM",
+  "qType": "STRUCTURED",
+  "maxMarks": 4,
+  "title": "Technology: Evaluate the use of smartphones in science education from both scienti",
+  "text": "Evaluate the use of smartphones in science education from both scientific and social perspectives. [4]",
+  "answer": "balanced",
+  "markScheme": "BP1 (1): access to data, sensors and apps\nBP2 (1): easy collaboration and research\nBP3 (1): distraction/screen-time concerns\nBP4 (1): reasoned judgement",
+  "commandTerms": [
+   "Evaluate"
+  ],
+  "criterion": "D",
+  "calculator": false,
+  "criteria": {
+   "D": 4
+  }
+ },
+ {
+  "id": "ISC-091",
+  "subject": "Integrated Sciences",
+  "topic": "Science, health and society",
+  "subtopic": "Water treatment",
+  "difficulty": "MEDIUM",
+  "qType": "STRUCTURED",
+  "maxMarks": 4,
+  "title": "Water treatment: Describe the stages of making river water safe to drink.",
+  "text": "Describe the stages of making river water safe to drink. [4]",
+  "answer": "see mark scheme",
+  "markScheme": "BP1 (1): screening removes large debris\nBP2 (1): sedimentation of particles\nBP3 (1): filtration through sand/gravel\nBP4 (1): chlorination kills microbes",
+  "commandTerms": [
+   "Describe"
+  ],
+  "criterion": "A",
+  "calculator": false,
+  "criteria": {
+   "A": 4
+  }
+ },
+ {
+  "id": "ISC-092",
+  "subject": "Integrated Sciences",
+  "topic": "Science, health and society",
+  "subtopic": "Sustainable development",
+  "difficulty": "HARD",
+  "qType": "STRUCTURED",
+  "maxMarks": 5,
+  "title": "Sustainable development: Evaluate whether electric cars are a sustainable alternative to petrol",
+  "text": "Evaluate whether electric cars are a sustainable alternative to petrol cars. [5]",
+  "answer": "balanced",
+  "markScheme": "BP1 (1): no exhaust emissions locally\nBP2 (1): electricity may come from fossil fuels\nBP3 (1): battery manufacturing/mining impact\nBP4 (1): lower running cost\nBP5 (1): reasoned conclusion",
+  "commandTerms": [
+   "Evaluate"
+  ],
+  "criterion": "D",
+  "calculator": false,
+  "criteria": {
+   "D": 5
+  }
+ },
+ {
+  "id": "ISC-093",
+  "subject": "Integrated Sciences",
+  "topic": "Science, health and society",
+  "subtopic": "Ethics",
+  "difficulty": "MEDIUM",
+  "qType": "STRUCTURED",
+  "maxMarks": 3,
+  "title": "Ethics: Give one benefit and one ethical concern of genetic engineering of cro",
+  "text": "Give one benefit and one ethical concern of genetic engineering of crops. [3]",
+  "answer": "see mark scheme",
+  "markScheme": "BP1 (1): benefit - higher yield / disease resistance\nBP2 (1): concern - effects on ecosystems / unknown health effects\nBP3 (1): linked to society or environment",
+  "commandTerms": [
+   "Give"
+  ],
+  "criterion": "D",
+  "calculator": false,
+  "criteria": {
+   "D": 3
+  }
+ },
+ {
+  "id": "ISC-094",
+  "subject": "Integrated Sciences",
+  "topic": "Science, health and society",
+  "subtopic": "Drugs and health",
+  "difficulty": "EASY",
+  "qType": "SHORT",
+  "maxMarks": 3,
+  "title": "Drugs and health: State three effects of smoking on health.",
+  "text": "State three effects of smoking on health. [3]",
+  "answer": "see mark scheme",
+  "markScheme": "BP1 (1): lung disease/cancer\nBP2 (1): heart disease\nBP3 (1): addiction (nicotine)",
+  "commandTerms": [
+   "State"
+  ],
+  "criterion": "A",
+  "calculator": false,
+  "criteria": {
+   "A": 3
+  }
+ },
+ {
+  "id": "ISC-095",
+  "subject": "Integrated Sciences",
+  "topic": "Science, health and society",
+  "subtopic": "Science communication",
+  "difficulty": "HARD",
+  "qType": "STRUCTURED",
+  "maxMarks": 4,
+  "title": "Science communication: A news report claims 'chocolate cures headaches' based on 5 people. Ev",
+  "text": "A news report claims 'chocolate cures headaches' based on 5 people. Evaluate the reliability of this claim. [4]",
+  "answer": "unreliable",
+  "markScheme": "BP1 (1): sample size too small\nBP2 (1): no control group\nBP3 (1): possible placebo effect / bias\nBP4 (1): needs repeated peer-reviewed trials",
+  "commandTerms": [
+   "Evaluate"
+  ],
+  "criterion": "D",
+  "calculator": false,
+  "criteria": {
+   "D": 4
+  }
+ },
+ {
+  "id": "ISC-096",
+  "subject": "Integrated Sciences",
+  "topic": "Scientific inquiry and measurement",
+  "subtopic": "Experimental design",
+  "difficulty": "HARD",
+  "qType": "STRUCTURED",
+  "maxMarks": 7,
+  "title": "Experimental design: Design an investigation to find how the temperature of water affects h",
+  "text": "Design an investigation to find how the temperature of water affects how quickly sugar dissolves. [7]",
+  "answer": "see mark scheme",
+  "markScheme": "BP1 (1): IV = water temperature (at least five values)\nBP2 (1): DV = time to dissolve\nBP3 (1): control mass of sugar\nBP4 (1): control volume of water and stirring\nBP5 (1): method for measuring temperature and time\nBP6 (1): repeat and calculate mean\nBP7 (1): safety - hot water handled carefully",
+  "commandTerms": [
+   "Design"
+  ],
+  "criterion": "B",
+  "calculator": false,
+  "criteria": {
+   "B": 7
+  }
+ },
+ {
+  "id": "ISC-097",
+  "subject": "Integrated Sciences",
+  "topic": "Matter and the particle model",
+  "subtopic": "Atomic structure",
+  "difficulty": "HARD",
+  "qType": "STRUCTURED",
+  "maxMarks": 4,
+  "title": "Atomic structure: Explain why atoms are electrically neutral and why ions are charged.",
+  "text": "Explain why atoms are electrically neutral and why ions are charged. [4]",
+  "answer": "see mark scheme",
+  "markScheme": "BP1 (1): atoms have equal protons and electrons\nBP2 (1): charges cancel\nBP3 (1): ions form when electrons are lost or gained\nBP4 (1): unequal numbers give a net charge",
+  "commandTerms": [
+   "Explain"
+  ],
+  "criterion": "A",
+  "calculator": false,
+  "criteria": {
+   "A": 4
+  }
+ },
+ {
+  "id": "ISC-098",
+  "subject": "Integrated Sciences",
+  "topic": "Chemical change",
+  "subtopic": "Extraction",
+  "difficulty": "HARD",
+  "qType": "STRUCTURED",
+  "maxMarks": 4,
+  "title": "Extraction: Explain why gold is found as the element in the Earth but iron is foun",
+  "text": "Explain why gold is found as the element in the Earth but iron is found as compounds. [4]",
+  "answer": "see mark scheme",
+  "markScheme": "BP1 (1): gold is unreactive\nBP2 (1): does not react with oxygen or water\nBP3 (1): iron reacts with oxygen forming oxides\nBP4 (1): iron must be extracted by reduction",
+  "commandTerms": [
+   "Explain"
+  ],
+  "criterion": "A",
+  "calculator": false,
+  "criteria": {
+   "A": 4
+  }
+ },
+ {
+  "id": "ISC-099",
+  "subject": "Integrated Sciences",
+  "topic": "Chemical change",
+  "subtopic": "Energy changes",
+  "difficulty": "MEDIUM",
+  "qType": "STRUCTURED",
+  "maxMarks": 4,
+  "title": "Energy changes: A reaction raises the temperature of a solution from 21°C to 34°C. Sta",
+  "text": "A reaction raises the temperature of a solution from 21°C to 34°C. State the type of reaction and give a practical use of such reactions. [4]",
+  "answer": "exothermic",
+  "markScheme": "BP1 (1): exothermic\nBP2 (1): energy released to surroundings\nBP3 (1): use - hand warmers / self-heating cans\nBP4 (1): temperature rise 13°C",
+  "commandTerms": [
+   "State",
+   "Give"
+  ],
+  "criterion": "A",
+  "calculator": false,
+  "criteria": {
+   "A": 4
+  }
+ },
+ {
+  "id": "ISC-100",
+  "subject": "Integrated Sciences",
+  "topic": "Energy",
+  "subtopic": "Work",
+  "difficulty": "HARD",
+  "qType": "STRUCTURED",
+  "maxMarks": 4,
+  "title": "Work: A student pushes a 20 kg box 6.0 m up a ramp to a height of 1.5 m usin",
+  "text": "A student pushes a 20 kg box 6.0 m up a ramp to a height of 1.5 m using a 80 N force (g = 10 N/kg). Calculate the work done by the student, the GPE gained and the efficiency. [4]",
+  "answer": "62.5%",
+  "markScheme": "BP1 (1): W = 80 × 6.0 = 480 J\nBP2 (1): GPE = 20 × 10 × 1.5 = 300 J\nBP3 (1): 300/480\nBP4 (1): 62.5%",
+  "commandTerms": [
+   "Calculate"
+  ],
+  "criterion": "A",
+  "calculator": false,
+  "criteria": {
+   "A": 4
+  }
+ },
+ {
+  "id": "ISC-101",
+  "subject": "Integrated Sciences",
+  "topic": "Forces and motion",
+  "subtopic": "Speed-time graphs",
+  "difficulty": "HARD",
+  "qType": "STRUCTURED",
+  "maxMarks": 5,
+  "title": "Speed-time graphs: A speed-time graph shows a car accelerating uniformly from 0 to 20 m/s",
+  "text": "A speed-time graph shows a car accelerating uniformly from 0 to 20 m/s in 10 s, cruising for 30 s, then decelerating to rest in 5 s. Calculate the total distance travelled. [5]",
+  "answer": "750 m",
+  "markScheme": "BP1 (1): stage 1 area = ½ × 10 × 20 = 100 m\nBP2 (1): stage 2 area = 20 × 30 = 600 m\nBP3 (1): stage 3 area = ½ × 5 × 20 = 50 m\nBP4 (1): sum\nBP5 (1): 750 m",
+  "commandTerms": [
+   "Calculate"
+  ],
+  "criterion": "C",
+  "calculator": false,
+  "criteria": {
+   "C": 5
+  }
+ },
+ {
+  "id": "ISC-102",
+  "subject": "Integrated Sciences",
+  "topic": "Living systems",
+  "subtopic": "Enzymes",
+  "difficulty": "HARD",
+  "qType": "STRUCTURED",
+  "maxMarks": 4,
+  "title": "Enzymes: Explain why the enzyme amylase works best at about 37°C and not at 80°",
+  "text": "Explain why the enzyme amylase works best at about 37°C and not at 80°C. [4]",
+  "answer": "see mark scheme",
+  "markScheme": "BP1 (1): optimum near body temperature\nBP2 (1): at 80°C the enzyme shape changes\nBP3 (1): active site no longer fits starch\nBP4 (1): denatured permanently",
+  "commandTerms": [
+   "Explain"
+  ],
+  "criterion": "A",
+  "calculator": false,
+  "criteria": {
+   "A": 4
+  }
+ },
+ {
+  "id": "ISC-103",
+  "subject": "Integrated Sciences",
+  "topic": "Living systems",
+  "subtopic": "Inheritance",
+  "difficulty": "MEDIUM",
+  "qType": "STRUCTURED",
+  "maxMarks": 4,
+  "title": "Inheritance: Explain the difference between dominant and recessive alleles using a ",
+  "text": "Explain the difference between dominant and recessive alleles using a monohybrid cross. [4]",
+  "answer": "see mark scheme",
+  "markScheme": "BP1 (1): dominant allele shown when present\nBP2 (1): recessive shown only when two copies\nBP3 (1): Bb has the dominant phenotype\nBP4 (1): bb has the recessive phenotype",
+  "commandTerms": [
+   "Explain"
+  ],
+  "criterion": "A",
+  "calculator": false,
+  "criteria": {
+   "A": 4
+  }
+ },
+ {
+  "id": "ISC-104",
+  "subject": "Integrated Sciences",
+  "topic": "Ecosystems and the environment",
+  "subtopic": "Data",
+  "difficulty": "HARD",
+  "qType": "STRUCTURED",
+  "maxMarks": 5,
+  "title": "Data: In a lake, the nitrate concentration rose from 2 mg/dm³ to 14 mg/dm³ o",
+  "text": "In a lake, the nitrate concentration rose from 2 mg/dm³ to 14 mg/dm³ over a year and fish numbers fell by 60%. Calculate the percentage increase in nitrate and explain the fish decline. [5]",
+  "answer": "600%",
+  "markScheme": "BP1 (1): increase 12 mg/dm³\nBP2 (1): 12/2 × 100 = 600%\nBP3 (1): algal bloom blocks light\nBP4 (1): decomposers use up oxygen\nBP5 (1): fish suffocate",
+  "commandTerms": [
+   "Calculate",
+   "Explain"
+  ],
+  "criterion": "A",
+  "calculator": false,
+  "criteria": {
+   "A": 5
+  }
+ },
+ {
+  "id": "ISC-105",
+  "subject": "Integrated Sciences",
+  "topic": "Earth and space",
+  "subtopic": "Resources",
+  "difficulty": "MEDIUM",
+  "qType": "STRUCTURED",
+  "maxMarks": 4,
+  "title": "Resources: Describe how fossil fuels formed and explain why they are non-renewabl",
+  "text": "Describe how fossil fuels formed and explain why they are non-renewable. [4]",
+  "answer": "see mark scheme",
+  "markScheme": "BP1 (1): dead organisms buried\nBP2 (1): heat and pressure over millions of years\nBP3 (1): form coal, oil and gas\nBP4 (1): used faster than formed",
+  "commandTerms": [
+   "Describe",
+   "Explain"
+  ],
+  "criterion": "A",
+  "calculator": false,
+  "criteria": {
+   "A": 4
+  }
+ },
+ {
+  "id": "ISC-106",
+  "subject": "Integrated Sciences",
+  "topic": "Waves, light and electricity",
+  "subtopic": "Resistance",
+  "difficulty": "HARD",
+  "qType": "STRUCTURED",
+  "maxMarks": 4,
+  "title": "Resistance: A wire has resistance 8 Ω. Predict and explain what happens to the res",
+  "text": "A wire has resistance 8 Ω. Predict and explain what happens to the resistance if its length is doubled and why. [4]",
+  "answer": "16 Ω",
+  "markScheme": "BP1 (1): resistance doubles to 16 Ω\nBP2 (1): electrons collide with more atoms\nBP3 (1): resistance is proportional to length\nBP4 (1): same cross-section/material",
+  "commandTerms": [
+   "Predict",
+   "Explain"
+  ],
+  "criterion": "A",
+  "calculator": false,
+  "criteria": {
+   "A": 4
+  }
+ },
+ {
+  "id": "ISC-107",
+  "subject": "Integrated Sciences",
+  "topic": "Science, health and society",
+  "subtopic": "Data interpretation",
+  "difficulty": "HARD",
+  "qType": "STRUCTURED",
+  "maxMarks": 5,
+  "title": "Data interpretation: A trial gives a new medicine to 200 patients; 150 improve. A placebo g",
+  "text": "A trial gives a new medicine to 200 patients; 150 improve. A placebo group of 200 has 60 improve. Calculate the percentage improving in each group and evaluate the evidence. [5]",
+  "answer": "75% and 30%",
+  "markScheme": "BP1 (1): medicine 150/200 = 75%\nBP2 (1): placebo 60/200 = 30%\nBP3 (1): difference suggests the medicine works\nBP4 (1): placebo group is control\nBP5 (1): larger/repeat trials increase confidence",
+  "commandTerms": [
+   "Calculate",
+   "Evaluate"
+  ],
+  "criterion": "D",
+  "calculator": false,
+  "criteria": {
+   "D": 5
+  }
+ },
+ {
+  "id": "ISC-108",
+  "subject": "Integrated Sciences",
+  "topic": "Matter and the particle model",
+  "subtopic": "Atoms",
+  "difficulty": "MEDIUM",
+  "qType": "MCQ",
+  "maxMarks": 1,
+  "title": "Atoms: An atom has 8 protons and 8 neutrons. What is its mass number?",
+  "text": "An atom has 8 protons and 8 neutrons. What is its mass number?",
+  "options": [
+   "A. 8",
+   "B. 16",
+   "C. 24",
+   "D. 0"
+  ],
+  "answer": "B",
+  "markScheme": "BP1 (1): B",
+  "explanation": "Mass number = protons + neutrons.",
+  "commandTerms": [
+   "Select"
+  ],
+  "criterion": "A",
+  "calculator": false,
+  "criteria": {
+   "A": 1
+  }
+ },
+ {
+  "id": "ISC-109",
+  "subject": "Integrated Sciences",
+  "topic": "Living systems",
+  "subtopic": "Cells",
+  "difficulty": "MEDIUM",
+  "qType": "MCQ",
+  "maxMarks": 1,
+  "title": "Cells: Which statement about osmosis is correct?",
+  "text": "Which statement about osmosis is correct?",
+  "options": [
+   "A. movement of solute from high to low",
+   "B. movement of water through a partially permeable membrane",
+   "C. movement requiring energy",
+   "D. movement of gases"
+  ],
+  "answer": "B",
+  "markScheme": "BP1 (1): B",
+  "explanation": "Osmosis is the diffusion of water across a partially permeable membrane.",
+  "commandTerms": [
+   "Select"
+  ],
+  "criterion": "A",
+  "calculator": false,
+  "criteria": {
+   "A": 1
+  }
+ },
+ {
+  "id": "ISC-110",
+  "subject": "Integrated Sciences",
+  "topic": "Energy",
+  "subtopic": "Conservation",
+  "difficulty": "MEDIUM",
+  "qType": "MCQ",
+  "maxMarks": 1,
+  "title": "Conservation: A ball falls and loses 6 J of gravitational energy. Ignoring air resis",
+  "text": "A ball falls and loses 6 J of gravitational energy. Ignoring air resistance, its kinetic energy gain is",
+  "options": [
+   "A. 3 J",
+   "B. 6 J",
+   "C. 12 J",
+   "D. 0 J"
+  ],
+  "answer": "B",
+  "markScheme": "BP1 (1): B",
+  "explanation": "Energy is conserved.",
+  "commandTerms": [
+   "Select"
+  ],
+  "criterion": "A",
+  "calculator": false,
+  "criteria": {
+   "A": 1
+  }
+ },
+ {
+  "id": "ISC-111",
+  "subject": "Integrated Sciences",
+  "topic": "Scientific inquiry and measurement",
+  "subtopic": "Plant growth data",
+  "difficulty": "MEDIUM",
+  "qType": "STRUCTURED",
+  "maxMarks": 7,
+  "title": "Analysing plant growth under coloured light",
+  "text": "Four seedlings were grown for two weeks under red, blue and white light. Heights (cm) are shown.\n\n| Seedling | Red | Blue | White |\n|---|---|---|---|\n| 1 | 12.1 | 14.3 | 16.0 |\n| 2 | 11.8 | 13.9 | 15.6 |\n| 3 | 12.5 | 14.6 | 16.3 |\n| 4 | 12.0 | 14.2 | 16.1 |\n\n(a) Calculate the mean height for each colour. [2]\n(b) Describe the trend in the data and state a conclusion. [2]\n(c) Evaluate the reliability and suggest two improvements. [3]",
+  "answer": "see mark scheme",
+  "markScheme": "(a) BP1 (2): red 12.10, blue 14.25, white 16.00\n(b) BP1 (1): white light gave the tallest plants and red the shortest\n(b) BP2 (1): light colour affects growth (data support)\n(c) BP1 (1): only four seedlings per colour\n(c) BP2 (1): use more plants and repeat the experiment\n(c) BP3 (1): control temperature, water and light intensity",
+  "commandTerms": [
+   "Analyse",
+   "Evaluate",
+   "Calculate"
+  ],
+  "criterion": "C",
+  "calculator": false,
+  "tags": [
+   "data-analysis",
+   "criterion-C"
+  ],
+  "criteria": {
+   "C": 7
+  }
+ },
+ {
+  "id": "ISC-112",
+  "subject": "Integrated Sciences",
+  "topic": "Forces and motion",
+  "subtopic": "Trolley data",
+  "difficulty": "MEDIUM",
+  "qType": "STRUCTURED",
+  "maxMarks": 8,
+  "title": "Analysing trolley times on ramps",
+  "text": "A trolley travels 1.0 m down two ramps. Times (s) for four runs are given.\n\n| Run | Steep ramp (s) | Shallow ramp (s) |\n|---|---|---|\n| 1 | 1.2 | 2.4 |\n| 2 | 1.1 | 2.5 |\n| 3 | 1.3 | 2.3 |\n| 4 | 2.0 | 2.4 |\n\n(a) Identify the anomalous result and calculate the mean time for each ramp, ignoring it. [3]\n(b) Calculate the average speed for each ramp. [2]\n(c) Write a conclusion about ramp angle and speed, and evaluate one source of error. [3]",
+  "answer": "see mark scheme",
+  "markScheme": "(a) BP1 (1): 2.0 s on the steep ramp\n(a) BP2 (1): steep mean = 1.20 s\n(a) BP3 (1): shallow mean = 2.40 s\n(b) BP1 (1): steep: 1.0/1.20 = 0.83 m/s\n(b) BP2 (1): shallow: 0.42 m/s\n(c) BP1 (1): steeper ramp gives a greater speed\n(c) BP2 (1): timing by hand has reaction-time error\n(c) BP3 (1): use light gates",
+  "commandTerms": [
+   "Analyse",
+   "Evaluate",
+   "Calculate"
+  ],
+  "criterion": "C",
+  "calculator": false,
+  "tags": [
+   "data-analysis",
+   "criterion-C"
+  ],
+  "criteria": {
+   "C": 8
+  }
+ },
+ {
+  "id": "ISC-113",
+  "subject": "Integrated Sciences",
+  "topic": "Chemical change",
+  "subtopic": "Dissolving data",
+  "difficulty": "MEDIUM",
+  "qType": "STRUCTURED",
+  "maxMarks": 7,
+  "title": "Analysing dissolving time data",
+  "text": "The time for a sugar cube to dissolve in water was measured at different temperatures.\n\n| Temperature (°C) | Time to dissolve (s) |\n|---|---|\n| 10 | 95 |\n| 20 | 62 |\n| 30 | 41 |\n| 40 | 28 |\n| 50 | 19 |\n\n(a) Describe the trend in the data and calculate the percentage decrease in time from 10°C to 50°C. [2]\n(b) Write a conclusion and explain it using particles. [2]\n(c) Evaluate the method and suggest two improvements. [3]",
+  "answer": "see mark scheme",
+  "markScheme": "(a) BP1 (1): time decreases as temperature increases\n(a) BP2 (1): (95 − 19)/95 × 100 = 80%\n(b) BP1 (1): higher temperature dissolves sugar faster\n(b) BP2 (1): particles move faster and collide more often with the sugar\n(c) BP1 (1): stirring was not controlled\n(c) BP2 (1): use the same size of cube\n(c) BP3 (1): repeat and calculate a mean",
+  "commandTerms": [
+   "Analyse",
+   "Evaluate",
+   "Calculate"
+  ],
+  "criterion": "C",
+  "calculator": false,
+  "tags": [
+   "data-analysis",
+   "criterion-C"
+  ],
+  "criteria": {
+   "C": 7
+  }
+ },
+ {
+  "id": "ISC-114",
+  "subject": "Integrated Sciences",
+  "topic": "Science, health and society",
+  "subtopic": "Reaction time data",
+  "difficulty": "HARD",
+  "qType": "STRUCTURED",
+  "maxMarks": 7,
+  "title": "Analysing reaction times and drawing conclusions",
+  "text": "A class measures reaction times (s) of a student after drinking water and after drinking a caffeine drink.\n\n| Drink | Run 1 | Run 2 | Run 3 | Run 4 |\n|---|---|---|---|---|\n| Water | 0.22 | 0.24 | 0.21 | 0.23 |\n| Caffeine drink | 0.19 | 0.2 | 0.18 | 0.21 |\n\n(a) Calculate the mean reaction time for each drink. [2]\n(b) Write a conclusion from the data and state whether it is reliable. [2]\n(c) Evaluate the ethical and health implications of testing caffeine on students and discuss the impact of the findings on society. [3]",
+  "answer": "see mark scheme",
+  "markScheme": "(a) BP1 (2): water 0.225 s, caffeine 0.195 s\n(b) BP1 (1): caffeine appears to shorten reaction time slightly\n(b) BP2 (1): one student only, so not reliable\n(c) BP1 (1): need informed consent and parental permission\n(c) BP2 (1): caffeine has health risks for young people\n(c) BP3 (1): findings may influence driver safety or sports rules",
+  "commandTerms": [
+   "Analyse",
+   "Evaluate",
+   "Calculate"
+  ],
+  "criterion": "C",
+  "calculator": false,
+  "tags": [
+   "data-analysis",
+   "criterion-C"
+  ],
+  "criteria": {
+   "C": 4,
+   "D": 3
+  }
+ },
+ {
+  "id": "ISC-115",
+  "subject": "Integrated Sciences",
+  "topic": "Living systems",
+  "subtopic": "Magnification",
+  "difficulty": "EASY",
+  "qType": "SHORT",
+  "maxMarks": 2,
+  "title": "Magnification: A cell appears 17 mm long in a micrograph with magnification ×400. Cal",
+  "text": "A cell appears 17 mm long in a micrograph with magnification ×400. Calculate its real length in mm, to 3 s.f. [2]",
+  "answer": "0.0425 mm",
+  "markScheme": "BP1 (1): real size = image size ÷ magnification\nBP2 (1): 17 ÷ 400 = 0.0425 mm",
+  "commandTerms": [
+   "Calculate"
+  ],
+  "calculator": true,
+  "criteria": {
+   "A": 2
+  },
+  "criterion": "A"
+ },
+ {
+  "id": "ISC-116",
+  "subject": "Integrated Sciences",
+  "topic": "Living systems",
+  "subtopic": "Osmosis: percentage change in mass",
+  "difficulty": "EASY",
+  "qType": "STRUCTURED",
+  "maxMarks": 3,
+  "title": "Osmosis: percentage change in mass: A potato cylinder has mass 37 g before and 34.04 g after 40 minutes in",
+  "text": "A potato cylinder has mass 37 g before and 34.04 g after 40 minutes in a sugar solution.\n(a) Calculate the percentage change in mass, to 3 s.f. [2]\n(b) State whether water entered or left the cells. [1]",
+  "answer": "(a) -8.00% (b) left",
+  "markScheme": "(a) BP1 (1): change ÷ original × 100 = (34.04 − 37) ÷ 37 × 100\nBP2 (1): -8.00%\n(b) BP1 (1): Water left the cells by osmosis (mass decreased)",
+  "commandTerms": [
+   "Calculate",
+   "State"
+  ],
+  "calculator": true,
+  "criteria": {
+   "A": 1,
+   "C": 2
+  },
+  "criterion": "C"
+ },
+ {
+  "id": "ISC-117",
+  "subject": "Integrated Sciences",
+  "topic": "Living systems",
+  "subtopic": "Surface area to volume ratio",
+  "difficulty": "EASY",
+  "qType": "STRUCTURED",
+  "maxMarks": 3,
+  "title": "Surface area to volume ratio: A cube-shaped cell has sides of 4 µm. Calculate its surface area : vol",
+  "text": "A cube-shaped cell has sides of 4 µm. Calculate its surface area : volume ratio, and explain why large cells exchange substances less efficiently. [3]",
+  "answer": "3/2 : 1",
+  "markScheme": "BP1 (1): SA = 6 × 4² = 96 µm²; V = 4³ = 64 µm³\nBP2 (1): ratio = 3/2 : 1\nBP3 (1): as size increases volume grows faster than surface area, so the ratio falls and diffusion distance increases",
+  "commandTerms": [
+   "Calculate",
+   "Explain"
+  ],
+  "calculator": false,
+  "criteria": {
+   "A": 3
+  },
+  "criterion": "A"
+ },
+ {
+  "id": "ISC-118",
+  "subject": "Integrated Sciences",
+  "topic": "Living systems",
+  "subtopic": "Monohybrid cross probability",
+  "difficulty": "EASY",
+  "qType": "STRUCTURED",
+  "maxMarks": 3,
+  "title": "Monohybrid cross probability: Two heterozygous (Tt) parents have 20 offspring. Tallness (T) is domin",
+  "text": "Two heterozygous (Tt) parents have 20 offspring. Tallness (T) is dominant.\n(a) State the probability an offspring is tall. [1]\n(b) Estimate how many offspring will be short (tt). [2]",
+  "answer": "(a) 3/4 (b) 5",
+  "markScheme": "(a) BP1 (1): 3/4 (75%)\n(b) BP1 (1): probability of tt = 1/4\nBP2 (1): 20 × 1/4 = 5",
+  "commandTerms": [
+   "State",
+   "Estimate"
+  ],
+  "calculator": false,
+  "criteria": {
+   "A": 3
+  },
+  "criterion": "A"
+ },
+ {
+  "id": "ISC-119",
+  "subject": "Integrated Sciences",
+  "topic": "Ecosystems and the environment",
+  "subtopic": "Mark-recapture estimate",
+  "difficulty": "EASY",
+  "qType": "STRUCTURED",
+  "maxMarks": 3,
+  "title": "Mark-recapture estimate: 16 animals are caught, marked and released. In a second sample of 41 a",
+  "text": "16 animals are caught, marked and released. In a second sample of 41 animals, 10 are marked. Estimate the population size using (first sample × second sample) ÷ marked in second sample. [3]",
+  "answer": "≈ 65.6",
+  "markScheme": "BP1 (1): 16 × 41 = 656\nBP2 (1): ÷ 10\nBP3 (1): about 65.6",
+  "commandTerms": [
+   "Estimate"
+  ],
+  "calculator": true,
+  "criteria": {
+   "A": 3
+  },
+  "criterion": "A"
+ },
+ {
+  "id": "ISC-120",
+  "subject": "Integrated Sciences",
+  "topic": "Ecosystems and the environment",
+  "subtopic": "Energy transfer between trophic levels",
+  "difficulty": "EASY",
+  "qType": "STRUCTURED",
+  "maxMarks": 3,
+  "title": "Energy transfer between trophic levels: A producer level holds 8000 kJ of energy. 8% is transferred to the pri",
+  "text": "A producer level holds 8000 kJ of energy. 8% is transferred to the primary consumers. Calculate the energy in the primary consumers and suggest two reasons the rest is not transferred. [3]",
+  "answer": "640 kJ",
+  "markScheme": "BP1 (1): 8000 × 8/100 = 640 kJ\nBP2 (1): lost as heat in respiration\nBP3 (1): not eaten / egested as waste / used in movement",
+  "commandTerms": [
+   "Calculate",
+   "Suggest"
+  ],
+  "calculator": false,
+  "criteria": {
+   "C": 3
+  },
+  "criterion": "C"
+ },
+ {
+  "id": "ISC-121",
+  "subject": "Integrated Sciences",
+  "topic": "Living systems",
+  "subtopic": "Heart rate and exercise",
+  "difficulty": "EASY",
+  "qType": "STRUCTURED",
+  "maxMarks": 3,
+  "title": "Heart rate and exercise: Resting heart rate is 62 beats/min and after exercise it is 105 beats/",
+  "text": "Resting heart rate is 62 beats/min and after exercise it is 105 beats/min.\n(a) Calculate the percentage increase, to 3 s.f. [2]\n(b) Explain why heart rate rises during exercise. [1]",
+  "answer": "(a) 69.4% (b) more O₂ and glucose needed",
+  "markScheme": "(a) BP1 (1): (105 − 62) ÷ 62 × 100\nBP2 (1): 69.4%\n(b) BP1 (1): muscles respire faster and need more oxygen and glucose delivered / carbon dioxide removed",
+  "commandTerms": [
+   "Calculate",
+   "Explain"
+  ],
+  "calculator": true,
+  "criteria": {
+   "A": 3
+  },
+  "criterion": "A"
+ },
+ {
+  "id": "ISC-122",
+  "subject": "Integrated Sciences",
+  "topic": "Scientific inquiry and measurement",
+  "subtopic": "Rate of reaction from data",
+  "difficulty": "EASY",
+  "qType": "STRUCTURED",
+  "maxMarks": 3,
+  "title": "Rate of reaction from data: An enzyme releases 96 cm³ of gas in 120 s. Repeated volumes were 25, 7",
+  "text": "An enzyme releases 96 cm³ of gas in 120 s. Repeated volumes were 25, 7, 15, 25, 24 cm³ in separate trials.\nCalculate the mean volume, to 3 s.f., and state one way to improve reliability. [3]",
+  "answer": "19.2 cm³",
+  "markScheme": "BP1 (1): sum = 96\nBP2 (1): mean = 19.2 cm³\nBP3 (1): repeat more trials / control temperature and pH",
+  "commandTerms": [
+   "Calculate",
+   "State"
+  ],
+  "calculator": true,
+  "tags": [
+   "criterion-C"
+  ],
+  "criteria": {
+   "C": 3
+  },
+  "criterion": "C"
+ },
+ {
+  "id": "ISC-835",
+  "subject": "Integrated Sciences",
+  "topic": "Forces and motion",
+  "subtopic": "Speed",
+  "difficulty": "EASY",
+  "qType": "SHORT",
+  "maxMarks": 2,
+  "title": "Speed: A cyclist travels 208 m in 30 s. Calculate her average speed in m/s, t",
+  "text": "A cyclist travels 208 m in 30 s. Calculate her average speed in m/s, to 3 s.f. [2]",
+  "answer": "6.93 m/s",
+  "markScheme": "BP1 (1): speed = distance ÷ time = 208 ÷ 30\nBP2 (1): 6.93 m/s",
+  "commandTerms": [
+   "Calculate"
+  ],
+  "calculator": true,
+  "criteria": {
+   "A": 2
+  },
+  "criterion": "A"
+ },
+ {
+  "id": "ISC-836",
+  "subject": "Integrated Sciences",
+  "topic": "Forces and motion",
+  "subtopic": "Newton's second law",
+  "difficulty": "EASY",
+  "qType": "SHORT",
+  "maxMarks": 2,
+  "title": "Newton's second law: A force acts on a 90 kg trolley and gives it an acceleration of 7 m/s²",
+  "text": "A force acts on a 90 kg trolley and gives it an acceleration of 7 m/s². Calculate the resultant force. [2]",
+  "answer": "630 N",
+  "markScheme": "BP1 (1): F = ma = 90 × 7\nBP2 (1): 630 N",
+  "commandTerms": [
+   "Calculate"
+  ],
+  "calculator": false,
+  "criteria": {
+   "A": 2
+  },
+  "criterion": "A"
+ },
+ {
+  "id": "ISC-837",
+  "subject": "Integrated Sciences",
+  "topic": "Forces and motion",
+  "subtopic": "Acceleration",
+  "difficulty": "EASY",
+  "qType": "STRUCTURED",
+  "maxMarks": 3,
+  "title": "Acceleration: A car starts at 10 m/s and accelerates uniformly at 3 m/s² for 9 s.",
+  "text": "A car starts at 10 m/s and accelerates uniformly at 3 m/s² for 9 s.\n(a) Calculate its final speed. [2]\n(b) Calculate the distance it travels in this time. [1]",
+  "answer": "(a) 37 m/s (b) 211.5 m",
+  "markScheme": "(a) BP1 (1): v = u + at = 10 + 3×9\nBP2 (1): 37 m/s\n(b) BP1 (1): s = ut + ½at² = 211.5 m",
+  "commandTerms": [
+   "Calculate"
+  ],
+  "calculator": false,
+  "criteria": {
+   "A": 3
+  },
+  "criterion": "A"
+ },
+ {
+  "id": "ISC-838",
+  "subject": "Integrated Sciences",
+  "topic": "Energy",
+  "subtopic": "Kinetic energy",
+  "difficulty": "EASY",
+  "qType": "SHORT",
+  "maxMarks": 3,
+  "title": "Kinetic energy: A 29 kg object moves at 17 m/s. Calculate its kinetic energy.",
+  "text": "A 29 kg object moves at 17 m/s. Calculate its kinetic energy. [3]",
+  "answer": "4190.5 J",
+  "markScheme": "BP1 (1): KE = ½mv²\nBP2 (1): ½ × 29 × 17²\nBP3 (1): 4190.5 J",
+  "commandTerms": [
+   "Calculate"
+  ],
+  "calculator": false,
+  "criteria": {
+   "A": 3
+  },
+  "criterion": "A"
+ },
+ {
+  "id": "ISC-839",
+  "subject": "Integrated Sciences",
+  "topic": "Energy",
+  "subtopic": "Gravitational potential energy",
+  "difficulty": "EASY",
+  "qType": "SHORT",
+  "maxMarks": 3,
+  "title": "Gravitational potential energy: Calculate the gain in gravitational potential energy when a 29 kg mass",
+  "text": "Calculate the gain in gravitational potential energy when a 29 kg mass is lifted 53 m. (g = 10 N/kg) [3]",
+  "answer": "15370 J",
+  "markScheme": "BP1 (1): GPE = mgh\nBP2 (1): 29 × 10 × 53\nBP3 (1): 15370 J",
+  "commandTerms": [
+   "Calculate"
+  ],
+  "calculator": false,
+  "criteria": {
+   "A": 3
+  },
+  "criterion": "A"
+ },
+ {
+  "id": "ISC-840",
+  "subject": "Integrated Sciences",
+  "topic": "Energy",
+  "subtopic": "Power",
+  "difficulty": "EASY",
+  "qType": "SHORT",
+  "maxMarks": 2,
+  "title": "Power: A motor transfers 6700 J of energy in 13 s. Calculate its power.",
+  "text": "A motor transfers 6700 J of energy in 13 s. Calculate its power. [2]",
+  "answer": "515 W",
+  "markScheme": "BP1 (1): P = E ÷ t\nBP2 (1): 515 W",
+  "commandTerms": [
+   "Calculate"
+  ],
+  "calculator": true,
+  "criteria": {
+   "A": 2
+  },
+  "criterion": "A"
+ },
+ {
+  "id": "ISC-841",
+  "subject": "Integrated Sciences",
+  "topic": "Waves, light and electricity",
+  "subtopic": "Ohm's law",
+  "difficulty": "EASY",
+  "qType": "STRUCTURED",
+  "maxMarks": 3,
+  "title": "Ohm's law: A 19 V supply is connected across a 35 Ω resistor. Calculate (a) the c",
+  "text": "A 19 V supply is connected across a 35 Ω resistor. Calculate (a) the current [2] and (b) the power dissipated [1], both to 3 s.f.",
+  "answer": "(a) 0.543 A (b) 10.3 W",
+  "markScheme": "(a) BP1 (1): I = V ÷ R = 19 ÷ 35\nBP2 (1): 0.543 A\n(b) BP1 (1): P = VI = 10.3 W",
+  "commandTerms": [
+   "Calculate"
+  ],
+  "calculator": true,
+  "criteria": {
+   "A": 3
+  },
+  "criterion": "A"
+ },
+ {
+  "id": "ISC-842",
+  "subject": "Integrated Sciences",
+  "topic": "Waves, light and electricity",
+  "subtopic": "Wave equation",
+  "difficulty": "EASY",
+  "qType": "SHORT",
+  "maxMarks": 2,
+  "title": "Wave equation: A wave has frequency 122 Hz and wavelength 0.5 m. Calculate its speed.",
+  "text": "A wave has frequency 122 Hz and wavelength 0.5 m. Calculate its speed. [2]",
+  "answer": "61 m/s",
+  "markScheme": "BP1 (1): v = fλ\nBP2 (1): 61 m/s",
+  "commandTerms": [
+   "Calculate"
+  ],
+  "calculator": false,
+  "criteria": {
+   "A": 2
+  },
+  "criterion": "A"
+ },
+ {
+  "id": "ISC-843",
+  "subject": "Integrated Sciences",
+  "topic": "Energy",
+  "subtopic": "Specific heat capacity",
+  "difficulty": "EASY",
+  "qType": "SHORT",
+  "maxMarks": 3,
+  "title": "Specific heat capacity: How much energy is needed to raise the temperature of 1 kg of water by",
+  "text": "How much energy is needed to raise the temperature of 1 kg of water by 57°C? (specific heat capacity of water = 4200 J/kg°C) [3]",
+  "answer": "239400 J",
+  "markScheme": "BP1 (1): Q = mcΔθ\nBP2 (1): 1 × 4200 × 57\nBP3 (1): 239400 J",
+  "commandTerms": [
+   "Calculate"
+  ],
+  "calculator": false,
+  "criteria": {
+   "A": 3
+  },
+  "criterion": "A"
+ },
+ {
+  "id": "ISC-844",
+  "subject": "Integrated Sciences",
+  "topic": "Forces and motion",
+  "subtopic": "Density",
+  "difficulty": "EASY",
+  "qType": "SHORT",
+  "maxMarks": 2,
+  "title": "Density: A block has mass 649 g and volume 50 cm³. Calculate its density in g/c",
+  "text": "A block has mass 649 g and volume 50 cm³. Calculate its density in g/cm³. [2]",
+  "answer": "13.0 g/cm³",
+  "markScheme": "BP1 (1): density = mass ÷ volume\nBP2 (1): 13.0 g/cm³",
+  "commandTerms": [
+   "Calculate"
+  ],
+  "calculator": true,
+  "criteria": {
+   "A": 2
+  },
+  "criterion": "A"
+ },
+ {
+  "id": "ISC-845",
+  "subject": "Integrated Sciences",
+  "topic": "Forces and motion",
+  "subtopic": "Pressure",
+  "difficulty": "EASY",
+  "qType": "SHORT",
+  "maxMarks": 2,
+  "title": "Pressure: A force of 90 N acts on an area of 0.5 m². Calculate the pressure.",
+  "text": "A force of 90 N acts on an area of 0.5 m². Calculate the pressure. [2]",
+  "answer": "180 Pa",
+  "markScheme": "BP1 (1): p = F ÷ A\nBP2 (1): 180 Pa",
+  "commandTerms": [
+   "Calculate"
+  ],
+  "calculator": true,
+  "criteria": {
+   "A": 2
+  },
+  "criterion": "A"
+ },
+ {
+  "id": "ISC-846",
+  "subject": "Integrated Sciences",
+  "topic": "Energy",
+  "subtopic": "Efficiency",
+  "difficulty": "EASY",
+  "qType": "STRUCTURED",
+  "maxMarks": 3,
+  "title": "Efficiency: A machine receives 388 J and transfers 190 J usefully. Calculate its e",
+  "text": "A machine receives 388 J and transfers 190 J usefully. Calculate its efficiency as a percentage and state the wasted energy. [3]",
+  "answer": "49.0%; 198 J wasted",
+  "markScheme": "BP1 (1): efficiency = useful ÷ total × 100\nBP2 (1): 49.0%\nBP3 (1): wasted = 198 J",
+  "commandTerms": [
+   "Calculate",
+   "State"
+  ],
+  "calculator": true,
+  "criteria": {
+   "A": 3
+  },
+  "criterion": "A"
+ },
+ {
+  "id": "ISC-1375",
+  "subject": "Integrated Sciences",
+  "topic": "Chemical change",
+  "subtopic": "Relative formula mass",
+  "difficulty": "EASY",
+  "qType": "SHORT",
+  "maxMarks": 2,
+  "title": "Relative formula mass: Calculate the relative formula mass (Mr) of H₂SO₄. (Ar: H = 1, S = 32,",
+  "text": "Calculate the relative formula mass (Mr) of H₂SO₄. (Ar: H = 1, S = 32, O = 16) [2]",
+  "answer": "98",
+  "markScheme": "BP1 (1): sum of Ar × number of each atom\nBP2 (1): Mr = 98",
+  "commandTerms": [
+   "Calculate"
+  ],
+  "calculator": false,
+  "criteria": {
+   "A": 2
+  },
+  "criterion": "A"
+ },
+ {
+  "id": "ISC-1376",
+  "subject": "Integrated Sciences",
+  "topic": "Chemical change",
+  "subtopic": "Moles from mass",
+  "difficulty": "EASY",
+  "qType": "SHORT",
+  "maxMarks": 3,
+  "title": "Moles from mass: Calculate the number of moles in 155 g of H₂SO₄. (Ar: H = 1, S = 32, O",
+  "text": "Calculate the number of moles in 155 g of H₂SO₄. (Ar: H = 1, S = 32, O = 16) [3]",
+  "answer": "1.58 mol",
+  "markScheme": "BP1 (1): Mr = 98\nBP2 (1): moles = mass ÷ Mr\nBP3 (1): 155 ÷ 98 = 1.58 mol",
+  "commandTerms": [
+   "Calculate"
+  ],
+  "calculator": true,
+  "criteria": {
+   "A": 3
+  },
+  "criterion": "A"
+ },
+ {
+  "id": "ISC-1377",
+  "subject": "Integrated Sciences",
+  "topic": "Chemical change",
+  "subtopic": "Concentration and moles",
+  "difficulty": "EASY",
+  "qType": "SHORT",
+  "maxMarks": 3,
+  "title": "Concentration and moles: A solution has concentration 0.5 mol/dm³. Calculate the moles of solut",
+  "text": "A solution has concentration 0.5 mol/dm³. Calculate the moles of solute in 250 cm³ of this solution. [3]",
+  "answer": "0.125 mol",
+  "markScheme": "BP1 (1): convert volume: 250/1000 dm³\nBP2 (1): moles = concentration × volume\nBP3 (1): 0.125 mol",
+  "commandTerms": [
+   "Calculate"
+  ],
+  "calculator": true,
+  "criteria": {
+   "A": 3
+  },
+  "criterion": "A"
+ },
+ {
+  "id": "ISC-1378",
+  "subject": "Integrated Sciences",
+  "topic": "Chemical change",
+  "subtopic": "Reacting masses",
+  "difficulty": "EASY",
+  "qType": "STRUCTURED",
+  "maxMarks": 4,
+  "title": "Reacting masses: Calcium carbonate decomposes on heating: CaCO₃ → CaO + CO₂. (Ar: Ca = ",
+  "text": "Calcium carbonate decomposes on heating: CaCO₃ → CaO + CO₂. (Ar: Ca = 40, C = 12, O = 16)\nCalculate the mass of calcium oxide formed when 180 g of calcium carbonate decomposes completely. [4]",
+  "answer": "100.8 g",
+  "markScheme": "BP1 (1): Mr CaCO₃ = 100, Mr CaO = 56\nBP2 (1): moles CaCO₃ = 180/100 = 1.8\nBP3 (1): 1 : 1 ratio so moles CaO equal\nBP4 (1): mass = 1.8 × 56 = 100.8 g",
+  "commandTerms": [
+   "Calculate"
+  ],
+  "calculator": false,
+  "criteria": {
+   "A": 4
+  },
+  "criterion": "A"
+ },
+ {
+  "id": "ISC-1379",
+  "subject": "Integrated Sciences",
+  "topic": "Chemical change",
+  "subtopic": "Percentage composition",
+  "difficulty": "EASY",
+  "qType": "SHORT",
+  "maxMarks": 3,
+  "title": "Percentage composition: Calculate the percentage by mass of H in H₂SO₄. (Ar: H = 1, S = 32, O ",
+  "text": "Calculate the percentage by mass of H in H₂SO₄. (Ar: H = 1, S = 32, O = 16) [3]",
+  "answer": "2.04%",
+  "markScheme": "BP1 (1): Mr = 98\nBP2 (1): 1 × 2 ÷ 98 × 100\nBP3 (1): 2.04%",
+  "commandTerms": [
+   "Calculate"
+  ],
+  "calculator": true,
+  "criteria": {
+   "A": 3
+  },
+  "criterion": "A"
+ },
+ {
+  "id": "ISC-1380",
+  "subject": "Integrated Sciences",
+  "topic": "Chemical change",
+  "subtopic": "Gas volumes",
+  "difficulty": "EASY",
+  "qType": "SHORT",
+  "maxMarks": 2,
+  "title": "Gas volumes: At room temperature and pressure 1 mol of gas occupies 24 dm³. Calcula",
+  "text": "At room temperature and pressure 1 mol of gas occupies 24 dm³. Calculate the volume of 2 mol of gas. [2]",
+  "answer": "48 dm³",
+  "markScheme": "BP1 (1): volume = moles × 24\nBP2 (1): 48 dm³",
+  "commandTerms": [
+   "Calculate"
+  ],
+  "calculator": false,
+  "criteria": {
+   "A": 2
+  },
+  "criterion": "A"
+ },
+ {
+  "id": "ISC-1381",
+  "subject": "Integrated Sciences",
+  "topic": "Chemical change",
+  "subtopic": "Relative formula mass",
+  "difficulty": "EASY",
+  "qType": "SHORT",
+  "maxMarks": 2,
+  "title": "Relative formula mass: Calculate the relative formula mass (Mr) of CaO. (Ar: Ca = 40, O = 16)",
+  "text": "Calculate the relative formula mass (Mr) of CaO. (Ar: Ca = 40, O = 16) [2]",
+  "answer": "56",
+  "markScheme": "BP1 (1): sum of Ar × number of each atom\nBP2 (1): Mr = 56",
+  "commandTerms": [
+   "Calculate"
+  ],
+  "calculator": false,
+  "criteria": {
+   "A": 2
+  },
+  "criterion": "A"
+ },
+ {
+  "id": "ISC-1382",
+  "subject": "Integrated Sciences",
+  "topic": "Chemical change",
+  "subtopic": "Moles from mass",
+  "difficulty": "EASY",
+  "qType": "SHORT",
+  "maxMarks": 3,
+  "title": "Moles from mass: Calculate the number of moles in 215 g of CaO. (Ar: Ca = 40, O = 16)",
+  "text": "Calculate the number of moles in 215 g of CaO. (Ar: Ca = 40, O = 16) [3]",
+  "answer": "3.84 mol",
+  "markScheme": "BP1 (1): Mr = 56\nBP2 (1): moles = mass ÷ Mr\nBP3 (1): 215 ÷ 56 = 3.84 mol",
+  "commandTerms": [
+   "Calculate"
+  ],
+  "calculator": true,
+  "criteria": {
+   "A": 3
+  },
+  "criterion": "A"
+ },
+ {
+  "id": "ISC-1385",
+  "subject": "Integrated Sciences",
+  "topic": "Chemical change",
+  "subtopic": "Percentage composition",
+  "difficulty": "EASY",
+  "qType": "SHORT",
+  "maxMarks": 3,
+  "title": "Percentage composition: Calculate the percentage by mass of Ca in CaO. (Ar: Ca = 40, O = 16)",
+  "text": "Calculate the percentage by mass of Ca in CaO. (Ar: Ca = 40, O = 16) [3]",
+  "answer": "71.4%",
+  "markScheme": "BP1 (1): Mr = 56\nBP2 (1): 40 × 1 ÷ 56 × 100\nBP3 (1): 71.4%",
+  "commandTerms": [
+   "Calculate"
+  ],
+  "calculator": true,
+  "criteria": {
+   "A": 3
+  },
+  "criterion": "A"
+ },
+ {
+  "id": "ISC-1387",
+  "subject": "Integrated Sciences",
+  "topic": "Chemical change",
+  "subtopic": "Relative formula mass",
+  "difficulty": "EASY",
+  "qType": "SHORT",
+  "maxMarks": 2,
+  "title": "Relative formula mass: Calculate the relative formula mass (Mr) of HCl. (Ar: H = 1, Cl = 35.5",
+  "text": "Calculate the relative formula mass (Mr) of HCl. (Ar: H = 1, Cl = 35.5) [2]",
+  "answer": "36.5",
+  "markScheme": "BP1 (1): sum of Ar × number of each atom\nBP2 (1): Mr = 36.5",
+  "commandTerms": [
+   "Calculate"
+  ],
+  "calculator": false,
+  "criteria": {
+   "A": 2
+  },
+  "criterion": "A"
+ },
+ {
+  "id": "ISC-1388",
+  "subject": "Integrated Sciences",
+  "topic": "Chemical change",
+  "subtopic": "Moles from mass",
+  "difficulty": "EASY",
+  "qType": "SHORT",
+  "maxMarks": 3,
+  "title": "Moles from mass: Calculate the number of moles in 270 g of HCl. (Ar: H = 1, Cl = 35.5)",
+  "text": "Calculate the number of moles in 270 g of HCl. (Ar: H = 1, Cl = 35.5) [3]",
+  "answer": "7.40 mol",
+  "markScheme": "BP1 (1): Mr = 36.5\nBP2 (1): moles = mass ÷ Mr\nBP3 (1): 270 ÷ 36.5 = 7.40 mol",
+  "commandTerms": [
+   "Calculate"
+  ],
+  "calculator": true,
+  "criteria": {
+   "A": 3
+  },
+  "criterion": "A"
+ },
+ {
+  "id": "ISC-1391",
+  "subject": "Integrated Sciences",
+  "topic": "Chemical change",
+  "subtopic": "Percentage composition",
+  "difficulty": "EASY",
+  "qType": "SHORT",
+  "maxMarks": 3,
+  "title": "Percentage composition: Calculate the percentage by mass of H in HCl. (Ar: H = 1, Cl = 35.5)",
+  "text": "Calculate the percentage by mass of H in HCl. (Ar: H = 1, Cl = 35.5) [3]",
+  "answer": "2.74%",
+  "markScheme": "BP1 (1): Mr = 36.5\nBP2 (1): 1 × 1 ÷ 36.5 × 100\nBP3 (1): 2.74%",
+  "commandTerms": [
+   "Calculate"
+  ],
+  "calculator": true,
+  "criteria": {
+   "A": 3
+  },
+  "criterion": "A"
+ },
+ {
+  "id": "ISC-1393",
+  "subject": "Integrated Sciences",
+  "topic": "Chemical change",
+  "subtopic": "Relative formula mass",
+  "difficulty": "EASY",
+  "qType": "SHORT",
+  "maxMarks": 2,
+  "title": "Relative formula mass: Calculate the relative formula mass (Mr) of CH₄. (Ar: C = 12, H = 1)",
+  "text": "Calculate the relative formula mass (Mr) of CH₄. (Ar: C = 12, H = 1) [2]",
+  "answer": "16",
+  "markScheme": "BP1 (1): sum of Ar × number of each atom\nBP2 (1): Mr = 16",
+  "commandTerms": [
+   "Calculate"
+  ],
+  "calculator": false,
+  "criteria": {
+   "A": 2
+  },
+  "criterion": "A"
+ },
+ {
+  "id": "ISC-1394",
+  "subject": "Integrated Sciences",
+  "topic": "Chemical change",
+  "subtopic": "Moles from mass",
+  "difficulty": "EASY",
+  "qType": "SHORT",
+  "maxMarks": 3,
+  "title": "Moles from mass: Calculate the number of moles in 185 g of CH₄. (Ar: C = 12, H = 1)",
+  "text": "Calculate the number of moles in 185 g of CH₄. (Ar: C = 12, H = 1) [3]",
+  "answer": "11.6 mol",
+  "markScheme": "BP1 (1): Mr = 16\nBP2 (1): moles = mass ÷ Mr\nBP3 (1): 185 ÷ 16 = 11.6 mol",
+  "commandTerms": [
+   "Calculate"
+  ],
+  "calculator": true,
+  "criteria": {
+   "A": 3
+  },
+  "criterion": "A"
+ },
+ {
+  "id": "ISC-1397",
+  "subject": "Integrated Sciences",
+  "topic": "Chemical change",
+  "subtopic": "Percentage composition",
+  "difficulty": "EASY",
+  "qType": "SHORT",
+  "maxMarks": 3,
+  "title": "Percentage composition: Calculate the percentage by mass of C in CH₄. (Ar: C = 12, H = 1)",
+  "text": "Calculate the percentage by mass of C in CH₄. (Ar: C = 12, H = 1) [3]",
+  "answer": "75.0%",
+  "markScheme": "BP1 (1): Mr = 16\nBP2 (1): 12 × 1 ÷ 16 × 100\nBP3 (1): 75.0%",
+  "commandTerms": [
+   "Calculate"
+  ],
+  "calculator": true,
+  "criteria": {
+   "A": 3
+  },
+  "criterion": "A"
+ },
+ {
+  "id": "ISC-1411",
+  "subject": "Integrated Sciences",
+  "topic": "Chemical change",
+  "subtopic": "Relative formula mass",
+  "difficulty": "EASY",
+  "qType": "SHORT",
+  "maxMarks": 2,
+  "title": "Relative formula mass: Calculate the relative formula mass (Mr) of Na₂CO₃. (Ar: Na = 23, C = ",
+  "text": "Calculate the relative formula mass (Mr) of Na₂CO₃. (Ar: Na = 23, C = 12, O = 16) [2]",
+  "answer": "106",
+  "markScheme": "BP1 (1): sum of Ar × number of each atom\nBP2 (1): Mr = 106",
+  "commandTerms": [
+   "Calculate"
+  ],
+  "calculator": false,
+  "criteria": {
+   "A": 2
+  },
+  "criterion": "A"
+ },
+ {
+  "id": "ISC-1412",
+  "subject": "Integrated Sciences",
+  "topic": "Chemical change",
+  "subtopic": "Moles from mass",
+  "difficulty": "EASY",
+  "qType": "SHORT",
+  "maxMarks": 3,
+  "title": "Moles from mass: Calculate the number of moles in 260 g of Na₂CO₃. (Ar: Na = 23, C = 12",
+  "text": "Calculate the number of moles in 260 g of Na₂CO₃. (Ar: Na = 23, C = 12, O = 16) [3]",
+  "answer": "2.45 mol",
+  "markScheme": "BP1 (1): Mr = 106\nBP2 (1): moles = mass ÷ Mr\nBP3 (1): 260 ÷ 106 = 2.45 mol",
+  "commandTerms": [
+   "Calculate"
+  ],
+  "calculator": true,
+  "criteria": {
+   "A": 3
+  },
+  "criterion": "A"
+ },
+ {
+  "id": "ISC-1415",
+  "subject": "Integrated Sciences",
+  "topic": "Chemical change",
+  "subtopic": "Percentage composition",
+  "difficulty": "EASY",
+  "qType": "SHORT",
+  "maxMarks": 3,
+  "title": "Percentage composition: Calculate the percentage by mass of Na in Na₂CO₃. (Ar: Na = 23, C = 12",
+  "text": "Calculate the percentage by mass of Na in Na₂CO₃. (Ar: Na = 23, C = 12, O = 16) [3]",
+  "answer": "43.4%",
+  "markScheme": "BP1 (1): Mr = 106\nBP2 (1): 23 × 2 ÷ 106 × 100\nBP3 (1): 43.4%",
+  "commandTerms": [
+   "Calculate"
+  ],
+  "calculator": true,
+  "criteria": {
+   "A": 3
+  },
+  "criterion": "A"
+ },
+ {
+  "id": "ISC-1423",
+  "subject": "Integrated Sciences",
+  "topic": "Chemical change",
+  "subtopic": "Relative formula mass",
+  "difficulty": "EASY",
+  "qType": "SHORT",
+  "maxMarks": 2,
+  "title": "Relative formula mass: Calculate the relative formula mass (Mr) of NaCl. (Ar: Na = 23, Cl = 3",
+  "text": "Calculate the relative formula mass (Mr) of NaCl. (Ar: Na = 23, Cl = 35.5) [2]",
+  "answer": "58.5",
+  "markScheme": "BP1 (1): sum of Ar × number of each atom\nBP2 (1): Mr = 58.5",
+  "commandTerms": [
+   "Calculate"
+  ],
+  "calculator": false,
+  "criteria": {
+   "A": 2
+  },
+  "criterion": "A"
+ },
+ {
+  "id": "ISC-1424",
+  "subject": "Integrated Sciences",
+  "topic": "Chemical change",
+  "subtopic": "Moles from mass",
+  "difficulty": "EASY",
+  "qType": "SHORT",
+  "maxMarks": 3,
+  "title": "Moles from mass: Calculate the number of moles in 45 g of NaCl. (Ar: Na = 23, Cl = 35.5",
+  "text": "Calculate the number of moles in 45 g of NaCl. (Ar: Na = 23, Cl = 35.5) [3]",
+  "answer": "0.769 mol",
+  "markScheme": "BP1 (1): Mr = 58.5\nBP2 (1): moles = mass ÷ Mr\nBP3 (1): 45 ÷ 58.5 = 0.769 mol",
+  "commandTerms": [
+   "Calculate"
+  ],
+  "calculator": true,
+  "criteria": {
+   "A": 3
+  },
+  "criterion": "A"
+ },
+ {
+  "id": "ISC-1427",
+  "subject": "Integrated Sciences",
+  "topic": "Chemical change",
+  "subtopic": "Percentage composition",
+  "difficulty": "EASY",
+  "qType": "SHORT",
+  "maxMarks": 3,
+  "title": "Percentage composition: Calculate the percentage by mass of Na in NaCl. (Ar: Na = 23, Cl = 35.",
+  "text": "Calculate the percentage by mass of Na in NaCl. (Ar: Na = 23, Cl = 35.5) [3]",
+  "answer": "39.3%",
+  "markScheme": "BP1 (1): Mr = 58.5\nBP2 (1): 23 × 1 ÷ 58.5 × 100\nBP3 (1): 39.3%",
+  "commandTerms": [
+   "Calculate"
+  ],
+  "calculator": true,
+  "criteria": {
+   "A": 3
+  },
+  "criterion": "A"
+ },
+ {
+  "id": "ISC-1429",
+  "subject": "Integrated Sciences",
+  "topic": "Chemical change",
+  "subtopic": "Relative formula mass",
+  "difficulty": "EASY",
+  "qType": "SHORT",
+  "maxMarks": 2,
+  "title": "Relative formula mass: Calculate the relative formula mass (Mr) of NH₃. (Ar: N = 14, H = 1)",
+  "text": "Calculate the relative formula mass (Mr) of NH₃. (Ar: N = 14, H = 1) [2]",
+  "answer": "17",
+  "markScheme": "BP1 (1): sum of Ar × number of each atom\nBP2 (1): Mr = 17",
+  "commandTerms": [
+   "Calculate"
+  ],
+  "calculator": false,
+  "criteria": {
+   "A": 2
+  },
+  "criterion": "A"
+ },
+ {
+  "id": "ISC-1430",
+  "subject": "Integrated Sciences",
+  "topic": "Chemical change",
+  "subtopic": "Moles from mass",
+  "difficulty": "EASY",
+  "qType": "SHORT",
+  "maxMarks": 3,
+  "title": "Moles from mass: Calculate the number of moles in 300 g of NH₃. (Ar: N = 14, H = 1)",
+  "text": "Calculate the number of moles in 300 g of NH₃. (Ar: N = 14, H = 1) [3]",
+  "answer": "17.6 mol",
+  "markScheme": "BP1 (1): Mr = 17\nBP2 (1): moles = mass ÷ Mr\nBP3 (1): 300 ÷ 17 = 17.6 mol",
+  "commandTerms": [
+   "Calculate"
+  ],
+  "calculator": true,
+  "criteria": {
+   "A": 3
+  },
+  "criterion": "A"
+ },
+ {
+  "id": "ISC-1433",
+  "subject": "Integrated Sciences",
+  "topic": "Chemical change",
+  "subtopic": "Percentage composition",
+  "difficulty": "EASY",
+  "qType": "SHORT",
+  "maxMarks": 3,
+  "title": "Percentage composition: Calculate the percentage by mass of N in NH₃. (Ar: N = 14, H = 1)",
+  "text": "Calculate the percentage by mass of N in NH₃. (Ar: N = 14, H = 1) [3]",
+  "answer": "82.4%",
+  "markScheme": "BP1 (1): Mr = 17\nBP2 (1): 14 × 1 ÷ 17 × 100\nBP3 (1): 82.4%",
+  "commandTerms": [
+   "Calculate"
+  ],
+  "calculator": true,
+  "criteria": {
+   "A": 3
+  },
+  "criterion": "A"
+ },
+ {
+  "id": "ISC-1435",
+  "subject": "Integrated Sciences",
+  "topic": "Chemical change",
+  "subtopic": "Relative formula mass",
+  "difficulty": "EASY",
+  "qType": "SHORT",
+  "maxMarks": 2,
+  "title": "Relative formula mass: Calculate the relative formula mass (Mr) of KOH. (Ar: K = 39, O = 16, ",
+  "text": "Calculate the relative formula mass (Mr) of KOH. (Ar: K = 39, O = 16, H = 1) [2]",
+  "answer": "56",
+  "markScheme": "BP1 (1): sum of Ar × number of each atom\nBP2 (1): Mr = 56",
+  "commandTerms": [
+   "Calculate"
+  ],
+  "calculator": false,
+  "criteria": {
+   "A": 2
+  },
+  "criterion": "A"
+ },
+ {
+  "id": "ISC-1436",
+  "subject": "Integrated Sciences",
+  "topic": "Chemical change",
+  "subtopic": "Moles from mass",
+  "difficulty": "EASY",
+  "qType": "SHORT",
+  "maxMarks": 3,
+  "title": "Moles from mass: Calculate the number of moles in 205 g of KOH. (Ar: K = 39, O = 16, H ",
+  "text": "Calculate the number of moles in 205 g of KOH. (Ar: K = 39, O = 16, H = 1) [3]",
+  "answer": "3.66 mol",
+  "markScheme": "BP1 (1): Mr = 56\nBP2 (1): moles = mass ÷ Mr\nBP3 (1): 205 ÷ 56 = 3.66 mol",
+  "commandTerms": [
+   "Calculate"
+  ],
+  "calculator": true,
+  "criteria": {
+   "A": 3
+  },
+  "criterion": "A"
+ },
+ {
+  "id": "ISC-1439",
+  "subject": "Integrated Sciences",
+  "topic": "Chemical change",
+  "subtopic": "Percentage composition",
+  "difficulty": "EASY",
+  "qType": "SHORT",
+  "maxMarks": 3,
+  "title": "Percentage composition: Calculate the percentage by mass of K in KOH. (Ar: K = 39, O = 16, H =",
+  "text": "Calculate the percentage by mass of K in KOH. (Ar: K = 39, O = 16, H = 1) [3]",
+  "answer": "69.6%",
+  "markScheme": "BP1 (1): Mr = 56\nBP2 (1): 39 × 1 ÷ 56 × 100\nBP3 (1): 69.6%",
+  "commandTerms": [
+   "Calculate"
+  ],
+  "calculator": true,
+  "criteria": {
+   "A": 3
+  },
+  "criterion": "A"
+ },
+ {
+  "id": "ISC-1447",
+  "subject": "Integrated Sciences",
+  "topic": "Chemical change",
+  "subtopic": "Relative formula mass",
+  "difficulty": "EASY",
+  "qType": "SHORT",
+  "maxMarks": 2,
+  "title": "Relative formula mass: Calculate the relative formula mass (Mr) of CuSO₄. (Ar: Cu = 63.5, S =",
+  "text": "Calculate the relative formula mass (Mr) of CuSO₄. (Ar: Cu = 63.5, S = 32, O = 16) [2]",
+  "answer": "159.5",
+  "markScheme": "BP1 (1): sum of Ar × number of each atom\nBP2 (1): Mr = 159.5",
+  "commandTerms": [
+   "Calculate"
+  ],
+  "calculator": false,
+  "criteria": {
+   "A": 2
+  },
+  "criterion": "A"
+ },
+ {
+  "id": "ISC-1448",
+  "subject": "Integrated Sciences",
+  "topic": "Chemical change",
+  "subtopic": "Moles from mass",
+  "difficulty": "EASY",
+  "qType": "SHORT",
+  "maxMarks": 3,
+  "title": "Moles from mass: Calculate the number of moles in 110 g of CuSO₄. (Ar: Cu = 63.5, S = 3",
+  "text": "Calculate the number of moles in 110 g of CuSO₄. (Ar: Cu = 63.5, S = 32, O = 16) [3]",
+  "answer": "0.690 mol",
+  "markScheme": "BP1 (1): Mr = 159.5\nBP2 (1): moles = mass ÷ Mr\nBP3 (1): 110 ÷ 159.5 = 0.690 mol",
+  "commandTerms": [
+   "Calculate"
+  ],
+  "calculator": true,
+  "criteria": {
+   "A": 3
+  },
+  "criterion": "A"
+ },
+ {
+  "id": "ISC-1451",
+  "subject": "Integrated Sciences",
+  "topic": "Chemical change",
+  "subtopic": "Percentage composition",
+  "difficulty": "EASY",
+  "qType": "SHORT",
+  "maxMarks": 3,
+  "title": "Percentage composition: Calculate the percentage by mass of Cu in CuSO₄. (Ar: Cu = 63.5, S = 3",
+  "text": "Calculate the percentage by mass of Cu in CuSO₄. (Ar: Cu = 63.5, S = 32, O = 16) [3]",
+  "answer": "39.8%",
+  "markScheme": "BP1 (1): Mr = 159.5\nBP2 (1): 63.5 × 1 ÷ 159.5 × 100\nBP3 (1): 39.8%",
+  "commandTerms": [
+   "Calculate"
+  ],
+  "calculator": true,
+  "criteria": {
+   "A": 3
+  },
+  "criterion": "A"
+ },
+ {
+  "id": "ISC-1459",
+  "subject": "Integrated Sciences",
+  "topic": "Chemical change",
+  "subtopic": "Relative formula mass",
+  "difficulty": "EASY",
+  "qType": "SHORT",
+  "maxMarks": 2,
+  "title": "Relative formula mass: Calculate the relative formula mass (Mr) of Fe₂O₃. (Ar: Fe = 56, O = 1",
+  "text": "Calculate the relative formula mass (Mr) of Fe₂O₃. (Ar: Fe = 56, O = 16) [2]",
+  "answer": "160",
+  "markScheme": "BP1 (1): sum of Ar × number of each atom\nBP2 (1): Mr = 160",
+  "commandTerms": [
+   "Calculate"
+  ],
+  "calculator": false,
+  "criteria": {
+   "A": 2
+  },
+  "criterion": "A"
+ },
+ {
+  "id": "ISC-1460",
+  "subject": "Integrated Sciences",
+  "topic": "Chemical change",
+  "subtopic": "Moles from mass",
+  "difficulty": "EASY",
+  "qType": "SHORT",
+  "maxMarks": 3,
+  "title": "Moles from mass: Calculate the number of moles in 315 g of Fe₂O₃. (Ar: Fe = 56, O = 16)",
+  "text": "Calculate the number of moles in 315 g of Fe₂O₃. (Ar: Fe = 56, O = 16) [3]",
+  "answer": "1.97 mol",
+  "markScheme": "BP1 (1): Mr = 160\nBP2 (1): moles = mass ÷ Mr\nBP3 (1): 315 ÷ 160 = 1.97 mol",
+  "commandTerms": [
+   "Calculate"
+  ],
+  "calculator": true,
+  "criteria": {
+   "A": 3
+  },
+  "criterion": "A"
+ },
+ {
+  "id": "ISC-1463",
+  "subject": "Integrated Sciences",
+  "topic": "Chemical change",
+  "subtopic": "Percentage composition",
+  "difficulty": "EASY",
+  "qType": "SHORT",
+  "maxMarks": 3,
+  "title": "Percentage composition: Calculate the percentage by mass of Fe in Fe₂O₃. (Ar: Fe = 56, O = 16)",
+  "text": "Calculate the percentage by mass of Fe in Fe₂O₃. (Ar: Fe = 56, O = 16) [3]",
+  "answer": "70.0%",
+  "markScheme": "BP1 (1): Mr = 160\nBP2 (1): 56 × 2 ÷ 160 × 100\nBP3 (1): 70.0%",
+  "commandTerms": [
+   "Calculate"
+  ],
+  "calculator": true,
+  "criteria": {
+   "A": 3
+  },
+  "criterion": "A"
+ },
+ {
+  "id": "ISC-1477",
+  "subject": "Integrated Sciences",
+  "topic": "Chemical change",
+  "subtopic": "Relative formula mass",
+  "difficulty": "MEDIUM",
+  "qType": "SHORT",
+  "maxMarks": 2,
+  "title": "Relative formula mass: Calculate the relative formula mass (Mr) of Mg(OH)₂. (Ar: Mg = 24, O =",
+  "text": "Calculate the relative formula mass (Mr) of Mg(OH)₂. (Ar: Mg = 24, O = 16, H = 1) [2]",
+  "answer": "58",
+  "markScheme": "BP1 (1): sum of Ar × number of each atom\nBP2 (1): Mr = 58",
+  "commandTerms": [
+   "Calculate"
+  ],
+  "calculator": false,
+  "criteria": {
+   "A": 2
+  },
+  "criterion": "A"
+ },
+ {
+  "id": "ISC-1478",
+  "subject": "Integrated Sciences",
+  "topic": "Chemical change",
+  "subtopic": "Moles from mass",
+  "difficulty": "MEDIUM",
+  "qType": "SHORT",
+  "maxMarks": 3,
+  "title": "Moles from mass: Calculate the number of moles in 315 g of Mg(OH)₂. (Ar: Mg = 24, O = 1",
+  "text": "Calculate the number of moles in 315 g of Mg(OH)₂. (Ar: Mg = 24, O = 16, H = 1) [3]",
+  "answer": "5.43 mol",
+  "markScheme": "BP1 (1): Mr = 58\nBP2 (1): moles = mass ÷ Mr\nBP3 (1): 315 ÷ 58 = 5.43 mol",
+  "commandTerms": [
+   "Calculate"
+  ],
+  "calculator": true,
+  "criteria": {
+   "A": 3
+  },
+  "criterion": "A"
+ },
+ {
+  "id": "ISC-1481",
+  "subject": "Integrated Sciences",
+  "topic": "Chemical change",
+  "subtopic": "Percentage composition",
+  "difficulty": "MEDIUM",
+  "qType": "SHORT",
+  "maxMarks": 3,
+  "title": "Percentage composition: Calculate the percentage by mass of Mg in Mg(OH)₂. (Ar: Mg = 24, O = 1",
+  "text": "Calculate the percentage by mass of Mg in Mg(OH)₂. (Ar: Mg = 24, O = 16, H = 1) [3]",
+  "answer": "41.4%",
+  "markScheme": "BP1 (1): Mr = 58\nBP2 (1): 24 × 1 ÷ 58 × 100\nBP3 (1): 41.4%",
+  "commandTerms": [
+   "Calculate"
+  ],
+  "calculator": true,
+  "criteria": {
+   "A": 3
+  },
+  "criterion": "A"
+ },
+ {
+  "id": "ISC-1483",
+  "subject": "Integrated Sciences",
+  "topic": "Chemical change",
+  "subtopic": "Relative formula mass",
+  "difficulty": "MEDIUM",
+  "qType": "SHORT",
+  "maxMarks": 2,
+  "title": "Relative formula mass: Calculate the relative formula mass (Mr) of MgO. (Ar: Mg = 24, O = 16)",
+  "text": "Calculate the relative formula mass (Mr) of MgO. (Ar: Mg = 24, O = 16) [2]",
+  "answer": "40",
+  "markScheme": "BP1 (1): sum of Ar × number of each atom\nBP2 (1): Mr = 40",
+  "commandTerms": [
+   "Calculate"
+  ],
+  "calculator": false,
+  "criteria": {
+   "A": 2
+  },
+  "criterion": "A"
+ },
+ {
+  "id": "ISC-1484",
+  "subject": "Integrated Sciences",
+  "topic": "Chemical change",
+  "subtopic": "Moles from mass",
+  "difficulty": "MEDIUM",
+  "qType": "SHORT",
+  "maxMarks": 3,
+  "title": "Moles from mass: Calculate the number of moles in 135 g of MgO. (Ar: Mg = 24, O = 16)",
+  "text": "Calculate the number of moles in 135 g of MgO. (Ar: Mg = 24, O = 16) [3]",
+  "answer": "3.38 mol",
+  "markScheme": "BP1 (1): Mr = 40\nBP2 (1): moles = mass ÷ Mr\nBP3 (1): 135 ÷ 40 = 3.38 mol",
+  "commandTerms": [
+   "Calculate"
+  ],
+  "calculator": true,
+  "criteria": {
+   "A": 3
+  },
+  "criterion": "A"
+ },
+ {
+  "id": "ISC-1487",
+  "subject": "Integrated Sciences",
+  "topic": "Chemical change",
+  "subtopic": "Percentage composition",
+  "difficulty": "MEDIUM",
+  "qType": "SHORT",
+  "maxMarks": 3,
+  "title": "Percentage composition: Calculate the percentage by mass of Mg in MgO. (Ar: Mg = 24, O = 16)",
+  "text": "Calculate the percentage by mass of Mg in MgO. (Ar: Mg = 24, O = 16) [3]",
+  "answer": "60.0%",
+  "markScheme": "BP1 (1): Mr = 40\nBP2 (1): 24 × 1 ÷ 40 × 100\nBP3 (1): 60.0%",
+  "commandTerms": [
+   "Calculate"
+  ],
+  "calculator": true,
+  "criteria": {
+   "A": 3
+  },
+  "criterion": "A"
+ },
+ {
+  "id": "ISC-1501",
+  "subject": "Integrated Sciences",
+  "topic": "Chemical change",
+  "subtopic": "Relative formula mass",
+  "difficulty": "MEDIUM",
+  "qType": "SHORT",
+  "maxMarks": 2,
+  "title": "Relative formula mass: Calculate the relative formula mass (Mr) of NaOH. (Ar: Na = 23, O = 16",
+  "text": "Calculate the relative formula mass (Mr) of NaOH. (Ar: Na = 23, O = 16, H = 1) [2]",
+  "answer": "40",
+  "markScheme": "BP1 (1): sum of Ar × number of each atom\nBP2 (1): Mr = 40",
+  "commandTerms": [
+   "Calculate"
+  ],
+  "calculator": false,
+  "criteria": {
+   "A": 2
+  },
+  "criterion": "A"
+ },
+ {
+  "id": "ISC-1502",
+  "subject": "Integrated Sciences",
+  "topic": "Chemical change",
+  "subtopic": "Moles from mass",
+  "difficulty": "MEDIUM",
+  "qType": "SHORT",
+  "maxMarks": 3,
+  "title": "Moles from mass: Calculate the number of moles in 365 g of NaOH. (Ar: Na = 23, O = 16, ",
+  "text": "Calculate the number of moles in 365 g of NaOH. (Ar: Na = 23, O = 16, H = 1) [3]",
+  "answer": "9.12 mol",
+  "markScheme": "BP1 (1): Mr = 40\nBP2 (1): moles = mass ÷ Mr\nBP3 (1): 365 ÷ 40 = 9.12 mol",
+  "commandTerms": [
+   "Calculate"
+  ],
+  "calculator": true,
+  "criteria": {
+   "A": 3
+  },
+  "criterion": "A"
+ },
+ {
+  "id": "ISC-1505",
+  "subject": "Integrated Sciences",
+  "topic": "Chemical change",
+  "subtopic": "Percentage composition",
+  "difficulty": "MEDIUM",
+  "qType": "SHORT",
+  "maxMarks": 3,
+  "title": "Percentage composition: Calculate the percentage by mass of Na in NaOH. (Ar: Na = 23, O = 16, ",
+  "text": "Calculate the percentage by mass of Na in NaOH. (Ar: Na = 23, O = 16, H = 1) [3]",
+  "answer": "57.5%",
+  "markScheme": "BP1 (1): Mr = 40\nBP2 (1): 23 × 1 ÷ 40 × 100\nBP3 (1): 57.5%",
+  "commandTerms": [
+   "Calculate"
+  ],
+  "calculator": true,
+  "criteria": {
+   "A": 3
+  },
+  "criterion": "A"
+ },
+ {
+  "id": "ISC-1531",
+  "subject": "Integrated Sciences",
+  "topic": "Chemical change",
+  "subtopic": "Relative formula mass",
+  "difficulty": "MEDIUM",
+  "qType": "SHORT",
+  "maxMarks": 2,
+  "title": "Relative formula mass: Calculate the relative formula mass (Mr) of CaCO₃. (Ar: Ca = 40, C = 1",
+  "text": "Calculate the relative formula mass (Mr) of CaCO₃. (Ar: Ca = 40, C = 12, O = 16) [2]",
+  "answer": "100",
+  "markScheme": "BP1 (1): sum of Ar × number of each atom\nBP2 (1): Mr = 100",
+  "commandTerms": [
+   "Calculate"
+  ],
+  "calculator": false,
+  "criteria": {
+   "A": 2
+  },
+  "criterion": "A"
+ },
+ {
+  "id": "ISC-1532",
+  "subject": "Integrated Sciences",
+  "topic": "Chemical change",
+  "subtopic": "Moles from mass",
+  "difficulty": "MEDIUM",
+  "qType": "SHORT",
+  "maxMarks": 3,
+  "title": "Moles from mass: Calculate the number of moles in 95 g of CaCO₃. (Ar: Ca = 40, C = 12, ",
+  "text": "Calculate the number of moles in 95 g of CaCO₃. (Ar: Ca = 40, C = 12, O = 16) [3]",
+  "answer": "0.950 mol",
+  "markScheme": "BP1 (1): Mr = 100\nBP2 (1): moles = mass ÷ Mr\nBP3 (1): 95 ÷ 100 = 0.950 mol",
+  "commandTerms": [
+   "Calculate"
+  ],
+  "calculator": true,
+  "criteria": {
+   "A": 3
+  },
+  "criterion": "A"
+ },
+ {
+  "id": "ISC-1535",
+  "subject": "Integrated Sciences",
+  "topic": "Chemical change",
+  "subtopic": "Percentage composition",
+  "difficulty": "MEDIUM",
+  "qType": "SHORT",
+  "maxMarks": 3,
+  "title": "Percentage composition: Calculate the percentage by mass of Ca in CaCO₃. (Ar: Ca = 40, C = 12,",
+  "text": "Calculate the percentage by mass of Ca in CaCO₃. (Ar: Ca = 40, C = 12, O = 16) [3]",
+  "answer": "40.0%",
+  "markScheme": "BP1 (1): Mr = 100\nBP2 (1): 40 × 1 ÷ 100 × 100\nBP3 (1): 40.0%",
+  "commandTerms": [
+   "Calculate"
+  ],
+  "calculator": true,
+  "criteria": {
+   "A": 3
+  },
+  "criterion": "A"
+ },
+ {
+  "id": "ISC-1555",
+  "subject": "Integrated Sciences",
+  "topic": "Chemical change",
+  "subtopic": "Relative formula mass",
+  "difficulty": "HARD",
+  "qType": "SHORT",
+  "maxMarks": 2,
+  "title": "Relative formula mass: Calculate the relative formula mass (Mr) of H₂O. (Ar: H = 1, O = 16)",
+  "text": "Calculate the relative formula mass (Mr) of H₂O. (Ar: H = 1, O = 16) [2]",
+  "answer": "18",
+  "markScheme": "BP1 (1): sum of Ar × number of each atom\nBP2 (1): Mr = 18",
+  "commandTerms": [
+   "Calculate"
+  ],
+  "calculator": false,
+  "criteria": {
+   "A": 2
+  },
+  "criterion": "A"
+ },
+ {
+  "id": "ISC-1556",
+  "subject": "Integrated Sciences",
+  "topic": "Chemical change",
+  "subtopic": "Moles from mass",
+  "difficulty": "HARD",
+  "qType": "SHORT",
+  "maxMarks": 3,
+  "title": "Moles from mass: Calculate the number of moles in 190 g of H₂O. (Ar: H = 1, O = 16)",
+  "text": "Calculate the number of moles in 190 g of H₂O. (Ar: H = 1, O = 16) [3]",
+  "answer": "10.6 mol",
+  "markScheme": "BP1 (1): Mr = 18\nBP2 (1): moles = mass ÷ Mr\nBP3 (1): 190 ÷ 18 = 10.6 mol",
+  "commandTerms": [
+   "Calculate"
+  ],
+  "calculator": true,
+  "criteria": {
+   "A": 3
+  },
+  "criterion": "A"
+ },
+ {
+  "id": "ISC-1559",
+  "subject": "Integrated Sciences",
+  "topic": "Chemical change",
+  "subtopic": "Percentage composition",
+  "difficulty": "HARD",
+  "qType": "SHORT",
+  "maxMarks": 3,
+  "title": "Percentage composition: Calculate the percentage by mass of H in H₂O. (Ar: H = 1, O = 16)",
+  "text": "Calculate the percentage by mass of H in H₂O. (Ar: H = 1, O = 16) [3]",
+  "answer": "11.1%",
+  "markScheme": "BP1 (1): Mr = 18\nBP2 (1): 1 × 2 ÷ 18 × 100\nBP3 (1): 11.1%",
+  "commandTerms": [
+   "Calculate"
+  ],
+  "calculator": true,
+  "criteria": {
+   "A": 3
+  },
+  "criterion": "A"
+ }
+]

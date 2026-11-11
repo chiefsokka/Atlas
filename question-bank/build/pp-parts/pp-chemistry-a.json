@@ -1,0 +1,1079 @@
+[
+ {
+  "id": "CHE-PP-001",
+  "subject": "Chemistry",
+  "topic": "Particles and separation",
+  "subtopic": "A-CONTEXT",
+  "difficulty": "EASY",
+  "qType": "STRUCTURED",
+  "maxMarks": 8,
+  "title": "Particles and separation: A theatre uses dry ice (solid carbon dioxide) to make a low mist on st",
+  "text": "A theatre uses dry ice (solid carbon dioxide) to make a low mist on stage. Pellets of dry ice are dropped into a tank of warm water. The pellets shrink without leaving any liquid behind, and a cold gas pours out and flows along the floor instead of rising. The temperature of dry ice is -78 °C.\n\n(a) Select the diagram that best shows the particles in solid dry ice. A: particles far apart moving randomly in all directions. B: particles close together in a regular pattern, vibrating in place. C: particles close together in a random pattern, sliding past each other. D: single particles each far from any other. [1]\n(b) State the name of the change of state from solid directly to gas. [1]\n(c) Explain, in terms of particles, why the pellets get smaller when put in warm water. [2]\n(d) Describe how the movement of carbon dioxide particles in the gas differs from their movement in the solid. [2]\n(e) Suggest why the gas flows along the floor. The relative molecular mass of carbon dioxide is 44 and the average for air is about 29. [2]",
+  "answer": "(a) B\n(b) Sublimation\n(c) Energy from water lets particles break free as gas\n(d) Vibrate vs random fast motion\n(e) CO2 is denser than air",
+  "markScheme": "(a) BP1 (1): B\n(b) BP1 (1): Sublimation\n(c) BP1 (1): Particles gain energy from the warm water\nBP2 (1): Particles overcome the forces holding them together and escape as a gas\n(d) BP1 (1): In the solid particles only vibrate about fixed positions\nBP2 (1): In the gas particles move quickly and randomly in all directions\n(e) BP1 (1): Carbon dioxide has a greater mass/density than air\nBP2 (1): So it sinks/flows below the lighter air",
+  "commandTerms": [
+   "Describe",
+   "Explain",
+   "Select",
+   "State",
+   "Suggest"
+  ],
+  "criterion": "A",
+  "criteria": {
+   "A": 8
+  },
+  "calculator": false,
+  "format": "A-CONTEXT",
+  "tags": [
+   "pp",
+   "A-CONTEXT"
+  ]
+ },
+ {
+  "id": "CHE-PP-002",
+  "subject": "Chemistry",
+  "topic": "Particles and separation",
+  "subtopic": "A-CONTEXT",
+  "difficulty": "MEDIUM",
+  "qType": "STRUCTURED",
+  "maxMarks": 10,
+  "title": "Particles and separation: A small island has no river. Its water plant makes drinking water by b",
+  "text": "A small island has no river. Its water plant makes drinking water by boiling sea water in a tank; the steam passes through a pipe cooled by cold sea water and the liquid is collected. Sea water contains 3.5 g of dissolved salts in every 100 g of solution. The plant boils 4000 kg of sea water each hour.\n\n(a) Select the process that changes steam into liquid water. A: evaporation. B: condensation. C: sublimation. D: crystallisation. [1]\n(b) State the name of the separation method used by the plant overall. [1]\n(c) The thermometer in the tank reads 102 °C while the sea water boils, not 100 °C. Explain this observation. [2]\n(d) Calculate the mass of dissolved salts left behind each hour if all the water is boiled off. [2]\n(e) Explain why the salt cannot be removed from sea water by filtration. [2]\n(f) The leftover very salty water is returned to the sea. Suggest one environmental problem this could cause. [2]",
+  "answer": "(a) B\n(b) Distillation\n(c) Dissolved salt raises boiling point\n(d) 140 kg\n(e) Dissolved particles pass through filter\n(f) Raised salinity harms marine life",
+  "markScheme": "(a) BP1 (1): B\n(b) BP1 (1): Distillation (accept simple distillation)\n(c) BP1 (1): Sea water is a mixture containing dissolved salts / not pure water\nBP2 (1): Dissolved substances raise the boiling point\n(d) BP1 (1): 3.5/100 × 4000\nBP2 (1): 140 kg\n(e) BP1 (1): The salt is dissolved\nBP2 (1): Its particles are smaller than the holes in the filter paper, so they pass through\n(f) BP1 (1): Local sea water becomes saltier / more concentrated\nBP2 (1): Harms marine organisms unable to tolerate high salinity",
+  "commandTerms": [
+   "Calculate",
+   "Explain",
+   "Select",
+   "State",
+   "Suggest"
+  ],
+  "criterion": "A",
+  "criteria": {
+   "A": 10
+  },
+  "calculator": true,
+  "format": "A-CONTEXT",
+  "tags": [
+   "pp",
+   "A-CONTEXT"
+  ]
+ },
+ {
+  "id": "CHE-PP-003",
+  "subject": "Chemistry",
+  "topic": "Particles and separation",
+  "subtopic": "A-CONTEXT",
+  "difficulty": "HARD",
+  "qType": "STRUCTURED",
+  "maxMarks": 13,
+  "title": "Particles and separation: In a demonstration a horizontal glass tube 100 cm long is sealed at bo",
+  "text": "In a demonstration a horizontal glass tube 100 cm long is sealed at both ends. At one end is a cotton wool plug soaked in concentrated ammonia solution (releasing NH3 gas); at the other end a plug soaked in concentrated hydrochloric acid (releasing HCl gas). After a few minutes a white ring of ammonium chloride forms inside the tube, closer to the hydrochloric acid end. Ar: H 1, N 14, Cl 35.5.\n\n(a) Write the balanced symbol equation, including state symbols, for the formation of the white solid from the two gases. [2]\n(b) State the name of the process by which the gases move along the tube. [1]\n(c) Calculate the relative molecular mass of ammonia and of hydrogen chloride. [2]\n(d) Explain why the ring forms closer to the hydrochloric acid end. [3]\n(e) The experiment is repeated in a warmer room. Predict and explain the effect on the time taken for the ring to appear. [2]\n(f) The rate of diffusion of a gas is proportional to 1/√(relative molecular mass). Calculate the distance of the ring from the ammonia end of the tube. Give your answer to 3 significant figures. [3]",
+  "answer": "(a) NH3(g) + HCl(g) → NH4Cl(s)\n(b) Diffusion\n(c) 17 and 36.5\n(d) Heavier HCl diffuses more slowly\n(e) Faster at higher temperature\n(f) 59.4 cm",
+  "markScheme": "(a) BP1 (1): NH3 + HCl → NH4Cl\nBP2 (1): State symbols (g), (g), (s)\n(b) BP1 (1): Diffusion\n(c) BP1 (1): NH3 = 17\nBP2 (1): HCl = 36.5\n(d) BP1 (1): HCl particles have a greater mass than NH3 particles\nBP2 (1): At the same temperature they move more slowly / diffuse more slowly\nBP3 (1): So ammonia travels further in the same time before the gases meet\n(e) BP1 (1): The ring appears sooner / time decreases\nBP2 (1): Particles have more kinetic energy and move faster\n(f) BP1 (1): Rate ratio NH3 : HCl = √(36.5/17) = 1.47\nBP2 (1): Fraction of tube from ammonia end = 1.47/(1 + 1.47)\nBP3 (1): 59.4 cm (1) (accept 59.4)",
+  "commandTerms": [
+   "Calculate",
+   "Explain",
+   "State",
+   "Write"
+  ],
+  "criterion": "A",
+  "criteria": {
+   "A": 13
+  },
+  "calculator": true,
+  "format": "A-CONTEXT",
+  "tags": [
+   "pp",
+   "A-CONTEXT"
+  ]
+ },
+ {
+  "id": "CHE-PP-004",
+  "subject": "Chemistry",
+  "topic": "Particles and separation",
+  "subtopic": "A-CONTEXT",
+  "difficulty": "MEDIUM",
+  "qType": "STRUCTURED",
+  "maxMarks": 10,
+  "title": "Particles and separation: A food inspector tests a green sweet coating for banned dyes. A pencil",
+  "text": "A food inspector tests a green sweet coating for banned dyes. A pencil line is drawn on chromatography paper. Spots of the sweet's dye and of three known dyes W, X and Y are placed on the line and the paper is stood in a solvent. The solvent front stops 9.0 cm above the pencil line. Distance moved from the line: dye W 3.6 cm; dye X 5.4 cm; dye Y 6.3 cm; the sweet's dye gives two spots, at 3.6 cm and 6.3 cm.\n\n(a) State why the start line is drawn in pencil rather than ink. [1]\n(b) Calculate the Rf value of dye X. [2]\n(c) Identify which of the known dyes are present in the sweet coating. [1]\n(d) Justify the conclusion that the green coating is a mixture. [2]\n(e) Explain why different dyes travel different distances up the paper. [3]\n(f) Suggest why the solvent level must start below the pencil line. [1]",
+  "answer": "(a) Ink would run\n(b) 0.60\n(c) W and Y\n(d) Two spots so mixture\n(e) Different solubility and attraction\n(f) Spots would wash off",
+  "markScheme": "(a) BP1 (1): Ink would dissolve/run in the solvent and interfere with the results (pencil does not)\n(b) BP1 (1): Rf = distance moved by spot / distance moved by solvent = 5.4/9.0\nBP2 (1): 0.60\n(c) BP1 (1): W and Y (both needed)\n(d) BP1 (1): It separated into two spots\nBP2 (1): Meaning at least two different substances are present\n(e) BP1 (1): Dyes differ in solubility in the solvent\nBP2 (1): and in how strongly they are attracted to the paper\nBP3 (1): More soluble / less strongly attracted dyes travel further\n(f) BP1 (1): Otherwise the dye spots would dissolve into the solvent in the container",
+  "commandTerms": [
+   "Calculate",
+   "Explain",
+   "Identify",
+   "Justify",
+   "State",
+   "Suggest"
+  ],
+  "criterion": "A",
+  "criteria": {
+   "A": 10
+  },
+  "calculator": true,
+  "format": "A-CONTEXT",
+  "tags": [
+   "pp",
+   "A-CONTEXT"
+  ]
+ },
+ {
+  "id": "CHE-PP-005",
+  "subject": "Chemistry",
+  "topic": "Atomic structure and the periodic table",
+  "subtopic": "A-CONTEXT",
+  "difficulty": "EASY",
+  "qType": "STRUCTURED",
+  "maxMarks": 9,
+  "title": "Atomic structure and the periodic table: Many phones use lithium-ion batteries. Lithium (symbol Li) has atomic ",
+  "text": "Many phones use lithium-ion batteries. Lithium (symbol Li) has atomic number 3. The common isotope has mass number 7 and a rarer isotope has mass number 6.\n\n(a) State the number of protons, neutrons and electrons in a neutral atom of lithium-7. [3]\n(b) State the electron arrangement of a lithium atom. [1]\n(c) Select the description of a Li⁺ ion. A: 3 protons and 2 electrons. B: 3 protons and 4 electrons. C: 2 protons and 2 electrons. D: 4 protons and 3 electrons. [1]\n(d) Explain why lithium-6 and lithium-7 are isotopes with the same chemical properties. [3]\n(e) State why lithium is placed in Group 1 of the periodic table. [1]",
+  "answer": "(a) 3, 4, 3\n(b) 2,1\n(c) A\n(d) Same protons, different neutrons, same electrons\n(e) One outer electron",
+  "markScheme": "(a) BP1 (1): 3 protons\nBP2 (1): 4 neutrons\nBP3 (1): 3 electrons\n(b) BP1 (1): 2,1\n(c) BP1 (1): A\n(d) BP1 (1): Same number of protons / same atomic number\nBP2 (1): Different numbers of neutrons\nBP3 (1): Same electron arrangement / same outer electrons, which control chemical properties\n(e) BP1 (1): Its atoms have one electron in the outer shell",
+  "commandTerms": [
+   "Explain",
+   "Select",
+   "State"
+  ],
+  "criterion": "A",
+  "criteria": {
+   "A": 9
+  },
+  "calculator": false,
+  "format": "A-CONTEXT",
+  "tags": [
+   "pp",
+   "A-CONTEXT"
+  ]
+ },
+ {
+  "id": "CHE-PP-006",
+  "subject": "Chemistry",
+  "topic": "Atomic structure and the periodic table",
+  "subtopic": "A-CONTEXT",
+  "difficulty": "MEDIUM",
+  "qType": "STRUCTURED",
+  "maxMarks": 10,
+  "title": "Atomic structure and the periodic table: A fireworks designer uses compounds of Group 1 metals for coloured fla",
+  "text": "A fireworks designer uses compounds of Group 1 metals for coloured flames. Flame colours of the chlorides: lithium (atomic number 3) red; sodium (11) yellow-orange; potassium (19) lilac. The metals themselves react with water more vigorously down the group.\n\n(a) State the electron arrangements of a sodium atom and a potassium atom. [2]\n(b) Select the reason the three metals have similar chemical properties. A: same number of electron shells. B: same number of outer-shell electrons. C: same number of protons. D: same mass number. [1]\n(c) Explain why potassium reacts more vigorously with water than sodium. [3]\n(d) Write a balanced symbol equation for the reaction of sodium with water. [2]\n(e) Suggest why a flame test cannot easily show that a sample contains both sodium and potassium compounds. [2]",
+  "answer": "(a) 2,8,1 and 2,8,8,1\n(b) B\n(c) Outer electron lost more easily\n(d) 2Na + 2H2O → 2NaOH + H2\n(e) Sodium yellow masks lilac",
+  "markScheme": "(a) BP1 (1): Sodium 2,8,1\nBP2 (1): Potassium 2,8,8,1\n(b) BP1 (1): B\n(c) BP1 (1): Potassium's outer electron is further from the nucleus / more shells\nBP2 (1): More shielding, so weaker attraction to the nucleus\nBP3 (1): The outer electron is lost more easily\n(d) BP1 (1): Correct formulae Na, H2O, NaOH, H2\nBP2 (1): 2Na + 2H2O → 2NaOH + H2 balanced\n(e) BP1 (1): The sodium flame colour is very intense\nBP2 (1): It hides/masks the lilac colour of potassium",
+  "commandTerms": [
+   "Explain",
+   "Select",
+   "State",
+   "Suggest",
+   "Write"
+  ],
+  "criterion": "A",
+  "criteria": {
+   "A": 10
+  },
+  "calculator": false,
+  "format": "A-CONTEXT",
+  "tags": [
+   "pp",
+   "A-CONTEXT"
+  ]
+ },
+ {
+  "id": "CHE-PP-007",
+  "subject": "Chemistry",
+  "topic": "Atomic structure and the periodic table",
+  "subtopic": "A-CONTEXT",
+  "difficulty": "HARD",
+  "qType": "STRUCTURED",
+  "maxMarks": 13,
+  "title": "Atomic structure and the periodic table: Swimming pools are disinfected with chlorine compounds. Chlorine has t",
+  "text": "Swimming pools are disinfected with chlorine compounds. Chlorine has two stable isotopes: chlorine-35 (75.8% of atoms) and chlorine-37 (24.2% of atoms). Chlorine has atomic number 17 and is in Group 7, above bromine.\n\n(a) State the number of protons, neutrons and electrons in a neutral atom of chlorine-37. [3]\n(b) Calculate the relative atomic mass of chlorine. Give your answer to 3 significant figures. [3]\n(c) State the electron arrangement of a chloride ion and explain why it is stable. [2]\n(d) Explain why chlorine is more reactive than bromine. [3]\n(e) Predict one observation when chlorine gas is bubbled into potassium bromide solution and write the word equation. [2]",
+  "answer": "(a) 17, 20, 17\n(b) 35.5\n(c) 2,8,8 full outer shell\n(d) Smaller atom attracts electron more\n(e) Orange solution; displacement",
+  "markScheme": "(a) BP1 (1): 17 protons\nBP2 (1): 20 neutrons\nBP3 (1): 17 electrons\n(b) BP1 (1): Weighted mean: (mass × abundance) summed / 100\nBP2 (1): (35 × 75.8 + 37 × 24.2)/100\nBP3 (1): 35.5\n(c) BP1 (1): 2,8,8\nBP2 (1): Full outer shell\n(d) BP1 (1): Chlorine atom is smaller / has fewer shells\nBP2 (1): Incoming electron is closer to the nucleus with less shielding, so more strongly attracted\nBP3 (1): Chlorine gains an electron more easily\n(e) BP1 (1): Solution turns orange/brown\nBP2 (1): chlorine + potassium bromide → potassium chloride + bromine",
+  "commandTerms": [
+   "Calculate",
+   "Explain",
+   "Predict",
+   "State"
+  ],
+  "criterion": "A",
+  "criteria": {
+   "A": 13
+  },
+  "calculator": true,
+  "format": "A-CONTEXT",
+  "tags": [
+   "pp",
+   "A-CONTEXT"
+  ]
+ },
+ {
+  "id": "CHE-PP-008",
+  "subject": "Chemistry",
+  "topic": "Atomic structure and the periodic table",
+  "subtopic": "A-CONTEXT",
+  "difficulty": "EASY",
+  "qType": "STRUCTURED",
+  "maxMarks": 8,
+  "title": "Atomic structure and the periodic table: A shop sign is a glass tube filled with neon gas that glows red when e",
+  "text": "A shop sign is a glass tube filled with neon gas that glows red when electricity passes through it. Neon is in Group 18 (the noble gases) with atomic number 10. Argon (atomic number 18) is used in light bulbs to stop the hot filament burning away. Boiling points: helium -269 °C; neon -246 °C; argon -186 °C; krypton -153 °C.\n\n(a) State the electron arrangement of neon. [1]\n(b) Select why the noble gases are unreactive. A: they have a full outer shell. B: they have one outer electron. C: they are all gases. D: they have a high mass. [1]\n(c) Explain why argon stops the filament burning away. [2]\n(d) Describe the pattern in boiling points down Group 18. [2]\n(e) Predict the state of krypton at -100 °C. Give a reason. [2]",
+  "answer": "(a) 2,8\n(b) A\n(c) Inert, excludes oxygen\n(d) Increases down group\n(e) Gas",
+  "markScheme": "(a) BP1 (1): 2,8\n(b) BP1 (1): A\n(c) BP1 (1): Argon is unreactive / inert\nBP2 (1): So there is no oxygen to react with the hot filament\n(d) BP1 (1): Boiling point increases\nBP2 (1): as you go down the group\n(e) BP1 (1): Gas\nBP2 (1): -100 °C is above its boiling point of -153 °C",
+  "commandTerms": [
+   "Describe",
+   "Explain",
+   "Predict",
+   "Select",
+   "State"
+  ],
+  "criterion": "A",
+  "criteria": {
+   "A": 8
+  },
+  "calculator": false,
+  "format": "A-CONTEXT",
+  "tags": [
+   "pp",
+   "A-CONTEXT"
+  ]
+ },
+ {
+  "id": "CHE-PP-009",
+  "subject": "Chemistry",
+  "topic": "Bonding and structure",
+  "subtopic": "A-CONTEXT",
+  "difficulty": "MEDIUM",
+  "qType": "STRUCTURED",
+  "maxMarks": 10,
+  "title": "Bonding and structure: A cook compares table salt (sodium chloride) with sugar. A student tes",
+  "text": "A cook compares table salt (sodium chloride) with sugar. A student tests both. Data: sodium chloride: melting point 801 °C; does not conduct when solid; conducts when molten or dissolved. Sugar: decomposes at about 186 °C; does not conduct when solid; does not conduct when dissolved.\n\n(a) Identify the type of bonding in sodium chloride. [1]\n(b) Describe, in terms of electrons, how sodium and chlorine atoms form ions. [3]\n(c) Explain why sodium chloride has a high melting point. [2]\n(d) Explain why sodium chloride conducts when molten but not when solid. [2]\n(e) Select the best description of sugar. A: ions in a giant lattice. B: small molecules joined by covalent bonds with weak forces between molecules. C: delocalised electrons around positive ions. D: a giant covalent structure. [1]\n(f) Explain why dissolved sugar does not conduct electricity. [1]",
+  "answer": "(a) Ionic\n(b) Na loses e-, Cl gains e-\n(c) Strong ionic lattice\n(d) Mobile ions only when molten\n(e) B\n(f) No ions",
+  "markScheme": "(a) BP1 (1): Ionic\n(b) BP1 (1): Sodium atom loses one electron\nBP2 (1): to form Na⁺\nBP3 (1): A chlorine atom gains that electron to form Cl⁻\n(c) BP1 (1): Strong electrostatic attraction between oppositely charged ions in the lattice\nBP2 (1): A lot of energy is needed to overcome these forces\n(d) BP1 (1): Molten: ions are free to move and carry charge\nBP2 (1): Solid: ions are fixed in the lattice\n(e) BP1 (1): B\n(f) BP1 (1): It has no ions / free charged particles",
+  "commandTerms": [
+   "Describe",
+   "Explain",
+   "Identify",
+   "Select"
+  ],
+  "criterion": "A",
+  "criteria": {
+   "A": 10
+  },
+  "calculator": false,
+  "format": "A-CONTEXT",
+  "tags": [
+   "pp",
+   "A-CONTEXT"
+  ]
+ },
+ {
+  "id": "CHE-PP-010",
+  "subject": "Chemistry",
+  "topic": "Bonding and structure",
+  "subtopic": "A-CONTEXT",
+  "difficulty": "HARD",
+  "qType": "STRUCTURED",
+  "maxMarks": 11,
+  "title": "Bonding and structure: A drilling company uses drill bits tipped with diamond, while the engi",
+  "text": "A drilling company uses drill bits tipped with diamond, while the engineer's pencil contains graphite. Both are forms of carbon with melting points above 3500 °C. In diamond each carbon atom bonds to four others. In graphite each carbon bonds to three others in flat layers, with weak forces between the layers. Graphite conducts electricity; diamond does not.\n\n(a) State the term for different forms of the same element in the same physical state. [1]\n(b) Select the bonding between carbon atoms in diamond. A: ionic. B: metallic. C: covalent. D: hydrogen bonding. [1]\n(c) Explain why diamond has a very high melting point. [2]\n(d) Explain why graphite conducts electricity. [3]\n(e) Explain why graphite is soft enough to be used in pencils. [2]\n(f) Carbon dioxide also contains carbon-oxygen covalent bonds but melts at -78 °C (sublimes). Explain why it is so different from diamond. [2]",
+  "answer": "(a) Allotropes\n(b) C\n(c) Giant covalent lattice\n(d) Delocalised electrons\n(e) Layers slide\n(f) Simple molecular",
+  "markScheme": "(a) BP1 (1): Allotropes\n(b) BP1 (1): C\n(c) BP1 (1): Giant structure with many strong covalent bonds\nBP2 (1): A large amount of energy is needed to break them\n(d) BP1 (1): Each carbon uses only 3 of its 4 outer electrons in bonding\nBP2 (1): The fourth electron is delocalised\nBP3 (1): These can move along the layers, carrying charge\n(e) BP1 (1): Only weak forces between layers\nBP2 (1): Layers slide over each other / flake off onto paper\n(f) BP1 (1): Carbon dioxide is made of simple molecules with weak forces between them\nBP2 (1): Little energy is needed to separate molecules (no covalent bonds broken)",
+  "commandTerms": [
+   "Explain",
+   "Select",
+   "State"
+  ],
+  "criterion": "A",
+  "criteria": {
+   "A": 11
+  },
+  "calculator": false,
+  "format": "A-CONTEXT",
+  "tags": [
+   "pp",
+   "A-CONTEXT"
+  ]
+ },
+ {
+  "id": "CHE-PP-011",
+  "subject": "Chemistry",
+  "topic": "Bonding and structure",
+  "subtopic": "A-CONTEXT",
+  "difficulty": "EASY",
+  "qType": "STRUCTURED",
+  "maxMarks": 8,
+  "title": "Bonding and structure: A bus runs on hydrogen. In its fuel cell, hydrogen (H₂) reacts with ox",
+  "text": "A bus runs on hydrogen. In its fuel cell, hydrogen (H₂) reacts with oxygen to make water (H₂O). Hydrogen has atomic number 1 and oxygen has atomic number 8. Both molecules are held together by covalent bonds.\n\n(a) State the electron arrangement of oxygen. [1]\n(b) Select the description that best shows the bonding in a water molecule. A: oxygen shares one pair of electrons with each of two hydrogen atoms and has two non-bonding pairs. B: oxygen gives an electron to each hydrogen atom, forming positive and negative ions. C: oxygen shares two pairs with one hydrogen atom and the other hydrogen is not bonded. D: three atoms in a row with no non-bonding pairs. [1]\n(c) State what is meant by a covalent bond. [1]\n(d) Hydrogen boils at -253 °C. Explain why its boiling point is so low. [2]\n(e) Write the balanced symbol equation for hydrogen reacting with oxygen to form water. [2]\n(f) Suggest one environmental benefit of the bus having water as its only exhaust product. [1]",
+  "answer": "(a) 2,6\n(b) A\n(c) Shared pair of electrons\n(d) Weak intermolecular forces\n(e) 2H2 + O2 → 2H2O\n(f) No CO2 at exhaust",
+  "markScheme": "(a) BP1 (1): 2,6\n(b) BP1 (1): A\n(c) BP1 (1): A shared pair of electrons between two atoms (non-metals)\n(d) BP1 (1): Hydrogen is made of simple molecules\nBP2 (1): Weak forces between molecules are easily overcome\n(e) BP1 (1): Correct formulae H2, O2, H2O\nBP2 (1): 2H2 + O2 → 2H2O\n(f) BP1 (1): No carbon dioxide / greenhouse gas or air pollutants emitted at the point of use",
+  "commandTerms": [
+   "Explain",
+   "Select",
+   "State",
+   "Suggest",
+   "Write"
+  ],
+  "criterion": "A",
+  "criteria": {
+   "A": 7,
+   "D": 1
+  },
+  "calculator": false,
+  "format": "A-CONTEXT",
+  "tags": [
+   "pp",
+   "A-CONTEXT"
+  ]
+ },
+ {
+  "id": "CHE-PP-012",
+  "subject": "Chemistry",
+  "topic": "Bonding and structure",
+  "subtopic": "A-CONTEXT",
+  "difficulty": "HARD",
+  "qType": "STRUCTURED",
+  "maxMarks": 11,
+  "title": "Bonding and structure: Bicycle makers use aluminium alloys for frames. Pure aluminium is soft",
+  "text": "Bicycle makers use aluminium alloys for frames. Pure aluminium is soft and bends easily, but an alloy of aluminium with about 5% magnesium is much stronger. Pure aluminium conducts electricity well. Aluminium atoms are smaller than magnesium atoms.\n\n(a) State what is meant by an alloy. [1]\n(b) Describe the bonding in pure aluminium. [2]\n(c) Explain why pure aluminium conducts electricity. [2]\n(d) Explain why pure aluminium is malleable. [2]\n(e) Explain why the alloy is harder than pure aluminium. [3]\n(f) Select the structure of the alloy. A: identical atoms in regular layers. B: regular layers with some larger atoms mixed in. C: separate molecules. D: ions in a lattice without free electrons. [1]",
+  "answer": "(a) Mixture of a metal with other elements\n(b) Metallic bonding\n(c) Mobile electrons\n(d) Layers slide\n(e) Different sized atoms stop layers sliding\n(f) B",
+  "markScheme": "(a) BP1 (1): A mixture of a metal with one or more other elements\n(b) BP1 (1): Lattice of positive ions\nBP2 (1): in a sea of delocalised electrons, with strong electrostatic attraction\n(c) BP1 (1): Delocalised electrons are free to move\nBP2 (1): and carry charge through the metal\n(d) BP1 (1): Layers of ions can slide over each other\nBP2 (1): The delocalised electrons keep the metal bonded together\n(e) BP1 (1): Magnesium atoms are a different size\nBP2 (1): They distort the regular layers\nBP3 (1): So layers cannot slide easily\n(f) BP1 (1): B",
+  "commandTerms": [
+   "Describe",
+   "Explain",
+   "Select",
+   "State"
+  ],
+  "criterion": "A",
+  "criteria": {
+   "A": 11
+  },
+  "calculator": false,
+  "format": "A-CONTEXT",
+  "tags": [
+   "pp",
+   "A-CONTEXT"
+  ]
+ },
+ {
+  "id": "CHE-PP-013",
+  "subject": "Chemistry",
+  "topic": "Chemical reactions and energy",
+  "subtopic": "A-CONTEXT",
+  "difficulty": "EASY",
+  "qType": "STRUCTURED",
+  "maxMarks": 9,
+  "title": "Chemical reactions and energy: An athlete uses an instant cold pack. Inside the pack a bag of water i",
+  "text": "An athlete uses an instant cold pack. Inside the pack a bag of water is surrounded by solid ammonium nitrate. When the bag is squeezed it bursts and the ammonium nitrate dissolves. A student records the temperature of the pack: Time /s: 0, 30, 60, 90, 120. Temperature /°C: 21.0, 12.0, 8.0, 9.0, 10.5. The water and salt were mixed at 0 s.\n\n(a) Calculate the largest temperature drop. [1]\n(b) State whether dissolving ammonium nitrate is exothermic or endothermic. Give evidence from the data. [2]\n(c) Select the energy profile for this change. A: products at lower energy than reactants. B: products at higher energy than reactants. C: products and reactants at the same energy. D: energy falls then stays level. [1]\n(d) Explain why the temperature rises after 60 s. [2]\n(e) State one everyday example of an exothermic reaction. [1]\n(f) The test is repeated in a metal can instead of an insulated cup. Suggest how the lowest temperature would change and why. [2]",
+  "answer": "(a) 13.0 °C\n(b) Endothermic; temperature fell\n(c) B\n(d) Gains energy from surroundings\n(e) Burning fuel\n(f) Higher; metal conducts energy in",
+  "markScheme": "(a) BP1 (1): 21.0 - 8.0 = 13.0 °C\n(b) BP1 (1): Endothermic\nBP2 (1): Temperature fell / energy taken in from surroundings\n(c) BP1 (1): B\n(d) BP1 (1): The surroundings are warmer than the pack\nBP2 (1): Energy transfers from surroundings into the pack\n(e) BP1 (1): Combustion of fuel / hand warmer / respiration / neutralisation (any one)\n(f) BP1 (1): It would not fall as low / be higher\nBP2 (1): Metal conducts energy in from the surroundings quickly",
+  "commandTerms": [
+   "Calculate",
+   "Explain",
+   "Select",
+   "State",
+   "Suggest"
+  ],
+  "criterion": "A",
+  "criteria": {
+   "A": 7,
+   "C": 2
+  },
+  "calculator": true,
+  "format": "A-CONTEXT",
+  "tags": [
+   "pp",
+   "A-CONTEXT"
+  ]
+ },
+ {
+  "id": "CHE-PP-014",
+  "subject": "Chemistry",
+  "topic": "Chemical reactions and energy",
+  "subtopic": "A-CONTEXT",
+  "difficulty": "MEDIUM",
+  "qType": "STRUCTURED",
+  "maxMarks": 11,
+  "title": "Chemical reactions and energy: A pharmacy student times how long a fizzing antacid tablet takes to fi",
+  "text": "A pharmacy student times how long a fizzing antacid tablet takes to finish reacting in 200 cm³ of water. The tablet releases carbon dioxide. Results (water temperature /°C: time for fizzing to stop /s): 10: 120; 20: 62; 30: 31; 40: 16.\n\n(a) Describe the relationship between temperature and the time taken. [2]\n(b) Calculate the average rate of reaction at 30 °C in 1/s, using rate = 1/time. Give your answer to 2 significant figures. [2]\n(c) Explain, using collision theory, why a higher temperature increases the rate. [3]\n(d) The tablet is crushed to a powder and added to water at 20 °C. Predict the time and explain. [3]\n(e) State how the carbon dioxide gas can be identified. [1]",
+  "answer": "(a) Time halves per 10 °C\n(b) 0.032 /s\n(c) More frequent, more energetic collisions\n(d) Shorter; larger surface area\n(e) Limewater turns milky",
+  "markScheme": "(a) BP1 (1): As temperature increases the time decreases\nBP2 (1): Time roughly halves for each 10 °C rise\n(b) BP1 (1): 1/31\nBP2 (1): 0.032 /s\n(c) BP1 (1): Particles gain kinetic energy and move faster\nBP2 (1): More frequent collisions\nBP3 (1): A greater proportion of collisions have at least the activation energy\n(d) BP1 (1): Less than 62 s\nBP2 (1): Larger surface area\nBP3 (1): More particles exposed, so more collisions per second\n(e) BP1 (1): Bubble through limewater, which turns milky/cloudy",
+  "commandTerms": [
+   "Calculate",
+   "Describe",
+   "Explain",
+   "Predict",
+   "State"
+  ],
+  "criterion": "A",
+  "criteria": {
+   "B": 2,
+   "A": 9
+  },
+  "calculator": true,
+  "format": "A-CONTEXT",
+  "tags": [
+   "pp",
+   "A-CONTEXT"
+  ]
+ },
+ {
+  "id": "CHE-PP-015",
+  "subject": "Chemistry",
+  "topic": "Chemical reactions and energy",
+  "subtopic": "A-CONTEXT",
+  "difficulty": "HARD",
+  "qType": "STRUCTURED",
+  "maxMarks": 15,
+  "title": "Chemical reactions and energy: Hair salons use hydrogen peroxide solution (H₂O₂) as a bleach. It deco",
+  "text": "Hair salons use hydrogen peroxide solution (H₂O₂) as a bleach. It decomposes slowly into water and oxygen, and faster when manganese(IV) oxide is added. A student adds 0.50 g of manganese(IV) oxide to 50 cm³ of the solution and measures the oxygen collected. Time /s: 0, 20, 40, 60, 80, 100. Volume of O₂ /cm³: 0, 36, 60, 74, 80, 80. Mr of H₂O₂ = 34.0; 1 mol of gas occupies 24 dm³ at room temperature.\n\n(a) Write the balanced symbol equation for the decomposition of hydrogen peroxide. [2]\n(b) Calculate the mean rate of reaction in the first 20 s in cm³/s. [2]\n(c) Explain why the rate decreases over time and why the volume stays at 80 cm³ after 80 s. [3]\n(d) Calculate the number of moles of oxygen in 80 cm³. [2]\n(e) Hence calculate the mass of hydrogen peroxide in the 50 cm³ sample. Give your answer to 3 significant figures. [3]\n(f) Explain how manganese(IV) oxide increases the rate and state what happens to its mass. [3]",
+  "answer": "(a) 2H2O2 → 2H2O + O2\n(b) 1.8 cm³/s\n(c) Reactant used up\n(d) 0.0033 mol\n(e) 0.227 g\n(f) Catalyst; lower Ea; mass unchanged",
+  "markScheme": "(a) BP1 (1): Correct formulae H2O2, H2O, O2\nBP2 (1): 2H2O2 → 2H2O + O2\n(b) BP1 (1): 36/20\nBP2 (1): 1.8 cm³/s\n(c) BP1 (1): Concentration of hydrogen peroxide falls\nBP2 (1): Fewer collisions per second\nBP3 (1): All the hydrogen peroxide has been used up, so the reaction has finished\n(d) BP1 (1): 80 cm³ = 0.080 dm³; 0.080/24\nBP2 (1): 0.00333 mol (accept 0.0033)\n(e) BP1 (1): Mole ratio H2O2 : O2 = 2 : 1\nBP2 (1): Moles H2O2 = 0.00667\nBP3 (1): Mass = 0.00667 × 34.0 = 0.227 g (1) (ECF)\n(f) BP1 (1): Provides an alternative pathway with lower activation energy\nBP2 (1): More particles have enough energy to react / more successful collisions\nBP3 (1): Its mass is unchanged (not used up)",
+  "commandTerms": [
+   "Calculate",
+   "Explain",
+   "Write"
+  ],
+  "criterion": "A",
+  "criteria": {
+   "A": 8,
+   "C": 7
+  },
+  "calculator": true,
+  "format": "A-CONTEXT",
+  "tags": [
+   "pp",
+   "A-CONTEXT"
+  ]
+ },
+ {
+  "id": "CHE-PP-016",
+  "subject": "Chemistry",
+  "topic": "Chemical reactions and energy",
+  "subtopic": "A-CONTEXT",
+  "difficulty": "MEDIUM",
+  "qType": "STRUCTURED",
+  "maxMarks": 10,
+  "title": "Chemical reactions and energy: A camping stove burns methane: CH₄ + 2O₂ → CO₂ + 2H₂O (all gases). Ave",
+  "text": "A camping stove burns methane: CH₄ + 2O₂ → CO₂ + 2H₂O (all gases). Average bond energies in kJ/mol: C-H 413; O=O 498; C=O 805; O-H 464. The structure of methane has four C-H bonds, of carbon dioxide two C=O bonds, and of water two O-H bonds per molecule. Ar: C 12, H 1.\n\n(a) State whether breaking bonds is exothermic or endothermic. [1]\n(b) Calculate the total energy needed to break all the bonds in 1 mol of CH₄ and 2 mol of O₂. [2]\n(c) Calculate the total energy released when the bonds in the products form. [2]\n(d) Hence calculate the energy change for the reaction in kJ/mol. [2]\n(e) Explain how the sign of your answer shows that the reaction is exothermic. [1]\n(f) Calculate the energy released when 8.0 g of methane burns. [2]",
+  "answer": "(a) Endothermic\n(b) 2648 kJ\n(c) 3466 kJ\n(d) -818 kJ/mol\n(e) More released than absorbed\n(f) 409 kJ",
+  "markScheme": "(a) BP1 (1): Endothermic\n(b) BP1 (1): 4 × 413 + 2 × 498\nBP2 (1): 2648 kJ\n(c) BP1 (1): 2 × 805 + 4 × 464\nBP2 (1): 3466 kJ\n(d) BP1 (1): 2648 - 3466\nBP2 (1): -818 kJ/mol (negative sign needed) (1) (ECF)\n(e) BP1 (1): Negative: more energy released forming bonds than taken in breaking bonds\n(f) BP1 (1): 8.0/16 = 0.50 mol\nBP2 (1): 0.50 × 818 = 409 kJ",
+  "commandTerms": [
+   "Calculate",
+   "Explain",
+   "State"
+  ],
+  "criterion": "A",
+  "criteria": {
+   "A": 10
+  },
+  "calculator": true,
+  "format": "A-CONTEXT",
+  "tags": [
+   "pp",
+   "A-CONTEXT"
+  ]
+ },
+ {
+  "id": "CHE-PP-017",
+  "subject": "Chemistry",
+  "topic": "Chemical reactions and energy",
+  "subtopic": "A-CONTEXT",
+  "difficulty": "EASY",
+  "qType": "STRUCTURED",
+  "maxMarks": 9,
+  "title": "Chemical reactions and energy: A boat flare contains magnesium powder. A student burns 0.60 g of magn",
+  "text": "A boat flare contains magnesium powder. A student burns 0.60 g of magnesium ribbon in a crucible with the lid slightly open and finds the white ash, magnesium oxide, has a mass of 1.00 g. Ar: Mg 24, O 16.\n\n(a) Write the word equation for the reaction. [1]\n(b) Write the balanced symbol equation. [2]\n(c) Calculate the mass of oxygen that combined with the magnesium. [1]\n(d) Explain why the ash has a greater mass than the magnesium, even though mass is conserved in reactions. [2]\n(e) Select the type of reaction. A: oxidation. B: reduction. C: neutralisation. D: displacement. [1]\n(f) Show that the formula of magnesium oxide is MgO using the masses given. [2]",
+  "answer": "(a) magnesium + oxygen → magnesium oxide\n(b) 2Mg + O2 → 2MgO\n(c) 0.40 g\n(d) Oxygen from air added\n(e) A\n(f) 0.025 mol each; 1:1",
+  "markScheme": "(a) BP1 (1): magnesium + oxygen → magnesium oxide\n(b) BP1 (1): Correct formulae Mg, O2, MgO\nBP2 (1): 2Mg + O2 → 2MgO\n(c) BP1 (1): 0.40 g\n(d) BP1 (1): Oxygen from the air joined with the magnesium\nBP2 (1): The mass of products equals the mass of both reactants (magnesium + oxygen)\n(e) BP1 (1): A\n(f) BP1 (1): Moles Mg = 0.60/24 = 0.025; moles O = 0.40/16 = 0.025\nBP2 (1): Ratio 1 : 1 so MgO",
+  "commandTerms": [
+   "Calculate",
+   "Explain",
+   "Select",
+   "Show",
+   "Write"
+  ],
+  "criterion": "A",
+  "criteria": {
+   "A": 7,
+   "C": 2
+  },
+  "calculator": true,
+  "format": "A-CONTEXT",
+  "tags": [
+   "pp",
+   "A-CONTEXT"
+  ]
+ },
+ {
+  "id": "CHE-PP-018",
+  "subject": "Chemistry",
+  "topic": "Chemical reactions and energy",
+  "subtopic": "A-CONTEXT",
+  "difficulty": "HARD",
+  "qType": "STRUCTURED",
+  "maxMarks": 13,
+  "title": "Chemical reactions and energy: A fertiliser factory makes ammonia by the Haber process: N₂(g) + 3H₂(g",
+  "text": "A fertiliser factory makes ammonia by the Haber process: N₂(g) + 3H₂(g) ⇌ 2NH₃(g), energy change -92 kJ/mol. Typical conditions are 450 °C, 200 atmospheres and an iron catalyst. Ar: H 1, N 14.\n\n(a) Select the effect of increasing pressure on the equilibrium yield of ammonia. A: decreases. B: increases. C: no change. D: decreases then increases. [1]\n(b) Explain why high pressure increases the yield. [2]\n(c) The forward reaction is exothermic. Explain why 450 °C is used although a lower temperature would give a higher yield. [3]\n(d) Calculate the maximum mass of ammonia that can be made from 28 kg of nitrogen. [3]\n(e) The factory actually makes 25.5 kg of ammonia from 28 kg of nitrogen. Calculate the percentage yield. [2]\n(f) Suggest one environmental problem caused by excessive use of ammonia-based fertilisers. [2]",
+  "answer": "(a) B\n(b) Fewer molecules on product side\n(c) Compromise of rate and yield\n(d) 34 kg\n(e) 75.0%\n(f) Eutrophication",
+  "markScheme": "(a) BP1 (1): B\n(b) BP1 (1): There are fewer gas molecules on the right (2) than on the left (4)\nBP2 (1): Equilibrium shifts to the side with fewer molecules\n(c) BP1 (1): Lower temperature favours the exothermic forward reaction, giving more ammonia\nBP2 (1): But the rate would be too slow\nBP3 (1): 450 °C is a compromise between yield and rate\n(d) BP1 (1): Moles N2 = 28 000/28 = 1000\nBP2 (1): Ratio 1 : 2, so 2000 mol NH3\nBP3 (1): 2000 × 17 = 34 kg\n(e) BP1 (1): 25.5/34 × 100\nBP2 (1): 75.0%\n(f) BP1 (1): Nitrates wash into rivers and lakes\nBP2 (1): Causing algal blooms, oxygen depletion and death of fish (eutrophication)",
+  "commandTerms": [
+   "Calculate",
+   "Explain",
+   "Select",
+   "Suggest"
+  ],
+  "criterion": "A",
+  "criteria": {
+   "A": 8,
+   "D": 5
+  },
+  "calculator": true,
+  "format": "A-CONTEXT",
+  "tags": [
+   "pp",
+   "A-CONTEXT"
+  ]
+ },
+ {
+  "id": "CHE-PP-019",
+  "subject": "Chemistry",
+  "topic": "Acids, bases and salts",
+  "subtopic": "A-CONTEXT",
+  "difficulty": "EASY",
+  "qType": "STRUCTURED",
+  "maxMarks": 8,
+  "title": "Acids, bases and salts: Stomach acid contains hydrochloric acid and has a pH of about 1.5. A p",
+  "text": "Stomach acid contains hydrochloric acid and has a pH of about 1.5. A person with indigestion takes an antacid tablet containing magnesium hydroxide, Mg(OH)₂. A student tests the stomach acid with universal indicator.\n\n(a) Select the colour of universal indicator in stomach acid. A: red. B: green. C: blue. D: purple. [1]\n(b) Name the salt formed when magnesium hydroxide reacts with hydrochloric acid. [1]\n(c) Write the balanced symbol equation for the reaction. [2]\n(d) State the type of reaction between an acid and a base. [1]\n(e) Explain why sodium hydroxide would be unsuitable as an antacid. [2]\n(f) Suggest the pH of the stomach contents after the acid has been completely neutralised by the tablet. [1]",
+  "answer": "(a) A\n(b) Magnesium chloride\n(c) Mg(OH)2 + 2HCl → MgCl2 + 2H2O\n(d) Neutralisation\n(e) Corrosive\n(f) About 7",
+  "markScheme": "(a) BP1 (1): A\n(b) BP1 (1): Magnesium chloride\n(c) BP1 (1): Correct formulae Mg(OH)2, HCl, MgCl2, H2O\nBP2 (1): Mg(OH)2 + 2HCl → MgCl2 + 2H2O\n(d) BP1 (1): Neutralisation\n(e) BP1 (1): Sodium hydroxide is a strong alkali / corrosive\nBP2 (1): It would damage the stomach lining / cause burns\n(f) BP1 (1): About 7 (accept 6 to 8)",
+  "commandTerms": [
+   "Explain",
+   "Name",
+   "Select",
+   "State",
+   "Suggest",
+   "Write"
+  ],
+  "criterion": "A",
+  "criteria": {
+   "A": 6,
+   "D": 2
+  },
+  "calculator": false,
+  "format": "A-CONTEXT",
+  "tags": [
+   "pp",
+   "A-CONTEXT"
+  ]
+ },
+ {
+  "id": "CHE-PP-020",
+  "subject": "Chemistry",
+  "topic": "Acids, bases and salts",
+  "subtopic": "A-CONTEXT",
+  "difficulty": "MEDIUM",
+  "qType": "STRUCTURED",
+  "maxMarks": 10,
+  "title": "Acids, bases and salts: A food technologist checks the acidity of a diluted cooking vinegar co",
+  "text": "A food technologist checks the acidity of a diluted cooking vinegar containing ethanoic acid, CH₃COOH. She finds that 20.0 cm³ of the diluted vinegar is neutralised by 24.0 cm³ of 0.100 mol/dm³ sodium hydroxide solution. Ar: C 12, H 1, O 16.\n\n(a) Select the best apparatus to measure exactly 20.0 cm³ of vinegar. A: beaker. B: measuring cylinder. C: pipette. D: conical flask. [1]\n(b) Complete the equation: CH₃COOH + NaOH → ______ + H₂O [1]\n(c) Calculate the number of moles of sodium hydroxide used. [2]\n(d) Calculate the concentration of the ethanoic acid in mol/dm³. [2]\n(e) Calculate the concentration in g/dm³. [2]\n(f) Suggest why she repeats the titration until two results agree closely. [2]",
+  "answer": "(a) C\n(b) CH3COONa\n(c) 0.0024 mol\n(d) 0.120 mol/dm³\n(e) 7.2 g/dm³\n(f) Reduce random error",
+  "markScheme": "(a) BP1 (1): C\n(b) BP1 (1): CH3COONa (sodium ethanoate)\n(c) BP1 (1): 0.100 × 24.0/1000\nBP2 (1): 0.00240 mol\n(d) BP1 (1): Mole ratio 1 : 1, so 0.00240 mol in 0.0200 dm³\nBP2 (1): 0.120 mol/dm³\n(e) BP1 (1): Mr = 60\nBP2 (1): 0.120 × 60 = 7.2 g/dm³\n(f) BP1 (1): To reduce the effect of random errors\nBP2 (1): To improve reliability of the mean titre",
+  "commandTerms": [
+   "Calculate",
+   "Complete",
+   "Select",
+   "Suggest"
+  ],
+  "criterion": "C",
+  "criteria": {
+   "B": 1,
+   "A": 1,
+   "C": 8
+  },
+  "calculator": true,
+  "format": "A-CONTEXT",
+  "tags": [
+   "pp",
+   "A-CONTEXT"
+  ]
+ },
+ {
+  "id": "CHE-PP-021",
+  "subject": "Chemistry",
+  "topic": "Acids, bases and salts",
+  "subtopic": "A-CONTEXT",
+  "difficulty": "HARD",
+  "qType": "STRUCTURED",
+  "maxMarks": 12,
+  "title": "Acids, bases and salts: A farmer finds that her soil has a pH of 5.0, too acidic for wheat, an",
+  "text": "A farmer finds that her soil has a pH of 5.0, too acidic for wheat, and adds powdered limestone (calcium carbonate). In the school laboratory a student compares 0.1 mol/dm³ hydrochloric acid with 0.1 mol/dm³ ethanoic acid by reacting a 1 cm strip of magnesium with each. Hydrochloric acid: pH 1.0, magnesium disappears in 40 s. Ethanoic acid: pH 2.9, magnesium disappears in 210 s.\n\n(a) Explain why adding limestone raises the pH of the soil. [2]\n(b) Write the balanced symbol equation for calcium carbonate reacting with hydrochloric acid. [2]\n(c) Explain, in terms of ionisation, the difference between a strong acid and a weak acid. [2]\n(d) Explain why ethanoic acid reacts more slowly with magnesium than hydrochloric acid of the same concentration. [3]\n(e) Each decrease of 1 pH unit means the hydrogen ion concentration is 10 times greater. Calculate how many times greater the hydrogen ion concentration is in the hydrochloric acid than in the ethanoic acid. Give your answer to 2 significant figures. [3]",
+  "answer": "(a) Neutralises acid\n(b) CaCO3 + 2HCl → CaCl2 + H2O + CO2\n(c) Complete vs partial ionisation\n(d) Fewer H+ ions\n(e) 79 times",
+  "markScheme": "(a) BP1 (1): Calcium carbonate is a base that neutralises the acid\nBP2 (1): Reducing the concentration of hydrogen ions\n(b) BP1 (1): Correct formulae\nBP2 (1): CaCO3 + 2HCl → CaCl2 + H2O + CO2\n(c) BP1 (1): Strong acid is completely ionised in water\nBP2 (1): Weak acid is only partially ionised\n(d) BP1 (1): Ethanoic acid is only partially ionised\nBP2 (1): Lower concentration of hydrogen ions (higher pH 2.9 vs 1.0)\nBP3 (1): Fewer collisions between hydrogen ions and magnesium per second\n(e) BP1 (1): pH difference = 2.9 - 1.0 = 1.9\nBP2 (1): 10^1.9\nBP3 (1): 79 times",
+  "commandTerms": [
+   "Calculate",
+   "Explain",
+   "Write"
+  ],
+  "criterion": "A",
+  "criteria": {
+   "A": 9,
+   "C": 3
+  },
+  "calculator": true,
+  "format": "A-CONTEXT",
+  "tags": [
+   "pp",
+   "A-CONTEXT"
+  ]
+ },
+ {
+  "id": "CHE-PP-022",
+  "subject": "Chemistry",
+  "topic": "Acids, bases and salts",
+  "subtopic": "A-CONTEXT",
+  "difficulty": "MEDIUM",
+  "qType": "STRUCTURED",
+  "maxMarks": 11,
+  "title": "Acids, bases and salts: A gardening company makes copper(II) sulfate crystals for use as a fun",
+  "text": "A gardening company makes copper(II) sulfate crystals for use as a fungicide. Excess copper(II) oxide powder is added to warm dilute sulfuric acid and stirred until no more dissolves. The mixture is filtered and the blue filtrate is partly evaporated, then left to crystallise. Ar: Cu 63.5, O 16.0. Mr of CuO = 79.5; Mr of CuSO₄·5H₂O = 249.6.\n\n(a) Write the balanced symbol equation for the reaction of copper(II) oxide with sulfuric acid. [2]\n(b) Explain why an excess of copper(II) oxide is used. [2]\n(c) State what is left behind in the filter paper. [1]\n(d) Explain why the filtrate is only partly evaporated rather than boiled to dryness. [2]\n(e) Calculate the maximum mass of crystals that could be made from 4.0 g of copper(II) oxide. Give your answer to 3 significant figures. [3]\n(f) Select the best method to prepare an insoluble salt such as barium sulfate. A: reacting a metal with acid. B: titration. C: precipitation by mixing two solutions. D: evaporating sea water. [1]",
+  "answer": "(a) CuO + H2SO4 → CuSO4 + H2O\n(b) Ensures all acid used\n(c) Copper(II) oxide\n(d) Keep water of crystallisation\n(e) 12.6 g\n(f) C",
+  "markScheme": "(a) BP1 (1): Correct formulae CuO, H2SO4, CuSO4, H2O\nBP2 (1): CuO + H2SO4 → CuSO4 + H2O\n(b) BP1 (1): To make sure all the acid reacts\nBP2 (1): The excess is insoluble and is removed by filtering, so the product is not contaminated with acid\n(c) BP1 (1): Unreacted copper(II) oxide\n(d) BP1 (1): Crystals form on cooling the saturated solution\nBP2 (1): Heating to dryness would drive off the water of crystallisation / give powder not crystals\n(e) BP1 (1): Moles CuO = 4.0/79.5 = 0.0503\nBP2 (1): Ratio 1 : 1 with CuSO4·5H2O\nBP3 (1): 0.0503 × 249.6 = 12.6 g\n(f) BP1 (1): C",
+  "commandTerms": [
+   "Calculate",
+   "Explain",
+   "Select",
+   "State",
+   "Write"
+  ],
+  "criterion": "A",
+  "criteria": {
+   "A": 9,
+   "B": 2
+  },
+  "calculator": true,
+  "format": "A-CONTEXT",
+  "tags": [
+   "pp",
+   "A-CONTEXT"
+  ]
+ },
+ {
+  "id": "CHE-PP-023",
+  "subject": "Chemistry",
+  "topic": "Metals and reactivity",
+  "subtopic": "A-CONTEXT",
+  "difficulty": "EASY",
+  "qType": "STRUCTURED",
+  "maxMarks": 9,
+  "title": "Metals and reactivity: A class tests four metals W, X, Y and Z. Results with cold water: W sl",
+  "text": "A class tests four metals W, X, Y and Z. Results with cold water: W slow bubbles; X no reaction; Y no reaction; Z vigorous fizzing, moves on the surface. Results with dilute hydrochloric acid: W fast bubbles; X slow bubbles; Y no reaction; Z explosive reaction. A clean iron nail is also placed in blue copper(II) sulfate solution.\n\n(a) Place the four metals in order of reactivity, most reactive first. [2]\n(b) Identify the gas produced when the metals react with acid. [1]\n(c) Describe the test for this gas. [1]\n(d) After 20 minutes the nail is coated in a brown solid and the blue solution is paler. Explain these observations. [2]\n(e) Write the word equation for this reaction. [1]\n(f) Predict whether metal Y would displace metal X from a solution of X's nitrate. Give a reason. [2]",
+  "answer": "(a) Z, W, X, Y\n(b) Hydrogen\n(c) Squeaky pop\n(d) Iron displaces copper\n(e) iron + copper sulfate → iron sulfate + copper\n(f) No; less reactive",
+  "markScheme": "(a) BP1 (2): Z, W, X, Y in this order; award 1 if only one adjacent pair is swapped\n(b) BP1 (1): Hydrogen\n(c) BP1 (1): Lit splint gives a squeaky pop\n(d) BP1 (1): Iron is more reactive than copper so displaces it from solution\nBP2 (1): Brown solid is copper; blue Cu²⁺ ions used up\n(e) BP1 (1): iron + copper(II) sulfate → iron(II) sulfate + copper\n(f) BP1 (1): No\nBP2 (1): Y is less reactive than X",
+  "commandTerms": [
+   "Describe",
+   "Explain",
+   "Identify",
+   "Place",
+   "Predict",
+   "Write"
+  ],
+  "criterion": "A",
+  "criteria": {
+   "A": 7,
+   "D": 2
+  },
+  "calculator": false,
+  "format": "A-CONTEXT",
+  "tags": [
+   "pp",
+   "A-CONTEXT"
+  ]
+ },
+ {
+  "id": "CHE-PP-024",
+  "subject": "Chemistry",
+  "topic": "Metals and reactivity",
+  "subtopic": "A-CONTEXT",
+  "difficulty": "MEDIUM",
+  "qType": "STRUCTURED",
+  "maxMarks": 10,
+  "title": "Metals and reactivity: A steel footbridge in a coastal town rusts quickly. A student places i",
+  "text": "A steel footbridge in a coastal town rusts quickly. A student places iron nails in four test tubes for a week. Tube 1: dry air with a drying agent. Tube 2: boiled water with a layer of oil on top. Tube 3: tap water open to the air. Tube 4: salt water open to the air. Only tubes 3 and 4 show rust, tube 4 the most.\n\n(a) Select the conditions needed for iron to rust. A: oxygen only. B: water only. C: oxygen and water. D: carbon dioxide and water. [1]\n(b) Explain why the nails in tubes 1 and 2 do not rust. [2]\n(c) Suggest why the nail in tube 4 rusts more than in tube 3. [2]\n(d) Write the half-equation for iron atoms being oxidised to Fe²⁺ ions. [2]\n(e) Zinc blocks are fixed to the steel hull of a ship. Explain how this protects the steel. [3]",
+  "answer": "(a) C\n(b) No water; no oxygen\n(c) Salt speeds rusting\n(d) Fe → Fe²⁺ + 2e⁻\n(e) Sacrificial protection",
+  "markScheme": "(a) BP1 (1): C\n(b) BP1 (1): Tube 1 has no water\nBP2 (1): Tube 2 has no oxygen (boiling removes dissolved oxygen, oil stops air entering)\n(c) BP1 (1): Dissolved salt makes the water a better conductor/electrolyte\nBP2 (1): Speeds up the oxidation of iron\n(d) BP1 (1): Fe → Fe2+\nBP2 (1): + 2e− (balanced)\n(e) BP1 (1): Zinc is more reactive than iron\nBP2 (1): Zinc loses electrons / is oxidised in preference to iron\nBP3 (1): The zinc corrodes instead, so the iron is protected even if the surface is scratched",
+  "commandTerms": [
+   "Explain",
+   "Select",
+   "Suggest",
+   "Write"
+  ],
+  "criterion": "D",
+  "criteria": {
+   "A": 3,
+   "B": 2,
+   "D": 5
+  },
+  "calculator": false,
+  "format": "A-CONTEXT",
+  "tags": [
+   "pp",
+   "A-CONTEXT"
+  ]
+ },
+ {
+  "id": "CHE-PP-025",
+  "subject": "Chemistry",
+  "topic": "Metals and reactivity",
+  "subtopic": "A-CONTEXT",
+  "difficulty": "HARD",
+  "qType": "STRUCTURED",
+  "maxMarks": 12,
+  "title": "Metals and reactivity: Aluminium for bicycle frames is extracted by electrolysis of aluminium",
+  "text": "Aluminium for bicycle frames is extracted by electrolysis of aluminium oxide (Al₂O₃) dissolved in molten cryolite at about 950 °C, using carbon electrodes. Ar: Al 27.0, O 16.0.\n\n(a) Explain why the aluminium oxide must be molten or dissolved, not solid, for electrolysis to work. [2]\n(b) Select the half-equation at the cathode. A: Al → Al³⁺ + 3e⁻. B: Al³⁺ + 3e⁻ → Al. C: Al³⁺ → Al + 3e⁻. D: O²⁻ + 2e⁻ → O. [1]\n(c) Write the half-equation for the reaction at the anode, where oxygen gas forms. [2]\n(d) Explain why the carbon anodes need to be replaced regularly. [2]\n(e) Calculate the maximum mass of aluminium produced from 1000 kg of aluminium oxide. Give your answer to 3 significant figures. [3]\n(f) Aluminium smelters are often built near hydroelectric power stations. Suggest two reasons. [2]",
+  "answer": "(a) Ions free to move\n(b) B\n(c) 2O²⁻ → O₂ + 4e⁻\n(d) Anode burns away\n(e) 529 kg\n(f) Large cheap clean electricity",
+  "markScheme": "(a) BP1 (1): Ions are free to move\nBP2 (1): and carry charge between the electrodes\n(b) BP1 (1): B\n(c) BP1 (1): 2O2− → O2\nBP2 (1): + 4e−\n(d) BP1 (1): Oxygen formed at the anode reacts with the hot carbon\nBP2 (1): forming carbon dioxide, so the anode burns away\n(e) BP1 (1): Mr Al2O3 = 102; moles = 1000/102 = 9.80 kmol\nBP2 (1): Ratio 1 : 2 so 19.61 kmol Al\nBP3 (1): × 27.0 = 529 kg\n(f) BP1 (1): Electrolysis needs very large amounts of electricity\nBP2 (1): Hydroelectric power is cheap and low in carbon dioxide emissions",
+  "commandTerms": [
+   "Calculate",
+   "Explain",
+   "Select",
+   "Suggest",
+   "Write"
+  ],
+  "criterion": "A",
+  "criteria": {
+   "A": 10,
+   "D": 2
+  },
+  "calculator": true,
+  "format": "A-CONTEXT",
+  "tags": [
+   "pp",
+   "A-CONTEXT"
+  ]
+ },
+ {
+  "id": "CHE-PP-026",
+  "subject": "Chemistry",
+  "topic": "Metals and reactivity",
+  "subtopic": "A-CONTEXT",
+  "difficulty": "MEDIUM",
+  "qType": "STRUCTURED",
+  "maxMarks": 10,
+  "title": "Metals and reactivity: A student builds simple cells by connecting a copper strip in copper(I",
+  "text": "A student builds simple cells by connecting a copper strip in copper(II) sulfate solution to a strip of another metal in its own sulfate solution, using a salt bridge. The voltmeter readings are: lead 0.47 V; iron 0.78 V; zinc 1.10 V; magnesium 2.71 V. In every cell electrons flow through the wire from the other metal to the copper.\n\n(a) Describe the pattern between the voltage and the reactivity of the other metal. [2]\n(b) In the zinc-copper cell, state which strip is the negative terminal. [1]\n(c) Explain why the zinc strip gets thinner during use. [2]\n(d) Predict the voltage of a cell made from magnesium and zinc strips. Show your working. [2]\n(e) Write the half-equation for the reaction at the copper strip. [2]\n(f) Suggest the purpose of the salt bridge. [1]",
+  "answer": "(a) More reactive gives higher voltage\n(b) Zinc\n(c) Zinc oxidised to ions\n(d) 1.61 V\n(e) Cu²⁺ + 2e⁻ → Cu\n(f) Allows ion flow",
+  "markScheme": "(a) BP1 (1): The more reactive the metal, the higher the voltage\nBP2 (1): Order of voltage matches the reactivity series (Pb < Fe < Zn < Mg)\n(b) BP1 (1): Zinc\n(c) BP1 (1): Zinc atoms lose electrons to form Zn²⁺ ions\nBP2 (1): The ions go into solution so the strip dissolves\n(d) BP1 (1): 2.71 - 1.10\nBP2 (1): 1.61 V\n(e) BP1 (1): Cu2+ + 2e−\nBP2 (1): → Cu (balanced)\n(f) BP1 (1): Completes the circuit by allowing ions to move / balances charge",
+  "commandTerms": [
+   "Describe",
+   "Explain",
+   "Predict",
+   "State",
+   "Suggest",
+   "Write"
+  ],
+  "criterion": "A",
+  "criteria": {
+   "B": 2,
+   "A": 6,
+   "C": 2
+  },
+  "calculator": false,
+  "format": "A-CONTEXT",
+  "tags": [
+   "pp",
+   "A-CONTEXT"
+  ]
+ },
+ {
+  "id": "CHE-PP-027",
+  "subject": "Chemistry",
+  "topic": "Organic chemistry and the environment",
+  "subtopic": "A-CONTEXT",
+  "difficulty": "EASY",
+  "qType": "STRUCTURED",
+  "maxMarks": 9,
+  "title": "Organic chemistry and the environment: Crude oil is separated into fractions in a tower that is hot at the bo",
+  "text": "Crude oil is separated into fractions in a tower that is hot at the bottom and cooler at the top. Data (fraction: carbon atoms per molecule: boiling range /°C: use): petrol: 5-10: 40-170: car fuel; kerosene: 10-16: 170-250: jet fuel; diesel: 14-20: 250-350: lorry fuel; bitumen: more than 70: above 500: road surfaces.\n\n(a) Select the fraction collected nearest the top of the tower. A: bitumen. B: diesel. C: kerosene. D: petrol. [1]\n(b) Describe the pattern between the number of carbon atoms and boiling range. [2]\n(c) Explain, in terms of intermolecular forces, why larger molecules have higher boiling points. [2]\n(d) Alkanes have the general formula CₙH₂ₙ₊₂. State the formula of octane, which has 8 carbon atoms. [1]\n(e) State what is meant by a hydrocarbon. [1]\n(f) Write the balanced symbol equation for the complete combustion of methane. [2]",
+  "answer": "(a) D\n(b) Longer molecules boil higher\n(c) Stronger forces\n(d) C8H18\n(e) Only C and H\n(f) CH4 + 2O2 → CO2 + 2H2O",
+  "markScheme": "(a) BP1 (1): D\n(b) BP1 (1): More carbon atoms gives a higher boiling range\nBP2 (1): Consistent trend from petrol to bitumen\n(c) BP1 (1): Stronger forces between larger molecules\nBP2 (1): More energy needed to separate them\n(d) BP1 (1): C8H18\n(e) BP1 (1): A compound containing only hydrogen and carbon\n(f) BP1 (1): Correct formulae CH4, O2, CO2, H2O\nBP2 (1): CH4 + 2O2 → CO2 + 2H2O",
+  "commandTerms": [
+   "Describe",
+   "Explain",
+   "Select",
+   "State",
+   "Write"
+  ],
+  "criterion": "A",
+  "criteria": {
+   "A": 7,
+   "B": 2
+  },
+  "calculator": false,
+  "format": "A-CONTEXT",
+  "tags": [
+   "pp",
+   "A-CONTEXT"
+  ]
+ },
+ {
+  "id": "CHE-PP-028",
+  "subject": "Chemistry",
+  "topic": "Organic chemistry and the environment",
+  "subtopic": "A-CONTEXT",
+  "difficulty": "MEDIUM",
+  "qType": "STRUCTURED",
+  "maxMarks": 10,
+  "title": "Organic chemistry and the environment: A recycling plant sorts plastic bottles made of poly(ethene). Poly(eth",
+  "text": "A recycling plant sorts plastic bottles made of poly(ethene). Poly(ethene) is made by addition polymerisation of ethene, C₂H₄. A student notices that most plastics thrown away in landfill sites do not rot, even after many years.\n\n(a) State what is meant by a monomer. [1]\n(b) Describe the test that shows ethene is unsaturated. [2]\n(c) Explain why ethene can polymerise but ethane cannot. [2]\n(d) Write the repeating unit of poly(ethene). [1]\n(e) Suggest why plastics do not rot in landfill sites. [2]\n(f) Suggest one advantage and one disadvantage of recycling poly(ethene) by melting and remoulding. [2]",
+  "answer": "(a) Small repeating molecule\n(b) Bromine water decolourises\n(c) Double bond opens\n(d) -CH2-CH2-\n(e) Not biodegradable\n(f) Advantage and disadvantage",
+  "markScheme": "(a) BP1 (1): A small molecule that joins with many others to form a polymer\n(b) BP1 (1): Add (shake with) bromine water\nBP2 (1): Orange/brown colour changes to colourless\n(c) BP1 (1): Ethene has a C=C double bond\nBP2 (1): which opens so molecules can join; ethane is saturated with only single bonds\n(d) BP1 (1): -CH2-CH2- (accept (CH2CH2)n)\n(e) BP1 (1): Microorganisms cannot break down the strong covalent bonds / long chains\nBP2 (1): So they persist in the environment for a very long time\n(f) BP1 (1): Advantage e.g. saves crude oil / reduces landfill\nBP2 (1): Disadvantage e.g. needs sorting / uses energy / quality drops",
+  "commandTerms": [
+   "Describe",
+   "Explain",
+   "State",
+   "Suggest",
+   "Write"
+  ],
+  "criterion": "A",
+  "criteria": {
+   "A": 6,
+   "D": 4
+  },
+  "calculator": false,
+  "format": "A-CONTEXT",
+  "tags": [
+   "pp",
+   "A-CONTEXT"
+  ]
+ },
+ {
+  "id": "CHE-PP-029",
+  "subject": "Chemistry",
+  "topic": "Organic chemistry and the environment",
+  "subtopic": "A-CONTEXT",
+  "difficulty": "HARD",
+  "qType": "STRUCTURED",
+  "maxMarks": 12,
+  "title": "Organic chemistry and the environment: A transport study compares a petrol car with an electric car. Petrol i",
+  "text": "A transport study compares a petrol car with an electric car. Petrol is treated as pure octane, C₈H₁₈. Complete combustion: 2C₈H₁₈ + 25O₂ → 16CO₂ + 18H₂O. A driver uses 50.0 kg of petrol each month. Ar: C 12.0, H 1.0, O 16.0.\n\n(a) Show that the equation is balanced by counting the oxygen atoms on each side. [2]\n(b) Calculate the relative formula mass of octane. [1]\n(c) Calculate the mass of carbon dioxide produced in a month. Give your answer to 3 significant figures. [4]\n(d) Explain how carbon dioxide causes an enhanced greenhouse effect. [3]\n(e) The electric car has no exhaust. Evaluate whether it is always better for the climate. [2]",
+  "answer": "(a) 50 = 50\n(b) 114\n(c) 154 kg\n(d) Absorbs infrared, traps heat\n(e) Depends on electricity source",
+  "markScheme": "(a) BP1 (1): Left: 25 × 2 = 50\nBP2 (1): Right: 16 × 2 + 18 = 50\n(b) BP1 (1): 114\n(c) BP1 (1): Moles octane = 50 000/114 = 438.6\nBP2 (1): Mole ratio octane : CO2 = 1 : 8\nBP3 (1): Moles CO2 = 3509; Mr CO2 = 44\nBP4 (1): Mass = 154 kg\n(d) BP1 (1): Carbon dioxide absorbs infrared radiation emitted by the Earth\nBP2 (1): and re-radiates it, trapping heat in the atmosphere\nBP3 (1): More carbon dioxide leads to a rise in average global temperature\n(e) BP1 (1): Strength: no exhaust carbon dioxide / improves local air quality\nBP2 (1): Limitation: depends on how the electricity is generated (e.g. coal) / battery manufacture",
+  "commandTerms": [
+   "Calculate",
+   "Evaluate",
+   "Explain",
+   "Show"
+  ],
+  "criterion": "A",
+  "criteria": {
+   "A": 10,
+   "D": 2
+  },
+  "calculator": true,
+  "format": "A-CONTEXT",
+  "tags": [
+   "pp",
+   "A-CONTEXT"
+  ]
+ },
+ {
+  "id": "CHE-PP-030",
+  "subject": "Chemistry",
+  "topic": "Organic chemistry and the environment",
+  "subtopic": "A-CONTEXT",
+  "difficulty": "HARD",
+  "qType": "STRUCTURED",
+  "maxMarks": 12,
+  "title": "Organic chemistry and the environment: A coal-fired power station burns coal containing sulfur and would rele",
+  "text": "A coal-fired power station burns coal containing sulfur and would release 6.4 tonnes of sulfur dioxide (SO₂) each day. The flue gases pass through a slurry of calcium carbonate: 2CaCO₃ + 2SO₂ + O₂ → 2CaSO₄ + 2CO₂. Ar: Ca 40, C 12, O 16, S 32. 1 tonne = 1 000 000 g.\n\n(a) Explain how sulfur dioxide forms when coal burns. [2]\n(b) Describe how sulfur dioxide causes acid rain. [2]\n(c) State two effects of acid rain. [2]\n(d) Calculate the mass of calcium carbonate, in tonnes, needed each day. [4]\n(e) Suggest one disadvantage of this method of removing sulfur dioxide. [1]\n(f) Suggest one use for the calcium sulfate produced. [1]",
+  "answer": "(a) Sulfur burns in oxygen\n(b) Dissolves to form acid\n(c) Damages trees, lakes, buildings\n(d) 10.0 tonnes\n(e) Produces CO2\n(f) Plasterboard",
+  "markScheme": "(a) BP1 (1): Sulfur impurities in the coal\nBP2 (1): react with oxygen when burned: S + O2 → SO2\n(b) BP1 (1): It dissolves in rain water / reacts with water and oxygen\nBP2 (1): forming acids (sulfurous/sulfuric), lowering the pH\n(c) BP1 (1): Any one effect e.g. kills trees; harms fish in lakes\nBP2 (1): A different second effect e.g. erodes limestone/marble buildings; corrodes metals\n(d) BP1 (1): Mr SO2 = 64; moles = 6 400 000/64 = 1.0e+05\nBP2 (1): Ratio SO2 : CaCO3 = 1 : 1\nBP3 (1): Mr CaCO3 = 100\nBP4 (1): Mass = 10.0 tonnes\n(e) BP1 (1): Produces carbon dioxide (greenhouse gas) / limestone quarrying damages landscape / waste solid to dispose of\n(f) BP1 (1): Plasterboard / plaster / cement additive",
+  "commandTerms": [
+   "Calculate",
+   "Describe",
+   "Explain",
+   "State",
+   "Suggest"
+  ],
+  "criterion": "A",
+  "criteria": {
+   "A": 8,
+   "D": 4
+  },
+  "calculator": true,
+  "format": "A-CONTEXT",
+  "tags": [
+   "pp",
+   "A-CONTEXT"
+  ]
+ },
+ {
+  "id": "CHE-PP-031",
+  "subject": "Chemistry",
+  "topic": "Organic chemistry and the environment",
+  "subtopic": "A-CONTEXT",
+  "difficulty": "EASY",
+  "qType": "STRUCTURED",
+  "maxMarks": 9,
+  "title": "Organic chemistry and the environment: A farm in Brazil makes ethanol (C₂H₅OH) fuel by fermenting sugar from ",
+  "text": "A farm in Brazil makes ethanol (C₂H₅OH) fuel by fermenting sugar from sugar cane. Yeast converts glucose (C₆H₁₂O₆) into ethanol and carbon dioxide at about 30 °C without air. The mixture is then distilled. Ethanol boils at 78 °C and water at 100 °C.\n\n(a) Complete the word equation: glucose → ______ + ______ [1]\n(b) Write the balanced symbol equation for the fermentation. [2]\n(c) Explain why the mixture is kept at about 30 °C. [2]\n(d) Explain how distillation separates ethanol from water. [2]\n(e) Write the balanced symbol equation for the complete combustion of ethanol. [2]",
+  "answer": "(a) ethanol + carbon dioxide\n(b) C6H12O6 → 2C2H5OH + 2CO2\n(c) Enzymes work best\n(d) Different boiling points\n(e) C2H5OH + 3O2 → 2CO2 + 3H2O",
+  "markScheme": "(a) BP1 (1): ethanol + carbon dioxide (both for the mark)\n(b) BP1 (1): Correct formulae\nBP2 (1): C6H12O6 → 2C2H5OH + 2CO2\n(c) BP1 (1): Too cold: enzymes in yeast work too slowly\nBP2 (1): Too hot: enzymes are denatured\n(d) BP1 (1): Ethanol has the lower boiling point so evaporates first\nBP2 (1): Its vapour is condensed and collected at about 78 °C\n(e) BP1 (1): Correct formulae\nBP2 (1): C2H5OH + 3O2 → 2CO2 + 3H2O",
+  "commandTerms": [
+   "Complete",
+   "Explain",
+   "Write"
+  ],
+  "criterion": "A",
+  "criteria": {
+   "A": 9
+  },
+  "calculator": false,
+  "format": "A-CONTEXT",
+  "tags": [
+   "pp",
+   "A-CONTEXT"
+  ]
+ },
+ {
+  "id": "CHE-PP-032",
+  "subject": "Chemistry",
+  "topic": "Chemical calculations",
+  "subtopic": "A-CONTEXT",
+  "difficulty": "EASY",
+  "qType": "STRUCTURED",
+  "maxMarks": 9,
+  "title": "Chemical calculations: A baker adds sodium hydrogencarbonate (baking soda, NaHCO₃) to a cake ",
+  "text": "A baker adds sodium hydrogencarbonate (baking soda, NaHCO₃) to a cake mixture. When heated it decomposes: 2NaHCO₃ → Na₂CO₃ + H₂O + CO₂. The carbon dioxide makes the cake rise. Ar: H 1.0, C 12.0, O 16.0, Na 23.0. One mole of gas occupies 24 dm³ at room temperature.\n\n(a) Calculate the relative formula mass of NaHCO₃. [2]\n(b) Calculate the number of moles in 8.4 g of NaHCO₃. [2]\n(c) Calculate the number of moles of carbon dioxide released from 8.4 g of NaHCO₃. [1]\n(d) Calculate the volume of carbon dioxide released at room temperature. [2]\n(e) Explain why the mass of the cake mixture decreases during baking. [2]",
+  "answer": "(a) 84.0\n(b) 0.10 mol\n(c) 0.050 mol\n(d) 1.2 dm³\n(e) Gases escape",
+  "markScheme": "(a) BP1 (1): 23.0 + 1.0 + 12.0 + 3 × 16.0\nBP2 (1): 84.0\n(b) BP1 (1): moles = mass/Mr = 8.4/84\nBP2 (1): 0.10 mol\n(c) BP1 (1): 0.050 mol (ratio 2 : 1)\n(d) BP1 (1): 0.050 × 24\nBP2 (1): 1.2 dm³\n(e) BP1 (1): Carbon dioxide (and steam) are gases that escape\nBP2 (1): so their mass leaves the mixture",
+  "commandTerms": [
+   "Calculate",
+   "Explain"
+  ],
+  "criterion": "A",
+  "criteria": {
+   "A": 9
+  },
+  "calculator": true,
+  "format": "A-CONTEXT",
+  "tags": [
+   "pp",
+   "A-CONTEXT"
+  ]
+ },
+ {
+  "id": "CHE-PP-033",
+  "subject": "Chemistry",
+  "topic": "Chemical calculations",
+  "subtopic": "A-CONTEXT",
+  "difficulty": "MEDIUM",
+  "qType": "STRUCTURED",
+  "maxMarks": 11,
+  "title": "Chemical calculations: A pool technician makes a salt solution for a salt-water chlorinator. ",
+  "text": "A pool technician makes a salt solution for a salt-water chlorinator. She dissolves 5.85 g of sodium chloride (NaCl) in water to make 250 cm³ of solution. Ar: Na 23.0, Cl 35.5.\n\n(a) Calculate the relative formula mass of sodium chloride. [1]\n(b) Calculate the number of moles of sodium chloride dissolved. [2]\n(c) Calculate the concentration of the solution in mol/dm³. [2]\n(d) Calculate the concentration in g/dm³. [2]\n(e) 25.0 cm³ of this solution is diluted with water to 250 cm³. Calculate the new concentration in mol/dm³. [2]\n(f) Chlorine forms at the anode during electrolysis of the salt solution. Write the half-equation. [2]",
+  "answer": "(a) 58.5\n(b) 0.100 mol\n(c) 0.400 mol/dm³\n(d) 23.4 g/dm³\n(e) 0.0400 mol/dm³\n(f) 2Cl⁻ → Cl₂ + 2e⁻",
+  "markScheme": "(a) BP1 (1): 58.5\n(b) BP1 (1): 5.85/58.5\nBP2 (1): 0.100 mol\n(c) BP1 (1): 0.100/0.250\nBP2 (1): 0.400 mol/dm³ (1) (ECF)\n(d) BP1 (1): 0.400 × 58.5\nBP2 (1): 23.4 g/dm³\n(e) BP1 (1): Diluted ten times\nBP2 (1): 0.0400 mol/dm³\n(f) BP1 (1): 2Cl− → Cl2\nBP2 (1): + 2e−",
+  "commandTerms": [
+   "Calculate",
+   "Write"
+  ],
+  "criterion": "A",
+  "criteria": {
+   "A": 11
+  },
+  "calculator": true,
+  "format": "A-CONTEXT",
+  "tags": [
+   "pp",
+   "A-CONTEXT"
+  ]
+ },
+ {
+  "id": "CHE-PP-034",
+  "subject": "Chemistry",
+  "topic": "Chemical calculations",
+  "subtopic": "A-CONTEXT",
+  "difficulty": "HARD",
+  "qType": "STRUCTURED",
+  "maxMarks": 12,
+  "title": "Chemical calculations: Steel for bicycle frames starts as iron from a blast furnace, where ca",
+  "text": "Steel for bicycle frames starts as iron from a blast furnace, where carbon monoxide reduces iron(III) oxide: Fe₂O₃ + 3CO → 2Fe + 3CO₂. A furnace is loaded with 1000 kg of ore that is 80.0% iron(III) oxide by mass. Ar: Fe 55.8, O 16.0, C 12.0.\n\n(a) Calculate the mass of iron(III) oxide in the ore and its relative formula mass. [2]\n(b) Calculate the maximum mass of iron that can be produced. Give your answer to 3 significant figures. [3]\n(c) The furnace actually produces 480 kg of iron. Calculate the percentage yield. [2]\n(d) Suggest two reasons why the percentage yield is less than 100%. [2]\n(e) Explain why carbon monoxide is described as a reducing agent in this reaction. [2]\n(f) Explain why aluminium cannot be extracted from its ore by heating with carbon. [1]",
+  "answer": "(a) 800 kg; Mr 159.6\n(b) 559 kg\n(c) 85.8%\n(d) Incomplete reaction, losses\n(e) Removes oxygen\n(f) Aluminium more reactive than carbon",
+  "markScheme": "(a) BP1 (1): 800 kg\nBP2 (1): Mr = 159.6\n(b) BP1 (1): Moles Fe2O3 = 800 000/159.6 = 5013 mol\nBP2 (1): Ratio 1 : 2\nBP3 (1): Mass Fe = 559 kg\n(c) BP1 (1): 480/559.4 × 100\nBP2 (1): 85.8%\n(d) BP1 (1): One reason e.g. reaction incomplete / reversible\nBP2 (1): A second reason e.g. some iron lost in slag or dust / impurities in ore\n(e) BP1 (1): It removes oxygen from iron(III) oxide\nBP2 (1): and is itself oxidised to carbon dioxide\n(f) BP1 (1): Aluminium is more reactive than carbon so carbon cannot displace it",
+  "commandTerms": [
+   "Calculate",
+   "Explain",
+   "Suggest"
+  ],
+  "criterion": "A",
+  "criteria": {
+   "A": 10,
+   "C": 2
+  },
+  "calculator": true,
+  "format": "A-CONTEXT",
+  "tags": [
+   "pp",
+   "A-CONTEXT"
+  ]
+ },
+ {
+  "id": "CHE-PP-035",
+  "subject": "Chemistry",
+  "topic": "Chemical calculations",
+  "subtopic": "A-CONTEXT",
+  "difficulty": "EASY",
+  "qType": "STRUCTURED",
+  "maxMarks": 10,
+  "title": "Chemical calculations: A garden centre sells two nitrogen fertilisers: ammonium nitrate, NH₄N",
+  "text": "A garden centre sells two nitrogen fertilisers: ammonium nitrate, NH₄NO₃, at 2.40 dollars per kg and urea, CO(NH₂)₂, at 2.80 dollars per kg. Plants need the nitrogen. Ar: H 1.0, C 12.0, N 14.0, O 16.0.\n\n(a) Calculate the relative formula mass of ammonium nitrate. [1]\n(b) Calculate the percentage of nitrogen by mass in ammonium nitrate. [2]\n(c) Calculate the percentage of nitrogen by mass in urea. [2]\n(d) Calculate the cost of 1 kg of nitrogen from each fertiliser. Give your answers to 3 significant figures. [3]\n(e) Justify which fertiliser is better value. [2]",
+  "answer": "(a) 80.0\n(b) 35.0%\n(c) 46.7%\n(d) 6.86 and 6.00 dollars\n(e) Urea cheaper per kg N",
+  "markScheme": "(a) BP1 (1): 80.0\n(b) BP1 (1): 28/80 × 100\nBP2 (1): 35.0%\n(c) BP1 (1): Mr urea = 60.0\nBP2 (1): 28/60 × 100 = 46.7%\n(d) BP1 (1): Ammonium nitrate: 2.40/0.350\nBP2 (1): = 6.86 dollars\nBP3 (1): Urea: 2.80/0.467 = 6.00 dollars\n(e) BP1 (1): Urea\nBP2 (1): Cheaper per kg of nitrogen (6.00 compared with 6.86 dollars)",
+  "commandTerms": [
+   "Calculate",
+   "Justify"
+  ],
+  "criterion": "A",
+  "criteria": {
+   "A": 5,
+   "C": 3,
+   "D": 2
+  },
+  "calculator": true,
+  "format": "A-CONTEXT",
+  "tags": [
+   "pp",
+   "A-CONTEXT"
+  ]
+ },
+ {
+  "id": "CHE-PP-036",
+  "subject": "Chemistry",
+  "topic": "Chemical calculations",
+  "subtopic": "A-CONTEXT",
+  "difficulty": "HARD",
+  "qType": "STRUCTURED",
+  "maxMarks": 11,
+  "title": "Chemical calculations: Bath salts contain hydrated magnesium sulfate, MgSO₄·xH₂O. A student h",
+  "text": "Bath salts contain hydrated magnesium sulfate, MgSO₄·xH₂O. A student heats 4.92 g of the crystals in a crucible until the mass stops changing. The white anhydrous magnesium sulfate left has a mass of 2.40 g. Ar: H 1.0, O 16.0, Mg 24.3, S 32.1.\n\n(a) Calculate the mass of water lost. [1]\n(b) Explain why the student heats until the mass stops changing. [2]\n(c) Calculate the number of moles of anhydrous magnesium sulfate. Give your answer to 3 significant figures. [2]\n(d) Calculate the number of moles of water lost. [2]\n(e) Determine the value of x. [2]\n(f) A second student obtains x = 6.2. Suggest one error that could explain why x is lower than 7. [2]",
+  "answer": "(a) 2.52 g\n(b) Ensures all water removed\n(c) 0.0199 mol\n(d) 0.140 mol\n(e) x = 7\n(f) Incomplete heating",
+  "markScheme": "(a) BP1 (1): 4.92 - 2.40 = 2.52 g\n(b) BP1 (1): Constant mass shows no more water is being lost\nBP2 (1): So all the water of crystallisation has been removed\n(c) BP1 (1): Mr = 120.4\nBP2 (1): 2.40/120.4 = 0.0199 mol\n(d) BP1 (1): Mr H2O = 18.0\nBP2 (1): 2.52/18.0 = 0.140 mol\n(e) BP1 (1): Ratio 0.140 / 0.0199 = 7.02\nBP2 (1): x = 7\n(f) BP1 (1): Crystals were not heated long enough / not all water driven off\nBP2 (1): So the calculated mass of water lost was too small",
+  "commandTerms": [
+   "Calculate",
+   "Determine",
+   "Explain",
+   "Suggest"
+  ],
+  "criterion": "A",
+  "criteria": {
+   "A": 7,
+   "C": 4
+  },
+  "calculator": true,
+  "format": "A-CONTEXT",
+  "tags": [
+   "pp",
+   "A-CONTEXT"
+  ]
+ }
+]

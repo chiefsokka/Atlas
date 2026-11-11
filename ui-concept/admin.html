@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Atlas · Admin concept</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter+Tight:wght@300;400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/atlas-ui.css">
+<link rel="stylesheet" href="assets/atlas-lux.css">
+<script>
+window.ATLAS = {
+  portal: "admin", label: "Admin", home: "dashboard", user: { init: "AD" },
+  nav: [
+    { label: "Overview", page: "dashboard" },
+    { label: "People", items: [
+      { label: "Users", page: "users", icon: "users", d: "Roles and access" },
+      { label: "Institutions", page: "institutions", icon: "building", d: "Schools on Atlas" } ] },
+    { label: "Content", items: [
+      { label: "Subjects and units", page: "content", icon: "book", d: "Structure" },
+      { label: "Questions", page: "questions", icon: "check", d: "Add and edit" },
+      { label: "Exemplars", page: "exemplars", icon: "award", d: "Graded coursework" },
+      { label: "Videos, lessons, decks", page: "media", icon: "play", d: "Learning media" } ] },
+    { label: "Business", items: [
+      { label: "Subscriptions", page: "subs", icon: "card", d: "Plans and revenue" },
+      { label: "Paywall", page: "paywall", icon: "target", d: "What is free" },
+      { label: "Analytics", page: "analytics", icon: "chart", d: "Platform health" },
+      { label: "Consultancy", page: "consult", icon: "user", d: "Student requests" } ] },
+    { label: "Settings", page: "settings" }
+  ],
+  tabs: [
+    { label: "Overview", page: "dashboard", icon: "home" }, { label: "Users", page: "users", icon: "users" },
+    { label: "Content", page: "content", icon: "book" }, { label: "Revenue", page: "subs", icon: "card" }, { label: "Settings", page: "settings", icon: "gear" }
+  ]
+};
+</script>
+</head>
+<body>
+<main class="app"><div class="wrap">
+
+<section class="page" data-page="dashboard" data-title="Overview">
+  <div class="head"><div><span class="mono">Platform</span><h1 class="words">Atlas, <em>live.</em></h1><p>Everything running. Pip's answer quota is at 41% for the day.</p></div><span class="badge g"><span class="dot-live"></span>All systems normal</span></div>
+  <div class="bento">
+    <div class="card fill-blue s3 rv" style="min-height:200px;display:flex;flex-direction:column;justify-content:space-between"><span class="eyebrow">Students</span><div class="big-num" data-count="6184">0</div></div>
+    <div class="card s3 rv" style="min-height:200px;display:flex;flex-direction:column;justify-content:space-between"><span class="eyebrow">Paying</span><div><div class="big-num" data-count="1127">0</div><span class="delta up num">▲ 6.1%</span></div></div>
+    <div class="card fill-orange s3 rv" style="min-height:200px;display:flex;flex-direction:column;justify-content:space-between"><span class="eyebrow">Revenue · month</span><div class="big-num" data-count="11.4" data-pre="$" data-suf="k">0</div></div>
+    <div class="card fill-pink s3 rv" style="min-height:200px;display:flex;flex-direction:column;justify-content:space-between"><span class="eyebrow">Schools</span><div class="big-num" data-count="23">0</div></div>
+    <div class="card s8 rv"><div class="row" style="justify-content:space-between"><span class="eyebrow">Signups</span><div class="seg" data-group="su"><button class="on" data-tab="a">30 days</button><button data-tab="b">Year</button></div></div><div class="bars" style="margin-top:20px" data-bars="22,30,26,44,38,60,52,70,64,88,76,104" data-hot="11" data-h="170"></div></div>
+    <div class="card s4 rv"><span class="eyebrow">Needs attention</span><ul class="list" style="margin-top:8px"><li><div class="grow"><div class="t">3 consultancy requests</div><div class="s">Oldest 2 days</div></div><a class="badge p" href="#/consult">Open</a></li><li><div class="grow"><div class="t">Gemini quota</div><div class="s">Billing not enabled</div></div><span class="badge o">Warn</span></li></ul></div>
+  </div>
+</section>
+
+<section class="page" data-page="users" data-title="Users">
+  <div class="head"><div><span class="eyebrow">People</span><h1><em>Users.</em></h1></div><div class="row"><div class="search" style="min-width:240px"><svg viewBox="0 0 24 24"><path d="M11 18a7 7 0 1 0 0-14 7 7 0 0 0 0 14zM21 21l-5-5"/></svg><input class="in" placeholder="Search users" data-filter="usr"></div><label class="field" style="min-width:170px"><select class="selx"><option>All roles</option><option>Student</option><option>Teacher</option><option>Institution admin</option><option>Admin</option></select></label></div></div>
+  <div class="tbl-wrap" id="usr"><table class="tbl"><thead><tr><th>User</th><th>Role</th><th>Subscription</th><th>Joined</th></tr></thead><tbody>
+    <tr data-row><td><div class="who"><span class="avatar">AT</span><div><b>Affan Tariq</b><small>affan@school.edu</small></div></div></td><td style="width:200px"><select class="selx"><option>STUDENT</option><option>TEACHER</option><option>ADMIN</option></select></td><td><span class="badge o">Trialing</span></td><td class="num muted">28 Oct 2026</td></tr>
+    <tr data-row><td><div class="who"><span class="avatar">MR</span><div><b>Ms Rahman</b><small>rahman@harbour.edu</small></div></div></td><td style="width:200px"><select class="selx"><option>TEACHER</option><option>STUDENT</option><option>ADMIN</option></select></td><td><span class="badge g">School</span></td><td class="num muted">02 Sep 2026</td></tr>
+    <tr data-row><td><div class="who"><span class="avatar">FA</span><div><b>Fabiha Aman</b><small>fabiha@school.edu</small></div></div></td><td style="width:200px"><select class="selx"><option>STUDENT</option><option>TEACHER</option></select></td><td><span class="badge g">Active</span></td><td class="num muted">14 Aug 2026</td></tr>
+  </tbody></table></div>
+</section>
+
+<section class="page" data-page="institutions" data-title="Institutions">
+  <div class="head"><div><span class="eyebrow">People</span><h1><em>Institutions.</em></h1></div><button class="btn grad" data-toast="Institution created">+ Add school</button></div>
+  <div class="grid g3"><div class="card lift rv"><h3>Harbour International</h3><p class="tiny">412 students · 18 teachers</p><div class="progress" style="margin-top:14px" data-prog="82"><i></i></div></div><div class="card lift rv"><h3>Northgate Academy</h3><p class="tiny">188 students · 9 teachers</p><div class="progress o" style="margin-top:14px" data-prog="94"><i></i></div></div><div class="card lift rv"><h3>Lakeside MYP School</h3><p class="tiny">96 students · 5 teachers</p><div class="progress" style="margin-top:14px" data-prog="48"><i></i></div></div></div>
+</section>
+
+<section class="page" data-page="content" data-title="Subjects and units">
+  <div class="head"><div><span class="eyebrow">Content</span><h1>Subjects &amp; <em>units.</em></h1></div><button class="btn grad" data-toast="Subject added">+ Subject</button></div>
+  <div class="split"><div class="card side"><span class="eyebrow">Subjects</span><ul class="list" style="margin-top:8px"><a href="#/content"><div class="grow">Chemistry</div><span class="num tiny">8</span></a><a href="#/content"><div class="grow">Physics</div><span class="num tiny">11</span></a><a href="#/content"><div class="grow">Mathematics</div><span class="num tiny">14</span></a></ul></div>
+    <div class="card"><div class="row" style="justify-content:space-between"><span class="eyebrow">Chemistry units</span><button class="btn ghost sm">+ Unit</button></div><ul class="list" style="margin-top:8px"><li><span class="idx">01</span><div class="grow">Atomic structure and the periodic table</div><span class="badge">52 q</span></li><li><span class="idx">02</span><div class="grow">Bonding and structure</div><span class="badge">61 q</span></li><li><span class="idx">03</span><div class="grow">Chemical reactions and equations</div><span class="badge">74 q</span></li></ul></div></div>
+</section>
+
+<section class="page" data-page="questions" data-title="Questions">
+  <div class="head"><div><span class="eyebrow">Content</span><h1><em>Questions.</em></h1></div><button class="btn grad" data-open="newq">+ Question</button></div>
+  <div class="tbl-wrap"><table class="tbl"><thead><tr><th>Question</th><th>Unit</th><th>Type</th><th>Marks</th></tr></thead><tbody><tr><td>An atom of sodium has atomic number 11…</td><td>Atomic structure</td><td><span class="badge g">Structured</span></td><td class="num">3</td></tr><tr><td>Which particle has a relative mass of 1…</td><td>Atomic structure</td><td><span class="badge b">MCQ</span></td><td class="num">1</td></tr></tbody></table></div>
+  <div class="modal" id="newq"><div class="box wide"><div class="row" style="justify-content:space-between"><h3>New question</h3><button class="ibtn" data-close>✕</button></div><form class="stack" style="margin-top:18px" onsubmit="event.preventDefault()"><label class="field"><span>Unit</span><select class="selx"><option>Atomic structure</option><option>Bonding</option></select></label><div class="grid g2"><label class="field"><span>Type</span><select class="selx"><option>Multiple choice</option><option>Short answer</option><option>Structured</option></select></label><label class="field"><span>Difficulty</span><select class="selx"><option>Easy</option><option>Medium</option><option>Hard</option></select></label></div><label class="field"><span>Question</span><textarea class="ta"></textarea></label><button class="btn grad" data-close data-toast="Question saved">Save</button></form></div></div>
+</section>
+
+<section class="page" data-page="exemplars" data-title="Exemplars">
+  <div class="head"><div><span class="eyebrow">Content</span><h1><em>Exemplars.</em></h1><p>Graded coursework shown to students. Large files (over 4 MB) can be linked.</p></div><button class="btn grad" data-open="newex">+ Exemplar</button></div>
+  <div class="tbl-wrap"><table class="tbl"><thead><tr><th>Title</th><th>Subject</th><th>Grade</th><th>Type</th></tr></thead><tbody><tr><td>Design e-portfolio journal</td><td>Design</td><td><span class="badge g">7</span></td><td>Arts e-portfolio</td></tr></tbody></table></div>
+  <div class="modal" id="newex"><div class="box wide"><div class="row" style="justify-content:space-between"><h3>Add exemplar</h3><button class="ibtn" data-close>✕</button></div><form class="stack" style="margin-top:18px" onsubmit="event.preventDefault()"><label class="field"><span>Title</span><input class="in"></label><div class="grid g3"><label class="field"><span>Subject</span><select class="selx"><option>Visual Arts</option><option>Design</option><option>Drama</option><option>Music</option><option>Personal Project</option></select></label><label class="field"><span>Grade</span><select class="selx"><option>7</option><option>6</option><option>5</option></select></label><label class="field"><span>Type</span><select class="selx"><option>Arts e-portfolio</option><option>Personal project</option></select></label></div><label class="field"><span>File or link</span><input class="in" placeholder="https://…"></label><button class="btn grad" data-close data-toast="Exemplar added">Add</button></form></div></div>
+</section>
+
+<section class="page" data-page="media" data-title="Videos, lessons, decks">
+  <div class="head"><div><span class="eyebrow">Content</span><h1>Learning <em>media.</em></h1></div></div>
+  <div class="seg" data-group="med" style="margin-bottom:20px"><button class="on" data-tab="v">Videos</button><button data-tab="l">Lessons</button><button data-tab="f">Flashcards</button><button data-tab="p">Past papers</button><button data-tab="b">Books</button></div>
+  <div class="sub-tab on" data-group="med" data-tab="v"><div class="tbl-wrap"><table class="tbl"><thead><tr><th>Title</th><th>Subject</th><th>Length</th></tr></thead><tbody><tr><td>Electronic configuration of sodium</td><td>Chemistry</td><td class="num">6:42</td></tr><tr><td>Resultant force and acceleration</td><td>Physics</td><td class="num">8:10</td></tr></tbody></table></div></div>
+  <div class="sub-tab" data-group="med" data-tab="l"><div class="card">42 lessons across 11 subjects.</div></div><div class="sub-tab" data-group="med" data-tab="f"><div class="card">128 decks, 6,402 cards.</div></div><div class="sub-tab" data-group="med" data-tab="p"><div class="card">36 past papers with mark schemes.</div></div><div class="sub-tab" data-group="med" data-tab="b"><div class="card">14 books.</div></div>
+</section>
+
+<section class="page" data-page="subs" data-title="Subscriptions">
+  <div class="head"><div><span class="eyebrow">Business</span><h1><em>Subscriptions.</em></h1></div></div>
+  <div class="bento"><div class="card s8 rv"><span class="eyebrow">Monthly recurring revenue</span><div data-spark="4.2,4.8,5.6,6.1,7.4,8.2,9.6,10.4,11.4" style="margin-top:20px"></div><div class="big-num" style="margin-top:10px" data-count="11.4" data-pre="$" data-suf="k">0</div></div><div class="card s4 rv"><span class="eyebrow">Plans</span><ul class="list" style="margin-top:8px"><li><div class="grow">Premium monthly</div><span class="num">702</span></li><li><div class="grow">Premium yearly</div><span class="num">425</span></li><li><div class="grow">Trialing</div><span class="num">318</span></li></ul></div></div>
+</section>
+
+<section class="page" data-page="paywall" data-title="Paywall">
+  <div class="head"><div><span class="eyebrow">Business</span><h1>Paywall <em>rules.</em></h1><p>Choose what free students can open.</p></div><label class="field" style="min-width:200px"><select class="selx"><option>Questions</option><option>Videos</option><option>Lessons</option></select></label></div>
+  <div class="card"><ul class="list"><li><div class="grow">Atomic structure questions</div><span class="switch" role="switch" aria-checked="true"></span></li><li><div class="grow">Bonding questions</div><span class="switch" role="switch" aria-checked="false"></span></li><li><div class="grow">Reactions questions</div><span class="switch" role="switch" aria-checked="false"></span></li></ul></div>
+</section>
+
+<section class="page" data-page="analytics" data-title="Analytics">
+  <div class="head"><div><span class="eyebrow">Business</span><h1>Platform <em>analytics.</em></h1></div></div>
+  <div class="bento"><div class="card s6 rv"><span class="eyebrow">Daily active</span><div data-spark="900,980,1040,1010,1180,1260,1310,1402" style="margin-top:20px"></div></div><div class="card s6 rv"><span class="eyebrow">Pip questions per day</span><div class="bars" style="margin-top:20px" data-bars="220,260,310,280,420,510,480" data-hot="5" data-h="130"></div></div></div>
+</section>
+
+<section class="page" data-page="consult" data-title="Consultancy">
+  <div class="head"><div><span class="eyebrow">Business</span><h1><em>Consultancy</em> requests.</h1></div></div>
+  <div class="card"><ul class="list"><li><div class="grow"><div class="t">Noor Sadiq · Coursework help</div><div class="s">“Can someone look at my lab report structure?”</div></div><button class="btn ghost sm" data-toast="Marked as handled">Handle</button></li><li><div class="grow"><div class="t">Jun Kim · University planning</div><div class="s">“Which subjects help for engineering?”</div></div><button class="btn ghost sm">Handle</button></li></ul></div>
+</section>
+
+<section class="page" data-page="settings" data-title="Settings">
+  <div class="head"><div><span class="eyebrow">Admin</span><h1><em>Settings.</em></h1></div></div>
+  <div class="bento"><div class="card s6 rv"><span class="eyebrow">Platform</span><div class="stack" style="margin-top:14px"><div class="row" style="justify-content:space-between"><span>Open signups</span><span class="switch" role="switch" aria-checked="true"></span></div><div class="row" style="justify-content:space-between"><span>7-day free trial</span><span class="switch" role="switch" aria-checked="true"></span></div><label class="field"><span>Pip model</span><select class="selx"><option>Auto (with fallbacks)</option><option>Gemini 3 Flash</option><option>Gemini 2.5 Flash</option></select></label></div></div><div class="card s6 rv"><span class="eyebrow">Appearance</span><p class="muted" style="margin:10px 0 16px">Compare the two palettes in the concept.</p><div class="row"><button class="btn solid" data-theme-btn-link2 onclick="document.querySelector('[data-theme-btn]').click()">Toggle white / midnight</button></div></div></div>
+</section>
+
+</div></main>
+<script src="assets/atlas-ui.js"></script>
+<script src="assets/atlas-lux.js"></script>
+</body>
+</html>

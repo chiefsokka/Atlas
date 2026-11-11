@@ -1,0 +1,512 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Atlas — MYP revision, mapped</title>
+<meta name="description" content="Atlas is the revision platform for IB Middle Years students: video solutions, topical questions, flashcards, an AI tutor and a coursework checker.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
+<style>
+/* ───────── Tokens ─────────
+   Palette is taken from the subject: a sea chart. Depth ramp d1 (deep) → d5 (shallows),
+   land (sage), one amber (the lighthouse) used only for the action and one marker.      */
+:root{
+  --ground:#031017;
+  --d1:#0E3A4A; --d2:#14566A; --d3:#2F8594; --d4:#7FBFC6; --d5:#CFE7E6;
+  --paper:#F4F6F4; --land:#D9E2D2; --ink:#0A1A22; --soft:#34515C;
+  --amber:#F2B134; --white:#fff;
+  --m:clamp(20px,3vw,40px);           /* the one pair of page margins */
+  --tab:polygon(0 100%,16px 0,calc(100% - 16px) 0,100% 100%);   /* the motif: an atlas thumb-index tab */
+  --step-small:clamp(.8125rem,.79rem + .1vw,.875rem);
+  --step-body:clamp(1.0625rem,1rem + .25vw,1.1875rem);
+  --step-lead:clamp(1.25rem,1.1rem + .7vw,1.625rem);
+  --step-head:clamp(2rem,1.3rem + 3.2vw,4rem);
+  --serif:"Cormorant Garamond",Georgia,serif;
+  --ease:cubic-bezier(.2,.7,.1,1);
+}
+*{box-sizing:border-box;margin:0}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+body{font:400 var(--step-body)/1.5 "Jost",system-ui,sans-serif;color:var(--ink);background:var(--paper);-webkit-font-smoothing:antialiased;overflow-x:hidden}
+a{color:inherit}
+img,svg{display:block;max-width:100%}
+:focus-visible{outline:3px solid var(--amber);outline-offset:3px}
+::selection{background:var(--amber);color:var(--ink)}
+h1,h2,h3,h4{font-weight:500;letter-spacing:-.015em;line-height:1.02;color:inherit}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+
+/* the one button: tab-shaped top corners, flat amber */
+.btn{display:inline-flex;align-items:center;gap:.6em;padding:17px 30px 16px;background:var(--amber);color:var(--ink);font:500 1.0625rem/1 "Jost",sans-serif;text-decoration:none;clip-path:polygon(14px 0,calc(100% - 14px) 0,100% 100%,0 100%);transition:background .24s}
+.btn:hover{background:#FFC24D}
+.btn:focus-visible{outline:none;box-shadow:inset 0 0 0 3px var(--ink)}
+.btn svg{width:18px;height:18px}
+
+/* ───────── Hero ───────── */
+.hero{position:relative;overflow:hidden;padding-bottom:0;color:var(--white);
+  background:linear-gradient(180deg,#02090E 0%,#052029 52%,#0B3645 100%)}  /* depth: surface at the bottom, trench at the top */
+.bar{position:absolute;inset:0 0 auto 0;height:72px;display:grid;grid-template-columns:1fr auto 1fr;align-items:center;padding:0 var(--m);z-index:3}
+.mark{grid-column:2;font:500 28px/1 var(--serif);letter-spacing:.04em;text-decoration:none}
+.login{grid-column:3;justify-self:end;font-size:15px;font-weight:500;text-decoration:none;padding:8px 0;opacity:.9}
+.login:hover{opacity:1;text-decoration:underline;text-underline-offset:5px}
+.hero-copy{position:relative;z-index:2;text-align:center;padding:clamp(120px,16svh,170px) var(--m) 0}
+.hero h1{font-size:clamp(56px,8.6vw,136px);line-height:.98;letter-spacing:-.025em}
+.lede{margin:clamp(20px,3svh,32px) auto 0;max-width:46ch;font-size:1.25rem;line-height:1.45;color:#C9DEE1}
+
+/* the stack: five tools filed like atlas index tabs. Colour = depth. */
+.stack{--H:330px;--step:64px;--F:520px;--B:calc(4 * var(--step) + var(--F));position:relative;margin:clamp(72px,9vw,120px) auto 0;width:86%;height:var(--B);z-index:2;transition:height .6s var(--ease)}
+.folder{position:absolute;left:0;right:0;top:calc(var(--i) * var(--step) + var(--shift,0px));height:calc(var(--B) - var(--i) * var(--step) - var(--shift,0px));background:var(--c);color:var(--fc);transition:top .6s var(--ease),height .6s var(--ease)}
+.folder .tab{position:absolute;left:calc(var(--i) * 17% + 2%);top:-40px;height:40px;min-width:178px;padding:0 26px;display:flex;align-items:center;justify-content:center;border:0;background:var(--c);color:inherit;cursor:pointer;clip-path:var(--tab);font:500 18px/1 "Jost";white-space:nowrap;transition:filter .25s}
+.folder .tab:hover{filter:brightness(1.12)}
+.folder:not(.open){cursor:pointer}
+.folder:not(.open):hover .tab{filter:brightness(1.14)}
+.folder .tab:focus-visible{outline:3px solid var(--amber);outline-offset:-4px}
+.f1{--c:var(--d1);--fc:#fff}.f2{--c:var(--d2);--fc:#fff}.f3{--c:var(--d3);--fc:#fff}.f4{--c:var(--d4);--fc:var(--ink)}.f5{--c:var(--d5);--fc:var(--ink)}
+.front{position:absolute;left:0;right:0;top:0;height:calc(64px + var(--H));padding:32px;display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:var(--m);overflow:hidden;opacity:0;visibility:hidden;transition:opacity .3s,visibility 0s .3s}
+.folder.open .front{opacity:1;visibility:visible;transition:opacity .5s .25s,visibility 0s}
+.f5 .front{height:auto;bottom:0}
+.front .ftxt{position:relative;z-index:1}
+.front h2{font-size:clamp(1.9rem,3.2vw,3rem);max-width:13ch;line-height:.98}
+.front p{margin-top:16px;max-width:36ch;font-size:1.125rem;color:inherit;opacity:.86}
+.front .cta-row{margin-top:24px;display:flex;flex-wrap:wrap;align-items:center;gap:16px 24px}
+.front .cta-row small{font-size:15px;opacity:.8}
+.front .more{display:inline-flex;align-items:center;gap:.5em;font-weight:500;font-size:1.0625rem;color:inherit;text-decoration:underline;text-underline-offset:6px;text-decoration-thickness:1px}
+.front .more svg{width:16px;height:16px}
+.front .plate{position:absolute;right:0;top:0;width:55%;height:100%;opacity:.95}
+.front .plate svg{width:100%;height:100%}
+
+/* ───────── Shared section scaffolding ───────── */
+section{position:relative}
+.wrap{padding:0 var(--m)}
+.gap{padding-top:clamp(96px,14vw,200px);padding-bottom:clamp(96px,14vw,200px)}
+h2{font-size:var(--step-head)}
+
+/* ───────── Subjects: an index with a preview ───────── */
+.subjects{background:var(--paper)}
+.sub-head{display:flex;align-items:baseline;justify-content:space-between;gap:20px;padding-bottom:clamp(28px,4vw,56px)}
+.sub-head .count{font:500 clamp(2rem,3.4vw,3.2rem)/1 "Jost";font-variant-numeric:tabular-nums}
+.sub-grid{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:clamp(32px,6vw,96px);align-items:start}
+.index{list-style:none;padding:0}
+.index li{margin:0}
+.row{display:grid;grid-template-columns:22px 1fr;column-gap:18px;padding:18px 0;text-decoration:none;color:var(--ink)}
+.row .b{width:22px;height:14px;margin-top:.55em;background:var(--bc);clip-path:var(--tab)}
+.row h3{font-size:clamp(1.55rem,2.5vw,2.25rem);line-height:1;letter-spacing:-.02em}
+.row p{margin-top:8px;max-width:46ch;color:var(--soft);font-size:1.0625rem}
+.index .row:hover h3,.index .row.on h3{text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:8px;text-decoration-color:var(--bc)}
+.preview{position:sticky;top:96px;aspect-ratio:4/5;clip-path:polygon(0 44px,28px 0,calc(100% - 28px) 0,100% 44px,100% 100%,0 100%);background:var(--d1);overflow:hidden}
+.scene{position:absolute;inset:0;opacity:0;transition:opacity .24s ease}
+.scene.on{opacity:1}
+.scene svg{width:100%;height:100%}
+
+/* ───────── Plot your course (the one live thing) ───────── */
+.plan{background:var(--d5);color:var(--ink);overflow:hidden}
+.plan-grid{align-items:start;display:grid;grid-template-columns:repeat(12,1fr);gap:var(--m);align-items:start}
+.plan-copy{grid-column:1/6;position:sticky;top:120px}
+.plan-copy h2{font-size:clamp(2.4rem,1.2rem + 4.4vw,5.2rem)}
+.plan-copy p{margin-top:24px;max-width:34ch;font-size:1.25rem}
+.plan-tool{grid-column:7/13;background:var(--paper);padding:clamp(24px,3vw,40px)}
+.ctl{display:grid;grid-template-columns:1fr auto;column-gap:16px;align-items:baseline;padding:14px 0}
+.ctl label{font-weight:500;font-size:1.0625rem}
+.ctl output{font:500 1.5rem/1 "Jost";font-variant-numeric:tabular-nums}
+.ctl input{grid-column:1/-1;width:100%;margin-top:12px;accent-color:var(--d2);height:28px}
+.out{margin-top:20px;padding-top:24px;background:linear-gradient(0deg,transparent,transparent)}
+.out .big{display:flex;flex-wrap:wrap;gap:8px 40px;align-items:baseline}
+.out .big strong{font:500 clamp(2.6rem,5vw,4.2rem)/.9 "Jost";letter-spacing:-.03em;font-variant-numeric:tabular-nums}
+.out .big span{font-size:1.0625rem;color:var(--soft)}
+.split{display:flex;height:56px;margin-top:22px;clip-path:polygon(0 12px,14px 0,calc(100% - 14px) 0,100% 12px,100% 100%,0 100%)}
+.split i{display:block;height:100%;transition:flex-basis .35s var(--ease)}
+.legend{margin-top:16px;display:grid;grid-template-columns:1fr 1fr;gap:10px 24px;font-size:1rem}
+.legend div{display:flex;align-items:center;gap:10px}
+.legend b{font-variant-numeric:tabular-nums}
+.legend em{width:14px;height:10px;clip-path:var(--tab);flex:none;display:block}
+.plan-note{margin-top:20px;font-size:1rem;color:var(--soft);max-width:48ch}
+.plan-tool .btn{margin-top:22px}
+
+/* ───────── Pricing: two fields ───────── */
+.pricing{display:grid;grid-template-columns:7fr 5fr;min-height:max(86svh,640px)}
+.pf{position:relative;padding:clamp(28px,3.4vw,48px) var(--m);display:grid;grid-template-rows:auto 1fr auto;gap:28px}
+.pf.a{background:var(--d1);color:#fff;padding-left:var(--m)}
+.pf.b{background:var(--land);color:var(--ink)}
+.pf h2{font-size:clamp(2.6rem,5.2vw,5.4rem)}
+.pf .who{margin-top:20px;font-size:1.25rem;max-width:26ch}
+.pf .inc{align-self:end;max-width:46ch;font-size:1.0625rem}
+.pf.a .inc{color:#D5E6E9}
+.pf .price{display:flex;align-items:flex-end;justify-content:space-between;gap:24px;flex-wrap:wrap}
+.pf .price .fig{display:flex;align-items:baseline;gap:12px}
+.pf .price strong{font:500 clamp(4rem,9.4vw,9.5rem)/.82 "Jost";letter-spacing:-.05em;font-variant-numeric:tabular-nums}
+.pf .price small{font-size:1.125rem}
+.pf.b .btn{background:var(--ink);color:#fff}
+.pf.b .btn:hover{background:#1A3340}
+.pf.b .btn:focus-visible{box-shadow:inset 0 0 0 3px var(--amber)}
+
+/* ───────── FAQ: index cards ───────── */
+.faq{background:var(--paper)}
+.faq h2{max-width:11ch;margin:0 auto clamp(40px,5vw,72px);text-align:center;font-size:clamp(2.2rem,4.2vw,4.4rem)}
+.cards{max-width:880px;margin:0 auto;padding-top:40px}
+.card{position:relative;background:var(--c);color:var(--fc);padding:22px 32px 52px;margin-top:-1px}
+.card .tab{position:absolute;top:-40px;left:calc(var(--i) * 150px);width:200px;height:40px;display:flex;align-items:center;justify-content:center;background:var(--c);clip-path:var(--tab);font:500 16px/1 "Jost"}
+.card:first-child{margin-top:0}
+.card:last-child{padding-bottom:30px}
+.card button{all:unset;box-sizing:border-box;cursor:pointer;display:block;width:100%;font:500 clamp(1.15rem,1.6vw,1.375rem)/1.3 "Jost"}
+.card button:focus-visible{outline:3px solid var(--amber);outline-offset:6px}
+.card .ans{max-height:0;overflow:hidden;transition:max-height .4s var(--ease)}
+.card .ans p{padding-top:14px;max-width:50ch;font-size:1.0625rem;line-height:1.5}
+.c0{--c:var(--d2);--fc:#fff}.c1{--c:var(--d3);--fc:#fff}.c2{--c:var(--d4);--fc:var(--ink)}
+
+/* ───────── Close ───────── */
+.close{background:#0B2F3D;color:#fff;overflow:hidden;min-height:max(90svh,640px);display:grid;grid-template-columns:repeat(12,1fr);gap:var(--m);align-items:center;padding:0 var(--m)}
+.close .art{position:absolute;left:-6%;bottom:-18%;width:68%;aspect-ratio:1}
+.close .art svg{width:100%;height:100%}
+.close .say{grid-column:9/13;position:relative;z-index:2;padding:80px 0}
+.close h2{font-size:clamp(2rem,3.4vw,3.2rem)}
+.close p{margin-top:18px;max-width:30ch;font-size:1.0625rem;color:#CFE3E6}
+.close .fact{margin-top:20px;font:500 1.375rem/1.2 "Jost"}
+.close .btn{margin-top:26px}
+
+/* ───────── Footer: the mark, built large ───────── */
+footer{background:var(--ground);color:#fff;padding:clamp(56px,7vw,96px) var(--m) 28px}
+.mk{width:100%;height:auto}
+.fcols{display:grid;grid-template-columns:repeat(12,1fr);gap:var(--m);margin-top:56px;font-size:15px}
+.fcols .links{grid-column:span 2}
+.fcols .links b{display:block;margin-bottom:12px;font-weight:500;font-size:15px}
+.fcols .links a{display:block;padding:5px 0;text-decoration:none;color:#CFE3E6}
+.fcols .links span{display:block;padding:5px 0;color:#CFE3E6}
+.fcols .links a:hover{color:#fff;text-decoration:underline;text-underline-offset:4px}
+.fcols .note{grid-column:9/13;color:#A9C7CC;max-width:34ch}
+.legal{margin-top:56px;display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap;color:#A9C7CC;font-size:14px}
+
+
+/* serif for display, Jost for interface */
+h1,h2,h3,h4,.statement,.count,.ctl output,.big strong,.price strong,.fact,.sliver,.plate-cap{font-family:var(--serif)!important;font-weight:500;font-feature-settings:"lnum" 1,"kern" 1}
+.statement{font-size:clamp(1.7rem,3.4vw,2.6rem);line-height:1.2;letter-spacing:-.005em}
+.row h3{font-size:clamp(1.7rem,2.6vw,2.5rem);letter-spacing:-.01em}
+.price strong{letter-spacing:-.03em;line-height:.9}
+body{font-weight:400}
+.lede,.pf .who{font-weight:300}
+.btn{font-family:"Jost";font-weight:500;letter-spacing:.02em}
+
+/* ───────── Visuals: calm and cheap to paint. No animated text, no animated buttons. ───────── */
+.flow{position:absolute;inset:0;width:100%;height:100%;z-index:0;pointer-events:none}
+.pf>*:not(.flow),.close .say{position:relative;z-index:1}
+.close .art{z-index:0}
+.cmp{position:absolute;z-index:1;color:var(--d4);opacity:.5;pointer-events:none}
+.cmp.a{right:var(--m);top:96px;width:clamp(90px,11vw,170px)}
+.compass{width:100%;height:auto;animation:turn 90s linear infinite}
+.compass .spin{transform-origin:100px 100px;animation:turn 28s linear infinite reverse}
+@keyframes turn{to{transform:rotate(360deg)}}
+.front .plate svg{animation:drift 22s ease-in-out infinite alternate}
+@keyframes drift{from{transform:translate3d(0,0,0) scale(1)}to{transform:translate3d(-14px,8px,0) scale(1.03)}}
+.folder:not(.open) .plate svg{animation:none}
+.scene.on svg{animation:sceneIn .8s var(--ease)}
+@keyframes sceneIn{from{transform:scale(1.06);opacity:.6}}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  *,*::before,*::after{animation:none!important;transition-duration:.001ms!important}
+}
+
+/* ───────── Phone: its own composition ───────── */
+@media (max-width:900px){
+  
+  .cmp.a{display:none}
+  .hero-copy{padding-top:96px}
+  .hero h1{font-size:clamp(48px,14vw,96px);line-height:1}
+  .lede{font-size:1rem}
+  .stack{--H:400px;--step:52px;--F:560px;width:100%}
+  .folder .tab{top:-32px;height:32px;min-width:0;padding:0 16px;font-size:15px;left:calc(var(--i) * 13%)}
+  .front{grid-template-columns:1fr;padding:24px 20px;height:calc(52px + var(--H))}
+  .f5 .front{height:auto}
+  .front .plate{opacity:.45;width:100%;height:55%;top:auto;bottom:0}
+  .front .btn{width:100%;justify-content:center}
+  .sub-grid{grid-template-columns:1fr}
+  .preview{display:none}
+  .plan-grid{grid-template-columns:1fr}
+  .plan-copy,.plan-tool{grid-column:1}
+  .pricing{grid-template-columns:1fr}
+  .pf{min-height:70svh}
+  .card .tab{width:120px;left:calc(var(--i) * 48px);font-size:14px}
+  .close{grid-template-columns:1fr;min-height:0;padding-bottom:0}
+  .close .say{grid-column:1;padding:72px 0 24px}
+  .close .art{position:relative;left:auto;bottom:auto;width:130%;margin:0 0 -28% -10%}
+  .fcols .links{grid-column:span 6}
+  .fcols .note{grid-column:1/-1}
+}
+</style>
+<script>document.documentElement.classList.add('js')</script>
+</head>
+<body>
+<a class="sr" href="#subjects">Skip to content</a>
+
+<!-- 1 · Hero: the tools filed as index tabs -->
+<section class="hero" id="top">
+  <canvas class="flow" data-tone="dark" aria-hidden="true"></canvas>
+  <div class="cmp a"><svg class="compass" viewBox="0 0 200 200" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="1"><circle cx="100" cy="100" r="92"/><circle cx="100" cy="100" r="70" stroke-dasharray="2 6"/><circle cx="100" cy="100" r="46"/></g><g class="spin"><path d="M100 8 112 100 100 192 88 100Z" fill="currentColor" opacity=".55"/><path d="M8 100 100 88 192 100 100 112Z" fill="currentColor" opacity=".3"/><path d="M100 8 100 100 112 100Z" fill="#F2B134"/></g></svg></div>
+  <div class="bar">
+    <a class="mark" href="#top" aria-label="Atlas home">Atlas</a>
+    <a class="login" href="#">Log in</a>
+  </div>
+
+  <div class="hero-copy">
+    <h1>The MYP, charted.</h1>
+    <p class="lede">Revision for IB Middle Years students. Video solutions, topical questions, flashcards, an AI tutor and coursework feedback, in one place.</p>
+  </div>
+
+  <div class="stack" role="group" aria-label="The five Atlas tools">
+    <div class="folder f1" style="--i:0" data-folder="check">
+      <button class="tab" type="button" aria-expanded="false" aria-controls="fp-check">Coursework check</button>
+      <div class="front" id="fp-check">
+        <div class="ftxt">
+          <h2>Feedback before you submit.</h2>
+          <p>Upload a draft and see how it measures against each MYP criterion, with notes on what to improve.</p>
+          
+        </div>
+        <div class="plate" aria-hidden="true"><svg viewBox="0 0 160 120" preserveAspectRatio="xMaxYMid slice"><!--PLATE:t3--></svg></div>
+      </div>
+    </div>
+    <div class="folder f2" style="--i:1" data-folder="tutor">
+      <button class="tab" type="button" aria-expanded="false" aria-controls="fp-tutor">AI tutor</button>
+      <div class="front" id="fp-tutor">
+        <div class="ftxt">
+          <h2>A tutor that asks back.</h2>
+          <p>Ask anything across your subjects. It explains step by step and checks your understanding as you go.</p>
+          
+        </div>
+        <div class="plate" aria-hidden="true"><svg viewBox="0 0 160 120" preserveAspectRatio="xMaxYMid slice"><!--PLATE:t1--></svg></div>
+      </div>
+    </div>
+    <div class="folder f3" style="--i:2" data-folder="cards">
+      <button class="tab" type="button" aria-expanded="false" aria-controls="fp-cards">Flashcards</button>
+      <div class="front" id="fp-cards">
+        <div class="ftxt">
+          <h2>Cards that schedule themselves.</h2>
+          <p>Cards you miss return sooner and cards you know return later, so your time goes where it is needed.</p>
+          
+        </div>
+        <div class="plate" aria-hidden="true"><svg viewBox="0 0 160 120" preserveAspectRatio="xMaxYMid slice"><!--PLATE:t2--></svg></div>
+      </div>
+    </div>
+    <div class="folder f4" style="--i:3" data-folder="topical">
+      <button class="tab" type="button" aria-expanded="false" aria-controls="fp-topical">Topical questions</button>
+      <div class="front" id="fp-topical">
+        <div class="ftxt">
+          <h2>Practise by unit.</h2>
+          <p>Questions organised by topic, each with a worked mark scheme.</p>
+          
+        </div>
+        <div class="plate" aria-hidden="true"><svg viewBox="0 0 600 400" preserveAspectRatio="xMaxYMid slice"><!--PLATE:field--></svg></div>
+      </div>
+    </div>
+    <div class="folder f5 open" style="--i:4" data-folder="video">
+      <button class="tab" type="button" aria-expanded="true" aria-controls="fp-papers">Video solutions</button>
+      <div class="front" id="fp-papers">
+        <div class="ftxt">
+          <h2>Watch it worked, step by step.</h2>
+          <p>Exam-style questions solved on video by a teacher: see the method, where the marks are, and the slips to avoid.</p>
+          <div class="cta-row"><a class="btn" href="/signup">Begin your free week <svg viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M4 10h11M10.5 4.5 16 10l-5.5 5.5" stroke="currentColor" stroke-width="2.2"/></svg></a>
+            <small>Cancel at any time.</small></div>
+        </div>
+        <div class="plate" aria-hidden="true"><svg viewBox="0 0 1000 500" preserveAspectRatio="xMaxYMid slice"><!--PLATE:hero--></svg></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 3 · The eight subject groups: an index with a preview -->
+<section class="subjects gap wrap" id="subjects">
+  <div class="sub-head">
+    <h2>Eight subject groups, one map.</h2>
+  </div>
+  <div class="sub-grid">
+    <ul class="index" id="index">
+      <li><a class="row" href="/signup" data-i="0" style="--bc:#7FBFC6"><span class="b"></span><span><h3>Mathematics</h3><p>Number, algebra, geometry and statistics, each question with a worked mark scheme.</p></span></a></li>
+      <li><a class="row" href="/signup" data-i="1" style="--bc:#2F8594"><span class="b"></span><span><h3>Sciences</h3><p>Biology, chemistry and physics units, practised topic by topic.</p></span></a></li>
+      <li><a class="row" href="/signup" data-i="2" style="--bc:#14566A"><span class="b"></span><span><h3>Language and literature</h3><p>Texts, criteria and the writing that gets marked against them.</p></span></a></li>
+      <li><a class="row" href="/signup" data-i="3" style="--bc:#8FA98A"><span class="b"></span><span><h3>Individuals and societies</h3><p>History, geography and economics, from source questions to extended answers.</p></span></a></li>
+      <li><a class="row" href="/signup" data-i="4" style="--bc:#F2B134"><span class="b"></span><span><h3>Arts</h3><p>Process journals and criteria for visual and performing arts, explained plainly.</p></span></a></li>
+      <li><a class="row" href="/signup" data-i="5" style="--bc:#0E3A4A"><span class="b"></span><span><h3>Design</h3><p>The design cycle step by step, and how each stage is assessed.</p></span></a></li>
+      <li><a class="row" href="/signup" data-i="6" style="--bc:#5BA9B3"><span class="b"></span><span><h3>Physical and health education</h3><p>Theory, fitness, and the reflections the criteria ask for.</p></span></a></li>
+      <li><a class="row" href="/signup" data-i="7" style="--bc:#CFE7E6"><span class="b"></span><span><h3>Language acquisition</h3><p>Vocabulary decks that schedule themselves, plus reading and writing practice.</p></span></a></li>
+    </ul>
+
+    <div class="preview" aria-hidden="true" id="preview">
+      <div class="scene on" style="background:#14566A"><svg viewBox="0 0 400 500" preserveAspectRatio="xMidYMid slice"><circle cx="150" cy="330" r="190" fill="#2F8594"/><circle cx="150" cy="330" r="110" fill="#7FBFC6"/><path d="M150 330 L330 330 L150 150Z" fill="#0E3A4A"/><circle cx="150" cy="330" r="22" fill="#F2B134"/><rect x="290" y="70" width="64" height="64" fill="#CFE7E6"/></svg></div>
+      <div class="scene" style="background:#0E3A4A"><svg viewBox="0 0 400 500" preserveAspectRatio="xMidYMid slice"><ellipse cx="200" cy="260" rx="170" ry="70" fill="none" stroke="#2F8594" stroke-width="30" transform="rotate(-28 200 260)"/><ellipse cx="200" cy="260" rx="170" ry="70" fill="none" stroke="#7FBFC6" stroke-width="30" transform="rotate(32 200 260)"/><circle cx="200" cy="260" r="64" fill="#CFE7E6"/><circle cx="330" cy="150" r="22" fill="#F2B134"/><circle cx="82" cy="372" r="16" fill="#CFE7E6"/></svg></div>
+      <div class="scene" style="background:#CFE7E6"><svg viewBox="0 0 400 500" preserveAspectRatio="xMidYMid slice"><rect x="70" y="80" width="260" height="340" fill="#fff"/><rect x="104" y="124" width="190" height="26" fill="#14566A"/><rect x="104" y="174" width="150" height="26" fill="#2F8594"/><rect x="104" y="224" width="190" height="26" fill="#14566A"/><rect x="104" y="274" width="110" height="26" fill="#7FBFC6"/><rect x="104" y="324" width="170" height="26" fill="#2F8594"/><rect x="104" y="362" width="52" height="20" fill="#F2B134"/></svg></div>
+      <div class="scene" style="background:#D9E2D2"><svg viewBox="0 0 400 500" preserveAspectRatio="xMidYMid slice"><path d="M60 330 C40 230 130 150 215 170 C300 190 360 260 330 350 C300 440 120 440 60 330Z" fill="#8FA98A"/><path d="M120 320 C110 260 170 220 220 232 C280 246 305 290 285 340 C260 395 150 392 120 320Z" fill="#B7C9AF"/><path d="M200 120 a46 46 0 1 1 0.1 0 L200 220Z" fill="#14566A"/><circle cx="200" cy="108" r="18" fill="#F2B134"/></svg></div>
+      <div class="scene" style="background:#0E3A4A"><svg viewBox="0 0 400 500" preserveAspectRatio="xMidYMid slice"><circle cx="150" cy="200" r="120" fill="#F2B134"/><circle cx="250" cy="200" r="120" fill="#7FBFC6" style="mix-blend-mode:screen" opacity=".92"/><circle cx="200" cy="300" r="120" fill="#CFE7E6" opacity=".9" style="mix-blend-mode:multiply"/></svg></div>
+      <div class="scene" style="background:#7FBFC6"><svg viewBox="0 0 400 500" preserveAspectRatio="xMidYMid slice"><path d="M90 400 L90 120 L310 400Z" fill="none" stroke="#0E3A4A" stroke-width="34" stroke-linejoin="miter"/><circle cx="296" cy="170" r="64" fill="#0E3A4A"/><rect x="104" y="414" width="190" height="34" fill="#F2B134"/></svg></div>
+      <div class="scene" style="background:#14566A"><svg viewBox="0 0 400 500" preserveAspectRatio="xMidYMid slice"><rect x="60" y="120" width="280" height="260" rx="130" fill="none" stroke="#CFE7E6" stroke-width="30"/><rect x="118" y="178" width="164" height="144" rx="72" fill="none" stroke="#7FBFC6" stroke-width="30"/><circle cx="300" cy="150" r="24" fill="#F2B134"/></svg></div>
+      <div class="scene" style="background:#2F8594"><svg viewBox="0 0 400 500" preserveAspectRatio="xMidYMid slice"><path d="M60 110h210a22 22 0 0 1 22 22v110a22 22 0 0 1-22 22H150l-52 46v-46H60a22 22 0 0 1-22-22V132a22 22 0 0 1 22-22Z" fill="#CFE7E6"/><path d="M160 280h190a22 22 0 0 1 22 22v110a22 22 0 0 1-22 22h-30v46l-52-46H160a22 22 0 0 1-22-22V302a22 22 0 0 1 22-22Z" fill="#0E3A4A"/><circle cx="296" cy="357" r="14" fill="#F2B134"/></svg></div>
+    </div>
+  </div>
+</section>
+
+<!-- 5 · Plot your course: the live thing -->
+<section class="plan gap wrap" id="plan">
+  <div class="plan-grid">
+    <div class="plan-copy">
+      <h2>Plan your term.</h2>
+      <p>Set how long you have and how much time you can give. See what it adds up to, and how to spend it.</p>
+    </div>
+    <div class="plan-tool">
+      <div class="ctl"><label for="weeks">Weeks until exams</label><output id="o-weeks" for="weeks">8</output><input id="weeks" type="range" min="2" max="20" value="8"></div>
+      <div class="ctl"><label for="hours">Study hours per week</label><output id="o-hours" for="hours">10</output><input id="hours" type="range" min="2" max="25" value="10"></div>
+      <div class="ctl"><label for="subs">Subject groups you are revising</label><output id="o-subs" for="subs">6</output><input id="subs" type="range" min="1" max="8" value="6"></div>
+      <div class="out" aria-live="polite">
+        <div class="big"><strong id="r-total">80 h</strong><span>in total, about <b id="r-per">1 h 20 min</b> per subject, per week</span></div>
+        <div class="split" id="split" aria-hidden="true">
+          <i style="flex-basis:35%;background:#0E3A4A"></i><i style="flex-basis:30%;background:#2F8594"></i><i style="flex-basis:20%;background:#7FBFC6"></i><i style="flex-basis:15%;background:#F2B134"></i>
+        </div>
+        <div class="legend">
+          <div><em style="background:#0E3A4A"></em>Video solutions <b id="l1">28 h</b></div>
+          <div><em style="background:#2F8594"></em>Topical questions <b id="l2">24 h</b></div>
+          <div><em style="background:#7FBFC6"></em>Flashcards <b id="l3">16 h</b></div>
+          <div><em style="background:#F2B134"></em>Coursework check <b id="l4">12 h</b></div>
+        </div>
+        <p class="plan-note">A starting split of 35, 30, 20 and 15 percent. Your AI study plan refines it as your results come in.</p>
+        <a class="btn" href="#">Save plan</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 6 · Pricing: two fields -->
+<section class="pricing" id="pricing" aria-labelledby="pr-h">
+  <div class="pf a">
+    <div><h2 id="pr-h">Premium</h2><p class="who">For students. Start free, or take every tool for seven days at no charge.</p></div>
+    <p class="inc">All premium content, the AI tutor and coursework checker, the study planner and diagnostic reviews. Cancel anytime.</p>
+    <div class="price"><div class="fig"><strong>$19</strong><small>per month</small></div><a class="btn" href="#">Begin free week</a></div>
+  </div>
+  <div class="pf b">
+    <div><h2>Schools</h2><p class="who">For classrooms, departments and whole schools.</p></div>
+    <p class="inc">A teacher portal, classroom analytics, a gradebook and an institution dashboard. Priced per seat; enterprise on request.</p>
+    <div class="price"><div class="fig"><strong>$4</strong><small>per seat, per month</small></div><a class="btn" href="#">Talk to us</a></div>
+  </div>
+</section>
+
+<!-- 7 · FAQ: index cards -->
+<section class="faq gap wrap" id="faq">
+  <h2>Questions, answered.</h2>
+  <div class="cards" id="cards">
+    <article class="card c0" style="--i:0"><span class="tab">Trial</span>
+      <button type="button" aria-expanded="true" aria-controls="a0">How does the 7-day trial work?</button>
+      <div class="ans" id="a0"><p>Students get every premium tool for seven days without paying. If you do nothing, you keep a free account with limited resources. Cancel anytime.</p></div></article>
+    <article class="card c1" style="--i:1"><span class="tab">The IB</span>
+      <button type="button" aria-expanded="false" aria-controls="a1">Is Atlas part of the IB?</button>
+      <div class="ans" id="a1"><p>No. Atlas is independent and is not affiliated with the International Baccalaureate Organization. It is built around the published MYP criteria.</p></div></article>
+    <article class="card c2" style="--i:2"><span class="tab">AI tutor</span>
+      <button type="button" aria-expanded="false" aria-controls="a2">What does the AI tutor actually do?</button>
+      <div class="ans" id="a2"><p>It explains concepts step by step across all eight subject groups, asks you questions back, and marks coursework drafts against the criteria for the subject.</p></div></article>
+    <article class="card c0" style="--i:3"><span class="tab">Teachers</span>
+      <button type="button" aria-expanded="false" aria-controls="a3">Can teachers see how students are doing?</button>
+      <div class="ans" id="a3"><p>Yes. Teachers get classroom analytics, a gradebook, attendance and assignments, and are notified when a student finishes a mock exam.</p></div></article>
+    <article class="card c1" style="--i:4"><span class="tab">Schools</span>
+      <button type="button" aria-expanded="false" aria-controls="a4">Can my school pay per seat?</button>
+      <div class="ans" id="a4"><p>Yes. Schools are priced per seat each month, with an institution dashboard for the whole cohort. Larger schools can talk to us about an enterprise plan.</p></div></article>
+  </div>
+</section>
+
+<!-- 8 · Close -->
+<section class="close" id="start">
+  <div class="art" aria-hidden="true"><svg viewBox="0 0 860 860" preserveAspectRatio="xMidYMid slice"><!--PLATE:cta--></svg></div>
+  <div class="say">
+    <h2>Begin when you are ready.</h2>
+    <p>A week with every tool, then you decide.</p>
+    <p class="fact">$19 a month after the trial.</p>
+    <a class="btn" href="#">Begin your free week</a>
+  </div>
+</section>
+
+<!-- 9 · Footer -->
+<footer>
+  <svg class="mk" viewBox="0 0 1000 230" role="img" aria-label="Atlas">
+    <defs>
+      <mask id="mA"><rect width="1000" height="230" fill="#fff"/><text x="100" y="222" text-anchor="middle" font-family="Jost" font-weight="700" font-size="205" fill="#000">A</text></mask>
+      <mask id="mT"><rect width="1000" height="230" fill="#fff"/><text x="300" y="222" text-anchor="middle" font-family="Jost" font-weight="700" font-size="170" fill="#000">T</text></mask>
+      <mask id="mL"><rect width="1000" height="230" fill="#fff"/><text x="500" y="222" text-anchor="middle" font-family="Jost" font-weight="700" font-size="190" fill="#000">L</text></mask>
+      <mask id="mA2"><rect width="1000" height="230" fill="#fff"/><text x="700" y="222" text-anchor="middle" font-family="Jost" font-weight="700" font-size="150" fill="#000">A</text></mask>
+      <mask id="mS"><rect width="1000" height="230" fill="#fff"/><text x="900" y="222" text-anchor="middle" font-family="Jost" font-weight="700" font-size="180" fill="#000">S</text></mask>
+    </defs>
+    <rect x="4" y="0" width="192" height="230" fill="#CFE7E6" mask="url(#mA)"/>
+    <rect x="204" y="40" width="192" height="190" fill="#7FBFC6" mask="url(#mT)"/>
+    <rect x="404" y="12" width="192" height="218" fill="#2F8594" mask="url(#mL)"/>
+    <rect x="604" y="64" width="192" height="166" fill="#14566A" mask="url(#mA2)"/>
+    <rect x="804" y="24" width="192" height="206" fill="#F2B134" mask="url(#mS)"/>
+  </svg>
+  <div class="fcols">
+    <div class="links"><b>Platform</b><a href="#pricing">Pricing</a><a href="#start">Sign up</a><a href="#">Log in</a></div>
+    <div class="links"><b>Company</b><a href="#">About</a></div>
+    <div class="links"><b>Legal</b><a href="#">Terms of service</a><a href="#">Privacy policy</a></div>
+    <p class="note">Atlas is independent and is not affiliated with the International Baccalaureate Organization.</p>
+  </div>
+  <div class="legal"><span>© 2026 Atlas</span><a class="btn" href="#top" style="padding:12px 20px 11px;font-size:15px">Back to top</a></div>
+</footer>
+
+<script>
+(()=>{
+  document.querySelectorAll('.plate svg,.art svg').forEach(s=>s.querySelectorAll('path').forEach((p,i)=>p.style.setProperty('--k',i%12)));
+  const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+
+  // index with preview: one fixed frame, crossfade, others dimmed
+  const rows=[...document.querySelectorAll('#index .row')], scenes=[...document.querySelectorAll('#preview .scene')];
+  const show=i=>{ scenes.forEach((s,k)=>s.classList.toggle('on',k===i)); rows.forEach((r,k)=>r.classList.toggle('on',k===i)); };
+  rows.forEach((r,i)=>{ r.addEventListener('mouseenter',()=>show(i)); r.addEventListener('focus',()=>show(i)); });
+  show(0);
+
+  // hero folders: every tab expands in place; its link opens the matching panel below
+  const folders=[...document.querySelectorAll('.folder')], stack=document.querySelector('.stack');
+  const openFolder=k=>{ const cs=getComputedStyle(stack), H=parseFloat(cs.getPropertyValue('--H'))||330, S=parseFloat(cs.getPropertyValue('--step'))||64, F=parseFloat(cs.getPropertyValue('--F'))||520, n=folders.length;
+    folders.forEach((f,j)=>{ f.classList.toggle('open',j===k); f.style.setProperty('--shift',j>k?H+'px':'0px'); f.querySelector('.tab').setAttribute('aria-expanded',j===k); });
+    stack.style.setProperty('--B',((n-1)*S+(k===n-1?F:S+H))+'px'); };
+  folders.forEach((f,j)=>f.addEventListener('click',e=>{ if(f.classList.contains('open')||e.target.closest('.front')) return; openFolder(j); }));
+  
+
+  // plot your course: real arithmetic, no theatre
+  const w=document.getElementById('weeks'),h=document.getElementById('hours'),s=document.getElementById('subs');
+  const fmt=x=>{ const m=Math.round(x*60); const H=Math.floor(m/60), M=m%60; return H? (M? `${H} h ${M} min`:`${H} h`) : `${M} min`; };
+  const hrs=x=>Math.round(x*10)/10+' h';
+  const calc=()=>{
+    const W=+w.value,Hh=+h.value,S=+s.value,T=W*Hh;
+    document.getElementById('o-weeks').textContent=W; document.getElementById('o-hours').textContent=Hh; document.getElementById('o-subs').textContent=S;
+    document.getElementById('r-total').textContent=hrs(T);
+    document.getElementById('r-per').textContent=fmt(Hh/S);
+    [[.35,'l1'],[.30,'l2'],[.20,'l3'],[.15,'l4']].forEach(([p,id])=>document.getElementById(id).textContent=hrs(T*p));
+  };
+  [w,h,s].forEach(i=>i.addEventListener('input',calc)); calc();
+
+
+  // flowing contour field behind the hero
+  const tones={dark:['rgba(157,177,160,','rgba(196,166,114,'],light:['rgba(28,58,49,','rgba(150,120,70,']};
+  const cvs=[...document.querySelectorAll('canvas.flow')].map(c=>({c,x:c.getContext('2d'),vis:true,t:c.dataset.tone,seed:Math.random()*10}));
+  const fit=o=>{const r=o.c.getBoundingClientRect(),d=Math.min(devicePixelRatio||1,2);o.c.width=r.width*d;o.c.height=r.height*d;o.w=r.width;o.h=r.height;o.d=d;};
+  const draw=(o,time)=>{
+    const {x,w,h,d}=o;x.setTransform(d,0,0,d,0,0);x.clearRect(0,0,w,h);
+    const n=Math.round(h/26),[a,b]=tones[o.t];
+    for(let i=0;i<n;i++){
+      const y0=i/n*h, amp=14+22*Math.sin(i*.37+o.seed);
+      x.beginPath();
+      for(let px=0;px<=w;px+=16){
+        const y=y0+Math.sin(px*.006+time*.00035+i*.21+o.seed)*amp+Math.sin(px*.013-time*.0005+i*.5)*amp*.4;
+        px?x.lineTo(px,y):x.moveTo(px,y);
+      }
+      const hi=i%9===0;x.strokeStyle=(hi?b:a)+(hi?.32:.1+.05*Math.sin(i))+')';x.lineWidth=hi?1.4:1;x.stroke();
+    }
+  };
+  cvs.forEach(o=>{fit(o);draw(o,0);});
+  addEventListener('resize',()=>cvs.forEach(o=>{fit(o);draw(o,0);}));
+  if(!reduce){
+    const vio=new IntersectionObserver(es=>es.forEach(e=>cvs.find(o=>o.c===e.target).vis=e.isIntersecting));
+    cvs.forEach(o=>vio.observe(o.c));
+    const loop=t=>{cvs.forEach(o=>o.vis&&draw(o,t));requestAnimationFrame(loop)};
+    requestAnimationFrame(loop);
+  }
+
+  // faq: one card open at a time
+  const cards=[...document.querySelectorAll('.card')];
+  const setCard=(c,on)=>{ const b=c.querySelector('button'), a=c.querySelector('.ans'); b.setAttribute('aria-expanded',on); a.style.maxHeight=on? a.scrollHeight+'px':'0px'; };
+  cards.forEach(c=>c.querySelector('button').addEventListener('click',()=>cards.forEach(k=>setCard(k,k===c&&k.querySelector('button').getAttribute('aria-expanded')!=='true'))));
+  setCard(cards[0],true);
+})();
+</script>
+</body>
+</html>

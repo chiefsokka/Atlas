@@ -1,0 +1,1305 @@
+[
+ {
+  "id": "EXT-PP-001",
+  "subject": "Extended Mathematics",
+  "topic": "Statistics and probability",
+  "subtopic": "Venn diagrams",
+  "difficulty": "EASY",
+  "qType": "STRUCTURED",
+  "maxMarks": 8,
+  "title": "Statistics and probability: A coastal rescue base on the Isle of Skye has 40 volunteers. 22 are tr",
+  "text": "A coastal rescue base on the Isle of Skye has 40 volunteers. 22 are trained in first aid (F), 18 are trained in boat handling (B) and 7 volunteers are trained in both.\n\n(a) Complete the Venn diagram by stating how many volunteers are in each region: F only, B only, and neither F nor B. [3]\n(b) Select the set notation for 'trained in first aid but not in boat handling'.  A: F ∩ B   B: F ∩ B′   C: F′ ∩ B   D: F ∪ B′.  Justify your choice. [2]\n(c) A volunteer is chosen at random. Find the probability that the volunteer has neither qualification. [1]\n(d) A boat-trained volunteer is chosen at random. Find the probability that this volunteer is also trained in first aid. [2]",
+  "answer": "(a) F only 15, B only 11, neither 7\n(b) B: F ∩ B′\n(c) 7/40\n(d) 7/18",
+  "markScheme": "(a) BP1 (1): F only = 15\nBP2 (1): B only = 11\nBP3 (1): Neither = 7\n(b) BP1 (1): Selects B\nBP2 (1): F ∩ B′ means in F and in the complement of B, so first aid only\n(c) BP1 (1): 7/40 = 7/40\n(d) BP1 (1): Denominator n(B) = 18\nBP2 (1): 7/18",
+  "commandTerms": [
+   "Calculate",
+   "Complete",
+   "Find",
+   "Select"
+  ],
+  "criterion": "A",
+  "criteria": {
+   "A": 6,
+   "C": 2
+  },
+  "calculator": false,
+  "format": "A-SET",
+  "tags": [
+   "pp",
+   "A-SET"
+  ]
+ },
+ {
+  "id": "EXT-PP-002",
+  "subject": "Extended Mathematics",
+  "topic": "Statistics and probability",
+  "subtopic": "Two-way tables",
+  "difficulty": "EASY",
+  "qType": "STRUCTURED",
+  "maxMarks": 9,
+  "title": "Statistics and probability: A ferry crossing to Bruny Island, Tasmania, carried 120 passengers. Th",
+  "text": "A ferry crossing to Bruny Island, Tasmania, carried 120 passengers. The table shows how they travelled.\nPassenger type | By car | On foot | Total\nAdult | 54 | 27 | ?\nChild | ? | 18 | 39\nTotal | 75 | ? | 120\n\n(a) Complete the three missing values in the table. [3]\n(b) A passenger is chosen at random. Find the probability that the passenger is a child. [2]\n(c) An adult is chosen at random. Find the probability that this adult travelled on foot. [2]\n(d) Select the statement that the table supports.  A: Most adults travelled on foot.  B: Equal numbers of adults and children travelled on foot.  C: More than half of the children travelled by car.  Justify your choice with a calculation. [2]",
+  "answer": "(a) 81, 21, 45\n(b) 13/40\n(c) 1/3\n(d) C",
+  "markScheme": "(a) BP1 (1): Adults total = 81\nBP2 (1): Children by car = 21\nBP3 (1): Total on foot = 45\n(b) BP1 (1): 39/120\nBP2 (1): = 13/40\n(c) BP1 (1): 27/81\nBP2 (1): = 1/3\n(d) BP1 (1): Selects C\nBP2 (1): 21/39 = 0.538 which is more than 0.5",
+  "commandTerms": [
+   "Calculate",
+   "Complete",
+   "Find",
+   "Select"
+  ],
+  "criterion": "A",
+  "criteria": {
+   "A": 7,
+   "C": 2
+  },
+  "calculator": false,
+  "format": "A-SET",
+  "tags": [
+   "pp",
+   "A-SET"
+  ]
+ },
+ {
+  "id": "EXT-PP-003",
+  "subject": "Extended Mathematics",
+  "topic": "Statistics and probability",
+  "subtopic": "Averages and spread",
+  "difficulty": "EASY",
+  "qType": "STRUCTURED",
+  "maxMarks": 8,
+  "title": "Statistics and probability: A ski resort in Zermatt records the waiting time, in minutes, at one l",
+  "text": "A ski resort in Zermatt records the waiting time, in minutes, at one lift on nine days: 12, 7, 15, 9, 40, 9, 14, 11, 9.\n\n(a) Write down the mode and the range. [2]\n(b) Calculate the mean waiting time. [2]\n(c) Select the best average to describe a typical waiting time.  A: mean   B: median   C: mode.  Justify your choice. [2]\n(d) On the tenth day the waiting time is x minutes and the mean of all ten days becomes 13 minutes. Find x. [2]",
+  "answer": "(a) mode 9, range 33\n(b) 14 minutes\n(c) B median 11\n(d) x = 4",
+  "markScheme": "(a) BP1 (1): Mode = 9\nBP2 (1): Range = 40 − 7 = 33\n(b) BP1 (1): Sum = 126\nBP2 (1): 126 ÷ 9 = 14 minutes\n(c) BP1 (1): Selects B, median = 11 minutes\nBP2 (1): The 40-minute day is an extreme value that pulls the mean up, the median is not affected\n(d) BP1 (1): Total of ten days = 130\nBP2 (1): x = 130 − 126 = 4",
+  "commandTerms": [
+   "Calculate",
+   "Select",
+   "State"
+  ],
+  "criterion": "A",
+  "criteria": {
+   "A": 6,
+   "C": 2
+  },
+  "calculator": false,
+  "format": "A-SET",
+  "tags": [
+   "pp",
+   "A-SET"
+  ]
+ },
+ {
+  "id": "EXT-PP-004",
+  "subject": "Extended Mathematics",
+  "topic": "Statistics and probability",
+  "subtopic": "Tree diagrams",
+  "difficulty": "EASY",
+  "qType": "STRUCTURED",
+  "maxMarks": 8,
+  "title": "Statistics and probability: A cardamom nursery in Kerala plants seeds in pairs. Each seed independ",
+  "text": "A cardamom nursery in Kerala plants seeds in pairs. Each seed independently has a probability of 0.8 of germinating. A tree diagram has two stages (first seed, second seed), each branch labelled G (germinates) or N (does not).\n\n(a) State the probabilities on all the branches of the tree diagram. [2]\n(b) Find the probability that both seeds germinate. [2]\n(c) Find the probability that exactly one seed germinates. [2]\n(d) Select the calculation for 'at least one seed germinates'.  A: 0.8 + 0.8   B: 1 − 0.2 × 0.2   C: 0.8 × 0.2   D: 1 − 0.8 × 0.8.  Justify your choice. [2]",
+  "answer": "(a) 0.8 and 0.2 on every pair of branches\n(b) 0.64\n(c) 0.32\n(d) B, 0.96",
+  "markScheme": "(a) BP1 (1): First stage: G 0.8, N 0.2\nBP2 (1): Second stage for each branch: G 0.8, N 0.2\n(b) BP1 (1): 0.8 × 0.8\nBP2 (1): 0.64\n(c) BP1 (1): 0.8 × 0.2 + 0.2 × 0.8\nBP2 (1): 0.32\n(d) BP1 (1): Selects B\nBP2 (1): At least one = 1 − P(neither) = 1 − 0.04 = 0.96",
+  "commandTerms": [
+   "Calculate",
+   "Complete",
+   "Select"
+  ],
+  "criterion": "A",
+  "criteria": {
+   "A": 6,
+   "C": 2
+  },
+  "calculator": false,
+  "format": "A-SET",
+  "tags": [
+   "pp",
+   "A-SET"
+  ]
+ },
+ {
+  "id": "EXT-PP-005",
+  "subject": "Extended Mathematics",
+  "topic": "Statistics and probability",
+  "subtopic": "Scatter graphs",
+  "difficulty": "EASY",
+  "qType": "STRUCTURED",
+  "maxMarks": 6,
+  "title": "Statistics and probability: A beach kiosk in Fremantle records the midday temperature (T, °C) and ",
+  "text": "A beach kiosk in Fremantle records the midday temperature (T, °C) and the number of ice creams sold (N) on eight days.\nT | 18 | 21 | 24 | 27 | 29 | 31 | 33 | 35\nN | 42 | 55 | 61 | 80 | 84 | 97 | 104 | 121\nThe line of best fit for N against T is N = 4.5T − 41.2.\n\n(a) Describe the correlation between T and N. [1]\n(b) State what the gradient 4.5 means in this context. [1]\n(c) Use the line to estimate the sales on a day when T = 30. [2]\n(d) A student uses the line to predict sales at T = 10. Explain why this prediction is not reliable. [2]",
+  "answer": "(a) strong positive\n(b) 4.5 extra ice creams per °C\n(c) 94\n(d) extrapolation",
+  "markScheme": "(a) BP1 (1): Strong positive correlation: as temperature rises, sales rise\n(b) BP1 (1): About 4.5 more ice creams are sold for each 1 °C increase in temperature\n(c) BP1 (1): N = 4.5 × 30 − 41.2\nBP2 (1): ≈ 94 (accept 93.8)\n(d) BP1 (1): 10 °C is outside the range of the data (18 to 35) so this is extrapolation\nBP2 (1): The line gives 4, which may not follow the trend, and the relationship may not stay linear",
+  "commandTerms": [
+   "Describe",
+   "Estimate",
+   "Explain",
+   "Interpret"
+  ],
+  "criterion": "A",
+  "criteria": {
+   "A": 4,
+   "C": 2
+  },
+  "calculator": true,
+  "format": "A-SET",
+  "tags": [
+   "pp",
+   "A-SET"
+  ]
+ },
+ {
+  "id": "EXT-PP-006",
+  "subject": "Extended Mathematics",
+  "topic": "Statistics and probability",
+  "subtopic": "Sampling",
+  "difficulty": "EASY",
+  "qType": "STRUCTURED",
+  "maxMarks": 9,
+  "title": "Statistics and probability: The city council of Ghent wants to know whether its 24,000 residents s",
+  "text": "The city council of Ghent wants to know whether its 24,000 residents support a new protected cycle lane. It will survey 400 residents. The residents live in four districts with populations 9,000, 6,000, 5,400 and 3,600.\n\n(a) Select the best way to choose the sample.  A: ask the first 400 people leaving a cycle shop   B: choose 400 residents at random from the population register   C: ask for volunteers on the council website.  Justify your choice. [2]\n(b) Explain one way in which option A would give a biased result. [2]\n(c) The council uses a stratified sample by district. Calculate how many residents are sampled from each district. [3]\n(d) In the final sample, 88 of the 400 residents support the lane. Estimate how many of the 24,000 residents support it. [2]",
+  "answer": "(a) B\n(b) cyclists over-represented\n(c) 150, 100, 90, 60\n(d) 5,280",
+  "markScheme": "(a) BP1 (1): Selects B\nBP2 (1): Every resident has an equal chance of selection so the sample is unbiased and representative\n(b) BP1 (1): People outside a cycle shop are more likely to be cyclists\nBP2 (1): who are more likely to support cycle lanes, so the sample does not represent all residents\n(c) BP1 (1): 400/24000 × district population\nBP2 (1): 150 and 100\nBP3 (1): 90 and 60\n(d) BP1 (1): 88/400 = 0.22\nBP2 (1): 0.22 × 24000 = 5,280",
+  "commandTerms": [
+   "Calculate",
+   "Estimate",
+   "Explain",
+   "Select"
+  ],
+  "criterion": "A",
+  "criteria": {
+   "C": 4,
+   "A": 5
+  },
+  "calculator": false,
+  "format": "A-SET",
+  "tags": [
+   "pp",
+   "A-SET"
+  ]
+ },
+ {
+  "id": "EXT-PP-007",
+  "subject": "Extended Mathematics",
+  "topic": "Statistics and probability",
+  "subtopic": "Frequency tables",
+  "difficulty": "EASY",
+  "qType": "STRUCTURED",
+  "maxMarks": 7,
+  "title": "Statistics and probability: A handball team in Gdansk played 20 matches. The table shows the numbe",
+  "text": "A handball team in Gdansk played 20 matches. The table shows the number of goals it scored.\nGoals | 22 | 24 | 26 | 28 | 30\nFrequency | 3 | 5 | ? | 4 | 2\n\n(a) Find the missing frequency. [1]\n(b) Calculate the mean number of goals per match. [3]\n(c) Find the median number of goals. [2]\n(d) Find the probability that a match chosen at random has at least 28 goals. [1]",
+  "answer": "(a) 6\n(b) 25.7\n(c) 26\n(d) 0.3",
+  "markScheme": "(a) BP1 (1): 20 − (3 + 5 + 4 + 2) = 6\n(b) BP1 (1): Sum of goals × frequency = 66 + 120 + 156 + 112 + 60\nBP2 (1): = 514\nBP3 (1): 514 ÷ 20 = 25.7\n(c) BP1 (1): Median is between the 10th and 11th values\nBP2 (1): Cumulative frequencies 3, 8, 14 so both are 26; median = 26\n(d) BP1 (1): 6/20 = 0.3",
+  "commandTerms": [
+   "Calculate",
+   "Find"
+  ],
+  "criterion": "A",
+  "criteria": {
+   "A": 7
+  },
+  "calculator": false,
+  "format": "A-SET",
+  "tags": [
+   "pp",
+   "A-SET"
+  ]
+ },
+ {
+  "id": "EXT-PP-008",
+  "subject": "Extended Mathematics",
+  "topic": "Statistics and probability",
+  "subtopic": "Relative frequency",
+  "difficulty": "EASY",
+  "qType": "STRUCTURED",
+  "maxMarks": 6,
+  "title": "Statistics and probability: A board-game designer in Kraków rolls a new six-sided die 200 times. F",
+  "text": "A board-game designer in Kraków rolls a new six-sided die 200 times.\nFace | 1 | 2 | 3 | 4 | 5 | 6\nFrequency | 28 | 31 | 30 | 27 | 32 | 52\n\n(a) Calculate the relative frequency of rolling a 6. [1]\n(b) The die is rolled 500 more times. Estimate the number of 6s, using the relative frequency from the first 200 rolls. [2]\n(c) Select the best conclusion.  A: the die is definitely biased   B: the die may favour 6, and more rolls are needed to be more confident   C: the die is fair because every face appeared.  Justify your choice. [2]\n(d) For a fair die find the expected number of 6s in 200 rolls, to the nearest whole number. [1]",
+  "answer": "(a) 0.26\n(b) 130\n(c) B\n(d) 33",
+  "markScheme": "(a) BP1 (1): 52/200 = 0.26\n(b) BP1 (1): 0.26 × 500\nBP2 (1): 130\n(c) BP1 (1): Selects B\nBP2 (1): 0.26 is well above 1/6 ≈ 0.167 but 200 rolls is a limited sample, so the evidence is suggestive, not proof\n(d) BP1 (1): 200 × 1/6 ≈ 33",
+  "commandTerms": [
+   "Calculate",
+   "Find",
+   "Select"
+  ],
+  "criterion": "A",
+  "criteria": {
+   "A": 4,
+   "C": 2
+  },
+  "calculator": false,
+  "format": "A-SET",
+  "tags": [
+   "pp",
+   "A-SET"
+  ]
+ },
+ {
+  "id": "EXT-PP-009",
+  "subject": "Extended Mathematics",
+  "topic": "Statistics and probability",
+  "subtopic": "Box plots",
+  "difficulty": "EASY",
+  "qType": "STRUCTURED",
+  "maxMarks": 8,
+  "title": "Statistics and probability: A bus route in Tbilisi has these delays, in minutes, on eleven morning",
+  "text": "A bus route in Tbilisi has these delays, in minutes, on eleven mornings: 2, 3, 3, 4, 5, 6, 7, 8, 9, 12, 25. An outlier is a value more than 1.5 × IQR above the upper quartile or below the lower quartile.\n\n(a) Write down the median, lower quartile (Q1) and upper quartile (Q3). [3]\n(b) Calculate the interquartile range. [1]\n(c) Show that the delay of 25 minutes is an outlier. [2]\n(d) Select the true statement.  A: half of the delays are between 3 and 9 minutes   B: a quarter of the delays are less than 3   C: the range is 6.  Justify your choice. [2]",
+  "answer": "(a) 6, 3, 9\n(b) 6\n(c) limit 18\n(d) A",
+  "markScheme": "(a) BP1 (1): Median = 6\nBP2 (1): Q1 = 3\nBP3 (1): Q3 = 9\n(b) BP1 (1): 9 − 3 = 6\n(c) BP1 (1): Upper limit = 9 + 1.5 × 6 = 18\nBP2 (1): 25 > 18 so it is an outlier\n(d) BP1 (1): Selects A\nBP2 (1): Q1 to Q3 contains the middle 50% of the data",
+  "commandTerms": [
+   "Calculate",
+   "Select",
+   "Show",
+   "State"
+  ],
+  "criterion": "A",
+  "criteria": {
+   "A": 4,
+   "C": 4
+  },
+  "calculator": false,
+  "format": "A-SET",
+  "tags": [
+   "pp",
+   "A-SET"
+  ]
+ },
+ {
+  "id": "EXT-PP-010",
+  "subject": "Extended Mathematics",
+  "topic": "Statistics and probability",
+  "subtopic": "Combined events",
+  "difficulty": "EASY",
+  "qType": "STRUCTURED",
+  "maxMarks": 8,
+  "title": "Statistics and probability: At a fairground stall in Blackpool, a player spins spinner X (numbered",
+  "text": "At a fairground stall in Blackpool, a player spins spinner X (numbered 1, 2, 3) and spinner Y (numbered 1, 2, 3, 4). All numbers on each spinner are equally likely. The player's score is the sum of the two numbers.\n\n(a) Write down how many outcomes there are in the sample space, and list the outcomes that give a score of 5. [2]\n(b) Find the probability that the score is even. [2]\n(c) Find the probability that the score is at least 6. [2]\n(d) A prize needs the two numbers to multiply to 6.  Select the probability.  A: 1/12   B: 1/6   C: 1/4.  Justify. [2]",
+  "answer": "(a) 12; three outcomes\n(b) 1/2\n(c) 1/4\n(d) B",
+  "markScheme": "(a) BP1 (1): 12 outcomes\nBP2 (1): (1,4), (2,3), (3,2)\n(b) BP1 (1): 6 outcomes\nBP2 (1): 6/12 = 1/2\n(c) BP1 (1): (2,4), (3,3), (3,4)\nBP2 (1): 3/12 = 1/4\n(d) BP1 (1): Selects B\nBP2 (1): (2,3) and (3,2) give 6 so 2/12 = 1/6",
+  "commandTerms": [
+   "Complete",
+   "Find",
+   "Select"
+  ],
+  "criterion": "A",
+  "criteria": {
+   "A": 6,
+   "C": 2
+  },
+  "calculator": false,
+  "format": "A-SET",
+  "tags": [
+   "pp",
+   "A-SET"
+  ]
+ },
+ {
+  "id": "EXT-PP-011",
+  "subject": "Extended Mathematics",
+  "topic": "Statistics and probability",
+  "subtopic": "Histograms",
+  "difficulty": "EASY",
+  "qType": "STRUCTURED",
+  "maxMarks": 7,
+  "title": "Statistics and probability: A Brazilian youth volleyball coach in Curitiba measures the heights (c",
+  "text": "A Brazilian youth volleyball coach in Curitiba measures the heights (cm) of 40 players. The histogram has equal class widths of 10 cm and bar heights (frequencies) of 4, 9, 15, 8 and 4 for the classes 140–149, 150–159, 160–169, 170–179 and 180–189.\n\n(a) State the modal class and the number of players shorter than 160 cm. [2]\n(b) In which class is the median height? [1]\n(c) Estimate the mean height using the class midpoints. [3]\n(d) Explain why the answer to part (c) is only an estimate. [1]",
+  "answer": "(a) 160–169; 13\n(b) 160–169\n(c) 164.2 cm\n(d) midpoints assumed",
+  "markScheme": "(a) BP1 (1): Modal class 160–169\nBP2 (1): 4 + 9 = 13\n(b) BP1 (1): 20th and 21st values: 4 + 9 = 13, 13 + 15 = 28 so 160–169\n(c) BP1 (1): Midpoints 144.5, 154.5, 164.5, 174.5, 184.5\nBP2 (1): Σfx = 6570.0\nBP3 (1): ÷ 40 = 164.2 cm\n(d) BP1 (1): Exact heights within each class are unknown, so midpoints are assumed",
+  "commandTerms": [
+   "Estimate",
+   "Explain",
+   "Find",
+   "State"
+  ],
+  "criterion": "A",
+  "criteria": {
+   "A": 6,
+   "C": 1
+  },
+  "calculator": true,
+  "format": "A-SET",
+  "tags": [
+   "pp",
+   "A-SET"
+  ]
+ },
+ {
+  "id": "EXT-PP-012",
+  "subject": "Extended Mathematics",
+  "topic": "Statistics and probability",
+  "subtopic": "Cumulative frequency",
+  "difficulty": "EASY",
+  "qType": "STRUCTURED",
+  "maxMarks": 7,
+  "title": "Statistics and probability: The 80 runners in a fun run in Reykjavik had these finishing times t (",
+  "text": "The 80 runners in a fun run in Reykjavik had these finishing times t (minutes).\nTime | 30 < t ≤ 40 | 40 < t ≤ 50 | 50 < t ≤ 60 | 60 < t ≤ 70 | 70 < t ≤ 80\nFrequency | 6 | 18 | 28 | 20 | 8\n\n(a) Complete the cumulative frequency for the upper class boundaries 40, 50, 60, 70 and 80. [2]\n(b) In which class does the median lie? [1]\n(c) How many runners took more than 60 minutes? Write this as a percentage of all runners. [2]\n(d) A graph of cumulative frequency against time is drawn. Select the correct set of points to plot.  A: (40, 6), (50, 18), (60, 28)   B: (40, 6), (50, 24), (60, 52)   C: (30, 6), (40, 24), (50, 52).  Justify your choice. [2]",
+  "answer": "(a) 6, 24, 52, 72, 80\n(b) 50 < t ≤ 60\n(c) 28; 35%\n(d) B",
+  "markScheme": "(a) BP1 (1): 6, 24, 52\nBP2 (1): 72, 80\n(b) BP1 (1): 40th/41st runners: cumulative 24 then 52, so 50 < t ≤ 60\n(c) BP1 (1): 20 + 8 = 28\nBP2 (1): 28/80 = 35%\n(d) BP1 (1): Selects B\nBP2 (1): Cumulative frequencies are plotted against the upper class boundary",
+  "commandTerms": [
+   "Calculate",
+   "Complete",
+   "Select",
+   "State"
+  ],
+  "criterion": "A",
+  "criteria": {
+   "A": 5,
+   "C": 2
+  },
+  "calculator": false,
+  "format": "A-SET",
+  "tags": [
+   "pp",
+   "A-SET"
+  ]
+ },
+ {
+  "id": "EXT-PP-013",
+  "subject": "Extended Mathematics",
+  "topic": "Statistics and probability",
+  "subtopic": "Pie charts",
+  "difficulty": "EASY",
+  "qType": "STRUCTURED",
+  "maxMarks": 7,
+  "title": "Statistics and probability: A survey of 120 students at a school in Nairobi asked how they travel ",
+  "text": "A survey of 120 students at a school in Nairobi asked how they travel to school. Results: walk 45, matatu 36, school bus 27, cycle 12. A pie chart is drawn.\n\n(a) Calculate the angle for walk and for school bus. [2]\n(b) Show that the angle for cycle is 36° and find the angle for matatu. [2]\n(c) A student is chosen at random. Find the probability that the student does not walk. [1]\n(d) Select the statement supported by the pie chart.  A: more students take a school bus than walk   B: motorised transport (matatu and school bus) is used by more than half of students   C: exactly one student in ten cycles.  Justify your choice. [2]",
+  "answer": "(a) 135°, 81°\n(b) 108°\n(c) 5/8\n(d) B",
+  "markScheme": "(a) BP1 (1): 45/120 × 360 = 135°\nBP2 (1): 27/120 × 360 = 81°\n(b) BP1 (1): 12/120 × 360 = 36°\nBP2 (1): 36/120 × 360 = 108°\n(c) BP1 (1): 75/120 = 5/8\n(d) BP1 (1): Selects B\nBP2 (1): Matatu + school bus = 63, and 63/120 > 1/2",
+  "commandTerms": [
+   "Calculate",
+   "Find",
+   "Select"
+  ],
+  "criterion": "A",
+  "criteria": {
+   "A": 5,
+   "C": 2
+  },
+  "calculator": false,
+  "format": "A-SET",
+  "tags": [
+   "pp",
+   "A-SET"
+  ]
+ },
+ {
+  "id": "EXT-PP-014",
+  "subject": "Extended Mathematics",
+  "topic": "Statistics and probability",
+  "subtopic": "Stem-and-leaf diagrams",
+  "difficulty": "EASY",
+  "qType": "STRUCTURED",
+  "maxMarks": 6,
+  "title": "Statistics and probability: The ages of 15 players at a Baku chess club are shown in a stem-and-le",
+  "text": "The ages of 15 players at a Baku chess club are shown in a stem-and-leaf diagram (key: 1 | 4 means 14 years).\n1 | 4 7 9\n2 | 1 2 2 5 6 8\n3 | 1 3 3 3 8\n4 | 5\n\n(a) Write down the mode and the range of the ages. [2]\n(b) Find the median age. [1]\n(c) Find the probability that a player chosen at random is under 25. [2]\n(d) Give one advantage of a stem-and-leaf diagram compared with a grouped frequency table for this data. [1]",
+  "answer": "(a) 33; 31\n(b) 26\n(c) 2/5\n(d) keeps the raw data",
+  "markScheme": "(a) BP1 (1): Mode = 33\nBP2 (1): Range = 45 − 14 = 31\n(b) BP1 (1): 8th value = 26\n(c) BP1 (1): Six players under 25 (14, 17, 19, 21, 22, 22)\nBP2 (1): 6/15 = 2/5\n(d) BP1 (1): It keeps every original value, so mode, median and range can be found exactly",
+  "commandTerms": [
+   "Explain",
+   "Find",
+   "State"
+  ],
+  "criterion": "A",
+  "criteria": {
+   "A": 5,
+   "C": 1
+  },
+  "calculator": false,
+  "format": "A-SET",
+  "tags": [
+   "pp",
+   "A-SET"
+  ]
+ },
+ {
+  "id": "EXT-PP-015",
+  "subject": "Extended Mathematics",
+  "topic": "Statistics and probability",
+  "subtopic": "Probability rules",
+  "difficulty": "EASY",
+  "qType": "STRUCTURED",
+  "maxMarks": 9,
+  "title": "Statistics and probability: At a camel-fair lucky dip in Pushkar, a ticket is drawn at random from",
+  "text": "At a camel-fair lucky dip in Pushkar, a ticket is drawn at random from a drum. The probability it is red is 0.3, blue is 0.45 and the rest are yellow or green. Yellow is twice as likely as green.\n\n(a) Find the probability that a ticket is red or blue. [2]\n(b) Find the probability that a ticket is green. [3]\n(c) There are 240 tickets in the drum. Find the number of blue tickets. [2]\n(d) Select the true statement.  A: P(red) + P(blue) + P(yellow) = 1   B: P(not red) = 0.7   C: P(red and blue) = 0.75.  Justify. [2]",
+  "answer": "(a) 0.75\n(b) 1/12\n(c) 108\n(d) B",
+  "markScheme": "(a) BP1 (1): Events are mutually exclusive so add\nBP2 (1): 0.3 + 0.45 = 0.75\n(b) BP1 (1): Yellow + green = 1 − 0.75 = 0.25\nBP2 (1): 3 × P(green) = 0.25\nBP3 (1): P(green) = 1/12 ≈ 0.083\n(c) BP1 (1): 0.45 × 240\nBP2 (1): 108\n(d) BP1 (1): Selects B\nBP2 (1): P(not red) = 1 − 0.3 = 0.7",
+  "commandTerms": [
+   "Calculate",
+   "Estimate",
+   "Find",
+   "Select"
+  ],
+  "criterion": "A",
+  "criteria": {
+   "A": 7,
+   "C": 2
+  },
+  "calculator": false,
+  "format": "A-SET",
+  "tags": [
+   "pp",
+   "A-SET"
+  ]
+ },
+ {
+  "id": "EXT-PP-016",
+  "subject": "Extended Mathematics",
+  "topic": "Statistics and probability",
+  "subtopic": "Venn diagrams",
+  "difficulty": "MEDIUM",
+  "qType": "STRUCTURED",
+  "maxMarks": 8,
+  "title": "Statistics and probability: At a farmers' market in Chiang Mai, 80 customers were asked what they ",
+  "text": "At a farmers' market in Chiang Mai, 80 customers were asked what they bought. 48 bought mango (M), 35 bought lychee (L) and 20 bought both.\n\n(a) Find the number of customers in each region: M only, L only and neither. [3]\n(b) Find P(L | M), the probability that a customer bought lychee given that they bought mango. [2]\n(c) Events M and L are independent if P(M ∩ L) = P(M) × P(L). Select the correct conclusion.  A: independent, because both probabilities are positive   B: independent, because P(M) × P(L) = 0.25   C: not independent, because P(M) × P(L) ≠ P(M ∩ L).  Justify with calculations. [3]",
+  "answer": "(a) 28, 15, 17\n(b) 5/12\n(c) C",
+  "markScheme": "(a) BP1 (1): M only = 28\nBP2 (1): L only = 15\nBP3 (1): Neither = 17\n(b) BP1 (1): 20/48\nBP2 (1): = 5/12\n(c) BP1 (1): Selects C\nBP2 (1): P(M) × P(L) = 0.6 × 0.4375 = 0.2625\nBP3 (1): P(M ∩ L) = 0.25 which is not equal",
+  "commandTerms": [
+   "Complete",
+   "Find",
+   "Select"
+  ],
+  "criterion": "A",
+  "criteria": {
+   "A": 5,
+   "C": 3
+  },
+  "calculator": false,
+  "format": "A-SET",
+  "tags": [
+   "pp",
+   "A-SET"
+  ]
+ },
+ {
+  "id": "EXT-PP-017",
+  "subject": "Extended Mathematics",
+  "topic": "Statistics and probability",
+  "subtopic": "Probability without replacement",
+  "difficulty": "MEDIUM",
+  "qType": "STRUCTURED",
+  "maxMarks": 8,
+  "title": "Statistics and probability: A stall at the Strasbourg Christmas market has a tray of 10 identical-",
+  "text": "A stall at the Strasbourg Christmas market has a tray of 10 identical-looking pies: 4 contain almond and 6 do not. Two pies are chosen at random, one after the other, without replacement.\n\n(a) Show that the probability that both pies contain almond is 2/15. [2]\n(b) Find the probability that exactly one of the two pies contains almond. [3]\n(c) Select the expression for 'at least one pie contains almond'.  A: 4/10 + 3/9   B: 1 − 6/10 × 5/9   C: 1 − 6/10 × 6/10.  Justify your choice. [2]\n(d) Explain why the probability of the second pie being almond depends on the first pie chosen. [1]",
+  "answer": "(a) 2/15\n(b) 8/15\n(c) B = 2/3\n(d) no replacement",
+  "markScheme": "(a) BP1 (1): 4/10 × 3/9\nBP2 (1): 12/90 = 2/15\n(b) BP1 (1): Almond then not: 4/10 × 6/9\nBP2 (1): Not then almond: 6/10 × 4/9, so total 48/90\nBP3 (1): = 8/15\n(c) BP1 (1): Selects B\nBP2 (1): The second choice depends on the first (no replacement), so P(neither) = 6/10 × 5/9; answer 2/3\n(d) BP1 (1): Removing a pie changes the number of pies and the number of almond pies in the tray",
+  "commandTerms": [
+   "Calculate",
+   "Explain",
+   "Select"
+  ],
+  "criterion": "A",
+  "criteria": {
+   "A": 5,
+   "C": 3
+  },
+  "calculator": false,
+  "format": "A-SET",
+  "tags": [
+   "pp",
+   "A-SET"
+  ]
+ },
+ {
+  "id": "EXT-PP-018",
+  "subject": "Extended Mathematics",
+  "topic": "Statistics and probability",
+  "subtopic": "Cumulative frequency",
+  "difficulty": "MEDIUM",
+  "qType": "STRUCTURED",
+  "maxMarks": 9,
+  "title": "Statistics and probability: A company in Shenzhen tests the battery life t (hours) of 100 electric",
+  "text": "A company in Shenzhen tests the battery life t (hours) of 100 electric-scooter batteries.\nBattery life | 2 < t ≤ 4 | 4 < t ≤ 6 | 6 < t ≤ 8 | 8 < t ≤ 10 | 10 < t ≤ 12\nFrequency | 10 | 30 | 38 | 16 | 6\n\n(a) Write the cumulative frequencies for t ≤ 4, 6, 8, 10 and 12. [2]\n(b) Estimate the median battery life using linear interpolation within the class containing the 50th value. [2]\n(c) Estimate the interquartile range. [3]\n(d) A batch is acceptable if at most 15% of batteries last more than 9 hours. Is this batch acceptable? Justify. [2]",
+  "answer": "(a) 10, 40, 78, 94, 100\n(b) 6.5 h\n(c) 2.8 h\n(d) Yes, about 14%",
+  "markScheme": "(a) BP1 (1): 10, 40\nBP2 (1): 78, 94, 100\n(b) BP1 (1): Median in 6 < t ≤ 8 class: 6 + (10/38) × 2\nBP2 (1): ≈ 6.5 hours\n(c) BP1 (1): Q1 = 4 + (15/30) × 2 = 5.0\nBP2 (1): Q3 = 6 + (35/38) × 2 ≈ 7.84\nBP3 (1): IQR ≈ 2.8 hours (accept 2.8 to 2.9)\n(d) BP1 (1): Cumulative frequency at 9 hours ≈ 86, so about 14% last more than 9 hours\nBP2 (1): 14% ≤ 15% so the batch is acceptable",
+  "commandTerms": [
+   "Complete",
+   "Estimate"
+  ],
+  "criterion": "A",
+  "criteria": {
+   "A": 7,
+   "C": 2
+  },
+  "calculator": true,
+  "format": "A-SET",
+  "tags": [
+   "pp",
+   "A-SET"
+  ]
+ },
+ {
+  "id": "EXT-PP-019",
+  "subject": "Extended Mathematics",
+  "topic": "Statistics and probability",
+  "subtopic": "Histograms",
+  "difficulty": "MEDIUM",
+  "qType": "STRUCTURED",
+  "maxMarks": 9,
+  "title": "Statistics and probability: A planetarium in Brasília records the ages of visitors on one day and ",
+  "text": "A planetarium in Brasília records the ages of visitors on one day and draws a histogram with frequency density on the vertical axis.\nAge a (years) | 0 < a ≤ 10 | 10 < a ≤ 20 | 20 < a ≤ 40 | 40 < a ≤ 70\nFrequency | 20 | 40 | 56 | ?\nThe bar for 40 < a ≤ 70 has height (frequency density) 0.8.\n\n(a) Calculate the frequency density for each of the first three classes. [3]\n(b) Find the frequency of the class 40 < a ≤ 70. [2]\n(c) Estimate how many visitors were aged 15 or under. [2]\n(d) Select the reason the vertical axis is frequency density.  A: bars must be the same colour   B: classes have different widths, so area (not height) represents frequency   C: the total frequency is unknown.  Justify. [2]",
+  "answer": "(a) 2, 4, 2.8\n(b) 24\n(c) 40\n(d) B",
+  "markScheme": "(a) BP1 (1): 20/10 = 2\nBP2 (1): 40/10 = 4\nBP3 (1): 56/20 = 2.8\n(b) BP1 (1): Frequency = density × class width = 0.8 × 30\nBP2 (1): 24\n(c) BP1 (1): 20 + 5 × 4\nBP2 (1): 40\n(d) BP1 (1): Selects B\nBP2 (1): Height alone would exaggerate wide classes, so frequency = density × width",
+  "commandTerms": [
+   "Calculate",
+   "Estimate",
+   "Select"
+  ],
+  "criterion": "A",
+  "criteria": {
+   "A": 7,
+   "C": 2
+  },
+  "calculator": false,
+  "format": "A-SET",
+  "tags": [
+   "pp",
+   "A-SET"
+  ]
+ },
+ {
+  "id": "EXT-PP-020",
+  "subject": "Extended Mathematics",
+  "topic": "Statistics and probability",
+  "subtopic": "Grouped data",
+  "difficulty": "MEDIUM",
+  "qType": "STRUCTURED",
+  "maxMarks": 9,
+  "title": "Statistics and probability: A drone-delivery start-up in Kigali records the delivery times t (minu",
+  "text": "A drone-delivery start-up in Kigali records the delivery times t (minutes) for 70 parcels.\nTime | 0 < t ≤ 10 | 10 < t ≤ 20 | 20 < t ≤ 30 | 30 < t ≤ 40 | 40 < t ≤ 60\nFrequency | 8 | 22 | 25 | 10 | 5\n\n(a) Estimate the mean delivery time. [3]\n(b) A parcel is chosen at random. Find the probability that it took 20 minutes or less. [2]\n(c) The company claims 'at least 90% of parcels arrive within 40 minutes'. Decide whether the data support the claim and justify. [2]\n(d) Explain why the class 40 < t ≤ 60 is less suitable than the other classes for finding the modal class by frequency alone. [2]",
+  "answer": "(a) 22.8\n(b) 3/7\n(c) supported, 92.9%\n(d) unequal width",
+  "markScheme": "(a) BP1 (1): Midpoints 5, 15, 25, 35, 50\nBP2 (1): Σfx = 1595\nBP3 (1): ÷ 70 ≈ 22.8 minutes\n(b) BP1 (1): 30/70\nBP2 (1): 3/7\n(c) BP1 (1): 65/70 = 92.9%\nBP2 (1): 92.9% ≥ 90% so the claim is supported\n(d) BP1 (1): It is twice as wide as the other classes\nBP2 (1): so frequency density (5/20 = 0.25) should be compared instead of frequency",
+  "commandTerms": [
+   "Estimate",
+   "Explain",
+   "Find"
+  ],
+  "criterion": "A",
+  "criteria": {
+   "A": 5,
+   "C": 4
+  },
+  "calculator": true,
+  "format": "A-SET",
+  "tags": [
+   "pp",
+   "A-SET"
+  ]
+ },
+ {
+  "id": "EXT-PP-021",
+  "subject": "Extended Mathematics",
+  "topic": "Statistics and probability",
+  "subtopic": "Regression",
+  "difficulty": "MEDIUM",
+  "qType": "STRUCTURED",
+  "maxMarks": 9,
+  "title": "Statistics and probability: A health study in Dunedin compares the daily steps x (thousands) and r",
+  "text": "A health study in Dunedin compares the daily steps x (thousands) and resting heart rate y (beats per minute) of eight adults.\nx | 2 | 4 | 5 | 7 | 8 | 10 | 12 | 14\ny | 78 | 76 | 74 | 71 | 70 | 66 | 64 | 60\nThe line of best fit is y = 81.6 − 1.51x.\n\n(a) Interpret the gradient -1.51 in context. [1]\n(b) Interpret the y-intercept 81.6 and comment on whether it is meaningful. [2]\n(c) Predict the resting heart rate for someone taking 9000 steps (x = 9). [2]\n(d) The line predicts a negative or impossibly low rate for large x. Show the prediction for x = 30 and explain what it shows about the model. [2]\n(e) A newspaper writes 'walking more lowers your heart rate'. Select the best comment.  A: correct, correlation proves cause   B: the data show association only; other factors, such as fitness, may explain it   C: incorrect because the correlation is positive.  Justify. [2]",
+  "answer": "(a) −1.51 bpm per 1000 steps\n(b) 81.6 bpm\n(c) 68 bpm\n(d) 36, unrealistic\n(e) B",
+  "markScheme": "(a) BP1 (1): Each extra 1000 steps is associated with a fall of about 1.51 beats per minute\n(b) BP1 (1): Predicted resting rate for a person with 0 steps is 81.6 bpm\nBP2 (1): x = 0 is outside the data range (2 to 14), so it is an extrapolation and only roughly meaningful\n(c) BP1 (1): y = 81.6 − 1.51 × 9\nBP2 (1): ≈ 68 bpm\n(d) BP1 (1): y = 81.6 − 1.51 × 30 = 36 bpm\nBP2 (1): Too low to be realistic, so the linear model only applies within or near the data range\n(e) BP1 (1): Selects B\nBP2 (1): Correlation does not prove causation; a third variable could affect both",
+  "commandTerms": [
+   "Estimate",
+   "Explain",
+   "Interpret",
+   "Select"
+  ],
+  "criterion": "C",
+  "criteria": {
+   "A": 3,
+   "C": 6
+  },
+  "calculator": true,
+  "format": "A-SET",
+  "tags": [
+   "pp",
+   "A-SET"
+  ]
+ },
+ {
+  "id": "EXT-PP-022",
+  "subject": "Extended Mathematics",
+  "topic": "Statistics and probability",
+  "subtopic": "Tree diagrams",
+  "difficulty": "MEDIUM",
+  "qType": "STRUCTURED",
+  "maxMarks": 8,
+  "title": "Statistics and probability: A commuter ferry in Bergen runs in rain or dry weather. The probabilit",
+  "text": "A commuter ferry in Bergen runs in rain or dry weather. The probability of rain on a given day is 0.3. If it rains, the ferry is late with probability 0.4. If it is dry, the ferry is late with probability 0.1.\n\n(a) Complete a tree diagram by stating the probabilities on the second-stage branches. [2]\n(b) Find the probability that it rains and the ferry is late. [1]\n(c) Find the probability that the ferry is late. [2]\n(d) The ferry is late. Find the probability that it was raining. [3]",
+  "answer": "(a) 0.4/0.6 and 0.1/0.9\n(b) 0.12\n(c) 0.19\n(d) 12/19 = 0.632",
+  "markScheme": "(a) BP1 (1): Rain branch: late 0.4, not late 0.6\nBP2 (1): Dry branch: late 0.1, not late 0.9\n(b) BP1 (1): 0.3 × 0.4 = 0.12\n(c) BP1 (1): 0.12 + 0.7 × 0.1\nBP2 (1): 0.19\n(d) BP1 (1): Conditional probability P(rain | late)\nBP2 (1): 0.12/0.19\nBP3 (1): 12/19 ≈ 0.632",
+  "commandTerms": [
+   "Calculate",
+   "Complete"
+  ],
+  "criterion": "A",
+  "criteria": {
+   "A": 5,
+   "C": 3
+  },
+  "calculator": false,
+  "format": "A-SET",
+  "tags": [
+   "pp",
+   "A-SET"
+  ]
+ },
+ {
+  "id": "EXT-PP-023",
+  "subject": "Extended Mathematics",
+  "topic": "Statistics and probability",
+  "subtopic": "Two-way tables",
+  "difficulty": "MEDIUM",
+  "qType": "STRUCTURED",
+  "maxMarks": 8,
+  "title": "Statistics and probability: A factory in Shenzhen makes phone screens on three lines. Line A makes",
+  "text": "A factory in Shenzhen makes phone screens on three lines. Line A makes 500 screens with a 2% defect rate, line B makes 300 with a 3% defect rate and line C makes 200 with a 5% defect rate.\n\n(a) Complete a two-way table showing defective and non-defective screens for each line. [3]\n(b) A screen is chosen at random from the 1000 made. Find the probability it is defective. [1]\n(c) A defective screen is chosen. Find the probability it came from line C. [2]\n(d) Select the true statement.  A: more than a third of defective screens come from line C   B: line A has the highest defect rate   C: line B has more defective screens than line A.  Justify your choice. [2]",
+  "answer": "(a) 10, 9, 10 defective\n(b) 0.029\n(c) 10/29\n(d) A",
+  "markScheme": "(a) BP1 (1): A: 10 defective, 490 good\nBP2 (1): B: 9 defective, 291 good\nBP3 (1): C: 10 defective, 190 good\n(b) BP1 (1): 29/1000\n(c) BP1 (1): 10/29\nBP2 (1): ≈ 0.345\n(d) BP1 (1): Selects A\nBP2 (1): 10/29 ≈ 0.345 > 1/3",
+  "commandTerms": [
+   "Complete",
+   "Find",
+   "Select"
+  ],
+  "criterion": "A",
+  "criteria": {
+   "A": 6,
+   "C": 2
+  },
+  "calculator": false,
+  "format": "A-SET",
+  "tags": [
+   "pp",
+   "A-SET"
+  ]
+ },
+ {
+  "id": "EXT-PP-024",
+  "subject": "Extended Mathematics",
+  "topic": "Statistics and probability",
+  "subtopic": "Box plots",
+  "difficulty": "MEDIUM",
+  "qType": "STRUCTURED",
+  "maxMarks": 7,
+  "title": "Statistics and probability: Journey times (minutes) on two Lisbon tram lines are summarised. Line ",
+  "text": "Journey times (minutes) on two Lisbon tram lines are summarised.\nLine | Minimum | Q1 | Median | Q3 | Maximum\n28 | 8 | 14 | 17 | 21 | 30\n15 | 5 | 10 | 18 | 27 | 40\n\n(a) Find the interquartile range for each line. [2]\n(b) State which line has the higher median and by how much. [1]\n(c) Select the line a commuter who values a predictable journey should choose.  A: Line 28   B: Line 15.  Justify using the data. [2]\n(d) On Line 15, 25% of journeys take longer than 27 minutes. Explain how the box plot shows this and what it suggests about the longest journeys. [2]",
+  "answer": "(a) 7 and 17\n(b) Line 15, 1 min\n(c) A\n(d) Q3 = 27",
+  "markScheme": "(a) BP1 (1): Line 28: 21 − 14 = 7\nBP2 (1): Line 15: 27 − 10 = 17\n(b) BP1 (1): Line 15 by 1 minute\n(c) BP1 (1): Selects A\nBP2 (1): Its IQR (7) and range (22) are much smaller than 17 and 35, so times vary less\n(d) BP1 (1): 27 is Q3 so a quarter of journeys lie above it\nBP2 (1): The upper whisker is long (27 to 40), so some journeys are much slower",
+  "commandTerms": [
+   "Calculate",
+   "Explain",
+   "Select",
+   "State"
+  ],
+  "criterion": "C",
+  "criteria": {
+   "A": 3,
+   "C": 4
+  },
+  "calculator": false,
+  "format": "A-SET",
+  "tags": [
+   "pp",
+   "A-SET"
+  ]
+ },
+ {
+  "id": "EXT-PP-025",
+  "subject": "Extended Mathematics",
+  "topic": "Statistics and probability",
+  "subtopic": "Standard deviation",
+  "difficulty": "MEDIUM",
+  "qType": "STRUCTURED",
+  "maxMarks": 7,
+  "title": "Statistics and probability: Two archers at a club in Bhutan each shoot six arrows. Archer A scores",
+  "text": "Two archers at a club in Bhutan each shoot six arrows. Archer A scores 7, 8, 9, 9, 10, 9. Archer B scores 6, 10, 7, 10, 9, 10. Archer B's standard deviation is 1.60.\n\n(a) Show that both archers have the same mean score and find it to 2 decimal places. [2]\n(b) Use a calculator to find the standard deviation of Archer A's scores to 2 decimal places. [1]\n(c) Explain which archer is more consistent. [2]\n(d) Each of Archer A's scores is increased by 1 because the target is moved closer. State the new mean and standard deviation. [2]",
+  "answer": "(a) 8.67\n(b) 0.94\n(c) A\n(d) mean +1, SD unchanged",
+  "markScheme": "(a) BP1 (1): Both totals 52\nBP2 (1): 52 ÷ 6 = 8.67\n(b) BP1 (1): 0.94\n(c) BP1 (1): Archer A has the smaller standard deviation (0.94 < 1.60)\nBP2 (1): so A's scores are closer to the mean, more consistent\n(d) BP1 (1): Mean increases to 9.67\nBP2 (1): Standard deviation stays 0.94 because the spread is unchanged",
+  "commandTerms": [
+   "Calculate",
+   "Explain",
+   "Predict"
+  ],
+  "criterion": "A",
+  "criteria": {
+   "A": 5,
+   "C": 2
+  },
+  "calculator": true,
+  "format": "A-SET",
+  "tags": [
+   "pp",
+   "A-SET"
+  ]
+ },
+ {
+  "id": "EXT-PP-026",
+  "subject": "Extended Mathematics",
+  "topic": "Statistics and probability",
+  "subtopic": "Expected value",
+  "difficulty": "MEDIUM",
+  "qType": "STRUCTURED",
+  "maxMarks": 7,
+  "title": "Statistics and probability: A fairground game in Copenhagen costs 5 coins to play. The wheel pays ",
+  "text": "A fairground game in Copenhagen costs 5 coins to play. The wheel pays 20 coins with probability 0.1, 5 coins with probability 0.3 and nothing otherwise.\n\n(a) Find the probability that the wheel pays nothing. [1]\n(b) Calculate the expected prize, in coins, for one play. [2]\n(c) The stall owner expects 400 plays in a day. Estimate the owner's profit in coins. [2]\n(d) The top prize is changed so that the game is fair (expected prize equals cost). Find the new top prize. [2]",
+  "answer": "(a) 0.6\n(b) 3.5\n(c) 600 coins\n(d) 35 coins",
+  "markScheme": "(a) BP1 (1): 1 − 0.1 − 0.3 = 0.6\n(b) BP1 (1): 20 × 0.1 + 5 × 0.3\nBP2 (1): 3.5 coins\n(c) BP1 (1): Profit per play = 5 − 3.5 = 1.5\nBP2 (1): 400 × 1.5 = 600 coins\n(d) BP1 (1): 0.1x + 1.5 = 5\nBP2 (1): x = 35 coins",
+  "commandTerms": [
+   "Calculate",
+   "Find"
+  ],
+  "criterion": "A",
+  "criteria": {
+   "A": 7
+  },
+  "calculator": false,
+  "format": "A-SET",
+  "tags": [
+   "pp",
+   "A-SET"
+  ]
+ },
+ {
+  "id": "EXT-PP-027",
+  "subject": "Extended Mathematics",
+  "topic": "Statistics and probability",
+  "subtopic": "Probability rules",
+  "difficulty": "MEDIUM",
+  "qType": "STRUCTURED",
+  "maxMarks": 8,
+  "title": "Statistics and probability: In a survey in Seoul, a person is chosen at random. A is the event 'st",
+  "text": "In a survey in Seoul, a person is chosen at random. A is the event 'streams music' with P(A) = 0.55. B is the event 'streams video' with P(B) = 0.4. P(A ∩ B) = 0.25.\n\n(a) Find P(A ∪ B). [2]\n(b) Select the notation for 'streams neither'.  A: A′ ∪ B′   B: (A ∪ B)′   C: A′ ∩ B.  Justify and find its probability. [3]\n(c) Find P(A | B). [2]\n(d) Explain why A and B are not mutually exclusive. [1]",
+  "answer": "(a) 0.7\n(b) B, 0.3\n(c) 0.625\n(d) overlap",
+  "markScheme": "(a) BP1 (1): 0.55 + 0.4 − 0.25\nBP2 (1): 0.7\n(b) BP1 (1): Selects B\nBP2 (1): Not in the union of A and B\nBP3 (1): 1 − 0.7 = 0.3\n(c) BP1 (1): 0.25/0.4\nBP2 (1): 0.625\n(d) BP1 (1): P(A ∩ B) = 0.25 ≠ 0, so some people do both",
+  "commandTerms": [
+   "Calculate",
+   "Explain",
+   "Select"
+  ],
+  "criterion": "A",
+  "criteria": {
+   "A": 4,
+   "C": 4
+  },
+  "calculator": false,
+  "format": "A-SET",
+  "tags": [
+   "pp",
+   "A-SET"
+  ]
+ },
+ {
+  "id": "EXT-PP-028",
+  "subject": "Extended Mathematics",
+  "topic": "Statistics and probability",
+  "subtopic": "Sampling",
+  "difficulty": "MEDIUM",
+  "qType": "STRUCTURED",
+  "maxMarks": 7,
+  "title": "Statistics and probability: Biologists in a Norwegian fjord catch 80 salmon, tag them and release ",
+  "text": "Biologists in a Norwegian fjord catch 80 salmon, tag them and release them. A week later they catch 60 salmon, of which 12 are tagged.\n\n(a) Estimate the number of salmon in the fjord using the capture-recapture method. [3]\n(b) State two assumptions made in this method. [2]\n(c) Some tags fall off before the second catch. Explain whether the estimate in (a) becomes too high or too low. [2]",
+  "answer": "(a) 400\n(b) constant population; random mixing\n(c) too high",
+  "markScheme": "(a) BP1 (1): Proportion tagged in second sample = 12/60 = 0.2\nBP2 (1): 80/N = 0.2\nBP3 (1): N = 400\n(b) BP1 (1): The population stays constant (no births, deaths or migration)\nBP2 (1): Tagged fish mix randomly and tags are not lost, and capture is random\n(c) BP1 (1): Fewer tagged fish are found in the second sample\nBP2 (1): so the tagged proportion is too small and the estimate is too high",
+  "commandTerms": [
+   "Estimate",
+   "Explain",
+   "State"
+  ],
+  "criterion": "C",
+  "criteria": {
+   "A": 3,
+   "C": 4
+  },
+  "calculator": false,
+  "format": "A-SET",
+  "tags": [
+   "pp",
+   "A-SET"
+  ]
+ },
+ {
+  "id": "EXT-PP-029",
+  "subject": "Extended Mathematics",
+  "topic": "Statistics and probability",
+  "subtopic": "Cumulative frequency",
+  "difficulty": "MEDIUM",
+  "qType": "STRUCTURED",
+  "maxMarks": 8,
+  "title": "Statistics and probability: A railway in Pune recorded the delay d (minutes) of 200 trains. Delay ",
+  "text": "A railway in Pune recorded the delay d (minutes) of 200 trains.\nDelay | 0 < d ≤ 5 | 5 < d ≤ 10 | 10 < d ≤ 15 | 15 < d ≤ 30\nFrequency | 50 | 70 | 50 | 30\n\n(a) Estimate the median delay by linear interpolation. [2]\n(b) Estimate the 90th percentile of the delays. [2]\n(c) Estimate the percentage of trains delayed by more than 12 minutes. [2]\n(d) The railway promises that 95% of trains are delayed by at most 20 minutes. Evaluate whether the data supports this. [2]",
+  "answer": "(a) 8.6\n(b) 20\n(c) 30%\n(d) not met, about 90%",
+  "markScheme": "(a) BP1 (1): 100th value is in 5 < d ≤ 10: 5 + (50/70) × 5\nBP2 (1): ≈ 8.6 minutes\n(b) BP1 (1): 180th value in 15 < d ≤ 30: 15 + (10/30) × 15\nBP2 (1): = 20 minutes\n(c) BP1 (1): Cumulative frequency at 12 = 120 + 0.4 × 50 = 140\nBP2 (1): 60/200 = 30%\n(d) BP1 (1): Cumulative frequency at 20 ≈ 180, which is 90%\nBP2 (1): 90% < 95% so the promise is not met",
+  "commandTerms": [
+   "Estimate",
+   "Explain"
+  ],
+  "criterion": "A",
+  "criteria": {
+   "A": 6,
+   "C": 2
+  },
+  "calculator": true,
+  "format": "A-SET",
+  "tags": [
+   "pp",
+   "A-SET"
+  ]
+ },
+ {
+  "id": "EXT-PP-030",
+  "subject": "Extended Mathematics",
+  "topic": "Statistics and probability",
+  "subtopic": "Combined events",
+  "difficulty": "MEDIUM",
+  "qType": "STRUCTURED",
+  "maxMarks": 8,
+  "title": "Statistics and probability: A youth academy in Accra practises penalty kicks. Each kicker scores w",
+  "text": "A youth academy in Accra practises penalty kicks. Each kicker scores with probability 0.7, independently. Three kickers each take one penalty.\n\n(a) Find the probability that all three score. [2]\n(b) Find the probability that exactly two score. [3]\n(c) Select the calculation for 'at least one scores'.  A: 1 − 0.3³   B: 3 × 0.7   C: 0.7³.  Justify and evaluate. [2]\n(d) A kicker's scoring probability rises to 0.8. Find the new probability that all three score. [1]",
+  "answer": "(a) 0.343\n(b) 0.441\n(c) A, 0.973\n(d) 0.512",
+  "markScheme": "(a) BP1 (1): 0.7³\nBP2 (1): 0.343\n(b) BP1 (1): Three arrangements\nBP2 (1): 3 × 0.7 × 0.7 × 0.3\nBP3 (1): 0.441\n(c) BP1 (1): Selects A\nBP2 (1): 1 − 0.027 = 0.973\n(d) BP1 (1): 0.512",
+  "commandTerms": [
+   "Calculate",
+   "Select"
+  ],
+  "criterion": "A",
+  "criteria": {
+   "A": 6,
+   "C": 2
+  },
+  "calculator": false,
+  "format": "A-SET",
+  "tags": [
+   "pp",
+   "A-SET"
+  ]
+ },
+ {
+  "id": "EXT-PP-031",
+  "subject": "Extended Mathematics",
+  "topic": "Statistics and probability",
+  "subtopic": "Conditional probability",
+  "difficulty": "HARD",
+  "qType": "STRUCTURED",
+  "maxMarks": 9,
+  "title": "Statistics and probability: A banana plantation in Ecuador screens plants for a fungal disease. 2%",
+  "text": "A banana plantation in Ecuador screens plants for a fungal disease. 2% of plants have the disease. The test is positive for 95% of diseased plants and, incorrectly, for 8% of healthy plants.\n\n(a) Find the probability that a randomly chosen plant has the disease and tests positive. [1]\n(b) Show that the probability that a plant tests positive is 0.0974. [2]\n(c) A plant tests positive. Find the probability that it has the disease, to 3 significant figures. [2]\n(d) Explain why most plants that test positive are healthy even though the test is quite accurate. [2]\n(e) A grower tests 5000 plants. Estimate how many test positive and how many of those are diseased. [2]",
+  "answer": "(a) 0.019\n(b) 0.0974\n(c) 0.195\n(d) false positives outnumber true\n(e) 487; 95",
+  "markScheme": "(a) BP1 (1): 0.02 × 0.95 = 0.019\n(b) BP1 (1): 0.98 × 0.08 = 0.0784\nBP2 (1): 0.019 + 0.0784 = 0.0974\n(c) BP1 (1): 0.019/0.0974\nBP2 (1): 0.195 (accept 0.195)\n(d) BP1 (1): Healthy plants are 98% of all plants, so the 8% false positives are many\nBP2 (1): 0.0784 of plants are false positives compared with 0.019 true positives\n(e) BP1 (1): 5000 × 0.0974 = 487\nBP2 (1): 5000 × 0.019 = 95",
+  "commandTerms": [
+   "Calculate",
+   "Estimate",
+   "Explain"
+  ],
+  "criterion": "A",
+  "criteria": {
+   "A": 7,
+   "C": 2
+  },
+  "calculator": false,
+  "format": "A-SET",
+  "tags": [
+   "pp",
+   "A-SET"
+  ]
+ },
+ {
+  "id": "EXT-PP-032",
+  "subject": "Extended Mathematics",
+  "topic": "Statistics and probability",
+  "subtopic": "Venn diagrams",
+  "difficulty": "HARD",
+  "qType": "STRUCTURED",
+  "maxMarks": 11,
+  "title": "Statistics and probability: A survey of 100 tourists in Kyoto asked which they visited: temples (T",
+  "text": "A survey of 100 tourists in Kyoto asked which they visited: temples (T), gardens (G) or museums (M). Results: n(T) = 39, n(G) = 40, n(M) = 29, n(T ∩ G) = 15, n(T ∩ M) = 10, n(G ∩ M) = 13, n(T ∩ G ∩ M) = 6.\n\n(a) Find the number of tourists in each of the three regions that are in exactly two of the sets (T and G only, T and M only, G and M only). [3]\n(b) Find the number in T only, G only and M only. [3]\n(c) Show that 24 tourists visited none of the three. [1]\n(d) Find the probability that a tourist chosen at random visited exactly two types of site. [2]\n(e) A tourist did not visit gardens. Find the probability that this tourist visited temples. [2]",
+  "answer": "(a) 9, 4, 7\n(b) 20, 18, 12\n(c) 24\n(d) 0.2\n(e) 0.4",
+  "markScheme": "(a) BP1 (1): T and G only = 15 − 6 = 9\nBP2 (1): T and M only = 10 − 6 = 4\nBP3 (1): G and M only = 13 − 6 = 7\n(b) BP1 (1): T only = 39 − (9 + 4 + 6) = 20\nBP2 (1): G only = 40 − (9 + 7 + 6) = 18\nBP3 (1): M only = 29 − (4 + 7 + 6) = 12\n(c) BP1 (1): 100 − (20 + 18 + 12 + 9 + 4 + 7 + 6) = 100 − 76 = 24\n(d) BP1 (1): 9 + 4 + 7 = 20\nBP2 (1): 20/100 = 0.2\n(e) BP1 (1): n(G′) = 60\nBP2 (1): T and not G = 20 + 4 = 24 so 24/60 = 0.4",
+  "commandTerms": [
+   "Calculate",
+   "Find"
+  ],
+  "criterion": "A",
+  "criteria": {
+   "A": 11
+  },
+  "calculator": false,
+  "format": "A-SET",
+  "tags": [
+   "pp",
+   "A-SET"
+  ]
+ },
+ {
+  "id": "EXT-PP-033",
+  "subject": "Extended Mathematics",
+  "topic": "Statistics and probability",
+  "subtopic": "Histograms",
+  "difficulty": "HARD",
+  "qType": "STRUCTURED",
+  "maxMarks": 11,
+  "title": "Statistics and probability: A language-learning app records how long, t minutes, 180 users spent o",
+  "text": "A language-learning app records how long, t minutes, 180 users spent on it on one day.\nTime | 0 < t ≤ 10 | 10 < t ≤ 20 | 20 < t ≤ 40 | 40 < t ≤ 80\nFrequency | 30 | 54 | 72 | 24\n\n(a) Calculate the frequency density of each class. [2]\n(b) Estimate the mean time using class midpoints. [3]\n(c) Estimate the median time by interpolation. [2]\n(d) Estimate the probability that a user spent more than 30 minutes. [2]\n(e) The mean is larger than the median. Explain what this tells you about the distribution. [2]",
+  "answer": "(a) 3, 5.4, 3.6, 0.6\n(b) 25.3\n(c) 21.7\n(d) 1/3\n(e) positive skew",
+  "markScheme": "(a) BP1 (1): 3 and 5.4\nBP2 (1): 3.6 and 0.6\n(b) BP1 (1): Midpoints 5, 15, 30, 60\nBP2 (1): Σfx = 4560\nBP3 (1): ÷ 180 ≈ 25.3 minutes\n(c) BP1 (1): 90th value is in 20 < t ≤ 40 (cumulative 84 before it)\nBP2 (1): 20 + (6/72) × 20 ≈ 21.7 minutes\n(d) BP1 (1): Half of 72 = 36 plus 24 = 60\nBP2 (1): 60/180 = 1/3\n(e) BP1 (1): The distribution is positively skewed\nBP2 (1): a few users with long times pull the mean upward",
+  "commandTerms": [
+   "Calculate",
+   "Estimate",
+   "Explain"
+  ],
+  "criterion": "A",
+  "criteria": {
+   "A": 9,
+   "C": 2
+  },
+  "calculator": true,
+  "format": "A-SET",
+  "tags": [
+   "pp",
+   "A-SET"
+  ]
+ },
+ {
+  "id": "EXT-PP-034",
+  "subject": "Extended Mathematics",
+  "topic": "Statistics and probability",
+  "subtopic": "Standard deviation",
+  "difficulty": "HARD",
+  "qType": "STRUCTURED",
+  "maxMarks": 8,
+  "title": "Statistics and probability: Apprentices at a watchmaker in Neuchâtel have weekly pay with mean 420",
+  "text": "Apprentices at a watchmaker in Neuchâtel have weekly pay with mean 420 francs and standard deviation 36 francs. Management considers two options. Option P: raise everyone's pay by 5%. Option Q: give everyone a flat 20 francs more.\n\n(a) State the new mean and standard deviation under Option P. [2]\n(b) State the new mean and standard deviation under Option Q. [2]\n(c) Select the option that keeps pay more equal between apprentices.  A: Option P   B: Option Q   C: both equally.  Justify. [2]\n(d) An apprentice earns 492 francs under the original pay. Show that this is 2 standard deviations above the mean. [2]",
+  "answer": "(a) 441, 37.8\n(b) 440, 36\n(c) B\n(d) 2",
+  "markScheme": "(a) BP1 (1): Mean 420 × 1.05 = 441\nBP2 (1): SD 36 × 1.05 = 37.8\n(b) BP1 (1): Mean 440\nBP2 (1): SD 36 unchanged\n(c) BP1 (1): Selects B\nBP2 (1): SD is 36 under Q but 37.8 under P, so pay is less spread under Q\n(d) BP1 (1): 492 − 420 = 72\nBP2 (1): 72/36 = 2",
+  "commandTerms": [
+   "Calculate",
+   "Select"
+  ],
+  "criterion": "A",
+  "criteria": {
+   "A": 6,
+   "C": 2
+  },
+  "calculator": false,
+  "format": "A-SET",
+  "tags": [
+   "pp",
+   "A-SET"
+  ]
+ },
+ {
+  "id": "EXT-PP-035",
+  "subject": "Extended Mathematics",
+  "topic": "Statistics and probability",
+  "subtopic": "Probability without replacement",
+  "difficulty": "HARD",
+  "qType": "STRUCTURED",
+  "maxMarks": 7,
+  "title": "Statistics and probability: A glassmaker on Murano has a box of x red beads and 5 blue beads. Two ",
+  "text": "A glassmaker on Murano has a box of x red beads and 5 blue beads. Two beads are taken at random without replacement. The probability that both are red is 3/11.\n\n(a) Show that 4x² − 19x − 30 = 0. [3]\n(b) Hence find the number of red beads. Reject any invalid solution. [2]\n(c) Find the probability that the two beads are different colours. [2]",
+  "answer": "(a) shown\n(b) 6\n(c) 6/11",
+  "markScheme": "(a) BP1 (1): P(both red) = x/(x + 5) × (x − 1)/(x + 4)\nBP2 (1): x(x − 1)/((x + 5)(x + 4)) = 3/11 so 11x² − 11x = 3x² + 27x + 60\nBP3 (1): 8x² − 38x − 60 = 0, divide by 2 to get 4x² − 19x − 30 = 0\n(b) BP1 (1): (4x + 5)(x − 6) = 0, so x = 6 or x = −1.25\nBP2 (1): x must be a positive integer so x = 6\n(c) BP1 (1): 2 × 6/11 × 5/10\nBP2 (1): 6/11",
+  "commandTerms": [
+   "Calculate",
+   "Show",
+   "Solve"
+  ],
+  "criterion": "A",
+  "criteria": {
+   "A": 7
+  },
+  "calculator": false,
+  "format": "A-SET",
+  "tags": [
+   "pp",
+   "A-SET"
+  ]
+ },
+ {
+  "id": "EXT-PP-036",
+  "subject": "Extended Mathematics",
+  "topic": "Statistics and probability",
+  "subtopic": "Regression",
+  "difficulty": "HARD",
+  "qType": "STRUCTURED",
+  "maxMarks": 7,
+  "title": "Statistics and probability: Marine biologists at Heron Island measure the diameter y (cm) of a cor",
+  "text": "Marine biologists at Heron Island measure the diameter y (cm) of a coral colony at ages x = 1 to 8 years.\nx | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8\ny | 6 | 11 | 15 | 20 | 26 | 29 | 35 | 38\n\n(a) Use the regression function of a calculator to find the line y = mx + c, giving m and c to 2 decimal places. [2]\n(b) Find the residual (actual minus predicted) for the colony aged 5 years. [2]\n(c) Explain what a positive residual means for this colony. [1]\n(d) A colony aged 9 years with diameter 60 cm is added. The new gradient is 5.77.  Select the best interpretation.  A: the point is an outlier that raises the gradient from 4.67 to 5.77   B: the point lowers the gradient   C: the point has no effect.  Justify. [2]",
+  "answer": "(a) y = 4.67x + 1.5\n(b) 1.15\n(c) larger than predicted\n(d) A",
+  "markScheme": "(a) BP1 (1): m = 4.67\nBP2 (1): c = 1.5\n(b) BP1 (1): Predicted = 4.67×5 + 1.5 = 24.85\nBP2 (1): Residual = 26 − 24.85 = 1.15 cm\n(c) BP1 (1): The colony is larger than the model predicts\n(d) BP1 (1): Selects A\nBP2 (1): The point lies far above the old line (43.5 predicted), pulling the gradient up",
+  "commandTerms": [
+   "Calculate",
+   "Interpret",
+   "Select"
+  ],
+  "criterion": "A",
+  "criteria": {
+   "A": 4,
+   "C": 3
+  },
+  "calculator": true,
+  "format": "A-SET",
+  "tags": [
+   "pp",
+   "A-SET"
+  ]
+ },
+ {
+  "id": "EXT-PP-037",
+  "subject": "Extended Mathematics",
+  "topic": "Statistics and probability",
+  "subtopic": "Cumulative frequency",
+  "difficulty": "HARD",
+  "qType": "STRUCTURED",
+  "maxMarks": 11,
+  "title": "Statistics and probability: A flight-simulator centre in Toulouse records the reaction time t (sec",
+  "text": "A flight-simulator centre in Toulouse records the reaction time t (seconds) of 80 trainee pilots.\nTime | 0.2 < t ≤ 0.3 | 0.3 < t ≤ 0.4 | 0.4 < t ≤ 0.5 | 0.5 < t ≤ 0.7 | 0.7 < t ≤ 1.0\nFrequency | 8 | 24 | 28 | 16 | 4\n\n(a) Estimate the lower quartile, median and upper quartile by interpolation. [3]\n(b) Calculate the interquartile range and the upper limit for outliers (Q3 + 1.5 × IQR). [2]\n(c) Estimate the percentage of pilots with a reaction time above 0.6 seconds. [2]\n(d) The slowest pilot took 0.95 seconds. State whether this is an outlier and justify. [2]\n(e) The centre claims 'three quarters of pilots react within 0.5 seconds'.  Select the correct statement.  A: the claim is correct because Q3 = 0.5   B: the claim is false because the median is 0.43   C: the claim cannot be assessed.  Justify. [2]",
+  "answer": "(a) 0.35, 0.43, 0.5\n(b) 0.15; 0.725\n(c) 15%\n(d) yes\n(e) A",
+  "markScheme": "(a) BP1 (1): Q1 (20th value) = 0.3 + (12/24) × 0.1 = 0.35\nBP2 (1): Median (40th value) = 0.4 + (8/28) × 0.1 ≈ 0.43\nBP3 (1): Q3 (60th value) = 0.5\n(b) BP1 (1): IQR = 0.5 − 0.35 = 0.15\nBP2 (1): Upper limit = 0.5 + 1.5 × 0.15 = 0.725\n(c) BP1 (1): Cumulative frequency at 0.6 ≈ 68\nBP2 (1): 12/80 = 15%\n(d) BP1 (1): Upper limit ≈ 0.73\nBP2 (1): 0.95 > limit so it is an outlier\n(e) BP1 (1): Selects A\nBP2 (1): 60 of 80 pilots, which is 75%, have t ≤ 0.5",
+  "commandTerms": [
+   "Calculate",
+   "Estimate",
+   "Explain",
+   "Select"
+  ],
+  "criterion": "A",
+  "criteria": {
+   "A": 7,
+   "C": 4
+  },
+  "calculator": true,
+  "format": "A-SET",
+  "tags": [
+   "pp",
+   "A-SET"
+  ]
+ },
+ {
+  "id": "EXT-PP-038",
+  "subject": "Extended Mathematics",
+  "topic": "Statistics and probability",
+  "subtopic": "Combined events",
+  "difficulty": "HARD",
+  "qType": "STRUCTURED",
+  "maxMarks": 10,
+  "title": "Statistics and probability: In an esports league in Seoul, a match is won by the first player to w",
+  "text": "In an esports league in Seoul, a match is won by the first player to win two sets (best of three). Player K wins each set independently with probability 0.6.\n\n(a) List all the possible sequences of set results (W = K wins, L = K loses) in which the match ends. [2]\n(b) Find the probability that K wins the match 2–0. [1]\n(c) Show that the probability that K wins the match is 0.648. [3]\n(d) Find the probability that the match goes to a third set. [2]\n(e) Given that the match goes to a third set, find the probability that K wins the match. [2]",
+  "answer": "(a) six sequences\n(b) 0.36\n(c) 0.648\n(d) 0.48\n(e) 0.6",
+  "markScheme": "(a) BP1 (1): WW, WLW, LWW\nBP2 (1): LL, LWL, WLL\n(b) BP1 (1): 0.6 × 0.6 = 0.36\n(c) BP1 (1): P(WLW) = 0.6 × 0.4 × 0.6 = 0.144\nBP2 (1): P(LWW) = 0.144\nBP3 (1): 0.36 + 0.144 + 0.144 = 0.648\n(d) BP1 (1): 2 × 0.6 × 0.4\nBP2 (1): 0.48\n(e) BP1 (1): 0.288/0.48\nBP2 (1): 0.6",
+  "commandTerms": [
+   "Calculate",
+   "List"
+  ],
+  "criterion": "A",
+  "criteria": {
+   "A": 10
+  },
+  "calculator": false,
+  "format": "A-SET",
+  "tags": [
+   "pp",
+   "A-SET"
+  ]
+ },
+ {
+  "id": "EXT-PP-039",
+  "subject": "Extended Mathematics",
+  "topic": "Statistics and probability",
+  "subtopic": "Two-way tables",
+  "difficulty": "HARD",
+  "qType": "STRUCTURED",
+  "maxMarks": 9,
+  "title": "Statistics and probability: A cable car in La Paz sold 400 tickets in a day. Ticket | Resident | T",
+  "text": "A cable car in La Paz sold 400 tickets in a day.\nTicket | Resident | Tourist\nStandard | 120 | 60\nPremium | 20 | 80\nGroup | 40 | 80\n\n(a) Find the probability that a ticket chosen at random was bought by a tourist. [1]\n(b) Find the probability that a ticket is Premium, given that it was bought by a tourist. [2]\n(c) Find the probability that a ticket was bought by a tourist, given that it is Premium. [2]\n(d) Explain why the answers to (b) and (c) are different. [2]\n(e) Select the correct conclusion about ticket type and residency.  A: independent because both groups buy Premium tickets   B: not independent because P(Premium | tourist) ≠ P(Premium)   C: independent because there are more tourists.  Justify. [2]",
+  "answer": "(a) 0.55\n(b) 4/11\n(c) 0.8\n(d) different denominators\n(e) B",
+  "markScheme": "(a) BP1 (1): 220/400 = 0.55\n(b) BP1 (1): 80/220\nBP2 (1): 4/11\n(c) BP1 (1): 80/100\nBP2 (1): 0.8\n(d) BP1 (1): They use different totals: all tourists (220) in (b) and all Premium tickets (100) in (c)\nBP2 (1): P(A | B) is generally not equal to P(B | A)\n(e) BP1 (1): Selects B\nBP2 (1): P(Premium) = 100/400 = 0.25 but P(Premium | tourist) = 4/11 ≈ 0.364",
+  "commandTerms": [
+   "Explain",
+   "Find",
+   "Select"
+  ],
+  "criterion": "A",
+  "criteria": {
+   "A": 5,
+   "C": 4
+  },
+  "calculator": false,
+  "format": "A-SET",
+  "tags": [
+   "pp",
+   "A-SET"
+  ]
+ },
+ {
+  "id": "EXT-PP-040",
+  "subject": "Extended Mathematics",
+  "topic": "Statistics and probability",
+  "subtopic": "Sampling",
+  "difficulty": "HARD",
+  "qType": "STRUCTURED",
+  "maxMarks": 9,
+  "title": "Statistics and probability: A university in Dhaka has three campuses with 600, 300 and 100 student",
+  "text": "A university in Dhaka has three campuses with 600, 300 and 100 students. A sample of 100 students is chosen using stratified sampling. The sample mean daily time online is 3.2 hours (campus 1), 4.1 hours (campus 2) and 5.0 hours (campus 3).\n\n(a) Find the number of students sampled from each campus. [2]\n(b) Estimate the mean daily time online for all 1000 students. [3]\n(c) A student finds (3.2 + 4.1 + 5.0)/3 = 4.1 hours. Explain why this is not a good estimate. [2]\n(d) Select the sampling issue that most affects the survey.  A: the sample is too large   B: students may under- or over-report their own time online   C: the sample is stratified.  Justify. [2]",
+  "answer": "(a) 60, 30, 10\n(b) 3.65\n(c) needs weighting\n(d) B",
+  "markScheme": "(a) BP1 (1): 100/1000 of each campus\nBP2 (1): 60, 30, 10\n(b) BP1 (1): (60 × 3.2 + 30 × 4.1 + 10 × 5.0)/100\nBP2 (1): = (192 + 123 + 50)/100\nBP3 (1): = 3.65 hours\n(c) BP1 (1): It treats each campus as equally important\nBP2 (1): but campus 1 has most of the students, so weights must be used\n(d) BP1 (1): Selects B\nBP2 (1): Self-reported data may be inaccurate, which creates measurement bias",
+  "commandTerms": [
+   "Calculate",
+   "Explain",
+   "Select"
+  ],
+  "criterion": "A",
+  "criteria": {
+   "A": 5,
+   "C": 4
+  },
+  "calculator": false,
+  "format": "A-SET",
+  "tags": [
+   "pp",
+   "A-SET"
+  ]
+ },
+ {
+  "id": "EXT-PP-041",
+  "subject": "Extended Mathematics",
+  "topic": "Statistics and probability",
+  "subtopic": "Averages and spread",
+  "difficulty": "HARD",
+  "qType": "STRUCTURED",
+  "maxMarks": 8,
+  "title": "Statistics and probability: A hiker on the Camino de Santiago records her steps, in thousands, on ",
+  "text": "A hiker on the Camino de Santiago records her steps, in thousands, on five days. All the values are whole numbers. The smallest value is 4, the range is 9, the median is 7, the mean is 8 and the mode is 7.\n\n(a) Write down the largest value. [1]\n(b) Let the second and fourth values (in order) be a and b. Show that a + b = 16. [2]\n(c) Find all five values. [3]\n(d) On three more days the mean is 10. Find the mean of all eight days. [2]",
+  "answer": "(a) 13\n(b) a + b = 16\n(c) 4, 7, 7, 9, 13\n(d) 8.75",
+  "markScheme": "(a) BP1 (1): 4 + 9 = 13\n(b) BP1 (1): Total = 5 × 8 = 40\nBP2 (1): 40 − (4 + 7 + 13) = 16\n(c) BP1 (1): Mode 7 means 7 occurs twice, so a = 7 (since a ≤ median and b ≥ median)\nBP2 (1): b = 16 − 7 = 9\nBP3 (1): 4, 7, 7, 9, 13\n(d) BP1 (1): (40 + 30)/8\nBP2 (1): 8.75",
+  "commandTerms": [
+   "Calculate",
+   "Find",
+   "Show"
+  ],
+  "criterion": "A",
+  "criteria": {
+   "A": 8
+  },
+  "calculator": false,
+  "format": "A-SET",
+  "tags": [
+   "pp",
+   "A-SET"
+  ]
+ },
+ {
+  "id": "EXT-PP-042",
+  "subject": "Extended Mathematics",
+  "topic": "Statistics and probability",
+  "subtopic": "Probability without replacement",
+  "difficulty": "HARD",
+  "qType": "STRUCTURED",
+  "maxMarks": 9,
+  "title": "Statistics and probability: At a Diwali stall in Jaipur a bag holds 5 red, 3 green and 2 gold lant",
+  "text": "At a Diwali stall in Jaipur a bag holds 5 red, 3 green and 2 gold lanterns. A child picks two lanterns at random.\n\n(a) Find the probability that both lanterns are the same colour if the first is returned before the second is picked. [3]\n(b) Find the probability that both are the same colour if the first is not returned. [3]\n(c) Explain why the probability in (b) is smaller than in (a). [1]\n(d) Without replacement, given that both lanterns are the same colour, find the probability that both are red. [2]",
+  "answer": "(a) 0.38\n(b) 14/45\n(c) no replacement\n(d) 5/7",
+  "markScheme": "(a) BP1 (1): (5/10)² + (3/10)² + (2/10)²\nBP2 (1): 0.25 + 0.09 + 0.04\nBP3 (1): 0.38\n(b) BP1 (1): 5/10 × 4/9 + 3/10 × 2/9 + 2/10 × 1/9\nBP2 (1): (20 + 6 + 2)/90\nBP3 (1): 14/45 ≈ 0.311\n(c) BP1 (1): Removing a lantern lowers the chance of matching colours because fewer of that colour remain\n(d) BP1 (1): 20/90 ÷ 28/90\nBP2 (1): 5/7",
+  "commandTerms": [
+   "Calculate",
+   "Explain"
+  ],
+  "criterion": "A",
+  "criteria": {
+   "A": 8,
+   "C": 1
+  },
+  "calculator": false,
+  "format": "A-SET",
+  "tags": [
+   "pp",
+   "A-SET"
+  ]
+ },
+ {
+  "id": "EXT-PP-043",
+  "subject": "Extended Mathematics",
+  "topic": "Statistics and probability",
+  "subtopic": "Venn diagrams",
+  "difficulty": "HARD",
+  "qType": "STRUCTURED",
+  "maxMarks": 10,
+  "title": "Statistics and probability: A literacy programme in Lagos has 50 tutors. Let Y be those who speak ",
+  "text": "A literacy programme in Lagos has 50 tutors. Let Y be those who speak Yoruba and I those who speak Igbo. x tutors speak both. The number speaking Yoruba only is 2x, the number speaking Igbo only is x + 6, and 8 tutors speak neither.\n\n(a) Form and solve an equation to find x. [2]\n(b) Find the number of tutors who speak Igbo only and Yoruba only. [2]\n(c) Find P(Y | I), the probability that a tutor speaks Yoruba given that they speak Igbo. [2]\n(d) A tutor does not speak Yoruba. Find the probability that this tutor speaks Igbo. [2]\n(e) Select the notation for 'speaks Igbo only'.  A: I ∩ Y′   B: I ∪ Y′   C: I′ ∩ Y.  Justify. [2]",
+  "answer": "(a) x = 9\n(b) 15, 18\n(c) 3/8\n(d) 15/23\n(e) A",
+  "markScheme": "(a) BP1 (1): 2x + x + (x + 6) + 8 = 50, so 4x + 14 = 50\nBP2 (1): x = 9\n(b) BP1 (1): Igbo only = 15\nBP2 (1): Yoruba only = 18\n(c) BP1 (1): n(I) = 9 + 15 = 24\nBP2 (1): 9/24 = 3/8\n(d) BP1 (1): n(Y′) = 15 + 8 = 23\nBP2 (1): 15/23\n(e) BP1 (1): Selects A\nBP2 (1): Igbo and not Yoruba",
+  "commandTerms": [
+   "Calculate",
+   "Find",
+   "Select",
+   "Show"
+  ],
+  "criterion": "A",
+  "criteria": {
+   "A": 8,
+   "C": 2
+  },
+  "calculator": false,
+  "format": "A-SET",
+  "tags": [
+   "pp",
+   "A-SET"
+  ]
+ },
+ {
+  "id": "EXT-PP-044",
+  "subject": "Extended Mathematics",
+  "topic": "Statistics and probability",
+  "subtopic": "Misleading graphs",
+  "difficulty": "HARD",
+  "qType": "STRUCTURED",
+  "maxMarks": 9,
+  "title": "Statistics and probability: A Jakarta electronics newsletter shows a bar chart of quarterly sales ",
+  "text": "A Jakarta electronics newsletter shows a bar chart of quarterly sales (thousands of units): Alpha phone 500 and Beta phone 520. The vertical axis starts at 480 instead of 0.\n\n(a) Calculate the percentage by which Beta's sales exceed Alpha's. [2]\n(b) On the chart, the bars start from 480. Calculate how many times taller Beta's bar appears than Alpha's. [2]\n(c) Explain why the chart is misleading. [2]\n(d) Suggest one change that would make the chart fair. [1]\n(e) Select the best summary.  A: Beta outsold Alpha by double   B: Beta outsold Alpha by 4%   C: Alpha outsold Beta.  Justify. [2]",
+  "answer": "(a) 4%\n(b) 2 times\n(c) truncated axis\n(d) axis from 0\n(e) B",
+  "markScheme": "(a) BP1 (1): (520 − 500)/500\nBP2 (1): 4%\n(b) BP1 (1): Heights 20 and 40\nBP2 (1): 2 times\n(c) BP1 (1): The truncated axis makes a 4% difference look like a 100% difference\nBP2 (1): Reader compares bar lengths, which then do not match the real proportions\n(d) BP1 (1): Start the vertical axis at 0 (accept: label the axis break clearly)\n(e) BP1 (1): Selects B\nBP2 (1): 520 compared with 500 is 20 more units, which is 4% of 500",
+  "commandTerms": [
+   "Calculate",
+   "Explain",
+   "Select",
+   "Suggest"
+  ],
+  "criterion": "C",
+  "criteria": {
+   "A": 4,
+   "C": 5
+  },
+  "calculator": false,
+  "format": "A-SET",
+  "tags": [
+   "pp",
+   "A-SET"
+  ]
+ },
+ {
+  "id": "EXT-PP-045",
+  "subject": "Extended Mathematics",
+  "topic": "Statistics and probability",
+  "subtopic": "Probability rules",
+  "difficulty": "HARD",
+  "qType": "STRUCTURED",
+  "maxMarks": 7,
+  "title": "Statistics and probability: In a Ludo league in Karachi, a player needs to roll a 6 to bring a tok",
+  "text": "In a Ludo league in Karachi, a player needs to roll a 6 to bring a token out. A fair six-sided die is rolled repeatedly and the rolls are independent.\n\n(a) Find the probability of at least one 6 in 4 rolls, to 3 significant figures. [2]\n(b) Show that the probability of at least one 6 in n rolls is greater than 0.95 when (5/6)ⁿ < 0.05. [1]\n(c) Find the smallest whole number n for which this is true. [3]\n(d) Explain why the calculation depends on the rolls being independent. [1]",
+  "answer": "(a) 0.518\n(b) shown\n(c) 17\n(d) multiplication rule",
+  "markScheme": "(a) BP1 (1): 1 − (5/6)⁴\nBP2 (1): 0.518\n(b) BP1 (1): 1 − (5/6)ⁿ > 0.95 rearranged gives (5/6)ⁿ < 0.05\n(c) BP1 (1): Trial or logs: n > ln 0.05/ln(5/6) ≈ 16.43\nBP2 (1): n = 16 gives 0.0541 which is not below 0.05\nBP3 (1): n = 17 gives 0.0451, so n = 17\n(d) BP1 (1): Probabilities are multiplied, which is only valid if one roll does not affect another",
+  "commandTerms": [
+   "Calculate",
+   "Explain",
+   "Find",
+   "Show"
+  ],
+  "criterion": "A",
+  "criteria": {
+   "A": 6,
+   "C": 1
+  },
+  "calculator": true,
+  "format": "A-SET",
+  "tags": [
+   "pp",
+   "A-SET"
+  ]
+ }
+]

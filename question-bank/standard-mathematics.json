@@ -1,0 +1,3387 @@
+[
+ {
+  "id": "STD-001",
+  "subject": "Standard Mathematics",
+  "topic": "Number",
+  "subtopic": "Fractions",
+  "difficulty": "EASY",
+  "qType": "STRUCTURED",
+  "maxMarks": 3,
+  "title": "Fractions: Calculate, giving each answer as a fraction in its simplest form.",
+  "text": "Calculate, giving each answer as a fraction in its simplest form.\n(a) 2/3 + 3/4 [1]  (b) 5/6 − 1/4 [1]  (c) 3/5 × 10/9 [1]",
+  "answer": "(a) 17/12  (b) 7/12  (c) 2/3",
+  "markScheme": "(a) BP1 (1): 17/12\n(b) BP1 (1): 7/12\n(c) BP1 (1): 2/3",
+  "commandTerms": [
+   "Calculate"
+  ],
+  "criterion": "A",
+  "calculator": false,
+  "criteria": {
+   "A": 3
+  }
+ },
+ {
+  "id": "STD-002",
+  "subject": "Standard Mathematics",
+  "topic": "Number",
+  "subtopic": "Percentages",
+  "difficulty": "EASY",
+  "qType": "STRUCTURED",
+  "maxMarks": 3,
+  "title": "Percentages: A laptop costs $840. In a sale the price is reduced by 15%.",
+  "text": "A laptop costs $840. In a sale the price is reduced by 15%.\n(a) Find the sale price. [2]\n(b) A shop buys the laptop for $700 and sells it at the sale price. Find the percentage profit. [1]",
+  "answer": "(a) $714  (b) 2%",
+  "markScheme": "(a) BP1 (1): 840 × 0.85\nBP2 (1): $714\n(b) BP1 (1): (714−700)/700 × 100 = 2%",
+  "commandTerms": [
+   "Find"
+  ],
+  "criterion": "D",
+  "calculator": false,
+  "criteria": {
+   "D": 3
+  }
+ },
+ {
+  "id": "STD-003",
+  "subject": "Standard Mathematics",
+  "topic": "Number",
+  "subtopic": "Percentages",
+  "difficulty": "MEDIUM",
+  "qType": "STRUCTURED",
+  "maxMarks": 4,
+  "title": "Percentages: A bike's value falls by 12% each year. It is worth $650 when new.",
+  "text": "A bike's value falls by 12% each year. It is worth $650 when new.\n(a) Find its value after 3 years, to the nearest dollar. [3]\n(b) Find the total percentage fall in value over 3 years. [1]",
+  "answer": "(a) $443  (b) 31.9%",
+  "markScheme": "(a) BP1 (1): 650 × 0.88³\nBP2 (1): 442.9…\nBP3 (1): $443\n(b) BP1 (1): (1 − 0.88³) × 100 = 31.9%",
+  "commandTerms": [
+   "Find"
+  ],
+  "criterion": "D",
+  "calculator": true,
+  "criteria": {
+   "D": 4
+  }
+ },
+ {
+  "id": "STD-004",
+  "subject": "Standard Mathematics",
+  "topic": "Number",
+  "subtopic": "Ratio and proportion",
+  "difficulty": "EASY",
+  "qType": "STRUCTURED",
+  "maxMarks": 3,
+  "title": "Ratio and proportion: Sand, cement and gravel are mixed in the ratio 2 : 1 : 5.",
+  "text": "Sand, cement and gravel are mixed in the ratio 2 : 1 : 5.\n(a) Find the mass of cement in 400 kg of mixture. [2]\n(b) How much sand is needed to mix with 35 kg of gravel? [1]",
+  "answer": "(a) 50 kg  (b) 14 kg",
+  "markScheme": "(a) BP1 (1): 400 ÷ 8 = 50\nBP2 (1): 50 kg\n(b) BP1 (1): 35 ÷ 5 × 2 = 14 kg",
+  "commandTerms": [
+   "Find"
+  ],
+  "criterion": "A",
+  "calculator": false,
+  "criteria": {
+   "A": 3
+  }
+ },
+ {
+  "id": "STD-005",
+  "subject": "Standard Mathematics",
+  "topic": "Number",
+  "subtopic": "Ratio and proportion",
+  "difficulty": "MEDIUM",
+  "qType": "STRUCTURED",
+  "maxMarks": 4,
+  "title": "Ratio and proportion: Eight workers take 15 days to paint a building. How long would 6 worke",
+  "text": "Eight workers take 15 days to paint a building. How long would 6 workers take, working at the same rate? [4]",
+  "answer": "20 days",
+  "markScheme": "BP1 (1): total work 8 × 15 = 120 worker-days\nBP2 (1): 120 ÷ 6\nBP3 (1): 20 days\nBP4 (1): units stated / inverse proportion identified",
+  "commandTerms": [
+   "Calculate"
+  ],
+  "criterion": "D",
+  "calculator": false,
+  "criteria": {
+   "D": 4
+  }
+ },
+ {
+  "id": "STD-006",
+  "subject": "Standard Mathematics",
+  "topic": "Number",
+  "subtopic": "Standard form",
+  "difficulty": "EASY",
+  "qType": "STRUCTURED",
+  "maxMarks": 3,
+  "title": "Standard form: (a) Write 0.000 072 in standard form. [1]",
+  "text": "(a) Write 0.000 072 in standard form. [1]\n(b) Calculate (3 × 10⁵) × (2.5 × 10⁻²), giving the answer in standard form. [2]",
+  "answer": "(a) 7.2 × 10⁻⁵  (b) 7.5 × 10³",
+  "markScheme": "(a) BP1 (1): 7.2 × 10⁻⁵\n(b) BP1 (1): 7.5 × 10³ (7500 gets 1)\nBP2 (1): standard form",
+  "commandTerms": [
+   "Write",
+   "Calculate"
+  ],
+  "criterion": "A",
+  "calculator": false,
+  "criteria": {
+   "A": 3
+  }
+ },
+ {
+  "id": "STD-007",
+  "subject": "Standard Mathematics",
+  "topic": "Number",
+  "subtopic": "Standard form",
+  "difficulty": "MEDIUM",
+  "qType": "STRUCTURED",
+  "maxMarks": 4,
+  "title": "Standard form: Light travels 3.0 × 10⁸ m/s. The Sun is 1.5 × 10¹¹ m from Earth. Find ",
+  "text": "Light travels 3.0 × 10⁸ m/s. The Sun is 1.5 × 10¹¹ m from Earth. Find the time in minutes for sunlight to reach Earth. [4]",
+  "answer": "8.3 minutes",
+  "markScheme": "BP1 (1): 1.5×10¹¹ ÷ 3.0×10⁸\nBP2 (1): 500 s\nBP3 (1): ÷ 60\nBP4 (1): 8.3 min",
+  "commandTerms": [
+   "Find"
+  ],
+  "criterion": "D",
+  "calculator": true,
+  "criteria": {
+   "D": 4
+  }
+ },
+ {
+  "id": "STD-008",
+  "subject": "Standard Mathematics",
+  "topic": "Number",
+  "subtopic": "Rounding and estimation",
+  "difficulty": "EASY",
+  "qType": "STRUCTURED",
+  "maxMarks": 3,
+  "title": "Rounding and estimation: (a) Round 4.0763 to 3 significant figures. (b) Round 0.003 592 to 2 si",
+  "text": "(a) Round 4.0763 to 3 significant figures. [1] (b) Round 0.003 592 to 2 significant figures. [1] (c) Estimate 48.7 × 9.9 by rounding to 1 s.f. [1]",
+  "answer": "(a) 4.08  (b) 0.0036  (c) 500",
+  "markScheme": "(a) BP1 (1): 4.08\n(b) BP1 (1): 0.0036\n(c) BP1 (1): 50 × 10 = 500",
+  "commandTerms": [
+   "Round",
+   "Estimate"
+  ],
+  "criterion": "A",
+  "calculator": false,
+  "criteria": {
+   "A": 3
+  }
+ },
+ {
+  "id": "STD-009",
+  "subject": "Standard Mathematics",
+  "topic": "Number",
+  "subtopic": "Bounds",
+  "difficulty": "MEDIUM",
+  "qType": "STRUCTURED",
+  "maxMarks": 4,
+  "title": "Bounds: A rectangle has length 12 cm and width 7 cm, each measured to the near",
+  "text": "A rectangle has length 12 cm and width 7 cm, each measured to the nearest cm. Find the lower and upper bounds of its area. [4]",
+  "answer": "74.75 cm² ≤ A < 93.75 cm²",
+  "markScheme": "BP1 (1): bounds 11.5 ≤ L < 12.5 and 6.5 ≤ W < 7.5\nBP2 (1): lower = 11.5×6.5 = 74.75\nBP3 (1): upper = 12.5×7.5 = 93.75\nBP4 (1): both stated with units",
+  "commandTerms": [
+   "Find"
+  ],
+  "criterion": "A",
+  "calculator": false,
+  "criteria": {
+   "A": 4
+  }
+ },
+ {
+  "id": "STD-010",
+  "subject": "Standard Mathematics",
+  "topic": "Number",
+  "subtopic": "Indices",
+  "difficulty": "EASY",
+  "qType": "STRUCTURED",
+  "maxMarks": 3,
+  "title": "Indices: Simplify (a) x⁵ × x³  (b) (2y²)³  (c) 12a⁶ ÷ 4a²",
+  "text": "Simplify (a) x⁵ × x³ [1]  (b) (2y²)³ [1]  (c) 12a⁶ ÷ 4a² [1]",
+  "answer": "(a) x⁸  (b) 8y⁶  (c) 3a⁴",
+  "markScheme": "(a) BP1 (1): x⁸\n(b) BP1 (1): 8y⁶\n(c) BP1 (1): 3a⁴",
+  "commandTerms": [
+   "Simplify"
+  ],
+  "criterion": "A",
+  "calculator": false,
+  "criteria": {
+   "A": 3
+  }
+ },
+ {
+  "id": "STD-011",
+  "subject": "Standard Mathematics",
+  "topic": "Number",
+  "subtopic": "Indices",
+  "difficulty": "MEDIUM",
+  "qType": "STRUCTURED",
+  "maxMarks": 3,
+  "title": "Indices: Evaluate (a) 9^(1/2)  (b) 2⁻³  (c) 27^(2/3)",
+  "text": "Evaluate (a) 9^(1/2) [1]  (b) 2⁻³ [1]  (c) 27^(2/3) [1]",
+  "answer": "(a) 3  (b) 1/8  (c) 9",
+  "markScheme": "(a) BP1 (1): 3\n(b) BP1 (1): 1/8\n(c) BP1 (1): 9",
+  "commandTerms": [
+   "Evaluate"
+  ],
+  "criterion": "A",
+  "calculator": false,
+  "criteria": {
+   "A": 3
+  }
+ },
+ {
+  "id": "STD-012",
+  "subject": "Standard Mathematics",
+  "topic": "Number",
+  "subtopic": "Exchange rates",
+  "difficulty": "EASY",
+  "qType": "STRUCTURED",
+  "maxMarks": 3,
+  "title": "Exchange rates: The exchange rate is 1 USD = 0.92 EUR. (a) Convert $250 to euros. (b) ",
+  "text": "The exchange rate is 1 USD = 0.92 EUR. (a) Convert $250 to euros. [1] (b) Convert €460 to dollars. [2]",
+  "answer": "(a) €230  (b) $500",
+  "markScheme": "(a) BP1 (1): 250 × 0.92 = 230 EUR\n(b) BP1 (1): 460 ÷ 0.92\nBP2 (1): $500",
+  "commandTerms": [
+   "Convert"
+  ],
+  "criterion": "D",
+  "calculator": false,
+  "criteria": {
+   "D": 3
+  }
+ },
+ {
+  "id": "STD-013",
+  "subject": "Standard Mathematics",
+  "topic": "Number",
+  "subtopic": "Compound interest",
+  "difficulty": "MEDIUM",
+  "qType": "STRUCTURED",
+  "maxMarks": 4,
+  "title": "Compound interest: $4000 is invested at 3.5% compound interest per year. Find the value a",
+  "text": "$4000 is invested at 3.5% compound interest per year. Find the value after 6 years and the interest earned, to the nearest dollar. [4]",
+  "answer": "$4917; interest $917",
+  "markScheme": "BP1 (1): 4000×1.035⁶\nBP2 (1): 4917.02\nBP3 (1): $4917\nBP4 (1): interest $917",
+  "commandTerms": [
+   "Find"
+  ],
+  "criterion": "D",
+  "calculator": true,
+  "criteria": {
+   "D": 4
+  }
+ },
+ {
+  "id": "STD-014",
+  "subject": "Standard Mathematics",
+  "topic": "Number",
+  "subtopic": "Simple interest",
+  "difficulty": "EASY",
+  "qType": "STRUCTURED",
+  "maxMarks": 2,
+  "title": "Simple interest: Find the simple interest on $1,200 invested at 4% per year for 5 years",
+  "text": "Find the simple interest on $1,200 invested at 4% per year for 5 years. [2]",
+  "answer": "$240",
+  "markScheme": "BP1 (1): 1200 × 0.04 × 5\nBP2 (1): $240",
+  "commandTerms": [
+   "Find"
+  ],
+  "criterion": "A",
+  "calculator": false,
+  "criteria": {
+   "A": 2
+  }
+ },
+ {
+  "id": "STD-015",
+  "subject": "Standard Mathematics",
+  "topic": "Algebra",
+  "subtopic": "Expressions",
+  "difficulty": "EASY",
+  "qType": "STRUCTURED",
+  "maxMarks": 3,
+  "title": "Expressions: (a) Expand 3(2x − 5). (b) Factorise 12x + 18. (c) Simplify 4a + 3b − a",
+  "text": "(a) Expand 3(2x − 5). [1] (b) Factorise 12x + 18. [1] (c) Simplify 4a + 3b − a + 2b. [1]",
+  "answer": "(a) 6x − 15  (b) 6(2x+3)  (c) 3a + 5b",
+  "markScheme": "(a) BP1 (1): 6x − 15\n(b) BP1 (1): 6(2x + 3)\n(c) BP1 (1): 3a + 5b",
+  "commandTerms": [
+   "Expand",
+   "Factorise",
+   "Simplify"
+  ],
+  "criterion": "A",
+  "calculator": false,
+  "criteria": {
+   "A": 3
+  }
+ },
+ {
+  "id": "STD-016",
+  "subject": "Standard Mathematics",
+  "topic": "Algebra",
+  "subtopic": "Expressions",
+  "difficulty": "MEDIUM",
+  "qType": "STRUCTURED",
+  "maxMarks": 3,
+  "title": "Expressions: (a) Expand and simplify (x + 4)(x − 3). (b) Factorise x² − 49.",
+  "text": "(a) Expand and simplify (x + 4)(x − 3). [2] (b) Factorise x² − 49. [1]",
+  "answer": "(a) x² + x − 12  (b) (x−7)(x+7)",
+  "markScheme": "(a) BP1 (1): x² − 3x + 4x − 12\nBP2 (1): x² + x − 12\n(b) BP1 (1): (x − 7)(x + 7)",
+  "commandTerms": [
+   "Expand",
+   "Factorise"
+  ],
+  "criterion": "A",
+  "calculator": false,
+  "criteria": {
+   "A": 3
+  }
+ },
+ {
+  "id": "STD-017",
+  "subject": "Standard Mathematics",
+  "topic": "Algebra",
+  "subtopic": "Linear equations",
+  "difficulty": "EASY",
+  "qType": "STRUCTURED",
+  "maxMarks": 3,
+  "title": "Linear equations: Solve (a) 5x − 7 = 18  (b) 3(x + 2) = 2x + 11",
+  "text": "Solve (a) 5x − 7 = 18 [2]  (b) 3(x + 2) = 2x + 11 [1]",
+  "answer": "(a) x = 5  (b) x = 5",
+  "markScheme": "(a) BP1 (1): 5x = 25\nBP2 (1): x = 5\n(b) BP1 (1): x = 5",
+  "commandTerms": [
+   "Solve"
+  ],
+  "criterion": "A",
+  "calculator": false,
+  "criteria": {
+   "A": 3
+  }
+ },
+ {
+  "id": "STD-018",
+  "subject": "Standard Mathematics",
+  "topic": "Algebra",
+  "subtopic": "Linear equations",
+  "difficulty": "MEDIUM",
+  "qType": "STRUCTURED",
+  "maxMarks": 4,
+  "title": "Linear equations: A taxi charges a fixed fee of $3.50 plus $1.20 per km.",
+  "text": "A taxi charges a fixed fee of $3.50 plus $1.20 per km.\n(a) Write an expression for the cost of a journey of d km. [1]\n(b) The cost of a journey is $21.50. Find the distance. [3]",
+  "answer": "(a) C = 3.5 + 1.2d  (b) 15 km",
+  "markScheme": "(a) BP1 (1): 3.5 + 1.2d\n(b) BP1 (1): 3.5 + 1.2d = 21.5\nBP2 (1): 1.2d = 18\nBP3 (1): d = 15 km",
+  "commandTerms": [
+   "Write",
+   "Find"
+  ],
+  "criterion": "D",
+  "calculator": false,
+  "criteria": {
+   "D": 4
+  }
+ },
+ {
+  "id": "STD-019",
+  "subject": "Standard Mathematics",
+  "topic": "Algebra",
+  "subtopic": "Simultaneous equations",
+  "difficulty": "MEDIUM",
+  "qType": "STRUCTURED",
+  "maxMarks": 4,
+  "title": "Simultaneous equations: Solve the simultaneous equations",
+  "text": "Solve the simultaneous equations\n2x + y = 11\nx − y = 1 [4]",
+  "answer": "x = 4, y = 3",
+  "markScheme": "BP1 (1): add: 3x = 12\nBP2 (1): x = 4\nBP3 (1): y = 3\nBP4 (1): check in both equations",
+  "commandTerms": [
+   "Solve"
+  ],
+  "criterion": "A",
+  "calculator": false,
+  "criteria": {
+   "A": 4
+  }
+ },
+ {
+  "id": "STD-020",
+  "subject": "Standard Mathematics",
+  "topic": "Algebra",
+  "subtopic": "Simultaneous equations",
+  "difficulty": "HARD",
+  "qType": "STRUCTURED",
+  "maxMarks": 5,
+  "title": "Simultaneous equations: At a cafe, 3 coffees and 2 muffins cost $14.10. 2 coffees and 5 muffin",
+  "text": "At a cafe, 3 coffees and 2 muffins cost $14.10. 2 coffees and 5 muffins cost $17.65.\nFind the cost of one coffee and one muffin. [5]",
+  "answer": "coffee $3.20, muffin $2.25",
+  "markScheme": "BP1 (1): 3c + 2m = 14.10 and 2c + 5m = 17.65\nBP2 (1): eliminate: 15c + 10m = 70.5 and 4c + 10m = 35.3\nBP3 (1): 11c = 35.2, c = 3.20\nBP4 (1): m = 2.25\nBP5 (1): check",
+  "commandTerms": [
+   "Find"
+  ],
+  "criterion": "D",
+  "calculator": false,
+  "criteria": {
+   "D": 5
+  }
+ },
+ {
+  "id": "STD-021",
+  "subject": "Standard Mathematics",
+  "topic": "Algebra",
+  "subtopic": "Quadratics",
+  "difficulty": "MEDIUM",
+  "qType": "STRUCTURED",
+  "maxMarks": 3,
+  "title": "Quadratics: Solve x² − 5x − 14 = 0.",
+  "text": "Solve x² − 5x − 14 = 0. [3]",
+  "answer": "x = 7 or x = −2",
+  "markScheme": "BP1 (1): (x − 7)(x + 2) = 0\nBP2 (1): x = 7\nBP3 (1): x = −2",
+  "commandTerms": [
+   "Solve"
+  ],
+  "criterion": "A",
+  "calculator": false,
+  "criteria": {
+   "A": 3
+  }
+ },
+ {
+  "id": "STD-022",
+  "subject": "Standard Mathematics",
+  "topic": "Algebra",
+  "subtopic": "Quadratics",
+  "difficulty": "HARD",
+  "qType": "STRUCTURED",
+  "maxMarks": 4,
+  "title": "Quadratics: Solve 2x² + 3x − 5 = 0.",
+  "text": "Solve 2x² + 3x − 5 = 0. [4]",
+  "answer": "x = 1 or x = −2.5",
+  "markScheme": "BP1 (1): (2x + 5)(x − 1) = 0\nBP2 (1): x = 1\nBP3 (1): x = −5/2\nBP4 (1): both roots or formula with correct substitution",
+  "commandTerms": [
+   "Solve"
+  ],
+  "criterion": "A",
+  "calculator": false,
+  "criteria": {
+   "A": 4
+  }
+ },
+ {
+  "id": "STD-023",
+  "subject": "Standard Mathematics",
+  "topic": "Algebra",
+  "subtopic": "Quadratics",
+  "difficulty": "HARD",
+  "qType": "STRUCTURED",
+  "maxMarks": 5,
+  "title": "Quadratics: A rectangle has width x cm and length (x + 7) cm. Its area is 120 cm².",
+  "text": "A rectangle has width x cm and length (x + 7) cm. Its area is 120 cm².\n(a) Show that x² + 7x − 120 = 0. [1]\n(b) Solve the equation. [3]\n(c) State the perimeter of the rectangle. [1]",
+  "answer": "x = 8; perimeter 46 cm",
+  "markScheme": "(a) BP1 (1): x(x + 7) = 120 → x² + 7x − 120 = 0 [AG]\n(b) BP1 (1): (x + 15)(x − 8) = 0\nBP2 (1): x = 8\nBP3 (1): reject x = −15 (length)\n(c) BP1 (1): 2(8 + 15) = 46 cm",
+  "commandTerms": [
+   "Show that",
+   "Solve",
+   "State"
+  ],
+  "criterion": "D",
+  "calculator": false,
+  "criteria": {
+   "C": 1,
+   "D": 4
+  }
+ },
+ {
+  "id": "STD-024",
+  "subject": "Standard Mathematics",
+  "topic": "Algebra",
+  "subtopic": "Inequalities",
+  "difficulty": "MEDIUM",
+  "qType": "STRUCTURED",
+  "maxMarks": 3,
+  "title": "Inequalities: Solve 3x − 4 > 11 and represent the solution on a number line.",
+  "text": "Solve 3x − 4 > 11 and represent the solution on a number line. [3]",
+  "answer": "x > 5",
+  "markScheme": "BP1 (1): 3x > 15\nBP2 (1): x > 5\nBP3 (1): open circle at 5 with arrow to the right",
+  "commandTerms": [
+   "Solve"
+  ],
+  "criterion": "A",
+  "calculator": false,
+  "criteria": {
+   "A": 3
+  }
+ },
+ {
+  "id": "STD-025",
+  "subject": "Standard Mathematics",
+  "topic": "Algebra",
+  "subtopic": "Rearranging formulae",
+  "difficulty": "MEDIUM",
+  "qType": "STRUCTURED",
+  "maxMarks": 3,
+  "title": "Rearranging formulae: Make r the subject of V = (1/3)πr²h.",
+  "text": "Make r the subject of V = (1/3)πr²h. [3]",
+  "answer": "r = √(3V/(πh))",
+  "markScheme": "BP1 (1): 3V = πr²h\nBP2 (1): r² = 3V/(πh)\nBP3 (1): r = √(3V/(πh))",
+  "commandTerms": [
+   "Make"
+  ],
+  "criterion": "A",
+  "calculator": false,
+  "criteria": {
+   "A": 3
+  }
+ },
+ {
+  "id": "STD-026",
+  "subject": "Standard Mathematics",
+  "topic": "Algebra",
+  "subtopic": "Sequences",
+  "difficulty": "EASY",
+  "qType": "STRUCTURED",
+  "maxMarks": 3,
+  "title": "Sequences: The sequence 7, 11, 15, 19, … is arithmetic. (a) Write down the next t",
+  "text": "The sequence 7, 11, 15, 19, … is arithmetic. (a) Write down the next term. [1] (b) Find the nth term. [1] (c) Find the 30th term. [1]",
+  "answer": "(a) 23  (b) 4n + 3  (c) 123",
+  "markScheme": "(a) BP1 (1): 23\n(b) BP1 (1): 4n + 3\n(c) BP1 (1): 123",
+  "commandTerms": [
+   "Write down",
+   "Find"
+  ],
+  "criterion": "A",
+  "calculator": false,
+  "criteria": {
+   "A": 3
+  }
+ },
+ {
+  "id": "STD-027",
+  "subject": "Standard Mathematics",
+  "topic": "Algebra",
+  "subtopic": "Sequences",
+  "difficulty": "HARD",
+  "qType": "STRUCTURED",
+  "maxMarks": 4,
+  "title": "Sequences: A sequence has nth term 5n − 2. Determine whether 98 is a term of the ",
+  "text": "A sequence has nth term 5n − 2. Determine whether 98 is a term of the sequence. [4]",
+  "answer": "Yes, it is the 20th term",
+  "markScheme": "BP1 (1): 5n − 2 = 98\nBP2 (1): n = 20\nBP3 (1): n is a positive integer\nBP4 (1): yes, 98 is the 20th term",
+  "commandTerms": [
+   "Determine"
+  ],
+  "criterion": "C",
+  "calculator": false,
+  "criteria": {
+   "C": 4
+  }
+ },
+ {
+  "id": "STD-028",
+  "subject": "Standard Mathematics",
+  "topic": "Algebra",
+  "subtopic": "Sequences",
+  "difficulty": "MEDIUM",
+  "qType": "STRUCTURED",
+  "maxMarks": 3,
+  "title": "Sequences: The first term of a geometric sequence is 3 and the common ratio is 2.",
+  "text": "The first term of a geometric sequence is 3 and the common ratio is 2. Find the 8th term. [3]",
+  "answer": "384",
+  "markScheme": "BP1 (1): 3 × 2⁷\nBP2 (1): 384\nBP3 (1): method clear",
+  "commandTerms": [
+   "Find"
+  ],
+  "criterion": "A",
+  "calculator": false,
+  "criteria": {
+   "A": 3
+  }
+ },
+ {
+  "id": "STD-029",
+  "subject": "Standard Mathematics",
+  "topic": "Algebra",
+  "subtopic": "Graphs",
+  "difficulty": "EASY",
+  "qType": "STRUCTURED",
+  "maxMarks": 3,
+  "title": "Graphs: A straight line passes through (0, 2) and (3, 11). (a) Find the gradie",
+  "text": "A straight line passes through (0, 2) and (3, 11). (a) Find the gradient. [1] (b) Write the equation of the line. [2]",
+  "answer": "(a) 3  (b) y = 3x + 2",
+  "markScheme": "(a) BP1 (1): (11−2)/3 = 3\n(b) BP1 (1): y = 3x + 2\nBP2 (1): form correct",
+  "commandTerms": [
+   "Find",
+   "Write"
+  ],
+  "criterion": "A",
+  "calculator": false,
+  "criteria": {
+   "A": 3
+  }
+ },
+ {
+  "id": "STD-030",
+  "subject": "Standard Mathematics",
+  "topic": "Algebra",
+  "subtopic": "Graphs",
+  "difficulty": "MEDIUM",
+  "qType": "STRUCTURED",
+  "maxMarks": 4,
+  "title": "Graphs: Line L has equation y = 2x − 5. Line M is parallel to L and passes thr",
+  "text": "Line L has equation y = 2x − 5. Line M is parallel to L and passes through (3, 4).\n(a) State the gradient of M. [1]\n(b) Find the equation of M. [3]",
+  "answer": "y = 2x − 2",
+  "markScheme": "(a) BP1 (1): 2\n(b) BP1 (1): y − 4 = 2(x − 3)\nBP2 (1): y = 2x − 2\nBP3 (1): or c found from 4 = 6 + c",
+  "commandTerms": [
+   "State",
+   "Find"
+  ],
+  "criterion": "A",
+  "calculator": false,
+  "criteria": {
+   "A": 4
+  }
+ },
+ {
+  "id": "STD-031",
+  "subject": "Standard Mathematics",
+  "topic": "Algebra",
+  "subtopic": "Functions",
+  "difficulty": "MEDIUM",
+  "qType": "STRUCTURED",
+  "maxMarks": 4,
+  "title": "Functions: f(x) = 3x − 2 and g(x) = x². Find (a) f(4)  (b) g(−3)  (c) f(g(2))  (d",
+  "text": "f(x) = 3x − 2 and g(x) = x². Find (a) f(4) [1]  (b) g(−3) [1]  (c) f(g(2)) [1]  (d) the value of x for which f(x) = 19. [1]",
+  "answer": "(a) 10  (b) 9  (c) 10  (d) 7",
+  "markScheme": "(a) BP1 (1): 10\n(b) BP1 (1): 9\n(c) BP1 (1): f(4) = 10\n(d) BP1 (1): x = 7",
+  "commandTerms": [
+   "Find"
+  ],
+  "criterion": "A",
+  "calculator": false,
+  "criteria": {
+   "A": 4
+  }
+ },
+ {
+  "id": "STD-032",
+  "subject": "Standard Mathematics",
+  "topic": "Algebra",
+  "subtopic": "Modelling",
+  "difficulty": "HARD",
+  "qType": "STRUCTURED",
+  "maxMarks": 6,
+  "title": "Modelling: A plumber charges a call-out fee of $45 and then $28 per hour.",
+  "text": "A plumber charges a call-out fee of $45 and then $28 per hour.\n(a) Write the cost C as a function of hours h. [1]\n(b) Find the cost of a 3.5 hour job. [1]\n(c) A customer has $200. Find the longest time the plumber can work, to the nearest minute. [3]\n(d) State one limitation of this model. [1]",
+  "answer": "(a) C = 45 + 28h  (b) $143  (c) 332 min",
+  "markScheme": "(a) BP1 (1): C = 45 + 28h\n(b) BP1 (1): $143\n(c) BP1 (1): 45 + 28h ≤ 200\nBP2 (1): h ≤ 5.536\nBP3 (1): 332 minutes\n(d) BP1 (1): the plumber may charge differently for part hours / travel / materials",
+  "commandTerms": [
+   "Write",
+   "Find",
+   "State"
+  ],
+  "criterion": "D",
+  "calculator": false,
+  "criteria": {
+   "D": 6
+  }
+ },
+ {
+  "id": "STD-033",
+  "subject": "Standard Mathematics",
+  "topic": "Geometry and trigonometry",
+  "subtopic": "Pythagoras",
+  "difficulty": "EASY",
+  "qType": "STRUCTURED",
+  "maxMarks": 2,
+  "title": "Pythagoras: A ladder 5 m long leans against a wall with its base 1.4 m from the wa",
+  "text": "A ladder 5 m long leans against a wall with its base 1.4 m from the wall. How high up the wall does it reach? Give your answer to 2 decimal places. [2]",
+  "answer": "4.80 m",
+  "markScheme": "BP1 (1): √(5² − 1.4²)\nBP2 (1): 4.80 m",
+  "commandTerms": [
+   "Find"
+  ],
+  "criterion": "D",
+  "calculator": true,
+  "criteria": {
+   "D": 2
+  }
+ },
+ {
+  "id": "STD-034",
+  "subject": "Standard Mathematics",
+  "topic": "Geometry and trigonometry",
+  "subtopic": "Right-angled trigonometry",
+  "difficulty": "EASY",
+  "qType": "STRUCTURED",
+  "maxMarks": 3,
+  "title": "Right-angled trigonometry: In a right-angled triangle, the hypotenuse is 15 cm and one angle is 3",
+  "text": "In a right-angled triangle, the hypotenuse is 15 cm and one angle is 32°. Find the length of the side opposite the 32° angle. [3]",
+  "answer": "7.95 cm",
+  "markScheme": "BP1 (1): sin 32° = x/15\nBP2 (1): 15 sin 32°\nBP3 (1): 7.95 cm",
+  "commandTerms": [
+   "Find"
+  ],
+  "criterion": "A",
+  "calculator": true,
+  "criteria": {
+   "A": 3
+  }
+ },
+ {
+  "id": "STD-035",
+  "subject": "Standard Mathematics",
+  "topic": "Geometry and trigonometry",
+  "subtopic": "Right-angled trigonometry",
+  "difficulty": "MEDIUM",
+  "qType": "STRUCTURED",
+  "maxMarks": 4,
+  "title": "Right-angled trigonometry: A kite string is 60 m long and makes an angle of 40° with the horizont",
+  "text": "A kite string is 60 m long and makes an angle of 40° with the horizontal ground. Assuming the string is straight, find the height of the kite above the ground. [4]",
+  "answer": "38.6 m",
+  "markScheme": "BP1 (1): sin 40° = h/60\nBP2 (1): h = 60 sin 40°\nBP3 (1): 38.6 m\nBP4 (1): units",
+  "commandTerms": [
+   "Find"
+  ],
+  "criterion": "D",
+  "calculator": true,
+  "criteria": {
+   "D": 4
+  }
+ },
+ {
+  "id": "STD-036",
+  "subject": "Standard Mathematics",
+  "topic": "Geometry and trigonometry",
+  "subtopic": "Sine and cosine rules",
+  "difficulty": "HARD",
+  "qType": "STRUCTURED",
+  "maxMarks": 5,
+  "title": "Sine and cosine rules: In triangle ABC, AB = 8 cm, AC = 11 cm and angle A = 48°. Calculate BC",
+  "text": "In triangle ABC, AB = 8 cm, AC = 11 cm and angle A = 48°. Calculate BC and the area of the triangle. [5]",
+  "answer": "BC = 8.2 cm; area = 32.7 cm²",
+  "markScheme": "BP1 (1): BC² = 8² + 11² − 2(8)(11)cos 48°\nBP2 (1): BC = 8.2 cm\nBP3 (1): area = ½ × 8 × 11 × sin 48°\nBP4 (1): 32.7 cm²\nBP5 (1): units",
+  "commandTerms": [
+   "Calculate"
+  ],
+  "criterion": "A",
+  "calculator": true,
+  "criteria": {
+   "A": 5
+  }
+ },
+ {
+  "id": "STD-037",
+  "subject": "Standard Mathematics",
+  "topic": "Geometry and trigonometry",
+  "subtopic": "Area and volume",
+  "difficulty": "EASY",
+  "qType": "STRUCTURED",
+  "maxMarks": 3,
+  "title": "Area and volume: A cylinder has radius 4 cm and height 9 cm. Find its volume and its cu",
+  "text": "A cylinder has radius 4 cm and height 9 cm. Find its volume and its curved surface area, to 3 significant figures. [3]",
+  "answer": "V = 452 cm³; A = 226 cm²",
+  "markScheme": "BP1 (1): V = π×4²×9\nBP2 (1): 452 cm³\nBP3 (1): curved area = 2π×4×9 = 226 cm²",
+  "commandTerms": [
+   "Find"
+  ],
+  "criterion": "A",
+  "calculator": true,
+  "criteria": {
+   "A": 3
+  }
+ },
+ {
+  "id": "STD-038",
+  "subject": "Standard Mathematics",
+  "topic": "Geometry and trigonometry",
+  "subtopic": "Area and volume",
+  "difficulty": "MEDIUM",
+  "qType": "STRUCTURED",
+  "maxMarks": 5,
+  "title": "Area and volume: A cone has base radius 6 cm and slant height 10 cm.",
+  "text": "A cone has base radius 6 cm and slant height 10 cm.\n(a) Find its perpendicular height. [2]\n(b) Find its volume, to 3 significant figures. [3]",
+  "answer": "(a) 8 cm  (b) 302 cm³",
+  "markScheme": "(a) BP1 (1): √(10² − 6²)\nBP2 (1): 8 cm\n(b) BP1 (1): (1/3)π×6²×8\nBP2 (1): 96π\nBP3 (1): 302 cm³",
+  "commandTerms": [
+   "Find"
+  ],
+  "criterion": "A",
+  "calculator": false,
+  "criteria": {
+   "A": 5
+  }
+ },
+ {
+  "id": "STD-039",
+  "subject": "Standard Mathematics",
+  "topic": "Geometry and trigonometry",
+  "subtopic": "Coordinate geometry",
+  "difficulty": "MEDIUM",
+  "qType": "STRUCTURED",
+  "maxMarks": 4,
+  "title": "Coordinate geometry: A(−2, 1) and B(6, 7) are two points. Find (a) the midpoint of AB (b) t",
+  "text": "A(−2, 1) and B(6, 7) are two points. Find (a) the midpoint of AB [1] (b) the length of AB [1] (c) the gradient of AB. [2]",
+  "answer": "(a) (2, 4)  (b) 10  (c) 3/4",
+  "markScheme": "(a) BP1 (1): (2, 4)\n(b) BP1 (1): √(8² + 6²) = 10\n(c) BP1 (1): 6/8 = 3/4\nBP2 (1): methods shown",
+  "commandTerms": [
+   "Find"
+  ],
+  "criterion": "A",
+  "calculator": false,
+  "criteria": {
+   "A": 4
+  }
+ },
+ {
+  "id": "STD-040",
+  "subject": "Standard Mathematics",
+  "topic": "Geometry and trigonometry",
+  "subtopic": "Transformations",
+  "difficulty": "MEDIUM",
+  "qType": "STRUCTURED",
+  "maxMarks": 3,
+  "title": "Transformations: Triangle T has vertices (1, 1), (4, 1), (4, 3). Write the coordinates ",
+  "text": "Triangle T has vertices (1, 1), (4, 1), (4, 3). Write the coordinates after (a) a translation by (−2, 5) [1] (b) a reflection in the y-axis. [2]",
+  "answer": "(a) (−1,6),(2,6),(2,8)  (b) (−1,1),(−4,1),(−4,3)",
+  "markScheme": "(a) BP1 (1): (−1, 6), (2, 6), (2, 8)\n(b) BP1 (1): (−1, 1), (−4, 1), (−4, 3)\nBP2 (1): all vertices",
+  "commandTerms": [
+   "Write"
+  ],
+  "criterion": "A",
+  "calculator": false,
+  "criteria": {
+   "A": 3
+  }
+ },
+ {
+  "id": "STD-041",
+  "subject": "Standard Mathematics",
+  "topic": "Geometry and trigonometry",
+  "subtopic": "Similarity",
+  "difficulty": "HARD",
+  "qType": "STRUCTURED",
+  "maxMarks": 4,
+  "title": "Similarity: Two similar triangles have areas 18 cm² and 50 cm². The shortest side ",
+  "text": "Two similar triangles have areas 18 cm² and 50 cm². The shortest side of the smaller is 3 cm. Find the shortest side of the larger. [4]",
+  "answer": "5 cm",
+  "markScheme": "BP1 (1): area ratio 50/18\nBP2 (1): linear ratio √(50/18) = 5/3\nBP3 (1): 3 × 5/3\nBP4 (1): 5 cm",
+  "commandTerms": [
+   "Find"
+  ],
+  "criterion": "A",
+  "calculator": false,
+  "criteria": {
+   "A": 4
+  }
+ },
+ {
+  "id": "STD-042",
+  "subject": "Standard Mathematics",
+  "topic": "Geometry and trigonometry",
+  "subtopic": "Angles",
+  "difficulty": "EASY",
+  "qType": "STRUCTURED",
+  "maxMarks": 3,
+  "title": "Angles: (a) Find the size of each interior angle of a regular hexagon. (b) Fin",
+  "text": "(a) Find the size of each interior angle of a regular hexagon. [2] (b) Find the sum of the interior angles of a decagon. [1]",
+  "answer": "(a) 120°  (b) 1440°",
+  "markScheme": "(a) BP1 (1): 720 ÷ 6\nBP2 (1): 120°\n(b) BP1 (1): 8 × 180 = 1440°",
+  "commandTerms": [
+   "Find"
+  ],
+  "criterion": "A",
+  "calculator": false,
+  "criteria": {
+   "A": 3
+  }
+ },
+ {
+  "id": "STD-043",
+  "subject": "Standard Mathematics",
+  "topic": "Statistics and probability",
+  "subtopic": "Averages",
+  "difficulty": "EASY",
+  "qType": "STRUCTURED",
+  "maxMarks": 3,
+  "title": "Averages: Five numbers have mean 8. Four of the numbers are 5, 9, 11, 6. Find th",
+  "text": "Five numbers have mean 8. Four of the numbers are 5, 9, 11, 6. Find the fifth number. [3]",
+  "answer": "9",
+  "markScheme": "BP1 (1): total 40\nBP2 (1): 5 + 9 + 11 + 6 = 31\nBP3 (1): 9",
+  "commandTerms": [
+   "Find"
+  ],
+  "criterion": "A",
+  "calculator": false,
+  "criteria": {
+   "A": 3
+  }
+ },
+ {
+  "id": "STD-044",
+  "subject": "Standard Mathematics",
+  "topic": "Statistics and probability",
+  "subtopic": "Averages",
+  "difficulty": "MEDIUM",
+  "qType": "STRUCTURED",
+  "maxMarks": 4,
+  "title": "Averages: A frequency table: score 1 → 3 students, 2 → 7, 3 → 9, 4 → 5, 5 → 1. F",
+  "text": "A frequency table: score 1 → 3 students, 2 → 7, 3 → 9, 4 → 5, 5 → 1. Find (a) the mean [2] (b) the median. [2]",
+  "answer": "(a) 2.76  (b) 3",
+  "markScheme": "(a) BP1 (1): total score = 69\nBP2 (1): ÷ 25 = 2.76\n(b) BP1 (1): 13th value is in score 3\nBP2 (1): 3",
+  "commandTerms": [
+   "Find"
+  ],
+  "criterion": "A",
+  "calculator": false,
+  "criteria": {
+   "A": 4
+  }
+ },
+ {
+  "id": "STD-045",
+  "subject": "Standard Mathematics",
+  "topic": "Statistics and probability",
+  "subtopic": "Box plots",
+  "difficulty": "MEDIUM",
+  "qType": "STRUCTURED",
+  "maxMarks": 4,
+  "title": "Box plots: The ordered data set 3, 5, 6, 8, 9, 11, 12, 15, 18 is given. Find the ",
+  "text": "The ordered data set 3, 5, 6, 8, 9, 11, 12, 15, 18 is given. Find the median, lower quartile, upper quartile and IQR. [4]",
+  "answer": "median 9; LQ 5.5; UQ 13.5; IQR 8",
+  "markScheme": "BP1 (1): median 9\nBP2 (1): LQ (5+6)/2 = 5.5\nBP3 (1): UQ (12+15)/2 = 13.5\nBP4 (1): IQR 8",
+  "commandTerms": [
+   "Find"
+  ],
+  "criterion": "A",
+  "calculator": false,
+  "criteria": {
+   "A": 4
+  }
+ },
+ {
+  "id": "STD-046",
+  "subject": "Standard Mathematics",
+  "topic": "Statistics and probability",
+  "subtopic": "Probability",
+  "difficulty": "EASY",
+  "qType": "STRUCTURED",
+  "maxMarks": 2,
+  "title": "Probability: A fair six-sided dice is rolled once. Find P(an even number) and P(a n",
+  "text": "A fair six-sided dice is rolled once. Find P(an even number) and P(a number greater than 4). [2]",
+  "answer": "1/2; 1/3",
+  "markScheme": "BP1 (1): 1/2\nBP2 (1): 1/3",
+  "commandTerms": [
+   "Find"
+  ],
+  "criterion": "A",
+  "calculator": false,
+  "criteria": {
+   "A": 2
+  }
+ },
+ {
+  "id": "STD-047",
+  "subject": "Standard Mathematics",
+  "topic": "Statistics and probability",
+  "subtopic": "Probability",
+  "difficulty": "MEDIUM",
+  "qType": "STRUCTURED",
+  "maxMarks": 4,
+  "title": "Probability: A coin is flipped twice and a dice rolled once. Find the probability o",
+  "text": "A coin is flipped twice and a dice rolled once. Find the probability of two heads and a six. [4]",
+  "answer": "1/24",
+  "markScheme": "BP1 (1): 1/2 × 1/2 × 1/6\nBP2 (1): 1/24\nBP3 (1): independent events recognised\nBP4 (1): final answer as a fraction/decimal",
+  "commandTerms": [
+   "Find"
+  ],
+  "criterion": "A",
+  "calculator": false,
+  "criteria": {
+   "A": 4
+  }
+ },
+ {
+  "id": "STD-048",
+  "subject": "Standard Mathematics",
+  "topic": "Statistics and probability",
+  "subtopic": "Probability",
+  "difficulty": "HARD",
+  "qType": "STRUCTURED",
+  "maxMarks": 5,
+  "title": "Probability: On any day it rains with probability 0.3. If it rains, Sam takes the b",
+  "text": "On any day it rains with probability 0.3. If it rains, Sam takes the bus with probability 0.8; if it does not rain, Sam takes the bus with probability 0.1.\n(a) Draw a tree diagram. [2]\n(b) Find the probability that Sam takes the bus. [3]",
+  "answer": "0.31",
+  "markScheme": "(a) BP1 (1): first branch 0.3 / 0.7\nBP2 (1): second branches 0.8/0.2 and 0.1/0.9\n(b) BP1 (1): 0.3×0.8 + 0.7×0.1\nBP2 (1): 0.24 + 0.07\nBP3 (1): 0.31",
+  "commandTerms": [
+   "Draw",
+   "Find"
+  ],
+  "criterion": "A",
+  "calculator": false,
+  "criteria": {
+   "A": 3,
+   "C": 2
+  }
+ },
+ {
+  "id": "STD-049",
+  "subject": "Standard Mathematics",
+  "topic": "Statistics and probability",
+  "subtopic": "Scatter graphs",
+  "difficulty": "MEDIUM",
+  "qType": "STRUCTURED",
+  "maxMarks": 3,
+  "title": "Scatter graphs: Describe the correlation between (a) shoe size and height of adults (b",
+  "text": "Describe the correlation between (a) shoe size and height of adults [1] (b) number of rainy days and sunshine hours in a month. Explain why a line of best fit may not predict reliably for a shoe size of 20. [2]",
+  "answer": "(a) positive (b) negative",
+  "markScheme": "(a) BP1 (1): positive\n(b) BP1 (1): negative\nBP2 (1): extrapolation outside the data range is unreliable",
+  "commandTerms": [
+   "Describe",
+   "Explain"
+  ],
+  "criterion": "C",
+  "calculator": false,
+  "criteria": {
+   "C": 2,
+   "D": 1
+  }
+ },
+ {
+  "id": "STD-050",
+  "subject": "Standard Mathematics",
+  "topic": "Statistics and probability",
+  "subtopic": "Sampling",
+  "difficulty": "MEDIUM",
+  "qType": "STRUCTURED",
+  "maxMarks": 3,
+  "title": "Sampling: A school wants to survey students' opinions on lunch. (a) Explain why ",
+  "text": "A school wants to survey students' opinions on lunch. (a) Explain why asking only students in the canteen at 1 pm may be biased. [1] (b) Suggest a better sampling method. [2]",
+  "answer": "see mark scheme",
+  "markScheme": "(a) BP1 (1): students who buy lunch there are more likely to hold a particular view\n(b) BP1 (1): random sample from the whole school register\nBP2 (1): stratified by year group so each group is represented",
+  "commandTerms": [
+   "Explain",
+   "Suggest"
+  ],
+  "criterion": "D",
+  "calculator": false,
+  "criteria": {
+   "C": 1,
+   "D": 2
+  }
+ },
+ {
+  "id": "STD-051",
+  "subject": "Standard Mathematics",
+  "topic": "Number",
+  "subtopic": "Factors, multiples and primes",
+  "difficulty": "EASY",
+  "qType": "STRUCTURED",
+  "maxMarks": 4,
+  "title": "Factors, multiples and primes: (a) Write 84 as a product of prime factors. (b) Find the highest commo",
+  "text": "(a) Write 84 as a product of prime factors. [1] (b) Find the highest common factor of 84 and 60. [1] (c) Find the lowest common multiple of 12 and 18. [2]",
+  "answer": "(a) 2²×3×7  (b) 12  (c) 36",
+  "markScheme": "(a) BP1 (1): 2² × 3 × 7\n(b) BP1 (1): 12\n(c) BP1 (1): 36\nBP2 (1): method (factor tree/list) shown",
+  "commandTerms": [
+   "Write",
+   "Find"
+  ],
+  "criterion": "A",
+  "calculator": false,
+  "criteria": {
+   "A": 4
+  }
+ },
+ {
+  "id": "STD-052",
+  "subject": "Standard Mathematics",
+  "topic": "Number",
+  "subtopic": "Number sets",
+  "difficulty": "EASY",
+  "qType": "STRUCTURED",
+  "maxMarks": 3,
+  "title": "Number sets: From the list 5, −3, 0.25, √7, 22/7, √16, state (a) the integers (b) t",
+  "text": "From the list 5, −3, 0.25, √7, 22/7, √16, state (a) the integers [1] (b) the irrational numbers [1] (c) the natural numbers. [1]",
+  "answer": "(a) 5, −3, √16  (b) √7  (c) 5, √16",
+  "markScheme": "(a) BP1 (1): 5, −3, √16 (=4)\n(b) BP1 (1): √7\n(c) BP1 (1): 5, √16",
+  "commandTerms": [
+   "State"
+  ],
+  "criterion": "A",
+  "calculator": false,
+  "criteria": {
+   "A": 3
+  }
+ },
+ {
+  "id": "STD-053",
+  "subject": "Standard Mathematics",
+  "topic": "Number",
+  "subtopic": "Fractions of amounts",
+  "difficulty": "MEDIUM",
+  "qType": "STRUCTURED",
+  "maxMarks": 3,
+  "title": "Fractions of amounts: Ali spends 2/5 of his money on a book and 1/3 of the remainder on lunc",
+  "text": "Ali spends 2/5 of his money on a book and 1/3 of the remainder on lunch. He has $18 left. How much money did he start with? [3]",
+  "answer": "$45",
+  "markScheme": "BP1 (1): after book he has 3/5\nBP2 (1): after lunch 3/5 × 2/3 = 2/5 of total\nBP3 (1): 18 ÷ 2 × 5 = $45",
+  "commandTerms": [
+   "Calculate"
+  ],
+  "criterion": "D",
+  "calculator": false,
+  "criteria": {
+   "D": 3
+  }
+ },
+ {
+  "id": "STD-054",
+  "subject": "Standard Mathematics",
+  "topic": "Number",
+  "subtopic": "Reverse percentages",
+  "difficulty": "HARD",
+  "qType": "STRUCTURED",
+  "maxMarks": 4,
+  "title": "Reverse percentages: After a 20% discount a jacket costs $68. Find the original price.",
+  "text": "After a 20% discount a jacket costs $68. Find the original price. [4]",
+  "answer": "$85",
+  "markScheme": "BP1 (1): 68 = 80% of original\nBP2 (1): 68 ÷ 0.8\nBP3 (1): $85\nBP4 (1): not 68 × 1.2 (= 81.60)",
+  "commandTerms": [
+   "Find"
+  ],
+  "criterion": "D",
+  "calculator": false,
+  "criteria": {
+   "D": 4
+  }
+ },
+ {
+  "id": "STD-055",
+  "subject": "Standard Mathematics",
+  "topic": "Number",
+  "subtopic": "Speed, distance, time",
+  "difficulty": "MEDIUM",
+  "qType": "STRUCTURED",
+  "maxMarks": 4,
+  "title": "Speed, distance, time: A train travels 180 km at 90 km/h and then 120 km at 60 km/h. Find (a)",
+  "text": "A train travels 180 km at 90 km/h and then 120 km at 60 km/h. Find (a) the total time [2] (b) the average speed for the whole journey. [2]",
+  "answer": "(a) 4 h  (b) 75 km/h",
+  "markScheme": "(a) BP1 (1): 180/90 = 2 h\nBP2 (1): 120/60 = 2 h; total 4 h\n(b) BP1 (1): 300 ÷ 4\nBP2 (1): 75 km/h",
+  "commandTerms": [
+   "Find"
+  ],
+  "criterion": "D",
+  "calculator": false,
+  "criteria": {
+   "D": 4
+  }
+ },
+ {
+  "id": "STD-056",
+  "subject": "Standard Mathematics",
+  "topic": "Number",
+  "subtopic": "Density",
+  "difficulty": "MEDIUM",
+  "qType": "STRUCTURED",
+  "maxMarks": 3,
+  "title": "Density: A metal block of volume 250 cm³ has a mass of 1.95 kg. Find its densit",
+  "text": "A metal block of volume 250 cm³ has a mass of 1.95 kg. Find its density in g/cm³. [3]",
+  "answer": "7.8 g/cm³",
+  "markScheme": "BP1 (1): mass = 1950 g\nBP2 (1): 1950 ÷ 250\nBP3 (1): 7.8 g/cm³",
+  "commandTerms": [
+   "Find"
+  ],
+  "criterion": "D",
+  "calculator": false,
+  "criteria": {
+   "D": 3
+  }
+ },
+ {
+  "id": "STD-057",
+  "subject": "Standard Mathematics",
+  "topic": "Number",
+  "subtopic": "Scale and maps",
+  "difficulty": "MEDIUM",
+  "qType": "STRUCTURED",
+  "maxMarks": 3,
+  "title": "Scale and maps: A map has scale 1 : 50 000. Two towns are 6.4 cm apart on the map. Fin",
+  "text": "A map has scale 1 : 50 000. Two towns are 6.4 cm apart on the map. Find the real distance in km. [3]",
+  "answer": "3.2 km",
+  "markScheme": "BP1 (1): 6.4 × 50 000 = 320 000 cm\nBP2 (1): ÷ 100 000\nBP3 (1): 3.2 km",
+  "commandTerms": [
+   "Find"
+  ],
+  "criterion": "D",
+  "calculator": false,
+  "criteria": {
+   "D": 3
+  }
+ },
+ {
+  "id": "STD-058",
+  "subject": "Standard Mathematics",
+  "topic": "Number",
+  "subtopic": "Exponential growth",
+  "difficulty": "HARD",
+  "qType": "STRUCTURED",
+  "maxMarks": 4,
+  "title": "Exponential growth: A population of 500 bacteria doubles every 3 hours. Find the number af",
+  "text": "A population of 500 bacteria doubles every 3 hours. Find the number after 12 hours and write the formula for the number after t hours. [4]",
+  "answer": "8000; N = 500 × 2^(t/3)",
+  "markScheme": "BP1 (1): 12/3 = 4 doublings\nBP2 (1): 500 × 2⁴ = 8000\nBP3 (1): N = 500 × 2^(t/3)\nBP4 (1): formula and answer consistent",
+  "commandTerms": [
+   "Find",
+   "Write"
+  ],
+  "criterion": "D",
+  "calculator": false,
+  "criteria": {
+   "D": 4
+  }
+ },
+ {
+  "id": "STD-059",
+  "subject": "Standard Mathematics",
+  "topic": "Algebra",
+  "subtopic": "Substitution",
+  "difficulty": "EASY",
+  "qType": "STRUCTURED",
+  "maxMarks": 3,
+  "title": "Substitution: Given a = 3, b = −2, evaluate (a) 2a + 5b (b) a² − b² (c) (a − b)/ab.",
+  "text": "Given a = 3, b = −2, evaluate (a) 2a + 5b [1] (b) a² − b² [1] (c) (a − b)/ab. [1]",
+  "answer": "(a) −4  (b) 5  (c) −5/6",
+  "markScheme": "(a) BP1 (1): 6 − 10 = −4\n(b) BP1 (1): 9 − 4 = 5\n(c) BP1 (1): 5/(−6) = −5/6",
+  "commandTerms": [
+   "Evaluate"
+  ],
+  "criterion": "A",
+  "calculator": false,
+  "criteria": {
+   "A": 3
+  }
+ },
+ {
+  "id": "STD-060",
+  "subject": "Standard Mathematics",
+  "topic": "Algebra",
+  "subtopic": "Expanding",
+  "difficulty": "MEDIUM",
+  "qType": "STRUCTURED",
+  "maxMarks": 3,
+  "title": "Expanding: Expand and simplify (2x − 3)(x + 5) − x(x − 1).",
+  "text": "Expand and simplify (2x − 3)(x + 5) − x(x − 1). [3]",
+  "answer": "x² + 8x − 15",
+  "markScheme": "BP1 (1): 2x² + 10x − 3x − 15\nBP2 (1): 2x² + 7x − 15 − x² + x\nBP3 (1): x² + 8x − 15",
+  "commandTerms": [
+   "Expand"
+  ],
+  "criterion": "A",
+  "calculator": false,
+  "criteria": {
+   "A": 3
+  }
+ },
+ {
+  "id": "STD-061",
+  "subject": "Standard Mathematics",
+  "topic": "Algebra",
+  "subtopic": "Factorising",
+  "difficulty": "MEDIUM",
+  "qType": "STRUCTURED",
+  "maxMarks": 3,
+  "title": "Factorising: Factorise fully (a) x² + 7x + 12 (b) 3x² − 12 (c) 2x² + 7x + 3.",
+  "text": "Factorise fully (a) x² + 7x + 12 [1] (b) 3x² − 12 [1] (c) 2x² + 7x + 3. [1]",
+  "answer": "see mark scheme",
+  "markScheme": "(a) BP1 (1): (x + 3)(x + 4)\n(b) BP1 (1): 3(x − 2)(x + 2)\n(c) BP1 (1): (2x + 1)(x + 3)",
+  "commandTerms": [
+   "Factorise"
+  ],
+  "criterion": "A",
+  "calculator": false,
+  "criteria": {
+   "A": 3
+  }
+ },
+ {
+  "id": "STD-062",
+  "subject": "Standard Mathematics",
+  "topic": "Algebra",
+  "subtopic": "Algebraic fractions",
+  "difficulty": "HARD",
+  "qType": "STRUCTURED",
+  "maxMarks": 4,
+  "title": "Algebraic fractions: Simplify (a) (x² − 9)/(x + 3) (b) 2/x + 3/(x + 1), writing as a single",
+  "text": "Simplify (a) (x² − 9)/(x + 3) [1] (b) 2/x + 3/(x + 1), writing as a single fraction. [3]",
+  "answer": "(a) x − 3  (b) (5x+2)/(x(x+1))",
+  "markScheme": "(a) BP1 (1): (x − 3)(x + 3)/(x + 3) = x − 3\n(b) BP1 (1): common denominator x(x + 1)\nBP2 (1): (2(x + 1) + 3x)/(x(x + 1))\nBP3 (1): (5x + 2)/(x(x + 1))",
+  "commandTerms": [
+   "Simplify"
+  ],
+  "criterion": "A",
+  "calculator": false,
+  "criteria": {
+   "A": 4
+  }
+ },
+ {
+  "id": "STD-063",
+  "subject": "Standard Mathematics",
+  "topic": "Algebra",
+  "subtopic": "Linear inequalities",
+  "difficulty": "HARD",
+  "qType": "STRUCTURED",
+  "maxMarks": 4,
+  "title": "Linear inequalities: Find all integer values of x that satisfy −3 ≤ 2x + 1 < 9.",
+  "text": "Find all integer values of x that satisfy −3 ≤ 2x + 1 < 9. [4]",
+  "answer": "−2, −1, 0, 1, 2, 3",
+  "markScheme": "BP1 (1): −4 ≤ 2x < 8\nBP2 (1): −2 ≤ x < 4\nBP3 (1): −2, −1, 0, 1, 2, 3\nBP4 (1): 4 not included",
+  "commandTerms": [
+   "Find"
+  ],
+  "criterion": "A",
+  "calculator": false,
+  "criteria": {
+   "A": 4
+  }
+ },
+ {
+  "id": "STD-064",
+  "subject": "Standard Mathematics",
+  "topic": "Algebra",
+  "subtopic": "Quadratic graphs",
+  "difficulty": "MEDIUM",
+  "qType": "STRUCTURED",
+  "maxMarks": 4,
+  "title": "Quadratic graphs: Complete the table for y = x² − 2x − 3 for x = −2, −1, 0, 1, 2, 3, 4 a",
+  "text": "Complete the table for y = x² − 2x − 3 for x = −2, −1, 0, 1, 2, 3, 4 and use it to state the roots of x² − 2x − 3 = 0. [4]",
+  "answer": "x = −1, x = 3",
+  "markScheme": "BP1 (1): y values 5, 0, −3, −4, −3, 0, 5\nBP2 (1): smooth parabola\nBP3 (1): roots where y = 0\nBP4 (1): x = −1 and x = 3",
+  "commandTerms": [
+   "Complete",
+   "State"
+  ],
+  "criterion": "A",
+  "calculator": false,
+  "criteria": {
+   "A": 4
+  }
+ },
+ {
+  "id": "STD-065",
+  "subject": "Standard Mathematics",
+  "topic": "Algebra",
+  "subtopic": "Graphs: intersection",
+  "difficulty": "HARD",
+  "qType": "STRUCTURED",
+  "maxMarks": 4,
+  "title": "Graphs: intersection: On the same axes the lines y = x + 1 and y = 7 − 2x are drawn. Find th",
+  "text": "On the same axes the lines y = x + 1 and y = 7 − 2x are drawn. Find the coordinates of their intersection algebraically. [4]",
+  "answer": "(2, 3)",
+  "markScheme": "BP1 (1): x + 1 = 7 − 2x\nBP2 (1): 3x = 6, x = 2\nBP3 (1): y = 3\nBP4 (1): (2, 3)",
+  "commandTerms": [
+   "Find"
+  ],
+  "criterion": "A",
+  "calculator": false,
+  "criteria": {
+   "A": 4
+  }
+ },
+ {
+  "id": "STD-066",
+  "subject": "Standard Mathematics",
+  "topic": "Algebra",
+  "subtopic": "Direct proportion",
+  "difficulty": "MEDIUM",
+  "qType": "STRUCTURED",
+  "maxMarks": 3,
+  "title": "Direct proportion: y is directly proportional to x. When x = 6, y = 15. Find y when x = 1",
+  "text": "y is directly proportional to x. When x = 6, y = 15. Find y when x = 10. [3]",
+  "answer": "25",
+  "markScheme": "BP1 (1): y = kx, k = 2.5\nBP2 (1): y = 2.5x\nBP3 (1): 25",
+  "commandTerms": [
+   "Find"
+  ],
+  "criterion": "A",
+  "calculator": false,
+  "criteria": {
+   "A": 3
+  }
+ },
+ {
+  "id": "STD-067",
+  "subject": "Standard Mathematics",
+  "topic": "Algebra",
+  "subtopic": "Sequences",
+  "difficulty": "MEDIUM",
+  "qType": "STRUCTURED",
+  "maxMarks": 3,
+  "title": "Sequences: The first four terms of a sequence are 2, 5, 8, 11. A student says 100",
+  "text": "The first four terms of a sequence are 2, 5, 8, 11. A student says 100 is in the sequence. Is the student correct? [3]",
+  "answer": "No",
+  "markScheme": "BP1 (1): nth term 3n − 1\nBP2 (1): 3n − 1 = 100 → n = 33.67\nBP3 (1): not an integer so 100 is not a term",
+  "commandTerms": [
+   "Determine"
+  ],
+  "criterion": "A",
+  "calculator": false,
+  "criteria": {
+   "A": 3
+  }
+ },
+ {
+  "id": "STD-068",
+  "subject": "Standard Mathematics",
+  "topic": "Geometry and trigonometry",
+  "subtopic": "Circles",
+  "difficulty": "EASY",
+  "qType": "STRUCTURED",
+  "maxMarks": 3,
+  "title": "Circles: A circle has radius 7 cm. Find its circumference and area, in terms of",
+  "text": "A circle has radius 7 cm. Find its circumference and area, in terms of π. [3]",
+  "answer": "14π cm; 49π cm²",
+  "markScheme": "BP1 (1): 14π cm\nBP2 (1): 49π cm²\nBP3 (1): correct units",
+  "commandTerms": [
+   "Find"
+  ],
+  "criterion": "A",
+  "calculator": false,
+  "criteria": {
+   "A": 3
+  }
+ },
+ {
+  "id": "STD-069",
+  "subject": "Standard Mathematics",
+  "topic": "Geometry and trigonometry",
+  "subtopic": "Compound shapes",
+  "difficulty": "MEDIUM",
+  "qType": "STRUCTURED",
+  "maxMarks": 4,
+  "title": "Compound shapes: A shape is made from a rectangle 10 cm by 6 cm with a semicircle of di",
+  "text": "A shape is made from a rectangle 10 cm by 6 cm with a semicircle of diameter 6 cm on one of the 6 cm sides. Find the total area, to 3 s.f. [4]",
+  "answer": "74.1 cm²",
+  "markScheme": "BP1 (1): rectangle 60\nBP2 (1): semicircle ½π×3² = 14.137\nBP3 (1): total 74.137\nBP4 (1): 74.1 cm²",
+  "commandTerms": [
+   "Find"
+  ],
+  "criterion": "A",
+  "calculator": true,
+  "criteria": {
+   "A": 4
+  }
+ },
+ {
+  "id": "STD-070",
+  "subject": "Standard Mathematics",
+  "topic": "Geometry and trigonometry",
+  "subtopic": "Prisms",
+  "difficulty": "MEDIUM",
+  "qType": "STRUCTURED",
+  "maxMarks": 4,
+  "title": "Prisms: A triangular prism has a right-angled triangle cross-section with side",
+  "text": "A triangular prism has a right-angled triangle cross-section with sides 3 cm, 4 cm and 5 cm and length 10 cm. Find its volume and total surface area. [4]",
+  "answer": "60 cm³; 132 cm²",
+  "markScheme": "BP1 (1): triangle area 6\nBP2 (1): volume 60 cm³\nBP3 (1): rectangles 30 + 40 + 50 = 120\nBP4 (1): total 120 + 12 = 132 cm²",
+  "commandTerms": [
+   "Find"
+  ],
+  "criterion": "A",
+  "calculator": false,
+  "criteria": {
+   "A": 4
+  }
+ },
+ {
+  "id": "STD-071",
+  "subject": "Standard Mathematics",
+  "topic": "Geometry and trigonometry",
+  "subtopic": "Angles in parallel lines",
+  "difficulty": "EASY",
+  "qType": "STRUCTURED",
+  "maxMarks": 3,
+  "title": "Angles in parallel lines: Lines AB and CD are parallel and cut by a transversal. One angle is 68",
+  "text": "Lines AB and CD are parallel and cut by a transversal. One angle is 68°. State the size of (a) the corresponding angle [1] (b) the alternate angle [1] (c) the co-interior angle. [1]",
+  "answer": "68°, 68°, 112°",
+  "markScheme": "(a) BP1 (1): 68°\n(b) BP1 (1): 68°\n(c) BP1 (1): 112°",
+  "commandTerms": [
+   "State"
+  ],
+  "criterion": "A",
+  "calculator": false,
+  "criteria": {
+   "A": 3
+  }
+ },
+ {
+  "id": "STD-072",
+  "subject": "Standard Mathematics",
+  "topic": "Geometry and trigonometry",
+  "subtopic": "Bearings",
+  "difficulty": "MEDIUM",
+  "qType": "STRUCTURED",
+  "maxMarks": 4,
+  "title": "Bearings: A walker goes 8 km north then 6 km east. Find (a) the distance from th",
+  "text": "A walker goes 8 km north then 6 km east. Find (a) the distance from the start [1] (b) the bearing from the start, to the nearest degree. [3]",
+  "answer": "(a) 10 km  (b) 037°",
+  "markScheme": "(a) BP1 (1): √(64 + 36) = 10 km\n(b) BP1 (1): tan⁻¹(6/8)\nBP2 (1): 37°\nBP3 (1): bearing 037°",
+  "commandTerms": [
+   "Find"
+  ],
+  "criterion": "A",
+  "calculator": true,
+  "criteria": {
+   "A": 4
+  }
+ },
+ {
+  "id": "STD-073",
+  "subject": "Standard Mathematics",
+  "topic": "Geometry and trigonometry",
+  "subtopic": "Loci",
+  "difficulty": "MEDIUM",
+  "qType": "STRUCTURED",
+  "maxMarks": 3,
+  "title": "Loci: A goat is tied by a 4 m rope to a corner post of a fenced rectangular ",
+  "text": "A goat is tied by a 4 m rope to a corner post of a fenced rectangular field. Describe the region the goat can reach and calculate its area if the corner is a right angle. [3]",
+  "answer": "12.6 m²",
+  "markScheme": "BP1 (1): quarter circle of radius 4 m\nBP2 (1): ¼ × π × 4²\nBP3 (1): 12.6 m²",
+  "commandTerms": [
+   "Describe",
+   "Calculate"
+  ],
+  "criterion": "C",
+  "calculator": false,
+  "criteria": {
+   "C": 3
+  }
+ },
+ {
+  "id": "STD-074",
+  "subject": "Standard Mathematics",
+  "topic": "Geometry and trigonometry",
+  "subtopic": "Trigonometric graphs",
+  "difficulty": "HARD",
+  "qType": "STRUCTURED",
+  "maxMarks": 4,
+  "title": "Trigonometric graphs: State the maximum value, minimum value and period of y = 2cos x and so",
+  "text": "State the maximum value, minimum value and period of y = 2cos x and solve 2cos x = 1 for 0° ≤ x ≤ 360°. [4]",
+  "answer": "60° and 300°",
+  "markScheme": "BP1 (1): max 2, min −2, period 360°\nBP2 (1): cos x = 0.5\nBP3 (1): x = 60°\nBP4 (1): x = 300°",
+  "commandTerms": [
+   "State",
+   "Solve"
+  ],
+  "criterion": "A",
+  "calculator": false,
+  "criteria": {
+   "A": 4
+  }
+ },
+ {
+  "id": "STD-075",
+  "subject": "Standard Mathematics",
+  "topic": "Geometry and trigonometry",
+  "subtopic": "Pythagoras in 3D",
+  "difficulty": "HARD",
+  "qType": "STRUCTURED",
+  "maxMarks": 4,
+  "title": "Pythagoras in 3D: A box measures 6 cm by 8 cm by 24 cm. Find the length of the longest r",
+  "text": "A box measures 6 cm by 8 cm by 24 cm. Find the length of the longest rod that fits inside. [4]",
+  "answer": "26 cm",
+  "markScheme": "BP1 (1): √(6² + 8²) = 10\nBP2 (1): √(10² + 24²)\nBP3 (1): 26 cm\nBP4 (1): 3D diagonal recognised",
+  "commandTerms": [
+   "Find"
+  ],
+  "criterion": "A",
+  "calculator": false,
+  "criteria": {
+   "A": 4
+  }
+ },
+ {
+  "id": "STD-076",
+  "subject": "Standard Mathematics",
+  "topic": "Statistics and probability",
+  "subtopic": "Cumulative frequency",
+  "difficulty": "MEDIUM",
+  "qType": "STRUCTURED",
+  "maxMarks": 4,
+  "title": "Cumulative frequency: Cumulative frequencies of heights of 40 plants: ≤10 cm: 4, ≤20 cm: 14,",
+  "text": "Cumulative frequencies of heights of 40 plants: ≤10 cm: 4, ≤20 cm: 14, ≤30 cm: 30, ≤40 cm: 40. Estimate the median height and the number of plants taller than 25 cm. [4]",
+  "answer": "median ≈ 23.8 cm; ≈ 18 plants",
+  "markScheme": "BP1 (1): 20th value\nBP2 (1): 20 + (6/16)×10 ≈ 23.75 cm\nBP3 (1): at 25 cm ≈ 14 + 8 = 22\nBP4 (1): 40 − 22 = 18",
+  "commandTerms": [
+   "Estimate"
+  ],
+  "criterion": "A",
+  "calculator": false,
+  "criteria": {
+   "A": 4
+  }
+ },
+ {
+  "id": "STD-077",
+  "subject": "Standard Mathematics",
+  "topic": "Statistics and probability",
+  "subtopic": "Relative frequency",
+  "difficulty": "MEDIUM",
+  "qType": "STRUCTURED",
+  "maxMarks": 3,
+  "title": "Relative frequency: A biased coin is tossed 200 times and lands heads 124 times. Estimate ",
+  "text": "A biased coin is tossed 200 times and lands heads 124 times. Estimate P(heads) and the number of heads expected in 500 tosses. [3]",
+  "answer": "0.62; 310",
+  "markScheme": "BP1 (1): 124/200 = 0.62\nBP2 (1): 500 × 0.62\nBP3 (1): 310",
+  "commandTerms": [
+   "Estimate"
+  ],
+  "criterion": "A",
+  "calculator": false,
+  "criteria": {
+   "A": 3
+  }
+ },
+ {
+  "id": "STD-078",
+  "subject": "Standard Mathematics",
+  "topic": "Statistics and probability",
+  "subtopic": "Venn diagrams",
+  "difficulty": "MEDIUM",
+  "qType": "STRUCTURED",
+  "maxMarks": 4,
+  "title": "Venn diagrams: In a group of 40 students, 22 study French (F), 18 study Spanish (S) a",
+  "text": "In a group of 40 students, 22 study French (F), 18 study Spanish (S) and 6 study neither. Find (a) the number who study both [2] (b) P(F only). [2]",
+  "answer": "(a) 6  (b) 2/5",
+  "markScheme": "(a) BP1 (1): 34 study at least one\nBP2 (1): 22 + 18 − 34 = 6\n(b) BP1 (1): F only = 16\nBP2 (1): 16/40 = 2/5",
+  "commandTerms": [
+   "Find"
+  ],
+  "criterion": "A",
+  "calculator": false,
+  "criteria": {
+   "A": 4
+  }
+ },
+ {
+  "id": "STD-079",
+  "subject": "Standard Mathematics",
+  "topic": "Statistics and probability",
+  "subtopic": "Sampling and bias",
+  "difficulty": "HARD",
+  "qType": "STRUCTURED",
+  "maxMarks": 4,
+  "title": "Sampling and bias: A company says '9 out of 10 customers prefer our drink' after asking 1",
+  "text": "A company says '9 out of 10 customers prefer our drink' after asking 10 people outside its own shop. Evaluate the reliability of this claim. [4]",
+  "answer": "unreliable",
+  "markScheme": "BP1 (1): sample size too small\nBP2 (1): biased location (customers of the shop)\nBP3 (1): not random/representative\nBP4 (1): conclusion or improvement suggested",
+  "commandTerms": [
+   "Evaluate"
+  ],
+  "criterion": "D",
+  "calculator": false,
+  "criteria": {
+   "D": 4
+  }
+ },
+ {
+  "id": "STD-080",
+  "subject": "Standard Mathematics",
+  "topic": "Statistics and probability",
+  "subtopic": "Tree diagrams",
+  "difficulty": "HARD",
+  "qType": "STRUCTURED",
+  "maxMarks": 4,
+  "title": "Tree diagrams: A box has 4 red and 6 blue balls. Two balls are drawn without replacem",
+  "text": "A box has 4 red and 6 blue balls. Two balls are drawn without replacement. Find the probability that they are the same colour. [4]",
+  "answer": "7/15",
+  "markScheme": "BP1 (1): 4/10 × 3/9 = 12/90\nBP2 (1): 6/10 × 5/9 = 30/90\nBP3 (1): sum 42/90\nBP4 (1): 7/15",
+  "commandTerms": [
+   "Find"
+  ],
+  "criterion": "A",
+  "calculator": false,
+  "criteria": {
+   "A": 4
+  }
+ },
+ {
+  "id": "STD-081",
+  "subject": "Standard Mathematics",
+  "topic": "Statistics and probability",
+  "subtopic": "Standard deviation concept",
+  "difficulty": "HARD",
+  "qType": "STRUCTURED",
+  "maxMarks": 3,
+  "title": "Standard deviation concept: Two classes have the same mean score 60. Class A has range 10 and Clas",
+  "text": "Two classes have the same mean score 60. Class A has range 10 and Class B has range 45. Compare the performance of the classes. [3]",
+  "answer": "see mark scheme",
+  "markScheme": "BP1 (1): same average\nBP2 (1): A is more consistent\nBP3 (1): B more spread, so some very high/low scores",
+  "commandTerms": [
+   "Compare"
+  ],
+  "criterion": "C",
+  "calculator": false,
+  "criteria": {
+   "C": 3
+  }
+ },
+ {
+  "id": "STD-082",
+  "subject": "Standard Mathematics",
+  "topic": "Number",
+  "subtopic": "Percentages",
+  "difficulty": "MEDIUM",
+  "qType": "STRUCTURED",
+  "maxMarks": 4,
+  "title": "Percentages: A phone costs $480 plus 18% tax. It is then sold at a 25% discount on ",
+  "text": "A phone costs $480 plus 18% tax. It is then sold at a 25% discount on the tax-inclusive price. Find the final price. [4]",
+  "answer": "$424.80",
+  "markScheme": "BP1 (1): 480 × 1.18 = 566.40\nBP2 (1): × 0.75\nBP3 (1): $424.80\nBP4 (1): order of operations shown",
+  "commandTerms": [
+   "Find"
+  ],
+  "criterion": "D",
+  "calculator": false,
+  "criteria": {
+   "D": 4
+  }
+ },
+ {
+  "id": "STD-083",
+  "subject": "Standard Mathematics",
+  "topic": "Number",
+  "subtopic": "Ratio",
+  "difficulty": "MEDIUM",
+  "qType": "STRUCTURED",
+  "maxMarks": 4,
+  "title": "Ratio: The ratio of boys to girls in a club is 5 : 7. There are 18 more girls",
+  "text": "The ratio of boys to girls in a club is 5 : 7. There are 18 more girls than boys. Find the total number of members. [4]",
+  "answer": "108",
+  "markScheme": "BP1 (1): difference 2 parts = 18\nBP2 (1): 1 part = 9\nBP3 (1): total 12 parts\nBP4 (1): 108",
+  "commandTerms": [
+   "Find"
+  ],
+  "criterion": "D",
+  "calculator": false,
+  "criteria": {
+   "D": 4
+  }
+ },
+ {
+  "id": "STD-084",
+  "subject": "Standard Mathematics",
+  "topic": "Number",
+  "subtopic": "Indices",
+  "difficulty": "HARD",
+  "qType": "STRUCTURED",
+  "maxMarks": 4,
+  "title": "Indices: Simplify (a) (3x²y)³ ÷ (9xy²) (b) Evaluate 8^(−2/3).",
+  "text": "Simplify (a) (3x²y)³ ÷ (9xy²) [2] (b) Evaluate 8^(−2/3). [2]",
+  "answer": "(a) 3x⁵y  (b) 1/4",
+  "markScheme": "(a) BP1 (1): 27x⁶y³\nBP2 (1): ÷ 9xy² = 3x⁵y\n(b) BP1 (1): (∛8)⁻² = 2⁻²\nBP2 (1): 1/4",
+  "commandTerms": [
+   "Simplify",
+   "Evaluate"
+  ],
+  "criterion": "A",
+  "calculator": false,
+  "criteria": {
+   "A": 4
+  }
+ },
+ {
+  "id": "STD-085",
+  "subject": "Standard Mathematics",
+  "topic": "Number",
+  "subtopic": "Standard form",
+  "difficulty": "HARD",
+  "qType": "STRUCTURED",
+  "maxMarks": 4,
+  "title": "Standard form: A virus has diameter 1.2 × 10⁻⁷ m. How many viruses placed side by sid",
+  "text": "A virus has diameter 1.2 × 10⁻⁷ m. How many viruses placed side by side would span 3 mm? Give your answer in standard form. [4]",
+  "answer": "2.5 × 10⁴",
+  "markScheme": "BP1 (1): 3 mm = 3 × 10⁻³ m\nBP2 (1): 3 × 10⁻³ ÷ 1.2 × 10⁻⁷\nBP3 (1): 2.5 × 10⁴\nBP4 (1): units/convert correctly",
+  "commandTerms": [
+   "Calculate"
+  ],
+  "criterion": "D",
+  "calculator": false,
+  "criteria": {
+   "D": 4
+  }
+ },
+ {
+  "id": "STD-086",
+  "subject": "Standard Mathematics",
+  "topic": "Number",
+  "subtopic": "Bounds",
+  "difficulty": "HARD",
+  "qType": "STRUCTURED",
+  "maxMarks": 4,
+  "title": "Bounds: A runner covers 100 m (to the nearest metre) in 12.4 s (to 3 s.f.). Fi",
+  "text": "A runner covers 100 m (to the nearest metre) in 12.4 s (to 3 s.f.). Find the upper bound of her average speed. [4]",
+  "answer": "8.14 m/s",
+  "markScheme": "BP1 (1): upper bound distance 100.5\nBP2 (1): lower bound time 12.35\nBP3 (1): 100.5 ÷ 12.35\nBP4 (1): 8.14 m/s",
+  "commandTerms": [
+   "Find"
+  ],
+  "criterion": "A",
+  "calculator": true,
+  "criteria": {
+   "A": 4
+  }
+ },
+ {
+  "id": "STD-087",
+  "subject": "Standard Mathematics",
+  "topic": "Number",
+  "subtopic": "Compound interest",
+  "difficulty": "HARD",
+  "qType": "STRUCTURED",
+  "maxMarks": 5,
+  "title": "Compound interest: How many full years does it take for $2000 invested at 4% compound int",
+  "text": "How many full years does it take for $2000 invested at 4% compound interest per year to exceed $2500? Show your method. [5]",
+  "answer": "6 years",
+  "markScheme": "BP1 (1): 2000 × 1.04ⁿ > 2500\nBP2 (1): 1.04ⁿ > 1.25\nBP3 (1): trial: n = 5 gives 1.2167\nBP4 (1): n = 6 gives 1.2653\nBP5 (1): 6 years",
+  "commandTerms": [
+   "Calculate"
+  ],
+  "criterion": "A",
+  "calculator": true,
+  "criteria": {
+   "A": 5
+  }
+ },
+ {
+  "id": "STD-088",
+  "subject": "Standard Mathematics",
+  "topic": "Algebra",
+  "subtopic": "Equations",
+  "difficulty": "HARD",
+  "qType": "STRUCTURED",
+  "maxMarks": 4,
+  "title": "Equations: Solve (x + 1)/3 − (x − 2)/4 = 2.",
+  "text": "Solve (x + 1)/3 − (x − 2)/4 = 2. [4]",
+  "answer": "x = 14",
+  "markScheme": "BP1 (1): multiply by 12\nBP2 (1): 4(x + 1) − 3(x − 2) = 24\nBP3 (1): x + 10 = 24\nBP4 (1): x = 14",
+  "commandTerms": [
+   "Solve"
+  ],
+  "criterion": "A",
+  "calculator": false,
+  "criteria": {
+   "A": 4
+  }
+ },
+ {
+  "id": "STD-089",
+  "subject": "Standard Mathematics",
+  "topic": "Algebra",
+  "subtopic": "Simultaneous equations",
+  "difficulty": "HARD",
+  "qType": "STRUCTURED",
+  "maxMarks": 5,
+  "title": "Simultaneous equations: Solve y = x² − 3 and y = 2x + 5 simultaneously.",
+  "text": "Solve y = x² − 3 and y = 2x + 5 simultaneously. [5]",
+  "answer": "(4, 13) and (−2, 1)",
+  "markScheme": "BP1 (1): x² − 3 = 2x + 5\nBP2 (1): x² − 2x − 8 = 0\nBP3 (1): (x − 4)(x + 2) = 0\nBP4 (1): x = 4, y = 13\nBP5 (1): x = −2, y = 1",
+  "commandTerms": [
+   "Solve"
+  ],
+  "criterion": "A",
+  "calculator": false,
+  "criteria": {
+   "A": 5
+  }
+ },
+ {
+  "id": "STD-090",
+  "subject": "Standard Mathematics",
+  "topic": "Algebra",
+  "subtopic": "Functions",
+  "difficulty": "MEDIUM",
+  "qType": "STRUCTURED",
+  "maxMarks": 4,
+  "title": "Functions: f(x) = 2x + 5. Find (a) f⁻¹(x) (b) f⁻¹(9) (c) the value of x where f(x",
+  "text": "f(x) = 2x + 5. Find (a) f⁻¹(x) [1] (b) f⁻¹(9) [1] (c) the value of x where f(x) = x. [2]",
+  "answer": "(a) (x−5)/2  (b) 2  (c) −5",
+  "markScheme": "(a) BP1 (1): (x − 5)/2\n(b) BP1 (1): 2\n(c) BP1 (1): 2x + 5 = x\nBP2 (1): x = −5",
+  "commandTerms": [
+   "Find"
+  ],
+  "criterion": "A",
+  "calculator": false,
+  "criteria": {
+   "A": 4
+  }
+ },
+ {
+  "id": "STD-091",
+  "subject": "Standard Mathematics",
+  "topic": "Algebra",
+  "subtopic": "Graphs",
+  "difficulty": "MEDIUM",
+  "qType": "STRUCTURED",
+  "maxMarks": 4,
+  "title": "Graphs: Write the equation of the line through (2, 7) perpendicular to y = −½x",
+  "text": "Write the equation of the line through (2, 7) perpendicular to y = −½x + 3. [4]",
+  "answer": "y = 2x + 3",
+  "markScheme": "BP1 (1): perpendicular gradient 2\nBP2 (1): y − 7 = 2(x − 2)\nBP3 (1): y = 2x + 3\nBP4 (1): reasoning stated",
+  "commandTerms": [
+   "Write"
+  ],
+  "criterion": "A",
+  "calculator": false,
+  "criteria": {
+   "A": 4
+  }
+ },
+ {
+  "id": "STD-092",
+  "subject": "Standard Mathematics",
+  "topic": "Algebra",
+  "subtopic": "Quadratics",
+  "difficulty": "HARD",
+  "qType": "STRUCTURED",
+  "maxMarks": 5,
+  "title": "Quadratics: The area of a trapezium is 36 cm². Its parallel sides are x and x + 4 ",
+  "text": "The area of a trapezium is 36 cm². Its parallel sides are x and x + 4 cm and its height is 6 cm.\nForm an equation and solve it to find x, then state the lengths of both parallel sides. [5]",
+  "answer": "x = 4",
+  "markScheme": "BP1 (1): area = ½(a + b)h\nBP2 (1): ½(2x + 4) × 6 = 36\nBP3 (1): 6x + 12 = 36\nBP4 (1): x = 4\nBP5 (1): sides 4 cm and 8 cm",
+  "commandTerms": [
+   "Form",
+   "Solve"
+  ],
+  "criterion": "D",
+  "calculator": false,
+  "criteria": {
+   "D": 5
+  }
+ },
+ {
+  "id": "STD-093",
+  "subject": "Standard Mathematics",
+  "topic": "Algebra",
+  "subtopic": "Inequalities",
+  "difficulty": "MEDIUM",
+  "qType": "STRUCTURED",
+  "maxMarks": 3,
+  "title": "Inequalities: Solve 2(3x − 1) ≤ 5x + 4 and state the largest integer solution.",
+  "text": "Solve 2(3x − 1) ≤ 5x + 4 and state the largest integer solution. [3]",
+  "answer": "x ≤ 6",
+  "markScheme": "BP1 (1): 6x − 2 ≤ 5x + 4\nBP2 (1): x ≤ 6\nBP3 (1): largest integer 6",
+  "commandTerms": [
+   "Solve",
+   "State"
+  ],
+  "criterion": "A",
+  "calculator": false,
+  "criteria": {
+   "A": 3
+  }
+ },
+ {
+  "id": "STD-094",
+  "subject": "Standard Mathematics",
+  "topic": "Algebra",
+  "subtopic": "Sequences",
+  "difficulty": "HARD",
+  "qType": "STRUCTURED",
+  "maxMarks": 4,
+  "title": "Sequences: An arithmetic sequence has 4th term 17 and 10th term 41. Find the firs",
+  "text": "An arithmetic sequence has 4th term 17 and 10th term 41. Find the first term, common difference and the 25th term. [4]",
+  "answer": "a = 5, d = 4, u₂₅ = 101",
+  "markScheme": "BP1 (1): 6d = 24, d = 4\nBP2 (1): a + 3d = 17, a = 5\nBP3 (1): u₂₅ = 5 + 24×4\nBP4 (1): 101",
+  "commandTerms": [
+   "Find"
+  ],
+  "criterion": "A",
+  "calculator": false,
+  "criteria": {
+   "A": 4
+  }
+ },
+ {
+  "id": "STD-095",
+  "subject": "Standard Mathematics",
+  "topic": "Geometry and trigonometry",
+  "subtopic": "Trigonometry",
+  "difficulty": "MEDIUM",
+  "qType": "STRUCTURED",
+  "maxMarks": 4,
+  "title": "Trigonometry: A ladder 6.5 m long reaches 6.0 m up a wall. Find the angle it makes w",
+  "text": "A ladder 6.5 m long reaches 6.0 m up a wall. Find the angle it makes with the ground. [4]",
+  "answer": "67.4°",
+  "markScheme": "BP1 (1): sin θ = 6.0/6.5\nBP2 (1): θ = 67.4°\nBP3 (1): correct ratio chosen\nBP4 (1): degrees",
+  "commandTerms": [
+   "Find"
+  ],
+  "criterion": "A",
+  "calculator": true,
+  "criteria": {
+   "A": 4
+  }
+ },
+ {
+  "id": "STD-096",
+  "subject": "Standard Mathematics",
+  "topic": "Geometry and trigonometry",
+  "subtopic": "Cosine rule",
+  "difficulty": "HARD",
+  "qType": "STRUCTURED",
+  "maxMarks": 4,
+  "title": "Cosine rule: A triangle has sides 9 cm, 12 cm and 15 cm. Prove it is right-angled a",
+  "text": "A triangle has sides 9 cm, 12 cm and 15 cm. Prove it is right-angled and find its area. [4]",
+  "answer": "54 cm²",
+  "markScheme": "BP1 (1): 9² + 12² = 225\nBP2 (1): = 15²\nBP3 (1): converse of Pythagoras\nBP4 (1): area ½ × 9 × 12 = 54 cm²",
+  "commandTerms": [
+   "Prove",
+   "Find"
+  ],
+  "criterion": "C",
+  "calculator": false,
+  "criteria": {
+   "C": 4
+  }
+ },
+ {
+  "id": "STD-097",
+  "subject": "Standard Mathematics",
+  "topic": "Geometry and trigonometry",
+  "subtopic": "Volume",
+  "difficulty": "HARD",
+  "qType": "STRUCTURED",
+  "maxMarks": 5,
+  "title": "Volume: A hemisphere of radius 6 cm is placed on top of a cylinder of radius 6",
+  "text": "A hemisphere of radius 6 cm is placed on top of a cylinder of radius 6 cm and height 10 cm. Find the total volume, to 3 s.f. [5]",
+  "answer": "1580 cm³",
+  "markScheme": "BP1 (1): cylinder π×36×10 = 360π\nBP2 (1): hemisphere (2/3)π×216 = 144π\nBP3 (1): 504π\nBP4 (1): 1580 cm³\nBP5 (1): units",
+  "commandTerms": [
+   "Find"
+  ],
+  "criterion": "A",
+  "calculator": true,
+  "criteria": {
+   "A": 5
+  }
+ },
+ {
+  "id": "STD-098",
+  "subject": "Standard Mathematics",
+  "topic": "Geometry and trigonometry",
+  "subtopic": "Similarity",
+  "difficulty": "MEDIUM",
+  "qType": "STRUCTURED",
+  "maxMarks": 4,
+  "title": "Similarity: A model car is 1 : 24 scale. The real car's windscreen area is 1.44 m²",
+  "text": "A model car is 1 : 24 scale. The real car's windscreen area is 1.44 m². Find the model windscreen area in cm². [4]",
+  "answer": "25 cm²",
+  "markScheme": "BP1 (1): area scale 1 : 576\nBP2 (1): 1.44 m² = 14 400 cm²\nBP3 (1): 14 400 ÷ 576\nBP4 (1): 25 cm²",
+  "commandTerms": [
+   "Find"
+  ],
+  "criterion": "D",
+  "calculator": false,
+  "criteria": {
+   "D": 4
+  }
+ },
+ {
+  "id": "STD-099",
+  "subject": "Standard Mathematics",
+  "topic": "Geometry and trigonometry",
+  "subtopic": "Circles",
+  "difficulty": "HARD",
+  "qType": "STRUCTURED",
+  "maxMarks": 4,
+  "title": "Circles: A tangent from point T touches a circle of radius 6 cm at P. OT = 10 c",
+  "text": "A tangent from point T touches a circle of radius 6 cm at P. OT = 10 cm. Find TP and the angle POT. [4]",
+  "answer": "TP = 8 cm, 53.1°",
+  "markScheme": "BP1 (1): OPT = 90°\nBP2 (1): TP = √(100 − 36) = 8 cm\nBP3 (1): cos POT = 6/10\nBP4 (1): 53.1°",
+  "commandTerms": [
+   "Find"
+  ],
+  "criterion": "A",
+  "calculator": true,
+  "criteria": {
+   "A": 4
+  }
+ },
+ {
+  "id": "STD-100",
+  "subject": "Standard Mathematics",
+  "topic": "Statistics and probability",
+  "subtopic": "Probability",
+  "difficulty": "HARD",
+  "qType": "STRUCTURED",
+  "maxMarks": 4,
+  "title": "Probability: A bag has 3 red and 5 blue counters. Two are taken without replacement",
+  "text": "A bag has 3 red and 5 blue counters. Two are taken without replacement. Find the probability that at least one is red. [4]",
+  "answer": "9/14",
+  "markScheme": "BP1 (1): P(none red) = 5/8 × 4/7\nBP2 (1): = 20/56 = 5/14\nBP3 (1): 1 − 5/14\nBP4 (1): 9/14",
+  "commandTerms": [
+   "Find"
+  ],
+  "criterion": "A",
+  "calculator": false,
+  "criteria": {
+   "A": 4
+  }
+ },
+ {
+  "id": "STD-101",
+  "subject": "Standard Mathematics",
+  "topic": "Statistics and probability",
+  "subtopic": "Statistics",
+  "difficulty": "MEDIUM",
+  "qType": "STRUCTURED",
+  "maxMarks": 4,
+  "title": "Statistics: The mean of 6 numbers is 14. When a seventh number is added, the mean ",
+  "text": "The mean of 6 numbers is 14. When a seventh number is added, the mean becomes 15. Find the seventh number. [4]",
+  "answer": "21",
+  "markScheme": "BP1 (1): total 84\nBP2 (1): new total 105\nBP3 (1): 105 − 84\nBP4 (1): 21",
+  "commandTerms": [
+   "Find"
+  ],
+  "criterion": "A",
+  "calculator": false,
+  "criteria": {
+   "A": 4
+  }
+ },
+ {
+  "id": "STD-102",
+  "subject": "Standard Mathematics",
+  "topic": "Statistics and probability",
+  "subtopic": "Statistics",
+  "difficulty": "HARD",
+  "qType": "STRUCTURED",
+  "maxMarks": 4,
+  "title": "Statistics: Compare two data sets: A has median 40 and IQR 8; B has median 44 and ",
+  "text": "Compare two data sets: A has median 40 and IQR 8; B has median 44 and IQR 20. Which is more consistent and which has the higher typical value? [4]",
+  "answer": "A consistent; B higher median",
+  "markScheme": "BP1 (1): B has the higher median\nBP2 (1): A has lower IQR\nBP3 (1): so A is more consistent\nBP4 (1): context-based comparison",
+  "commandTerms": [
+   "Compare"
+  ],
+  "criterion": "C",
+  "calculator": false,
+  "criteria": {
+   "C": 4
+  }
+ },
+ {
+  "id": "STD-103",
+  "subject": "Standard Mathematics",
+  "topic": "Investigating patterns (Criterion B)",
+  "subtopic": "Number patterns and general rules",
+  "difficulty": "MEDIUM",
+  "qType": "STRUCTURED",
+  "maxMarks": 34,
+  "title": "Investigating a paved pond border",
+  "text": "A square pond is n metres by n metres. It is surrounded by a border of square paving slabs, each 1 m by 1 m, so the border is one slab wide. Let B be the number of slabs in the border and let T be the total number of slabs and pond squares (the square of side n + 2).\n\n(a) Complete the table up to n = 6. [2]\n\n| Pond side (n) | Border slabs (B) | Total area (T) |\n|---|---|---|\n| 1 | 8 | 9 |\n| 2 | 12 | 16 |\n| 3 | 16 | 25 |\n| 4 |  |  |\n| 5 |  |  |\n| 6 |  |  |\n(b) Describe in words a pattern in the table for B. [1]\n(c) Write down a general rule for B in terms of n. [2]\n(d) Verify the rule for B when n = 10. [2]\n(e) Describe in words a pattern in the table for T and write down a general rule for T. [3]\n(f) Use the rules for B and T to show that B = T − n². [3]\n(g) Explain why T − n² must equal the number of slabs in the border. [2]\n(h) Investigate the pattern when the border is 2 slabs wide. In your answer:\n- predict more values and record these in a table\n- describe in words a pattern\n- write down a general rule for the number of slabs B₂\n- test and verify your general rule\n- justify your general rule. [10]\n(i) A builder has 200 slabs. Find the largest pond that can have a one-slab border, and the slabs left over. [3]\n(j) The cost of a slab is $3.50. Find the cost of the border for n = 12 and state the cost rule in terms of n. [3]\n(k) Explain whether the rule still works if the pond is a rectangle n by 2n. [2]\n(l) State one assumption made when using these formulae in a real garden. [1]",
+  "answer": "see mark scheme",
+  "markScheme": "(a) BP1 (1): B: 20, 24, 28\n(a) BP2 (1): T: 36, 49, 64\n(b) BP1 (1): B increases by 4 each time (arithmetic sequence)\n(c) BP1 (1): B = 4n + 4\n(c) BP2 (1): first term 8 and common difference 4 used\n(d) BP1 (1): 10 × 4 + 4 = 44\n(d) BP2 (1): border has 12 slabs on top and bottom and 10 on each side: 12 + 12 + 10 + 10 = 44\n(e) BP1 (1): differences 7, 9, 11 (odd numbers)\n(e) BP2 (1): T is a square number\n(e) BP3 (1): T = (n + 2)²\n(f) BP1 (1): T − n² = (n + 2)² − n²\n(f) BP2 (1): = n² + 4n + 4 − n²\n(f) BP3 (1): = 4n + 4 = B\n(g) BP1 (1): T is the whole square including the pond\n(g) BP2 (1): n² is the pond area, so the remainder is the border\n(h) BP1 (2): values: n = 1: 24, n = 2: 32, n = 3: 40, n = 4: 48\n(h) BP2 (1): differences 20, 24, 28 (increase by 4)\n(h) BP3 (2): B₂ = (n + 4)² − n² = 8n + 16\n(h) BP4 (2): test n = 5: 8×5 + 16 = 56, and (9)² − 25 = 56\n(h) BP5 (1): verify with a second value\n(h) BP6 (2): justify: outer square has side n + 4; subtract the pond\n(i) BP1 (1): 4n + 4 ≤ 200\n(i) BP2 (1): n ≤ 49\n(i) BP3 (1): n = 49 uses 200 slabs; left over 0\n(j) BP1 (1): B = 52\n(j) BP2 (1): 52 × 3.5 = $182\n(j) BP3 (1): C = 3.5(4n + 4) = 14n + 14\n(k) BP1 (1): no: the border is 2(n + 2n) + 4 = 6n + 4\n(k) BP2 (1): the shape changes the perimeter pattern\n(l) BP1 (1): slabs are exactly 1 m by 1 m with no gaps or cutting",
+  "commandTerms": [
+   "Investigate",
+   "Verify",
+   "Justify",
+   "Prove",
+   "Test"
+  ],
+  "criterion": "B",
+  "calculator": false,
+  "tags": [
+   "pattern",
+   "general-rule",
+   "proof"
+  ],
+  "criteria": {
+   "B": 27,
+   "D": 7
+  }
+ },
+ {
+  "id": "STD-104",
+  "subject": "Standard Mathematics",
+  "topic": "Investigating patterns (Criterion B)",
+  "subtopic": "Number patterns and general rules",
+  "difficulty": "MEDIUM",
+  "qType": "STRUCTURED",
+  "maxMarks": 35,
+  "title": "Investigating a round-robin league",
+  "text": "In a league, every team plays every other team exactly once. Let G be the number of games when there are n teams. Two teams play 1 game, three teams play 3 games and four teams play 6 games.\n\n(a) Complete the table up to n = 7. [3]\n\n| Teams (n) | Games (G) |\n|---|---|\n| 2 | 1 |\n| 3 | 3 |\n| 4 | 6 |\n| 5 |  |\n| 6 |  |\n| 7 |  |\n(b) Describe in words two patterns in the table. [2]\n(c) Write down a general rule for G in terms of n. [3]\n(d) Verify your rule when n = 8 by using the pattern of differences. [2]\n(e) Justify the rule by explaining where the factor n(n − 1) and the division by 2 come from. [3]\n(f) Find the number of teams if 66 games are played. Show your working. [4]\n(g) Prove that G(n + 1) − G(n) = n. [3]\n(h) Each team plays every other team twice (home and away). Investigate the total number of games H. In your answer:\n- predict values and record these in a table\n- describe in words a pattern\n- write down a general rule for H\n- test and verify your rule\n- justify your rule. [10]\n(i) A tournament has 9 teams. Each game takes 90 minutes and only one pitch is available. Find the total time in hours for the one-game-each format. [3]\n(j) Explain why the pattern of G is quadratic rather than linear. [2]",
+  "answer": "see mark scheme",
+  "markScheme": "(a) BP1 (1): G(5) = 10\n(a) BP2 (1): G(6) = 15\n(a) BP3 (1): G(7) = 21\n(b) BP1 (1): differences are 2, 3, 4, 5, 6\n(b) BP2 (1): differences increase by 1 each time\n(c) BP1 (1): quadratic with second difference 1\n(c) BP2 (2): G = n(n − 1)/2\n(d) BP1 (1): G(8) = G(7) + 7 = 28\n(d) BP2 (1): rule: 8 × 7 / 2 = 28\n(e) BP1 (1): each team plays n − 1 others\n(e) BP2 (1): n teams gives n(n − 1) pairings\n(e) BP3 (1): each game is counted twice (once per team)\n(f) BP1 (1): n(n − 1)/2 = 66\n(f) BP2 (1): n² − n − 132 = 0\n(f) BP3 (1): (n − 12)(n + 11) = 0\n(f) BP4 (1): n = 12\n(g) BP1 (1): (n + 1)n/2 − n(n − 1)/2\n(g) BP2 (1): = n[(n + 1) − (n − 1)]/2\n(g) BP3 (1): = n\n(h) BP1 (2): H = 2, 6, 12, 20, 30, 42 for n = 2 to 7\n(h) BP2 (1): H is double G\n(h) BP3 (2): H = n(n − 1)\n(h) BP4 (2): test n = 5: 20 = 2 × 10\n(h) BP5 (1): verify with n = 6: 30\n(h) BP6 (2): justify: every ordered pair (home, away) of different teams plays once\n(i) BP1 (1): G(9) = 36\n(i) BP2 (1): 36 × 90 = 3240 minutes\n(i) BP3 (1): 54 hours\n(j) BP1 (1): adding a team adds n games, which depends on n\n(j) BP2 (1): so the differences are not constant",
+  "commandTerms": [
+   "Investigate",
+   "Verify",
+   "Justify",
+   "Prove",
+   "Test"
+  ],
+  "criterion": "B",
+  "calculator": false,
+  "tags": [
+   "pattern",
+   "general-rule",
+   "proof"
+  ],
+  "criteria": {
+   "B": 32,
+   "D": 3
+  }
+ },
+ {
+  "id": "STD-105",
+  "subject": "Standard Mathematics",
+  "topic": "Investigating patterns (Criterion B)",
+  "subtopic": "Linear patterns and sequences",
+  "difficulty": "MEDIUM",
+  "qType": "STRUCTURED",
+  "maxMarks": 28,
+  "title": "Investigating stacked cups",
+  "text": "Identical plastic cups are stacked one inside another. One cup is 12.0 cm tall. Each extra cup in the stack adds 1.5 cm to the height. Let H be the height of a stack of n cups, in cm.\n\n(a) Complete the table up to n = 6. [3]\n\n| Cups (n) | Height (H cm) |\n|---|---|\n| 1 | 12.0 |\n| 2 | 13.5 |\n| 3 | 15.0 |\n| 4 |  |\n| 5 |  |\n| 6 |  |\n(b) Describe in words a pattern in the table. [1]\n(c) Write down a general rule for H in terms of n. [2]\n(d) Verify the rule for n = 20 by using the pattern and by using the rule. [3]\n(e) Explain the meaning of 10.5 and 1.5 in the rule in the context of the cups. [2]\n(f) A shelf is 70 cm high. Find the largest number of cups that can be stacked to fit under it. [3]\n(g) Prove that the heights form an arithmetic sequence and state its first term and common difference. [3]\n(h) Cups of a second type are 10 cm tall and each extra cup adds 1.2 cm. Investigate when the two stacks are equally tall. In your answer:\n- predict values and record these in a table\n- describe in words a pattern\n- write down a general rule for the second stack\n- test and verify the rule\n- justify your rule. [8]\n(i) Find the height of a stack of 12 cups using the rule. [2]\n(j) State one limitation of the model for very large n. [1]",
+  "answer": "see mark scheme",
+  "markScheme": "(a) BP1 (1): 16.5, 18.0\n(a) BP2 (1): 19.5\n(a) BP3 (1): values match the rule of adding 1.5\n(b) BP1 (1): H increases by a constant 1.5 each time (arithmetic)\n(c) BP1 (1): H = 12 + 1.5(n − 1)\n(c) BP2 (1): H = 1.5n + 10.5 (simplified)\n(d) BP1 (1): pattern: 12 + 19 × 1.5\n(d) BP2 (1): = 40.5\n(d) BP3 (1): rule: 1.5×20 + 10.5 = 40.5\n(e) BP1 (1): 1.5 cm is the rim/step added by each extra cup\n(e) BP2 (1): 10.5 cm is the height of one cup minus one step, i.e. the part of the first cup that is not shared\n(f) BP1 (1): 1.5n + 10.5 ≤ 70\n(f) BP2 (1): n ≤ 39.67\n(f) BP3 (1): 39 cups\n(g) BP1 (1): H(n + 1) − H(n) = 1.5 for all n\n(g) BP2 (1): constant difference so arithmetic\n(g) BP3 (1): a = 12, d = 1.5\n(h) BP1 (1): H₂ values 10, 11.2, 12.4, 13.6, …\n(h) BP2 (1): increases by 1.2 each time\n(h) BP3 (2): H₂ = 10 + 1.2(n − 1) = 1.2n + 8.8\n(h) BP4 (1): equal when 1.5n + 10.5 = 1.2n + 8.8\n(h) BP5 (1): 0.3n = −1.7 so n is negative\n(h) BP6 (2): conclusion: the stacks are never equal for n ≥ 1; the first stack is always taller\n(i) BP1 (1): 1.5 × 12 + 10.5\n(i) BP2 (1): 28.5 cm\n(j) BP1 (1): cups may deform or the stack may become unstable",
+  "commandTerms": [
+   "Investigate",
+   "Verify",
+   "Justify",
+   "Prove",
+   "Test"
+  ],
+  "criterion": "B",
+  "calculator": false,
+  "tags": [
+   "pattern",
+   "general-rule",
+   "linear"
+  ],
+  "criteria": {
+   "B": 24,
+   "D": 4
+  }
+ },
+ {
+  "id": "STD-106",
+  "subject": "Standard Mathematics",
+  "topic": "Investigating patterns (Criterion B)",
+  "subtopic": "Linear patterns and sequences",
+  "difficulty": "MEDIUM",
+  "qType": "STRUCTURED",
+  "maxMarks": 32,
+  "title": "Investigating matchstick squares",
+  "text": "Squares are made from matchsticks and placed in a row so that neighbouring squares share a side. One square uses 4 matches, two squares use 7 matches, and three squares use 10 matches. Let M be the number of matches for n squares.\n\n(a) Complete the table up to n = 6. [3]\n\n| Squares (n) | Matches (M) |\n|---|---|\n| 1 | 4 |\n| 2 | 7 |\n| 3 | 10 |\n| 4 |  |\n| 5 |  |\n| 6 |  |\n(b) Describe in words a pattern in the table. [1]\n(c) Write down a general rule for M in terms of n. [2]\n(d) Verify the rule for n = 8 by drawing or counting: the first square uses 4 matches and each further square adds 3. [3]\n(e) Explain why each new square needs only 3 more matches. [2]\n(f) Mia has 100 matches. Find the greatest number of squares she can make in a row and the matches left over. [3]\n(g) Prove that M is always one more than a multiple of 3. [3]\n(h) Squares are now placed in two rows of n squares (a 2 by n rectangle). Investigate the number of matches R. In your answer:\n- predict values and record these in a table\n- describe in words a pattern\n- write down a general rule for R\n- test and verify your rule\n- justify your rule. [10]\n(i) A student claims that for 10 squares in a row the matches needed is 40. Use the rule to decide whether this is correct. [2]\n(j) Find the number of squares for which the matches are 79. [2]\n(k) State one real-life limitation of this pattern. [1]",
+  "answer": "see mark scheme",
+  "markScheme": "(a) BP1 (1): 13, 16\n(a) BP2 (1): 19\n(a) BP3 (1): pattern of adding 3 used\n(b) BP1 (1): M increases by 3 each time (arithmetic)\n(c) BP1 (1): M = 3n + 1\n(c) BP2 (1): uses first term 4 and difference 3, or 4 + 3(n − 1) simplified\n(d) BP1 (1): 4 + 7 × 3\n(d) BP2 (1): = 25\n(d) BP3 (1): rule: 3 × 8 + 1 = 25\n(e) BP1 (1): it shares one side with the previous square\n(e) BP2 (1): so only 3 new sides are added\n(f) BP1 (1): 3n + 1 ≤ 100\n(f) BP2 (1): n ≤ 33\n(f) BP3 (1): 33 squares use 100 matches, 0 left\n(g) BP1 (1): M = 3n + 1\n(g) BP2 (1): 3n is a multiple of 3\n(g) BP3 (1): so M leaves remainder 1 on division by 3\n(h) BP1 (2): R values: n = 1: 7, n = 2: 12, n = 3: 17, n = 4: 22\n(h) BP2 (1): R increases by 5 each time\n(h) BP3 (2): R = 5n + 2\n(h) BP4 (2): test n = 5: horizontals 3 rows of 5 = 15, verticals 6 columns of 2 = 12, total 27 = 5×5 + 2\n(h) BP5 (1): verify with n = 6: 32\n(h) BP6 (2): justify: 3 horizontal lines of n matches and n + 1 vertical lines of 2 matches: 3n + 2n + 2\n(i) BP1 (1): M(10) = 31\n(i) BP2 (1): not correct (difference of 9)\n(j) BP1 (1): 3n + 1 = 79\n(j) BP2 (1): n = 26\n(k) BP1 (1): squares must be identical and aligned with shared sides",
+  "commandTerms": [
+   "Investigate",
+   "Verify",
+   "Justify",
+   "Prove",
+   "Test"
+  ],
+  "criterion": "B",
+  "calculator": false,
+  "tags": [
+   "pattern",
+   "general-rule",
+   "linear"
+  ],
+  "criteria": {
+   "B": 26,
+   "D": 6
+  }
+ },
+ {
+  "id": "STD-107",
+  "subject": "Standard Mathematics",
+  "topic": "Algebra",
+  "subtopic": "Solving linear equations",
+  "difficulty": "EASY",
+  "qType": "SHORT",
+  "maxMarks": 2,
+  "title": "Solving linear equations: Solve 7x − 3 = -38.",
+  "text": "Solve 7x − 3 = -38. [2]",
+  "answer": "x = -5",
+  "markScheme": "BP1 (1): 7x = -35\nBP2 (1): x = -5",
+  "commandTerms": [
+   "Solve"
+  ],
+  "calculator": false,
+  "criteria": {
+   "A": 2
+  },
+  "criterion": "A"
+ },
+ {
+  "id": "STD-108",
+  "subject": "Standard Mathematics",
+  "topic": "Algebra",
+  "subtopic": "Solving linear equations",
+  "difficulty": "EASY",
+  "qType": "SHORT",
+  "maxMarks": 2,
+  "title": "Solving linear equations: Solve 2x + 11 = -3.",
+  "text": "Solve 2x + 11 = -3. [2]",
+  "answer": "x = -7",
+  "markScheme": "BP1 (1): 2x = -14\nBP2 (1): x = -7",
+  "commandTerms": [
+   "Solve"
+  ],
+  "calculator": false,
+  "criteria": {
+   "A": 2
+  },
+  "criterion": "A"
+ },
+ {
+  "id": "STD-130",
+  "subject": "Standard Mathematics",
+  "topic": "Algebra",
+  "subtopic": "Solving linear equations",
+  "difficulty": "MEDIUM",
+  "qType": "SHORT",
+  "maxMarks": 2,
+  "title": "Solving linear equations: Solve 6x = 42.",
+  "text": "Solve 6x = 42. [2]",
+  "answer": "x = 7",
+  "markScheme": "BP1 (1): 6x = 42\nBP2 (1): x = 7",
+  "commandTerms": [
+   "Solve"
+  ],
+  "calculator": false,
+  "criteria": {
+   "A": 2
+  },
+  "criterion": "A"
+ },
+ {
+  "id": "STD-167",
+  "subject": "Standard Mathematics",
+  "topic": "Algebra",
+  "subtopic": "Equations with x on both sides",
+  "difficulty": "EASY",
+  "qType": "SHORT",
+  "maxMarks": 3,
+  "title": "Equations with x on both sides: Solve 3x − 4 = 1x + 12.",
+  "text": "Solve 3x − 4 = 1x + 12. [3]",
+  "answer": "x = 8",
+  "markScheme": "BP1 (1): collect x terms: 2x = 16\nBP2 (1): divide by 2\nBP3 (1): x = 8",
+  "commandTerms": [
+   "Solve"
+  ],
+  "calculator": false,
+  "criteria": {
+   "A": 3
+  },
+  "criterion": "A"
+ },
+ {
+  "id": "STD-168",
+  "subject": "Standard Mathematics",
+  "topic": "Algebra",
+  "subtopic": "Equations with x on both sides",
+  "difficulty": "EASY",
+  "qType": "SHORT",
+  "maxMarks": 3,
+  "title": "Equations with x on both sides: Solve 3x − 6 = 2x − 11.",
+  "text": "Solve 3x − 6 = 2x − 11. [3]",
+  "answer": "x = -5",
+  "markScheme": "BP1 (1): collect x terms: 1x = -5\nBP2 (1): divide by 1\nBP3 (1): x = -5",
+  "commandTerms": [
+   "Solve"
+  ],
+  "calculator": false,
+  "criteria": {
+   "A": 3
+  },
+  "criterion": "A"
+ },
+ {
+  "id": "STD-169",
+  "subject": "Standard Mathematics",
+  "topic": "Algebra",
+  "subtopic": "Equations with x on both sides",
+  "difficulty": "EASY",
+  "qType": "SHORT",
+  "maxMarks": 3,
+  "title": "Equations with x on both sides: Solve 3x + 2 = 1x − 4.",
+  "text": "Solve 3x + 2 = 1x − 4. [3]",
+  "answer": "x = -3",
+  "markScheme": "BP1 (1): collect x terms: 2x = -6\nBP2 (1): divide by 2\nBP3 (1): x = -3",
+  "commandTerms": [
+   "Solve"
+  ],
+  "calculator": false,
+  "criteria": {
+   "A": 3
+  },
+  "criterion": "A"
+ },
+ {
+  "id": "STD-173",
+  "subject": "Standard Mathematics",
+  "topic": "Algebra",
+  "subtopic": "Equations with x on both sides",
+  "difficulty": "EASY",
+  "qType": "SHORT",
+  "maxMarks": 3,
+  "title": "Equations with x on both sides: Solve 3x + 6 = 2x + 14.",
+  "text": "Solve 3x + 6 = 2x + 14. [3]",
+  "answer": "x = 8",
+  "markScheme": "BP1 (1): collect x terms: 1x = 8\nBP2 (1): divide by 1\nBP3 (1): x = 8",
+  "commandTerms": [
+   "Solve"
+  ],
+  "calculator": false,
+  "criteria": {
+   "A": 3
+  },
+  "criterion": "A"
+ },
+ {
+  "id": "STD-227",
+  "subject": "Standard Mathematics",
+  "topic": "Algebra",
+  "subtopic": "Expanding brackets",
+  "difficulty": "EASY",
+  "qType": "SHORT",
+  "maxMarks": 3,
+  "title": "Expanding brackets: Expand and simplify (x − 6)(3x − 3).",
+  "text": "Expand and simplify (x − 6)(3x − 3). [3]",
+  "answer": "3x² − 21x + 18",
+  "markScheme": "BP1 (1): four-term expansion 3x² − 3x − 18x + 18\nBP2 (1): collect like terms: -21x\nBP3 (1): 3x² − 21x + 18",
+  "commandTerms": [
+   "Expand",
+   "Simplify"
+  ],
+  "calculator": false,
+  "criteria": {
+   "A": 3
+  },
+  "criterion": "A"
+ },
+ {
+  "id": "STD-228",
+  "subject": "Standard Mathematics",
+  "topic": "Algebra",
+  "subtopic": "Expanding brackets",
+  "difficulty": "EASY",
+  "qType": "SHORT",
+  "maxMarks": 3,
+  "title": "Expanding brackets: Expand and simplify (x + 7)(2x − 3).",
+  "text": "Expand and simplify (x + 7)(2x − 3). [3]",
+  "answer": "2x² + 11x − 21",
+  "markScheme": "BP1 (1): four-term expansion 2x² − 3x + 14x − 21\nBP2 (1): collect like terms: 11x\nBP3 (1): 2x² + 11x − 21",
+  "commandTerms": [
+   "Expand",
+   "Simplify"
+  ],
+  "calculator": false,
+  "criteria": {
+   "A": 3
+  },
+  "criterion": "A"
+ },
+ {
+  "id": "STD-229",
+  "subject": "Standard Mathematics",
+  "topic": "Algebra",
+  "subtopic": "Expanding brackets",
+  "difficulty": "EASY",
+  "qType": "SHORT",
+  "maxMarks": 3,
+  "title": "Expanding brackets: Expand and simplify (2x + 6)(4x + 6).",
+  "text": "Expand and simplify (2x + 6)(4x + 6). [3]",
+  "answer": "8x² + 36x + 36",
+  "markScheme": "BP1 (1): four-term expansion 8x² + 12x + 24x + 36\nBP2 (1): collect like terms: 36x\nBP3 (1): 8x² + 36x + 36",
+  "commandTerms": [
+   "Expand",
+   "Simplify"
+  ],
+  "calculator": false,
+  "criteria": {
+   "A": 3
+  },
+  "criterion": "A"
+ },
+ {
+  "id": "STD-230",
+  "subject": "Standard Mathematics",
+  "topic": "Algebra",
+  "subtopic": "Expanding brackets",
+  "difficulty": "EASY",
+  "qType": "SHORT",
+  "maxMarks": 3,
+  "title": "Expanding brackets: Expand and simplify (3x − 1)(2x + 1).",
+  "text": "Expand and simplify (3x − 1)(2x + 1). [3]",
+  "answer": "6x² + 1x − 1",
+  "markScheme": "BP1 (1): four-term expansion 6x² + 3x − 2x − 1\nBP2 (1): collect like terms: 1x\nBP3 (1): 6x² + 1x − 1",
+  "commandTerms": [
+   "Expand",
+   "Simplify"
+  ],
+  "calculator": false,
+  "criteria": {
+   "A": 3
+  },
+  "criterion": "A"
+ },
+ {
+  "id": "STD-232",
+  "subject": "Standard Mathematics",
+  "topic": "Algebra",
+  "subtopic": "Expanding brackets",
+  "difficulty": "EASY",
+  "qType": "SHORT",
+  "maxMarks": 3,
+  "title": "Expanding brackets: Expand and simplify (3x − 6)(3x − 7).",
+  "text": "Expand and simplify (3x − 6)(3x − 7). [3]",
+  "answer": "9x² − 39x + 42",
+  "markScheme": "BP1 (1): four-term expansion 9x² − 21x − 18x + 42\nBP2 (1): collect like terms: -39x\nBP3 (1): 9x² − 39x + 42",
+  "commandTerms": [
+   "Expand",
+   "Simplify"
+  ],
+  "calculator": false,
+  "criteria": {
+   "A": 3
+  },
+  "criterion": "A"
+ },
+ {
+  "id": "STD-233",
+  "subject": "Standard Mathematics",
+  "topic": "Algebra",
+  "subtopic": "Expanding brackets",
+  "difficulty": "EASY",
+  "qType": "SHORT",
+  "maxMarks": 3,
+  "title": "Expanding brackets: Expand and simplify (2x − 1)(x − 3).",
+  "text": "Expand and simplify (2x − 1)(x − 3). [3]",
+  "answer": "2x² − 7x + 3",
+  "markScheme": "BP1 (1): four-term expansion 2x² − 6x − 1x + 3\nBP2 (1): collect like terms: -7x\nBP3 (1): 2x² − 7x + 3",
+  "commandTerms": [
+   "Expand",
+   "Simplify"
+  ],
+  "calculator": false,
+  "criteria": {
+   "A": 3
+  },
+  "criterion": "A"
+ },
+ {
+  "id": "STD-234",
+  "subject": "Standard Mathematics",
+  "topic": "Algebra",
+  "subtopic": "Expanding brackets",
+  "difficulty": "EASY",
+  "qType": "SHORT",
+  "maxMarks": 3,
+  "title": "Expanding brackets: Expand and simplify (x + 3)(x + 5).",
+  "text": "Expand and simplify (x + 3)(x + 5). [3]",
+  "answer": "1x² + 8x + 15",
+  "markScheme": "BP1 (1): four-term expansion 1x² + 5x + 3x + 15\nBP2 (1): collect like terms: 8x\nBP3 (1): 1x² + 8x + 15",
+  "commandTerms": [
+   "Expand",
+   "Simplify"
+  ],
+  "calculator": false,
+  "criteria": {
+   "A": 3
+  },
+  "criterion": "A"
+ },
+ {
+  "id": "STD-237",
+  "subject": "Standard Mathematics",
+  "topic": "Algebra",
+  "subtopic": "Expanding brackets",
+  "difficulty": "EASY",
+  "qType": "SHORT",
+  "maxMarks": 3,
+  "title": "Expanding brackets: Expand and simplify (x)(x − 2).",
+  "text": "Expand and simplify (x)(x − 2). [3]",
+  "answer": "1x² − 2x + 0",
+  "markScheme": "BP1 (1): four-term expansion 1x² − 2x + 0x + 0\nBP2 (1): collect like terms: -2x\nBP3 (1): 1x² − 2x + 0",
+  "commandTerms": [
+   "Expand",
+   "Simplify"
+  ],
+  "calculator": false,
+  "criteria": {
+   "A": 3
+  },
+  "criterion": "A"
+ },
+ {
+  "id": "STD-241",
+  "subject": "Standard Mathematics",
+  "topic": "Algebra",
+  "subtopic": "Expanding brackets",
+  "difficulty": "EASY",
+  "qType": "SHORT",
+  "maxMarks": 3,
+  "title": "Expanding brackets: Expand and simplify (x − 5)(2x + 7).",
+  "text": "Expand and simplify (x − 5)(2x + 7). [3]",
+  "answer": "2x² − 3x − 35",
+  "markScheme": "BP1 (1): four-term expansion 2x² + 7x − 10x − 35\nBP2 (1): collect like terms: -3x\nBP3 (1): 2x² − 3x − 35",
+  "commandTerms": [
+   "Expand",
+   "Simplify"
+  ],
+  "calculator": false,
+  "criteria": {
+   "A": 3
+  },
+  "criterion": "A"
+ },
+ {
+  "id": "STD-245",
+  "subject": "Standard Mathematics",
+  "topic": "Algebra",
+  "subtopic": "Expanding brackets",
+  "difficulty": "EASY",
+  "qType": "SHORT",
+  "maxMarks": 3,
+  "title": "Expanding brackets: Expand and simplify (x − 3)(x − 7).",
+  "text": "Expand and simplify (x − 3)(x − 7). [3]",
+  "answer": "1x² − 10x + 21",
+  "markScheme": "BP1 (1): four-term expansion 1x² − 7x − 3x + 21\nBP2 (1): collect like terms: -10x\nBP3 (1): 1x² − 10x + 21",
+  "commandTerms": [
+   "Expand",
+   "Simplify"
+  ],
+  "calculator": false,
+  "criteria": {
+   "A": 3
+  },
+  "criterion": "A"
+ },
+ {
+  "id": "STD-246",
+  "subject": "Standard Mathematics",
+  "topic": "Algebra",
+  "subtopic": "Expanding brackets",
+  "difficulty": "EASY",
+  "qType": "SHORT",
+  "maxMarks": 3,
+  "title": "Expanding brackets: Expand and simplify (x + 4)(5x + 1).",
+  "text": "Expand and simplify (x + 4)(5x + 1). [3]",
+  "answer": "5x² + 21x + 4",
+  "markScheme": "BP1 (1): four-term expansion 5x² + 1x + 20x + 4\nBP2 (1): collect like terms: 21x\nBP3 (1): 5x² + 21x + 4",
+  "commandTerms": [
+   "Expand",
+   "Simplify"
+  ],
+  "calculator": false,
+  "criteria": {
+   "A": 3
+  },
+  "criterion": "A"
+ },
+ {
+  "id": "STD-247",
+  "subject": "Standard Mathematics",
+  "topic": "Algebra",
+  "subtopic": "Expanding brackets",
+  "difficulty": "MEDIUM",
+  "qType": "SHORT",
+  "maxMarks": 3,
+  "title": "Expanding brackets: Expand and simplify (2x + 1)(4x − 4).",
+  "text": "Expand and simplify (2x + 1)(4x − 4). [3]",
+  "answer": "8x² − 4x − 4",
+  "markScheme": "BP1 (1): four-term expansion 8x² − 8x + 4x − 4\nBP2 (1): collect like terms: -4x\nBP3 (1): 8x² − 4x − 4",
+  "commandTerms": [
+   "Expand",
+   "Simplify"
+  ],
+  "calculator": false,
+  "criteria": {
+   "A": 3
+  },
+  "criterion": "A"
+ },
+ {
+  "id": "STD-254",
+  "subject": "Standard Mathematics",
+  "topic": "Algebra",
+  "subtopic": "Expanding brackets",
+  "difficulty": "MEDIUM",
+  "qType": "SHORT",
+  "maxMarks": 3,
+  "title": "Expanding brackets: Expand and simplify (2x − 7)(x + 3).",
+  "text": "Expand and simplify (2x − 7)(x + 3). [3]",
+  "answer": "2x² − 1x − 21",
+  "markScheme": "BP1 (1): four-term expansion 2x² + 6x − 7x − 21\nBP2 (1): collect like terms: -1x\nBP3 (1): 2x² − 1x − 21",
+  "commandTerms": [
+   "Expand",
+   "Simplify"
+  ],
+  "calculator": false,
+  "criteria": {
+   "A": 3
+  },
+  "criterion": "A"
+ },
+ {
+  "id": "STD-275",
+  "subject": "Standard Mathematics",
+  "topic": "Algebra",
+  "subtopic": "Expanding brackets",
+  "difficulty": "HARD",
+  "qType": "SHORT",
+  "maxMarks": 3,
+  "title": "Expanding brackets: Expand and simplify (5x + 2)(x + 6).",
+  "text": "Expand and simplify (5x + 2)(x + 6). [3]",
+  "answer": "5x² + 32x + 12",
+  "markScheme": "BP1 (1): four-term expansion 5x² + 30x + 2x + 12\nBP2 (1): collect like terms: 32x\nBP3 (1): 5x² + 32x + 12",
+  "commandTerms": [
+   "Expand",
+   "Simplify"
+  ],
+  "calculator": false,
+  "criteria": {
+   "A": 3
+  },
+  "criterion": "A"
+ },
+ {
+  "id": "STD-281",
+  "subject": "Standard Mathematics",
+  "topic": "Algebra",
+  "subtopic": "Expanding brackets",
+  "difficulty": "HARD",
+  "qType": "SHORT",
+  "maxMarks": 3,
+  "title": "Expanding brackets: Expand and simplify (2x)(3x − 7).",
+  "text": "Expand and simplify (2x)(3x − 7). [3]",
+  "answer": "6x² − 14x + 0",
+  "markScheme": "BP1 (1): four-term expansion 6x² − 14x + 0x + 0\nBP2 (1): collect like terms: -14x\nBP3 (1): 6x² − 14x + 0",
+  "commandTerms": [
+   "Expand",
+   "Simplify"
+  ],
+  "calculator": false,
+  "criteria": {
+   "A": 3
+  },
+  "criterion": "A"
+ },
+ {
+  "id": "STD-286",
+  "subject": "Standard Mathematics",
+  "topic": "Algebra",
+  "subtopic": "Expanding brackets",
+  "difficulty": "HARD",
+  "qType": "SHORT",
+  "maxMarks": 3,
+  "title": "Expanding brackets: Expand and simplify (2x − 4)(4x).",
+  "text": "Expand and simplify (2x − 4)(4x). [3]",
+  "answer": "8x² − 16x + 0",
+  "markScheme": "BP1 (1): four-term expansion 8x² + 0x − 16x + 0\nBP2 (1): collect like terms: -16x\nBP3 (1): 8x² − 16x + 0",
+  "commandTerms": [
+   "Expand",
+   "Simplify"
+  ],
+  "calculator": false,
+  "criteria": {
+   "A": 3
+  },
+  "criterion": "A"
+ },
+ {
+  "id": "STD-287",
+  "subject": "Standard Mathematics",
+  "topic": "Algebra",
+  "subtopic": "Factorising quadratics",
+  "difficulty": "EASY",
+  "qType": "SHORT",
+  "maxMarks": 2,
+  "title": "Factorising quadratics: Factorise x² + 4x − 21.",
+  "text": "Factorise x² + 4x − 21. [2]",
+  "answer": "(x − 3)(x + 7)",
+  "markScheme": "BP1 (1): numbers with sum 4 and product -21: -3, 7\nBP2 (1): (x − 3)(x + 7)",
+  "commandTerms": [
+   "Factorise"
+  ],
+  "calculator": false,
+  "criteria": {
+   "A": 2
+  },
+  "criterion": "A"
+ },
+ {
+  "id": "STD-289",
+  "subject": "Standard Mathematics",
+  "topic": "Algebra",
+  "subtopic": "Factorising quadratics",
+  "difficulty": "EASY",
+  "qType": "SHORT",
+  "maxMarks": 2,
+  "title": "Factorising quadratics: Factorise x² + 11x + 24.",
+  "text": "Factorise x² + 11x + 24. [2]",
+  "answer": "(x + 8)(x + 3)",
+  "markScheme": "BP1 (1): numbers with sum 11 and product 24: 8, 3\nBP2 (1): (x + 8)(x + 3)",
+  "commandTerms": [
+   "Factorise"
+  ],
+  "calculator": false,
+  "criteria": {
+   "A": 2
+  },
+  "criterion": "A"
+ },
+ {
+  "id": "STD-291",
+  "subject": "Standard Mathematics",
+  "topic": "Algebra",
+  "subtopic": "Factorising quadratics",
+  "difficulty": "EASY",
+  "qType": "SHORT",
+  "maxMarks": 2,
+  "title": "Factorising quadratics: Factorise x² − 1.",
+  "text": "Factorise x² − 1. [2]",
+  "answer": "(x − 1)(x + 1)",
+  "markScheme": "BP1 (1): numbers with sum 0 and product -1: -1, 1\nBP2 (1): (x − 1)(x + 1)",
+  "commandTerms": [
+   "Factorise"
+  ],
+  "calculator": false,
+  "criteria": {
+   "A": 2
+  },
+  "criterion": "A"
+ },
+ {
+  "id": "STD-295",
+  "subject": "Standard Mathematics",
+  "topic": "Algebra",
+  "subtopic": "Factorising quadratics",
+  "difficulty": "EASY",
+  "qType": "SHORT",
+  "maxMarks": 2,
+  "title": "Factorising quadratics: Factorise x² − 5x − 6.",
+  "text": "Factorise x² − 5x − 6. [2]",
+  "answer": "(x − 6)(x + 1)",
+  "markScheme": "BP1 (1): numbers with sum -5 and product -6: -6, 1\nBP2 (1): (x − 6)(x + 1)",
+  "commandTerms": [
+   "Factorise"
+  ],
+  "calculator": false,
+  "criteria": {
+   "A": 2
+  },
+  "criterion": "A"
+ },
+ {
+  "id": "STD-299",
+  "subject": "Standard Mathematics",
+  "topic": "Algebra",
+  "subtopic": "Factorising quadratics",
+  "difficulty": "EASY",
+  "qType": "SHORT",
+  "maxMarks": 2,
+  "title": "Factorising quadratics: Factorise x² − 10x + 25.",
+  "text": "Factorise x² − 10x + 25. [2]",
+  "answer": "(x − 5)(x − 5)",
+  "markScheme": "BP1 (1): numbers with sum -10 and product 25: -5, -5\nBP2 (1): (x − 5)(x − 5)",
+  "commandTerms": [
+   "Factorise"
+  ],
+  "calculator": false,
+  "criteria": {
+   "A": 2
+  },
+  "criterion": "A"
+ },
+ {
+  "id": "STD-348",
+  "subject": "Standard Mathematics",
+  "topic": "Algebra",
+  "subtopic": "Solving quadratic equations",
+  "difficulty": "EASY",
+  "qType": "SHORT",
+  "maxMarks": 3,
+  "title": "Solving quadratic equations: Solve x² − 7x + 10 = 0.",
+  "text": "Solve x² − 7x + 10 = 0. [3]",
+  "answer": "x = 2 or x = 5",
+  "markScheme": "BP1 (1): factorise (x − 5)(x − 2) = 0\nBP2 (1): x = 5\nBP3 (1): x = 2",
+  "commandTerms": [
+   "Solve"
+  ],
+  "calculator": false,
+  "criteria": {
+   "A": 3
+  },
+  "criterion": "A"
+ },
+ {
+  "id": "STD-350",
+  "subject": "Standard Mathematics",
+  "topic": "Algebra",
+  "subtopic": "Solving quadratic equations",
+  "difficulty": "EASY",
+  "qType": "SHORT",
+  "maxMarks": 3,
+  "title": "Solving quadratic equations: Solve x² + 0 = 0.",
+  "text": "Solve x² + 0 = 0. [3]",
+  "answer": "x = 0",
+  "markScheme": "BP1 (1): (x + 0)² = 0\nBP2 (1): x = 0\nBP3 (1): repeated root",
+  "commandTerms": [
+   "Solve"
+  ],
+  "calculator": false,
+  "criteria": {
+   "A": 3
+  },
+  "criterion": "A"
+ },
+ {
+  "id": "STD-353",
+  "subject": "Standard Mathematics",
+  "topic": "Algebra",
+  "subtopic": "Solving quadratic equations",
+  "difficulty": "EASY",
+  "qType": "SHORT",
+  "maxMarks": 3,
+  "title": "Solving quadratic equations: Solve x² + 1x − 20 = 0.",
+  "text": "Solve x² + 1x − 20 = 0. [3]",
+  "answer": "x = -5 or x = 4",
+  "markScheme": "BP1 (1): factorise (x − 4)(x + 5) = 0\nBP2 (1): x = 4\nBP3 (1): x = -5",
+  "commandTerms": [
+   "Solve"
+  ],
+  "calculator": false,
+  "criteria": {
+   "A": 3
+  },
+  "criterion": "A"
+ },
+ {
+  "id": "STD-354",
+  "subject": "Standard Mathematics",
+  "topic": "Algebra",
+  "subtopic": "Solving quadratic equations",
+  "difficulty": "EASY",
+  "qType": "SHORT",
+  "maxMarks": 3,
+  "title": "Solving quadratic equations: Solve x² + 6x + 9 = 0.",
+  "text": "Solve x² + 6x + 9 = 0. [3]",
+  "answer": "x = -3",
+  "markScheme": "BP1 (1): (x + 3)² = 0\nBP2 (1): x = -3\nBP3 (1): repeated root",
+  "commandTerms": [
+   "Solve"
+  ],
+  "calculator": false,
+  "criteria": {
+   "A": 3
+  },
+  "criterion": "A"
+ },
+ {
+  "id": "STD-370",
+  "subject": "Standard Mathematics",
+  "topic": "Algebra",
+  "subtopic": "Solving quadratic equations",
+  "difficulty": "MEDIUM",
+  "qType": "SHORT",
+  "maxMarks": 3,
+  "title": "Solving quadratic equations: Solve x² − 49 = 0.",
+  "text": "Solve x² − 49 = 0. [3]",
+  "answer": "x = -7 or x = 7",
+  "markScheme": "BP1 (1): factorise (x + 7)(x − 7) = 0\nBP2 (1): x = -7\nBP3 (1): x = 7",
+  "commandTerms": [
+   "Solve"
+  ],
+  "calculator": false,
+  "criteria": {
+   "A": 3
+  },
+  "criterion": "A"
+ },
+ {
+  "id": "STD-407",
+  "subject": "Standard Mathematics",
+  "topic": "Functions and graphs",
+  "subtopic": "Gradient and equation of a line",
+  "difficulty": "EASY",
+  "qType": "STRUCTURED",
+  "maxMarks": 4,
+  "title": "Gradient and equation of a line: A line passes through A(5, 5) and B(1, -4).",
+  "text": "A line passes through A(5, 5) and B(1, -4).\n(a) Find the gradient of AB. [2]\n(b) Find the equation of the line in the form y = mx + c. [2]",
+  "answer": "(a) 9/4 (b) y = 9/4x − 25/4",
+  "markScheme": "(a) BP1 (1): (-4 − 5) / (1 − 5)\nBP2 (1): m = 9/4\n(b) BP1 (1): substitute a point: c = 5 − (9/4)(5) = -25/4\nBP2 (1): y = 9/4x − 25/4",
+  "commandTerms": [
+   "Find"
+  ],
+  "calculator": false,
+  "criteria": {
+   "A": 4
+  },
+  "criterion": "A"
+ },
+ {
+  "id": "STD-467",
+  "subject": "Standard Mathematics",
+  "topic": "Geometry and trigonometry",
+  "subtopic": "Pythagoras' theorem",
+  "difficulty": "EASY",
+  "qType": "SHORT",
+  "maxMarks": 2,
+  "title": "Pythagoras' theorem: A right-angled triangle has hypotenuse 17 cm and one shorter side 8 cm",
+  "text": "A right-angled triangle has hypotenuse 17 cm and one shorter side 8 cm. Calculate the other shorter side. [2]",
+  "answer": "15 cm",
+  "markScheme": "BP1 (1): 17² − 8² = 225\nBP2 (1): 15 cm",
+  "commandTerms": [
+   "Calculate"
+  ],
+  "calculator": false,
+  "criteria": {
+   "A": 2
+  },
+  "criterion": "A"
+ },
+ {
+  "id": "STD-468",
+  "subject": "Standard Mathematics",
+  "topic": "Geometry and trigonometry",
+  "subtopic": "Pythagoras' theorem",
+  "difficulty": "EASY",
+  "qType": "SHORT",
+  "maxMarks": 2,
+  "title": "Pythagoras' theorem: A right-angled triangle has shorter sides 9 cm and 12 cm. Calculate th",
+  "text": "A right-angled triangle has shorter sides 9 cm and 12 cm. Calculate the hypotenuse. [2]",
+  "answer": "15 cm",
+  "markScheme": "BP1 (1): 9² + 12² = 225\nBP2 (1): 15 cm",
+  "commandTerms": [
+   "Calculate"
+  ],
+  "calculator": false,
+  "criteria": {
+   "A": 2
+  },
+  "criterion": "A"
+ },
+ {
+  "id": "STD-527",
+  "subject": "Standard Mathematics",
+  "topic": "Geometry and trigonometry",
+  "subtopic": "Right-angled trigonometry",
+  "difficulty": "EASY",
+  "qType": "SHORT",
+  "maxMarks": 3,
+  "title": "Right-angled trigonometry: In a right-angled triangle the hypotenuse is 18 cm and an angle is 30°",
+  "text": "In a right-angled triangle the hypotenuse is 18 cm and an angle is 30°. Calculate the length of the side adjacent to the 30° angle, correct to 3 significant figures. [3]",
+  "answer": "15.6 cm",
+  "markScheme": "BP1 (1): cos 30° = adjacent/18\nBP2 (1): 18 × cos 30°\nBP3 (1): 15.6 cm",
+  "commandTerms": [
+   "Calculate"
+  ],
+  "calculator": true,
+  "criteria": {
+   "A": 3
+  },
+  "criterion": "A"
+ },
+ {
+  "id": "STD-529",
+  "subject": "Standard Mathematics",
+  "topic": "Geometry and trigonometry",
+  "subtopic": "Right-angled trigonometry",
+  "difficulty": "EASY",
+  "qType": "SHORT",
+  "maxMarks": 3,
+  "title": "Right-angled trigonometry: In a right-angled triangle the hypotenuse is 24 cm and an angle is 50°",
+  "text": "In a right-angled triangle the hypotenuse is 24 cm and an angle is 50°. Calculate the length of the side opposite to the 50° angle, correct to 3 significant figures. [3]",
+  "answer": "18.4 cm",
+  "markScheme": "BP1 (1): sin 50° = opposite/24\nBP2 (1): 24 × sin 50°\nBP3 (1): 18.4 cm",
+  "commandTerms": [
+   "Calculate"
+  ],
+  "calculator": true,
+  "criteria": {
+   "A": 3
+  },
+  "criterion": "A"
+ },
+ {
+  "id": "STD-587",
+  "subject": "Standard Mathematics",
+  "topic": "Number",
+  "subtopic": "Percentage change",
+  "difficulty": "EASY",
+  "qType": "SHORT",
+  "maxMarks": 2,
+  "title": "Percentage change: A jacket costs $60. It is reduced by 20% in a sale. Find the sale pric",
+  "text": "A jacket costs $60. It is reduced by 20% in a sale. Find the sale price. [2]",
+  "answer": "$48",
+  "markScheme": "BP1 (1): 60 × 0.8 or 60 − 12\nBP2 (1): $48",
+  "commandTerms": [
+   "Find"
+  ],
+  "calculator": false,
+  "criteria": {
+   "A": 2
+  },
+  "criterion": "A"
+ },
+ {
+  "id": "STD-588",
+  "subject": "Standard Mathematics",
+  "topic": "Number",
+  "subtopic": "Compound percentage change",
+  "difficulty": "EASY",
+  "qType": "SHORT",
+  "maxMarks": 3,
+  "title": "Compound percentage change: 480 is invested at 5% compound interest per year. Find its value after",
+  "text": "480 is invested at 5% compound interest per year. Find its value after 4 years, to 2 decimal places. [3]",
+  "answer": "583.44",
+  "markScheme": "BP1 (1): multiplier 1 + 5/100 = 1.05\nBP2 (1): 480 × 1.05^4\nBP3 (1): 583.44",
+  "commandTerms": [
+   "Find"
+  ],
+  "calculator": true,
+  "criteria": {
+   "A": 3
+  },
+  "criterion": "A"
+ },
+ {
+  "id": "STD-647",
+  "subject": "Standard Mathematics",
+  "topic": "Statistics and probability",
+  "subtopic": "Averages and range",
+  "difficulty": "EASY",
+  "qType": "STRUCTURED",
+  "maxMarks": 4,
+  "title": "Averages and range: Data: 31, 10, 34, 23, 17",
+  "text": "Data: 31, 10, 34, 23, 17\n(a) Find the median. [1]\n(b) Find the range. [1]\n(c) Calculate the mean. [2]",
+  "answer": "(a) 23 (b) 24 (c) 23",
+  "markScheme": "(a) BP1 (1): order the data; median = 23\n(b) BP1 (1): 34 − 10 = 24\n(c) BP1 (1): sum = 115\nBP2 (1): 115 ÷ 5 = 23",
+  "commandTerms": [
+   "Find",
+   "Calculate"
+  ],
+  "calculator": false,
+  "criteria": {
+   "A": 4
+  },
+  "criterion": "A"
+ },
+ {
+  "id": "STD-648",
+  "subject": "Standard Mathematics",
+  "topic": "Statistics and probability",
+  "subtopic": "Averages and range",
+  "difficulty": "EASY",
+  "qType": "STRUCTURED",
+  "maxMarks": 4,
+  "title": "Averages and range: Data: 17, 35, 40, 24, 12, 11, 22, 22, 17",
+  "text": "Data: 17, 35, 40, 24, 12, 11, 22, 22, 17\n(a) Find the median. [1]\n(b) Find the range. [1]\n(c) Calculate the mean. [2]",
+  "answer": "(a) 22 (b) 29 (c) 22.22",
+  "markScheme": "(a) BP1 (1): order the data; median = 22\n(b) BP1 (1): 40 − 11 = 29\n(c) BP1 (1): sum = 200\nBP2 (1): 200 ÷ 9 = 22.22",
+  "commandTerms": [
+   "Find",
+   "Calculate"
+  ],
+  "calculator": false,
+  "criteria": {
+   "A": 4
+  },
+  "criterion": "A"
+ },
+ {
+  "id": "STD-650",
+  "subject": "Standard Mathematics",
+  "topic": "Statistics and probability",
+  "subtopic": "Averages and range",
+  "difficulty": "EASY",
+  "qType": "STRUCTURED",
+  "maxMarks": 4,
+  "title": "Averages and range: Data: 26, 2, 31, 15, 27, 4, 29",
+  "text": "Data: 26, 2, 31, 15, 27, 4, 29\n(a) Find the median. [1]\n(b) Find the range. [1]\n(c) Calculate the mean. [2]",
+  "answer": "(a) 26 (b) 29 (c) 19.14",
+  "markScheme": "(a) BP1 (1): order the data; median = 26\n(b) BP1 (1): 31 − 2 = 29\n(c) BP1 (1): sum = 134\nBP2 (1): 134 ÷ 7 = 19.14",
+  "commandTerms": [
+   "Find",
+   "Calculate"
+  ],
+  "calculator": false,
+  "criteria": {
+   "A": 4
+  },
+  "criterion": "A"
+ },
+ {
+  "id": "STD-707",
+  "subject": "Standard Mathematics",
+  "topic": "Statistics and probability",
+  "subtopic": "Probability without replacement",
+  "difficulty": "EASY",
+  "qType": "STRUCTURED",
+  "maxMarks": 4,
+  "title": "Probability without replacement: A bag holds 4 red, 2 blue and 5 green counters. Two counters are taken",
+  "text": "A bag holds 4 red, 2 blue and 5 green counters. Two counters are taken without replacement.\n(a) Find P(first is red). [1]\n(b) Find the probability both counters are red. [3]",
+  "answer": "(a) 4/11 (b) 6/55",
+  "markScheme": "(a) BP1 (1): 4/11\n(b) BP1 (1): second red: 3/10\nBP2 (1): (4/11) × (3/10)\nBP3 (1): 6/55",
+  "commandTerms": [
+   "Find"
+  ],
+  "calculator": false,
+  "criteria": {
+   "A": 4
+  },
+  "criterion": "A"
+ },
+ {
+  "id": "STD-767",
+  "subject": "Standard Mathematics",
+  "topic": "Algebra",
+  "subtopic": "Simultaneous equations",
+  "difficulty": "EASY",
+  "qType": "STRUCTURED",
+  "maxMarks": 4,
+  "title": "Simultaneous equations: Solve the simultaneous equations",
+  "text": "Solve the simultaneous equations\n1x + 4y = 24\n4x − 4y = 16 [4]",
+  "answer": "x = 8, y = 4",
+  "markScheme": "BP1 (1): eliminate one variable (equalise coefficients)\nBP2 (1): x = 8\nBP3 (1): substitute to find the other variable\nBP4 (1): y = 4",
+  "commandTerms": [
+   "Solve"
+  ],
+  "calculator": false,
+  "criteria": {
+   "A": 4
+  },
+  "criterion": "A"
+ },
+ {
+  "id": "STD-827",
+  "subject": "Standard Mathematics",
+  "topic": "Algebra",
+  "subtopic": "Arithmetic sequences",
+  "difficulty": "EASY",
+  "qType": "STRUCTURED",
+  "maxMarks": 4,
+  "title": "Arithmetic sequences: The first three terms of a sequence are 17, 23, 29.",
+  "text": "The first three terms of a sequence are 17, 23, 29.\n(a) Find an expression for the nth term. [2]\n(b) Find the 26th term. [2]",
+  "answer": "(a) 6n + 11 (b) 167",
+  "markScheme": "(a) BP1 (1): common difference 6\nBP2 (1): u_n = 6n + 11\n(b) BP1 (1): 6(26) + 11\nBP2 (1): 167",
+  "commandTerms": [
+   "Find"
+  ],
+  "calculator": false,
+  "criteria": {
+   "A": 4
+  },
+  "criterion": "A"
+ },
+ {
+  "id": "STD-887",
+  "subject": "Standard Mathematics",
+  "topic": "Geometry and trigonometry",
+  "subtopic": "Arc length and sector area",
+  "difficulty": "EASY",
+  "qType": "STRUCTURED",
+  "maxMarks": 4,
+  "title": "Arc length and sector area: A sector of a circle has radius 9 cm and angle 90°. Calculate (a) the ",
+  "text": "A sector of a circle has radius 9 cm and angle 90°. Calculate (a) the arc length [2] and (b) the sector area [2], to 3 s.f.",
+  "answer": "(a) 14.1 cm (b) 63.6 cm²",
+  "markScheme": "(a) BP1 (1): 90/360 × 2π × 9\nBP2 (1): 14.1 cm\n(b) BP1 (1): 90/360 × π × 9²\nBP2 (1): 63.6 cm²",
+  "commandTerms": [
+   "Calculate"
+  ],
+  "calculator": true,
+  "criteria": {
+   "A": 4
+  },
+  "criterion": "A"
+ },
+ {
+  "id": "STD-888",
+  "subject": "Standard Mathematics",
+  "topic": "Geometry and trigonometry",
+  "subtopic": "Circle area and circumference",
+  "difficulty": "EASY",
+  "qType": "STRUCTURED",
+  "maxMarks": 3,
+  "title": "Circle area and circumference: A circle has radius 5 cm. Calculate (a) its circumference [1] and (b) ",
+  "text": "A circle has radius 5 cm. Calculate (a) its circumference [1] and (b) its area [2], each correct to 3 s.f.",
+  "answer": "(a) 31.4 cm (b) 78.5 cm²",
+  "markScheme": "(a) BP1 (1): 2π(5) = 31.4 cm\n(b) BP1 (1): π(5)²\nBP2 (1): 78.5 cm²",
+  "commandTerms": [
+   "Calculate"
+  ],
+  "calculator": true,
+  "criteria": {
+   "A": 3
+  },
+  "criterion": "A"
+ },
+ {
+  "id": "STD-947",
+  "subject": "Standard Mathematics",
+  "topic": "Geometry and trigonometry",
+  "subtopic": "Volume of solids",
+  "difficulty": "EASY",
+  "qType": "SHORT",
+  "maxMarks": 3,
+  "title": "Volume of solids: A cylinder has base radius 2 cm and height 25 cm. Calculate its volume",
+  "text": "A cylinder has base radius 2 cm and height 25 cm. Calculate its volume to 3 s.f. [3]",
+  "answer": "314 cm³",
+  "markScheme": "BP1 (1): correct formula for cylinder\nBP2 (1): π × 2² × 25\nBP3 (1): 314 cm³",
+  "commandTerms": [
+   "Calculate"
+  ],
+  "calculator": true,
+  "criteria": {
+   "A": 3
+  },
+  "criterion": "A"
+ },
+ {
+  "id": "STD-948",
+  "subject": "Standard Mathematics",
+  "topic": "Geometry and trigonometry",
+  "subtopic": "Volume of solids",
+  "difficulty": "EASY",
+  "qType": "SHORT",
+  "maxMarks": 3,
+  "title": "Volume of solids: A cone has base radius 11 cm and height 9 cm. Calculate its volume to ",
+  "text": "A cone has base radius 11 cm and height 9 cm. Calculate its volume to 3 s.f. [3]",
+  "answer": "1140 cm³",
+  "markScheme": "BP1 (1): correct formula for cone\nBP2 (1): ⅓ × π × 11² × 9\nBP3 (1): 1140 cm³",
+  "commandTerms": [
+   "Calculate"
+  ],
+  "calculator": true,
+  "criteria": {
+   "A": 3
+  },
+  "criterion": "A"
+ },
+ {
+  "id": "STD-949",
+  "subject": "Standard Mathematics",
+  "topic": "Geometry and trigonometry",
+  "subtopic": "Volume of solids",
+  "difficulty": "EASY",
+  "qType": "SHORT",
+  "maxMarks": 3,
+  "title": "Volume of solids: A sphere has radius 9 cm. Calculate its volume to 3 s.f.",
+  "text": "A sphere has radius 9 cm. Calculate its volume to 3 s.f. [3]",
+  "answer": "3050 cm³",
+  "markScheme": "BP1 (1): correct formula for sphere\nBP2 (1): 4/3 × π × 9³\nBP3 (1): 3050 cm³",
+  "commandTerms": [
+   "Calculate"
+  ],
+  "calculator": true,
+  "criteria": {
+   "A": 3
+  },
+  "criterion": "A"
+ }
+]

@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Atlas · Teacher concept</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter+Tight:wght@300;400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/atlas-ui.css">
+<link rel="stylesheet" href="assets/atlas-lux.css">
+<script>
+window.ATLAS = {
+  portal: "teacher", label: "Teacher", home: "dashboard", user: { init: "MR" },
+  nav: [
+    { label: "Today", page: "dashboard" },
+    { label: "Classrooms", page: "classrooms" },
+    { label: "Library", page: "library" },
+    { label: "Coursework", page: "coursework" },
+    { label: "Insight", items: [
+      { label: "Mock results", page: "results", icon: "file", d: "eAssessment simulator" },
+      { label: "Analytics", page: "analytics", icon: "chart", d: "Class performance" } ] }
+  ],
+  tabs: [
+    { label: "Today", page: "dashboard", icon: "home" }, { label: "Classes", page: "classrooms", icon: "users" },
+    { label: "Library", page: "library", icon: "book" }, { label: "Work", page: "coursework", icon: "file" }, { label: "Insight", page: "analytics", icon: "chart" }
+  ]
+};
+</script>
+</head>
+<body>
+<main class="app"><div class="wrap">
+
+<section class="page" data-page="dashboard" data-title="Today">
+  <div class="head"><div><span class="mono">Friday 30 October</span><h1 class="words">Morning, <em>Ms Rahman.</em></h1><p>Three classes today. Eleven pieces of coursework are waiting for feedback.</p></div><button class="btn grad" data-open="newclass">+ New classroom</button></div>
+  <div class="bento">
+    <div class="card fill-blue s4 rv" style="min-height:230px;display:flex;flex-direction:column;justify-content:space-between"><span class="eyebrow">Students this week</span><div><div class="big-num" data-count="94">0</div><span class="mono">Active across 4 classes</span></div></div>
+    <div class="card s4 rv"><span class="eyebrow">Class average</span><div class="row" style="margin-top:14px;gap:20px"><div class="ring-wrap" style="--s:120px" data-ring="71"><div class="ring"></div><b>0%</b></div><div><span class="delta up num">▲ 4.2 pts</span><p class="tiny" style="margin-top:6px">since last month</p></div></div></div>
+    <div class="card fill-orange s4 rv" style="min-height:230px;display:flex;flex-direction:column;justify-content:space-between"><span class="eyebrow">Needs feedback</span><div><div class="big-num" data-count="11">0</div><span class="mono">Coursework drafts</span></div></div>
+    <div class="card s7 rv"><div class="row" style="justify-content:space-between"><span class="eyebrow">Submissions, last 14 days</span><span class="badge b">All classes</span></div><div class="bars" style="margin-top:20px" data-bars="6,9,4,12,14,8,5,11,16,13,9,18,21,15" data-hot="12" data-h="150"></div></div>
+    <div class="card s5 rv"><span class="eyebrow">Today's schedule</span><ul class="list" style="margin-top:8px"><li><span class="mono" style="width:56px">08:30</span><div class="grow"><div class="t">Chemistry · 5A</div><div class="s">Room 204</div></div><span class="dot-live"></span></li><li><span class="mono" style="width:56px">10:40</span><div class="grow"><div class="t">Physics · 5B</div><div class="s">Lab 2</div></div></li><li><span class="mono" style="width:56px">13:15</span><div class="grow"><div class="t">Chemistry · 4C</div><div class="s">Room 204</div></div></li></ul></div>
+  </div>
+  <div class="modal" id="newclass"><div class="box"><div class="row" style="justify-content:space-between"><h3>New classroom</h3><button class="ibtn" data-close>✕</button></div><form class="stack" style="margin-top:18px" onsubmit="event.preventDefault()"><label class="field"><span>Name</span><input class="in" placeholder="Chemistry 5A"></label><div class="grid g2"><label class="field"><span>Subject</span><select class="selx"><option>Chemistry</option><option>Physics</option><option>Mathematics</option></select></label><label class="field"><span>Year</span><select class="selx"><option>MYP 5</option><option>MYP 4</option></select></label></div><button class="btn grad" data-close data-toast="Classroom created · join code ATL-5A7K">Create classroom</button></form></div></div>
+</section>
+
+<section class="page" data-page="classrooms" data-title="Classrooms">
+  <div class="head"><div><span class="eyebrow">Teach</span><h1>Class<em>rooms.</em></h1></div><button class="btn grad" data-open="newclass">+ New classroom</button></div>
+  <div class="grid g3">
+    <a href="#/classroom" class="card lift rv"><span class="badge b">Chemistry · MYP 5</span><h3 class="display" style="font-size:2.6rem;margin:14px 0 4px">5A</h3><span class="tiny">28 students · join code ATL-5A7K</span><div class="row" style="margin-top:18px;justify-content:space-between"><span class="tiny">Average</span><span class="num">74%</span></div><div class="progress" data-prog="74"><i></i></div></a>
+    <a href="#/classroom" class="card lift rv"><span class="badge p">Physics · MYP 5</span><h3 class="display" style="font-size:2.6rem;margin:14px 0 4px">5B</h3><span class="tiny">24 students · join code ATL-5B2M</span><div class="row" style="margin-top:18px;justify-content:space-between"><span class="tiny">Average</span><span class="num">68%</span></div><div class="progress o" data-prog="68"><i></i></div></a>
+    <a href="#/classroom" class="card lift rv"><span class="badge b">Chemistry · MYP 4</span><h3 class="display" style="font-size:2.6rem;margin:14px 0 4px">4C</h3><span class="tiny">22 students · join code ATL-4C9X</span><div class="row" style="margin-top:18px;justify-content:space-between"><span class="tiny">Average</span><span class="num">71%</span></div><div class="progress" data-prog="71"><i></i></div></a>
+  </div>
+</section>
+
+<section class="page" data-page="classroom" data-also="classrooms" data-title="Chemistry 5A">
+  <div class="head"><div><a class="mono" href="#/classrooms">← Classrooms</a><h1 style="margin-top:14px">Chemistry <em>5A</em></h1><p>28 students · Room 204 · Join code <b class="num">ATL-5A7K</b></p></div><button class="btn ghost" data-copy data-toast="Join code copied">Copy code</button></div>
+  <div class="seg" data-group="cls" style="margin-bottom:22px"><button class="on" data-tab="students">Students</button><button data-tab="assign">Assignments</button><button data-tab="grade">Gradebook</button><button data-tab="attend">Attendance</button><button data-tab="sched">Schedule</button></div>
+  <div class="sub-tab on" data-group="cls" data-tab="students"><div class="search" style="margin-bottom:14px;max-width:340px"><svg viewBox="0 0 24 24"><path d="M11 18a7 7 0 1 0 0-14 7 7 0 0 0 0 14zM21 21l-5-5"/></svg><input class="in" placeholder="Search students" data-filter="stu"></div>
+    <div class="tbl-wrap" id="stu"><table class="tbl"><thead><tr><th>Student</th><th>Average</th><th>Streak</th><th>Last active</th></tr></thead><tbody>
+      <tr data-row><td><div class="who"><span class="avatar">AT</span><div><b>Affan Tariq</b><small>affan@school.edu</small></div></div></td><td class="num">82%</td><td class="num">12 days</td><td class="muted">Today</td></tr>
+      <tr data-row><td><div class="who"><span class="avatar">FA</span><div><b>Fabiha Aman</b><small>fabiha@school.edu</small></div></div></td><td class="num">91%</td><td class="num">19 days</td><td class="muted">Today</td></tr>
+      <tr data-row><td><div class="who"><span class="avatar">NS</span><div><b>Noor Sadiq</b><small>noor@school.edu</small></div></div></td><td class="num">64%</td><td class="num">3 days</td><td class="muted">Yesterday</td></tr>
+      <tr data-row><td><div class="who"><span class="avatar">JK</span><div><b>Jun Kim</b><small>jun@school.edu</small></div></div></td><td class="num">58%</td><td class="num">0 days</td><td class="muted">6 days ago</td></tr>
+    </tbody></table></div></div>
+  <div class="sub-tab" data-group="cls" data-tab="assign"><div class="row" style="justify-content:space-between;margin-bottom:14px"><span class="eyebrow">Assignments</span><button class="btn grad sm" data-open="newassign">+ Assign</button></div><div class="card"><ul class="list"><li><div class="grow"><div class="t">Atomic structure worksheet</div><div class="s">Practice · due Friday · 24/28 submitted</div></div><span class="badge o">Due soon</span></li><li><div class="grow"><div class="t">Lab report draft</div><div class="s">Coursework · due 6 Nov · 9/28</div></div><span class="badge">Open</span></li></ul></div>
+    <div class="modal" id="newassign"><div class="box"><div class="row" style="justify-content:space-between"><h3>New assignment</h3><button class="ibtn" data-close>✕</button></div><form class="stack" style="margin-top:18px" onsubmit="event.preventDefault()"><label class="field"><span>Title</span><input class="in"></label><label class="field"><span>Type</span><select class="selx"><option>Practice</option><option>Coursework</option><option>Quiz</option></select></label><label class="field"><span>Due</span><input class="in" type="date"></label><button class="btn grad" data-close data-toast="Assigned to 28 students">Assign</button></form></div></div></div>
+  <div class="sub-tab" data-group="cls" data-tab="grade"><div class="tbl-wrap"><table class="tbl"><thead><tr><th>Student</th><th>Worksheet</th><th>Lab draft</th><th>Quiz 3</th><th>Overall</th></tr></thead><tbody><tr><td>Affan Tariq</td><td class="num">18/20</td><td class="num">6/8</td><td class="num">9/10</td><td><span class="badge g">6</span></td></tr><tr><td>Fabiha Aman</td><td class="num">20/20</td><td class="num">7/8</td><td class="num">10/10</td><td><span class="badge g">7</span></td></tr><tr><td>Noor Sadiq</td><td class="num">13/20</td><td class="num">—</td><td class="num">6/10</td><td><span class="badge o">4</span></td></tr></tbody></table></div></div>
+  <div class="sub-tab" data-group="cls" data-tab="attend"><div class="card"><div class="row" style="justify-content:space-between"><span class="eyebrow">Today · 08:30</span><button class="btn grad sm" data-toast="Attendance saved">Save</button></div><ul class="list" style="margin-top:8px"><li><div class="grow">Affan Tariq</div><div class="seg"><button class="on">Present</button><button>Late</button><button>Absent</button></div></li><li><div class="grow">Fabiha Aman</div><div class="seg"><button class="on">Present</button><button>Late</button><button>Absent</button></div></li><li><div class="grow">Jun Kim</div><div class="seg"><button>Present</button><button>Late</button><button class="on">Absent</button></div></li></ul></div></div>
+  <div class="sub-tab" data-group="cls" data-tab="sched"><div class="grid g3"><div class="card tight"><span class="mono">Monday</span><h3 style="margin-top:8px">08:30 – 09:30</h3></div><div class="card tight"><span class="mono">Wednesday</span><h3 style="margin-top:8px">10:40 – 11:40</h3></div><div class="card tight"><span class="mono">Friday</span><h3 style="margin-top:8px">13:15 – 14:15</h3></div></div></div>
+</section>
+
+<section class="page" data-page="library" data-title="Content library">
+  <div class="head"><div><span class="eyebrow">Teach</span><h1>Content <em>library.</em></h1><p>Questions, lessons and decks you can assign.</p></div><label class="field" style="min-width:220px"><select class="selx"><option>Chemistry</option><option>Physics</option><option>Mathematics</option></select></label></div>
+  <div class="grid g3"><div class="card lift rv"><span class="badge b">Questions</span><h3 style="margin:12px 0 6px">399 questions</h3><p class="muted">8 topics, 3 difficulties</p></div><div class="card lift rv"><span class="badge p">Lessons</span><h3 style="margin:12px 0 6px">42 lessons</h3><p class="muted">Slides and notes</p></div><div class="card lift rv"><span class="badge o">Flashcards</span><h3 style="margin:12px 0 6px">9 decks</h3><p class="muted">382 cards</p></div></div>
+</section>
+
+<section class="page" data-page="coursework" data-title="Coursework">
+  <div class="head"><div><span class="eyebrow">Teach</span><h1><em>Coursework</em> to review.</h1></div></div>
+  <div class="tbl-wrap"><table class="tbl"><thead><tr><th>Student</th><th>Piece</th><th>Checker score</th><th>Status</th><th></th></tr></thead><tbody>
+    <tr><td>Affan Tariq</td><td>Design e-portfolio</td><td class="num">22/32</td><td><span class="badge o">Needs feedback</span></td><td><button class="btn ghost sm" data-toast="Opening draft">Review</button></td></tr>
+    <tr><td>Noor Sadiq</td><td>Lab report</td><td class="num">18/32</td><td><span class="badge o">Needs feedback</span></td><td><button class="btn ghost sm">Review</button></td></tr>
+    <tr><td>Fabiha Aman</td><td>Personal project</td><td class="num">29/32</td><td><span class="badge g">Reviewed</span></td><td><button class="btn ghost sm">Open</button></td></tr>
+  </tbody></table></div>
+</section>
+
+<section class="page" data-page="results" data-title="Mock results">
+  <div class="head"><div><span class="eyebrow">Insight</span><h1>Mock <em>results.</em></h1></div></div>
+  <div class="bento"><div class="card s7 rv"><span class="eyebrow">Grade distribution</span><div class="bars" style="margin-top:20px" data-bars="1,3,6,9,7,4,2" data-hot="4" data-h="170"></div><div class="axis"><span>1</span><span>2</span><span>3</span><span>4</span><span>5</span><span>6</span><span>7</span></div></div><div class="card fill-pink s5 rv" style="min-height:260px;display:flex;flex-direction:column;justify-content:space-between"><span class="eyebrow">Median grade</span><div class="big-num">5</div></div></div>
+</section>
+
+<section class="page" data-page="analytics" data-title="Analytics">
+  <div class="head"><div><span class="eyebrow">Insight</span><h1>Class <em>analytics.</em></h1></div><div class="seg" data-group="an"><button class="on" data-tab="a">30 days</button><button data-tab="b">Term</button></div></div>
+  <div class="bento"><div class="card s8 rv"><span class="eyebrow">Average score by topic</span><ul class="list" style="margin-top:10px"><li><div class="grow">Atomic structure</div><div style="width:50%"><div class="progress" data-prog="82"><i></i></div></div><span class="num">82%</span></li><li><div class="grow">Bonding</div><div style="width:50%"><div class="progress o" data-prog="49"><i></i></div></div><span class="num">49%</span></li><li><div class="grow">Reactions</div><div style="width:50%"><div class="progress" data-prog="66"><i></i></div></div><span class="num">66%</span></li></ul></div><div class="card s4 rv"><span class="eyebrow">Engagement</span><div data-spark="20,28,26,38,34,52,48,66" style="margin-top:16px"></div><div class="big-num" style="margin-top:12px" data-count="66" data-suf="%">0</div><span class="mono">Weekly active</span></div></div>
+</section>
+
+</div></main>
+<script src="assets/atlas-ui.js"></script>
+<script src="assets/atlas-lux.js"></script>
+</body>
+</html>

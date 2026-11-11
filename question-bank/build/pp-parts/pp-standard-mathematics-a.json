@@ -1,0 +1,1049 @@
+[
+ {
+  "id": "STD-PP-001",
+  "subject": "Standard Mathematics",
+  "topic": "Algebra",
+  "subtopic": "A-SET",
+  "difficulty": "EASY",
+  "qType": "STRUCTURED",
+  "maxMarks": 7,
+  "title": "Algebra: A supermarket prints a shelf-life rule on each delivery of fresh pasta",
+  "text": "A supermarket prints a shelf-life rule on each delivery of fresh pasta. The pasta must be sold at least 3 days after delivery but less than 8 days after delivery. Let d be the number of days after delivery. The store manager also reorders stock using the rule 3s − 4 < 20, where s is the number of crates left on the shelf.\n\n(a) Select the inequality that describes the days d on which the pasta may be sold. A: 3 < d < 8   B: 3 ≤ d < 8   C: 3 ≤ d ≤ 8   D: 3 < d ≤ 8 [1]\n(b) Select all the whole numbers of days that satisfy your inequality in part (a): A: 2   B: 3   C: 5   D: 8. Justify your choice. [2]\n(c) Frozen peas have a shelf-life of more than 90 days but at most 120 days. Write down an inequality for the shelf-life d of frozen peas. [2]\n(d) Solve the inequality 3s − 4 < 20 to find when the manager reorders. [2]",
+  "answer": "(a) B\n(b) B (3) and C (5)\n(c) 90 < d ≤ 120\n(d) s < 8",
+  "markScheme": "(a) BP1 (1): B selected\n(b) BP1 (1): B and C selected\nBP2 (1): Justification: 3 is allowed because of ≤; 2 is below 3; 8 is not allowed because d must be less than 8\n(c) BP1 (1): 90 < d\nBP2 (1): d ≤ 120, or 90 < d ≤ 120\n(d) BP1 (1): 3s < 24\nBP2 (1): s < 8",
+  "commandTerms": [
+   "Justify",
+   "Select",
+   "Solve",
+   "Write down"
+  ],
+  "criterion": "A",
+  "criteria": {
+   "A": 5,
+   "C": 2
+  },
+  "calculator": false,
+  "format": "A-SET",
+  "tags": [
+   "pp",
+   "A-SET"
+  ]
+ },
+ {
+  "id": "STD-PP-002",
+  "subject": "Standard Mathematics",
+  "topic": "Number",
+  "subtopic": "A-SET",
+  "difficulty": "MEDIUM",
+  "qType": "STRUCTURED",
+  "maxMarks": 7,
+  "title": "Number: A bakery's production planner records quantities using indices. In one",
+  "text": "A bakery's production planner records quantities using indices. In one tray an oven batch holds 2⁵ rolls. The planner also records the mass of yeast per roll as 0.00036 kg, and the bakery sells 4.8 × 10³ rolls per week to each of 2.5 × 10² shops.\n\n(a) Write 2⁵ × 2³ as a single power of 2. [1]\n(b) Select the expression equal to (3x²)³. A: 3x⁵   B: 9x⁶   C: 27x⁶   D: 27x⁵. Justify your choice. [2]\n(c) Evaluate 2⁻³, giving your answer as a fraction. [1]\n(d) Write 0.00036 in standard form. [1]\n(e) Calculate (4.8 × 10³) × (2.5 × 10²). Give your answer in standard form. [2]",
+  "answer": "(a) 2⁸\n(b) C: 27x⁶\n(c) 1/8\n(d) 3.6 × 10⁻⁴\n(e) 1.2 × 10⁶",
+  "markScheme": "(a) BP1 (1): 2⁸\n(b) BP1 (1): C selected\nBP2 (1): 3³ = 27 and (x²)³ = x⁶ because powers are multiplied\n(c) BP1 (1): 1/8 (1) accept 0.125\n(d) BP1 (1): 3.6 × 10⁻⁴\n(e) BP1 (1): 4.8 × 2.5 = 12 and 10³ × 10² = 10⁵\nBP2 (1): 1.2 × 10⁶",
+  "commandTerms": [
+   "Calculate",
+   "Evaluate",
+   "Justify",
+   "Select",
+   "Write down"
+  ],
+  "criterion": "A",
+  "criteria": {
+   "A": 7
+  },
+  "calculator": false,
+  "format": "A-SET",
+  "tags": [
+   "pp",
+   "A-SET"
+  ]
+ },
+ {
+  "id": "STD-PP-003",
+  "subject": "Standard Mathematics",
+  "topic": "Number",
+  "subtopic": "A-SET",
+  "difficulty": "HARD",
+  "qType": "STRUCTURED",
+  "maxMarks": 8,
+  "title": "Number: A youth club saves $2400 for a trip. Account A pays 4% simple interest",
+  "text": "A youth club saves $2400 for a trip. Account A pays 4% simple interest per year. Account B pays 3.5% compound interest per year, added at the end of each year. The club will leave the money untouched.\n\n(a) Calculate the interest earned in Account A after 3 years. [2]\n(b) Show that the amount in Account B after 2 years is $2570.94, correct to the nearest cent. [2]\n(c) Hence, or otherwise, calculate the total interest earned in Account B after 4 years. [2]\n(d) Select the account that has more money after 4 years. A: Account A   B: Account B   C: both the same. Justify your answer. [2]",
+  "answer": "(a) $288.00\n(b) 2570.94\n(c) $354.06\n(d) Account A",
+  "markScheme": "(a) BP1 (1): 2400 × 0.04 × 3\nBP2 (1): $288.00\n(b) BP1 (1): 2400 × 1.035²\nBP2 (1): 2570.9400 = $2570.94\n(c) BP1 (1): 2400 × 1.035⁴ = 2754.06\nBP2 (1): Interest = $354.06 (1) accept 354\n(d) BP1 (1): A selected (1) (ECF from part (c))\nBP2 (1): Account A total = $2784.00 which is more than Account B $2754.06",
+  "commandTerms": [
+   "Calculate",
+   "Hence",
+   "Justify",
+   "Select",
+   "Show that"
+  ],
+  "criterion": "A",
+  "criteria": {
+   "A": 4,
+   "C": 4
+  },
+  "calculator": false,
+  "format": "A-SET",
+  "tags": [
+   "pp",
+   "A-SET"
+  ]
+ },
+ {
+  "id": "STD-PP-004",
+  "subject": "Standard Mathematics",
+  "topic": "Number",
+  "subtopic": "A-SET",
+  "difficulty": "EASY",
+  "qType": "STRUCTURED",
+  "maxMarks": 8,
+  "title": "Number: A hiking club has 48 members. The ratio of adults to children is 5 : 3",
+  "text": "A hiking club has 48 members. The ratio of adults to children is 5 : 3. The club plans a trail. On the trail map, which has a scale of 1 : 25 000, the route measures 8.4 cm. The group walks the route in 45 minutes.\n\n(a) Calculate the number of adults and the number of children in the club. [2]\n(b) Calculate the real length of the route in kilometres. [2]\n(c) Calculate the average speed of the group in km/h. [2]\n(d) At the same speed, how long will a 7 km route take? Give your answer in hours and minutes. [2]",
+  "answer": "(a) 30 adults, 18 children\n(b) 2.1 km\n(c) 2.8 km/h\n(d) 2 h 30 min",
+  "markScheme": "(a) BP1 (1): 48 ÷ 8 = 6\nBP2 (1): Adults 30 and children 18\n(b) BP1 (1): 8.4 × 25 000 = 210 000 cm\nBP2 (1): 2.1 km\n(c) BP1 (1): 2.1 ÷ 0.75\nBP2 (1): 2.8 km/h\n(d) BP1 (1): 7 ÷ 2.8 = 2.5\nBP2 (1): 2 hours 30 minutes",
+  "commandTerms": [
+   "Calculate"
+  ],
+  "criterion": "A",
+  "criteria": {
+   "A": 8
+  },
+  "calculator": false,
+  "format": "A-SET",
+  "tags": [
+   "pp",
+   "A-SET"
+  ]
+ },
+ {
+  "id": "STD-PP-005",
+  "subject": "Standard Mathematics",
+  "topic": "Number",
+  "subtopic": "A-SET",
+  "difficulty": "EASY",
+  "qType": "STRUCTURED",
+  "maxMarks": 8,
+  "title": "Number: An electronics shop is having a sale. A phone case normally costs $240",
+  "text": "An electronics shop is having a sale. A phone case normally costs $240 but its price rises by 12% in the new season. A pair of headphones is reduced by 15% in the sale to $63.75. A shopkeeper buys a charger for $40 and sells it for $52. A poster says: 'Take 20% off, then another 20% off at the till: 40% off in total!'\n\n(a) Calculate the new price of the phone case after the 12% increase. [2]\n(b) Calculate the original price of the headphones before the 15% reduction. [2]\n(c) Calculate the shopkeeper's percentage profit on the charger. [2]\n(d) Select whether the poster is correct. A: correct, the discount is 40%   B: not correct, the discount is less than 40%   C: not correct, the discount is more than 40%. Justify your answer. [2]",
+  "answer": "(a) $268.80\n(b) $75\n(c) 30%\n(d) B, 36%",
+  "markScheme": "(a) BP1 (1): 240 × 1.12\nBP2 (1): $268.80\n(b) BP1 (1): 63.75 ÷ 0.85\nBP2 (1): $75\n(c) BP1 (1): (52 − 40) ÷ 40\nBP2 (1): 30%\n(d) BP1 (1): B selected\nBP2 (1): 0.8 × 0.8 = 0.64 so the total discount is 36%",
+  "commandTerms": [
+   "Calculate",
+   "Justify",
+   "Select"
+  ],
+  "criterion": "A",
+  "criteria": {
+   "A": 6,
+   "C": 2
+  },
+  "calculator": false,
+  "format": "A-SET",
+  "tags": [
+   "pp",
+   "A-SET"
+  ]
+ },
+ {
+  "id": "STD-PP-006",
+  "subject": "Standard Mathematics",
+  "topic": "Number",
+  "subtopic": "A-SET",
+  "difficulty": "EASY",
+  "qType": "STRUCTURED",
+  "maxMarks": 7,
+  "title": "Number: A town council reports that 24 862 people attended its music festival.",
+  "text": "A town council reports that 24 862 people attended its music festival. There were 18 food stalls, and each stall paid the council a fee of $215.60. The council wants quick estimates for a news release.\n\n(a) Write 24 862 correct to 2 significant figures. [1]\n(b) The attendance is rounded to 24 900 to the nearest hundred. Write down the lower and upper bounds of the actual attendance. [2]\n(c) Estimate the total fees from the stalls by rounding each number to 1 significant figure. [2]\n(d) Calculate the exact total fees from the stalls. [1]\n(e) Comment on whether your estimate in part (c) is an overestimate or an underestimate, giving a reason. [1]",
+  "answer": "(a) 25 000\n(b) 24 850 ≤ n < 24 950\n(c) $4000\n(d) $3880.80\n(e) Overestimate",
+  "markScheme": "(a) BP1 (1): 25 000\n(b) BP1 (1): Lower bound 24 850\nBP2 (1): Upper bound 24 950\n(c) BP1 (1): 20 × 200\nBP2 (1): $4000\n(d) BP1 (1): $3880.80\n(e) BP1 (1): Overestimate because both 18 and 215.60 were rounded up",
+  "commandTerms": [
+   "Calculate",
+   "Comment",
+   "Estimate",
+   "State",
+   "Write down"
+  ],
+  "criterion": "A",
+  "criteria": {
+   "A": 6,
+   "C": 1
+  },
+  "calculator": false,
+  "format": "A-SET",
+  "tags": [
+   "pp",
+   "A-SET"
+  ]
+ },
+ {
+  "id": "STD-PP-007",
+  "subject": "Standard Mathematics",
+  "topic": "Number",
+  "subtopic": "A-SET",
+  "difficulty": "EASY",
+  "qType": "STRUCTURED",
+  "maxMarks": 8,
+  "title": "Number: Two lighthouses guard a harbour. Lighthouse P flashes every 12 seconds",
+  "text": "Two lighthouses guard a harbour. Lighthouse P flashes every 12 seconds and lighthouse Q flashes every 18 seconds. At 9:00 pm both flash at the same moment. The harbour authority adds a third lighthouse R that flashes every 8 seconds.\n\n(a) Write 12 and 18 as products of prime factors. [2]\n(b) Determine the lowest common multiple of 12 and 18. [2]\n(c) Calculate how many more times P and Q flash together in the next 10 minutes after 9:00 pm. [2]\n(d) After how many seconds do all three lighthouses P, Q and R first flash together again? [2]",
+  "answer": "(a) 12 = 2² × 3; 18 = 2 × 3²\n(b) 36\n(c) 16\n(d) 72 seconds",
+  "markScheme": "(a) BP1 (1): 12 = 2² × 3\nBP2 (1): 18 = 2 × 3²\n(b) BP1 (1): Uses 2² × 3²\nBP2 (1): 36\n(c) BP1 (1): 600 ÷ 36 = 16.67\nBP2 (1): 16 times\n(d) BP1 (1): LCM of 12, 18 and 8 uses 2³ × 3²\nBP2 (1): 72 seconds",
+  "commandTerms": [
+   "Calculate",
+   "Determine",
+   "Write down"
+  ],
+  "criterion": "A",
+  "criteria": {
+   "A": 8
+  },
+  "calculator": false,
+  "format": "A-SET",
+  "tags": [
+   "pp",
+   "A-SET"
+  ]
+ },
+ {
+  "id": "STD-PP-008",
+  "subject": "Standard Mathematics",
+  "topic": "Algebra",
+  "subtopic": "A-SET",
+  "difficulty": "MEDIUM",
+  "qType": "STRUCTURED",
+  "maxMarks": 8,
+  "title": "Algebra: At a market stall, Mia buys 3 kg of apples and 2 kg of oranges for $9.",
+  "text": "At a market stall, Mia buys 3 kg of apples and 2 kg of oranges for $9.10. Noor buys 2 kg of apples and 5 kg of oranges for $16.15. Let a be the price of 1 kg of apples and o the price of 1 kg of oranges, in dollars.\n\n(a) Write down two equations in a and o to represent the two purchases. [2]\n(b) Show that 11o = 30.25. [2]\n(c) Hence find the price per kilogram of oranges and of apples. [3]\n(d) Calculate the cost of 4 kg of apples and 3 kg of oranges. [1]",
+  "answer": "(a) 3a + 2o = 9.10; 2a + 5o = 16.15\n(b) 11o = 30.25\n(c) oranges $2.75, apples $1.20\n(d) $13.05",
+  "markScheme": "(a) BP1 (1): 3a + 2o = 9.10\nBP2 (1): 2a + 5o = 16.15\n(b) BP1 (1): Multiply first by 2 and second by 3: 6a + 4o = 18.20 and 6a + 15o = 48.45\nBP2 (1): Subtract: 11o = 30.25\n(c) BP1 (1): o = 2.75\nBP2 (1): Substitute: 3a + 5.50 = 9.10\nBP3 (1): a = 1.20\n(d) BP1 (1): $13.05",
+  "commandTerms": [
+   "Calculate",
+   "Hence",
+   "Show that",
+   "Write down"
+  ],
+  "criterion": "A",
+  "criteria": {
+   "A": 6,
+   "C": 2
+  },
+  "calculator": false,
+  "format": "A-SET",
+  "tags": [
+   "pp",
+   "A-SET"
+  ]
+ },
+ {
+  "id": "STD-PP-009",
+  "subject": "Standard Mathematics",
+  "topic": "Algebra",
+  "subtopic": "A-SET",
+  "difficulty": "EASY",
+  "qType": "STRUCTURED",
+  "maxMarks": 9,
+  "title": "Algebra: A ride-share app in a city charges C dollars for a journey of d kilome",
+  "text": "A ride-share app in a city charges C dollars for a journey of d kilometres using the formula C = 3.5 + 1.2d. A rival app charges C = 2 + 1.5d.\n\n(a) Calculate the cost of an 8 km journey on the first app. [1]\n(b) A journey on the first app costs $25.70. Calculate the distance travelled. [2]\n(c) Rearrange C = 3.5 + 1.2d to make d the subject. [2]\n(d) Find the distance for which the two apps charge the same amount. [2]\n(e) Select the app that is cheaper for a 12 km journey. A: first app   B: rival app   C: same price. Justify your choice. [2]",
+  "answer": "(a) $13.10\n(b) 18.5 km\n(c) d = (C − 3.5)/1.2\n(d) 5 km\n(e) First app",
+  "markScheme": "(a) BP1 (1): $13.10\n(b) BP1 (1): 25.7 − 3.5 = 22.2\nBP2 (1): 22.2 ÷ 1.2 = 18.5 km\n(c) BP1 (1): C − 3.5 = 1.2d\nBP2 (1): d = (C − 3.5) ÷ 1.2\n(d) BP1 (1): 3.5 + 1.2d = 2 + 1.5d, so 0.3d = 1.5\nBP2 (1): d = 5 km\n(e) BP1 (1): A selected\nBP2 (1): First app $17.90, rival app $20.00",
+  "commandTerms": [
+   "Calculate",
+   "Find",
+   "Justify",
+   "Rearrange",
+   "Select"
+  ],
+  "criterion": "A",
+  "criteria": {
+   "A": 7,
+   "C": 2
+  },
+  "calculator": false,
+  "format": "A-SET",
+  "tags": [
+   "pp",
+   "A-SET"
+  ]
+ },
+ {
+  "id": "STD-PP-010",
+  "subject": "Standard Mathematics",
+  "topic": "Algebra",
+  "subtopic": "A-SET",
+  "difficulty": "HARD",
+  "qType": "STRUCTURED",
+  "maxMarks": 10,
+  "title": "Algebra: At a fireworks show, a rocket is fired from the ground. Its height h m",
+  "text": "At a fireworks show, a rocket is fired from the ground. Its height h metres after t seconds is modelled by h = −5t² + 20t. Table: t | 0 | 1 | 2 | 3 | 4 and h | 0 | __ | __ | __ | 0.\n\n(a) Write down the missing values of h for t = 1, 2 and 3. [2]\n(b) Factorise −5t² + 20t completely. [2]\n(c) Hence write down the times when the rocket is at ground level. [1]\n(d) State the maximum height of the rocket and the time it occurs, giving a reason using symmetry. [2]\n(e) Calculate how long the rocket is higher than 10 m. Give your answer to 2 decimal places. [3]",
+  "answer": "(a) 15, 20, 15\n(b) −5t(t − 4)\n(c) t = 0, t = 4\n(d) 20 m at t = 2 s\n(e) 2.83 s",
+  "markScheme": "(a) BP1 (1): h(1) = 15 and h(3) = 15\nBP2 (1): h(2) = 20\n(b) BP1 (1): Common factor 5t or −5t\nBP2 (1): −5t(t − 4)\n(c) BP1 (1): t = 0 and t = 4\n(d) BP1 (1): Maximum at t = 2 halfway between 0 and 4\nBP2 (1): 20 m\n(e) BP1 (1): −5t² + 20t = 10 so t² − 4t + 2 = 0\nBP2 (1): t = 2 ± √2, so t = 0.59 and t = 3.41\nBP3 (1): Time = 2√2 = 2.83 s",
+  "commandTerms": [
+   "Calculate",
+   "Factorise",
+   "Hence",
+   "State",
+   "Write down"
+  ],
+  "criterion": "A",
+  "criteria": {
+   "A": 8,
+   "C": 2
+  },
+  "calculator": false,
+  "format": "A-SET",
+  "tags": [
+   "pp",
+   "A-SET"
+  ]
+ },
+ {
+  "id": "STD-PP-011",
+  "subject": "Standard Mathematics",
+  "topic": "Algebra",
+  "subtopic": "A-SET",
+  "difficulty": "MEDIUM",
+  "qType": "STRUCTURED",
+  "maxMarks": 9,
+  "title": "Algebra: A school is building a rectangular vegetable garden. The length is (x ",
+  "text": "A school is building a rectangular vegetable garden. The length is (x + 5) metres and the width is (x + 2) metres, where x is a positive number. The area of the garden is 88 m².\n\n(a) Expand and simplify (x + 5)(x + 2). [2]\n(b) Show that x² + 7x − 78 = 0. [2]\n(c) Hence find the value of x. [3]\n(d) Fencing is placed around the garden. Calculate the length of fencing needed. [2]",
+  "answer": "(a) x² + 7x + 10\n(b) x² + 7x − 78 = 0\n(c) x = 6\n(d) 38 m",
+  "markScheme": "(a) BP1 (1): x² + 2x + 5x + 10\nBP2 (1): x² + 7x + 10\n(b) BP1 (1): x² + 7x + 10 = 88\nBP2 (1): Subtract 88 to get x² + 7x − 78 = 0\n(c) BP1 (1): (x + 13)(x − 6) = 0\nBP2 (1): x = −13 or x = 6\nBP3 (1): Reject −13 because lengths are positive, x = 6\n(d) BP1 (1): Length 11 m and width 8 m\nBP2 (1): Perimeter = 38 m",
+  "commandTerms": [
+   "Calculate",
+   "Expand",
+   "Hence",
+   "Show that"
+  ],
+  "criterion": "A",
+  "criteria": {
+   "A": 7,
+   "C": 2
+  },
+  "calculator": false,
+  "format": "A-SET",
+  "tags": [
+   "pp",
+   "A-SET"
+  ]
+ },
+ {
+  "id": "STD-PP-012",
+  "subject": "Standard Mathematics",
+  "topic": "Algebra",
+  "subtopic": "A-SET",
+  "difficulty": "MEDIUM",
+  "qType": "STRUCTURED",
+  "maxMarks": 9,
+  "title": "Algebra: An open-air amphitheatre has rows of seats. Row 1 has 14 seats and eve",
+  "text": "An open-air amphitheatre has rows of seats. Row 1 has 14 seats and every row has 3 more seats than the row in front. Table: row number | 1 | 2 | 3 | 4 | 5 and seats | 14 | 17 | __ | __ | 26.\n\n(a) Write down the missing numbers of seats in rows 3 and 4. [2]\n(b) Find an expression for the number of seats in row n. [2]\n(c) Determine which row has 62 seats. [2]\n(d) Calculate the total number of seats in the first 20 rows. [3]",
+  "answer": "(a) 20 and 23\n(b) 3n + 11\n(c) Row 17\n(d) 850",
+  "markScheme": "(a) BP1 (1): 20\nBP2 (1): 23\n(b) BP1 (1): Common difference 3\nBP2 (1): 3n + 11\n(c) BP1 (1): 3n + 11 = 62\nBP2 (1): n = 17\n(d) BP1 (1): Row 20 has 71 seats\nBP2 (1): 20/2 × (14 + 71)\nBP3 (1): 850",
+  "commandTerms": [
+   "Calculate",
+   "Determine",
+   "Find",
+   "Write down"
+  ],
+  "criterion": "A",
+  "criteria": {
+   "A": 9
+  },
+  "calculator": false,
+  "format": "A-SET",
+  "tags": [
+   "pp",
+   "A-SET"
+  ]
+ },
+ {
+  "id": "STD-PP-013",
+  "subject": "Standard Mathematics",
+  "topic": "Algebra",
+  "subtopic": "A-SET",
+  "difficulty": "HARD",
+  "qType": "STRUCTURED",
+  "maxMarks": 9,
+  "title": "Algebra: A delivery company buys a van for $25 000. The van loses 20% of its va",
+  "text": "A delivery company buys a van for $25 000. The van loses 20% of its value each year, so its value after 1 year is 80% of its value at the start of that year.\n\n(a) Calculate the value of the van after 1 year and after 2 years. [2]\n(b) State the common ratio of the sequence of values. [1]\n(c) Write down a formula for the value V of the van after n years. [2]\n(d) Calculate the value of the van after 5 years. [2]\n(e) Determine the first year in which the value of the van falls below $10 000. Justify your answer with values. [2]",
+  "answer": "(a) $20 000 and $16 000\n(b) 0.8\n(c) V = 25 000 × 0.8ⁿ\n(d) $8192\n(e) Year 5",
+  "markScheme": "(a) BP1 (1): $20 000\nBP2 (1): $16 000\n(b) BP1 (1): 0.8\n(c) BP1 (1): V = 25 000 × 0.8ⁿ\nBP2 (1): Correct form with ratio and first term\n(d) BP1 (1): 25 000 × 0.8⁵\nBP2 (1): $8192\n(e) BP1 (1): After 4 years $10240 is above 10 000\nBP2 (1): After 5 years $8192 is below 10 000, so year 5",
+  "commandTerms": [
+   "Calculate",
+   "Determine",
+   "Justify",
+   "State",
+   "Write down"
+  ],
+  "criterion": "A",
+  "criteria": {
+   "A": 7,
+   "C": 2
+  },
+  "calculator": false,
+  "format": "A-SET",
+  "tags": [
+   "pp",
+   "A-SET"
+  ]
+ },
+ {
+  "id": "STD-PP-014",
+  "subject": "Standard Mathematics",
+  "topic": "Algebra",
+  "subtopic": "A-SET",
+  "difficulty": "MEDIUM",
+  "qType": "STRUCTURED",
+  "maxMarks": 8,
+  "title": "Algebra: A greenhouse thermostat displays temperatures in degrees Fahrenheit (F",
+  "text": "A greenhouse thermostat displays temperatures in degrees Fahrenheit (F) but the gardener thinks in degrees Celsius (C). The conversion formula is F = 9C/5 + 32. Tomato plants grow best when the temperature is between 18°C and 26°C inclusive.\n\n(a) Calculate the Fahrenheit reading when the temperature is 35°C. [1]\n(b) Rearrange the formula to make C the subject. [2]\n(c) Show that there is a temperature at which the Celsius and Fahrenheit readings are the same, and find it. [3]\n(d) Determine the range of Fahrenheit readings that suits the tomato plants. [2]",
+  "answer": "(a) 95°F\n(b) C = 5(F − 32)/9\n(c) −40\n(d) 64.4°F to 78.8°F",
+  "markScheme": "(a) BP1 (1): 95°F\n(b) BP1 (1): F − 32 = 9C/5\nBP2 (1): C = 5(F − 32)/9\n(c) BP1 (1): Set C = 9C/5 + 32\nBP2 (1): −4C/5 = 32\nBP3 (1): C = −40 so both readings are −40\n(d) BP1 (1): 18°C = 64.4°F\nBP2 (1): 26°C = 78.8°F, so 64.4 ≤ F ≤ 78.8",
+  "commandTerms": [
+   "Calculate",
+   "Determine",
+   "Rearrange",
+   "Show that"
+  ],
+  "criterion": "A",
+  "criteria": {
+   "A": 5,
+   "C": 3
+  },
+  "calculator": false,
+  "format": "A-SET",
+  "tags": [
+   "pp",
+   "A-SET"
+  ]
+ },
+ {
+  "id": "STD-PP-015",
+  "subject": "Standard Mathematics",
+  "topic": "Algebra",
+  "subtopic": "A-SET",
+  "difficulty": "MEDIUM",
+  "qType": "STRUCTURED",
+  "maxMarks": 8,
+  "title": "Algebra: A school fair committee models the cost, in dollars, of one prize bag ",
+  "text": "A school fair committee models the cost, in dollars, of one prize bag as 3(2x − 4) − 2(x − 5), where x is the number of items in the bag. A student also writes two other expressions in her planning notes: 6x² + 9x and (x² − 9) ÷ (x + 3).\n\n(a) Select the expression equivalent to 3(2x − 4) − 2(x − 5). A: 4x − 2   B: 4x − 22   C: 8x − 2   D: 4x + 2. Justify your choice. [2]\n(b) Factorise 6x² + 9x completely. [2]\n(c) Simplify (x² − 9) ÷ (x + 3). [2]\n(d) The committee wants the prize cost to be at most $30. Solve 4x − 2 ≤ 30 to find the largest possible whole number x. [2]",
+  "answer": "(a) A: 4x − 2\n(b) 3x(2x + 3)\n(c) x − 3\n(d) x = 8",
+  "markScheme": "(a) BP1 (1): A selected\nBP2 (1): 6x − 12 − 2x + 10 = 4x − 2\n(b) BP1 (1): Common factor 3x\nBP2 (1): 3x(2x + 3)\n(c) BP1 (1): (x − 3)(x + 3)\nBP2 (1): x − 3\n(d) BP1 (1): 4x ≤ 32 so x ≤ 8\nBP2 (1): x = 8",
+  "commandTerms": [
+   "Factorise",
+   "Justify",
+   "Select",
+   "Simplify",
+   "Solve"
+  ],
+  "criterion": "A",
+  "criteria": {
+   "A": 8
+  },
+  "calculator": false,
+  "format": "A-SET",
+  "tags": [
+   "pp",
+   "A-SET"
+  ]
+ },
+ {
+  "id": "STD-PP-016",
+  "subject": "Standard Mathematics",
+  "topic": "Functions and graphs",
+  "subtopic": "A-SET",
+  "difficulty": "MEDIUM",
+  "qType": "STRUCTURED",
+  "maxMarks": 9,
+  "title": "Functions and graphs: A map of a national park uses a grid where each unit is 1 km. A footpa",
+  "text": "A map of a national park uses a grid where each unit is 1 km. A footpath runs in a straight line from a car park A(2, 3) to a lookout B(8, 12). A campsite is planned at C(14, 20).\n\n(a) Calculate the gradient of the path AB. [2]\n(b) Find the coordinates of the midpoint of AB. [1]\n(c) Calculate the length of the path AB. Give your answer to 1 decimal place. [2]\n(d) Show that the equation of the line AB is y = 1.5x. [2]\n(e) Determine whether the campsite C lies on the line AB. Justify your answer. [2]",
+  "answer": "(a) 1.5\n(b) (5, 7.5)\n(c) 10.8 km\n(d) y = 1.5x\n(e) No",
+  "markScheme": "(a) BP1 (1): (12 − 3)/(8 − 2)\nBP2 (1): 1.5\n(b) BP1 (1): (5, 7.5)\n(c) BP1 (1): √(6² + 9²) = √117\nBP2 (1): 10.8 km\n(d) BP1 (1): y − 3 = 1.5(x − 2)\nBP2 (1): y = 1.5x\n(e) BP1 (1): x = 14 gives y = 21\nBP2 (1): 21 ≠ 20 so C is not on AB",
+  "commandTerms": [
+   "Calculate",
+   "Determine",
+   "Find",
+   "Justify",
+   "Show that"
+  ],
+  "criterion": "A",
+  "criteria": {
+   "A": 5,
+   "C": 4
+  },
+  "calculator": false,
+  "format": "A-SET",
+  "tags": [
+   "pp",
+   "A-SET"
+  ]
+ },
+ {
+  "id": "STD-PP-017",
+  "subject": "Standard Mathematics",
+  "topic": "Functions and graphs",
+  "subtopic": "A-SET",
+  "difficulty": "MEDIUM",
+  "qType": "STRUCTURED",
+  "maxMarks": 9,
+  "title": "Functions and graphs: A craft workshop tests two candles. Candle 1 is 24 cm tall when lit an",
+  "text": "A craft workshop tests two candles. Candle 1 is 24 cm tall when lit and burns down at a steady 1.5 cm per hour, so its height is h = 24 − 1.5t, where t is time in hours. Candle 2 is 30 cm tall when lit and burns at 2.5 cm per hour. Table for candle 1: t | 0 | 2 | 4 | 6 | 10 and h | 24 | __ | __ | __ | __.\n\n(a) Write down the missing heights of candle 1. [2]\n(b) Explain what the gradient −1.5 means in this situation. [2]\n(c) Calculate how long candle 1 takes to burn out completely. [2]\n(d) Find the time at which the two candles have the same height, and that height. [3]",
+  "answer": "(a) 21, 18, 15, 9\n(b) Height falls 1.5 cm per hour\n(c) 16 hours\n(d) t = 6 h, 15 cm",
+  "markScheme": "(a) BP1 (1): 21 and 18\nBP2 (1): 15 and 9\n(b) BP1 (1): The height decreases\nBP2 (1): by 1.5 cm every hour\n(c) BP1 (1): 24 − 1.5t = 0\nBP2 (1): 16 hours\n(d) BP1 (1): 24 − 1.5t = 30 − 2.5t\nBP2 (1): t = 6 hours\nBP3 (1): Height 15 cm",
+  "commandTerms": [
+   "Calculate",
+   "Explain",
+   "Find",
+   "Write down"
+  ],
+  "criterion": "A",
+  "criteria": {
+   "A": 7,
+   "C": 2
+  },
+  "calculator": false,
+  "format": "A-SET",
+  "tags": [
+   "pp",
+   "A-SET"
+  ]
+ },
+ {
+  "id": "STD-PP-018",
+  "subject": "Standard Mathematics",
+  "topic": "Geometry and trigonometry",
+  "subtopic": "A-SET",
+  "difficulty": "EASY",
+  "qType": "STRUCTURED",
+  "maxMarks": 7,
+  "title": "Geometry and trigonometry: A farm stores rainwater in a cylindrical tank with radius 1.2 m and he",
+  "text": "A farm stores rainwater in a cylindrical tank with radius 1.2 m and height 2.5 m. The tank has a flat base but no lid. A pump fills the tank at 45 litres per minute. 1 m³ = 1000 litres.\n\n(a) Calculate the volume of the tank in m³. Give your answer to 3 significant figures. [2]\n(b) Write the capacity of the tank in litres, to 3 significant figures. [1]\n(c) The outside of the tank (base and curved surface) is to be painted. Calculate the area to be painted. [2]\n(d) Calculate the time taken to fill an empty tank. Give your answer in hours and minutes, to the nearest minute. [2]",
+  "answer": "(a) 11.31 m³\n(b) 11 300 litres (accept 11 310)\n(c) 23.4 m²\n(d) 4 h 11 min",
+  "markScheme": "(a) BP1 (1): V = πr²h = π × 1.2² × 2.5\nBP2 (1): 11.31 m³\n(b) BP1 (1): 11 300 litres, accept 11 310\n(c) BP1 (1): πr² + 2πrh\nBP2 (1): 23.4 m²\n(d) BP1 (1): 11310 ÷ 45 = 251.3 minutes\nBP2 (1): 4 hours 11 minutes",
+  "commandTerms": [
+   "Calculate"
+  ],
+  "criterion": "A",
+  "criteria": {
+   "A": 7
+  },
+  "calculator": false,
+  "format": "A-SET",
+  "tags": [
+   "pp",
+   "A-SET"
+  ]
+ },
+ {
+  "id": "STD-PP-019",
+  "subject": "Standard Mathematics",
+  "topic": "Geometry and trigonometry",
+  "subtopic": "A-SET",
+  "difficulty": "HARD",
+  "qType": "STRUCTURED",
+  "maxMarks": 8,
+  "title": "Geometry and trigonometry: A gelato shop sells ice cream in cones. Each cone has a circular base ",
+  "text": "A gelato shop sells ice cream in cones. Each cone has a circular base of radius 5 cm and a vertical height of 12 cm. The cone is filled exactly with ice cream. A customer's ice cream later melts completely into a cylindrical cup of radius 5 cm.\n\n(a) Show that the slant height of the cone is 13 cm. [2]\n(b) Calculate the volume of the cone. Give your answer to 1 decimal place. [2]\n(c) Calculate the curved surface area of the cone, to 1 decimal place. [2]\n(d) Hence calculate the depth of the melted ice cream in the cup. [2]",
+  "answer": "(a) 13 cm\n(b) 314.2 cm³\n(c) 204.2 cm²\n(d) 4 cm",
+  "markScheme": "(a) BP1 (1): 5² + 12² = 169\nBP2 (1): √169 = 13 cm\n(b) BP1 (1): ⅓ × π × 5² × 12\nBP2 (1): 314.2 cm³\n(c) BP1 (1): πrl = π × 5 × 13\nBP2 (1): 204.2 cm²\n(d) BP1 (1): π × 5² × h = 100π\nBP2 (1): 4 cm",
+  "commandTerms": [
+   "Calculate",
+   "Hence",
+   "Show that"
+  ],
+  "criterion": "A",
+  "criteria": {
+   "C": 2,
+   "A": 6
+  },
+  "calculator": false,
+  "format": "A-SET",
+  "tags": [
+   "pp",
+   "A-SET"
+  ]
+ },
+ {
+  "id": "STD-PP-020",
+  "subject": "Standard Mathematics",
+  "topic": "Geometry and trigonometry",
+  "subtopic": "A-SET",
+  "difficulty": "MEDIUM",
+  "qType": "STRUCTURED",
+  "maxMarks": 7,
+  "title": "Geometry and trigonometry: A camping tent is a triangular prism. The cross-section at each end is",
+  "text": "A camping tent is a triangular prism. The cross-section at each end is an isosceles triangle with base 2.4 m and vertical height 1.5 m. The tent is 3 m long. The two sloping sides, the two triangular ends and the floor are all made of fabric.\n\n(a) Calculate the volume of air inside the tent. [2]\n(b) Show that the length of each sloping edge of the triangle is 1.92 m, correct to 3 significant figures. [2]\n(c) Calculate the total area of fabric needed. Give your answer to 3 significant figures. [3]",
+  "answer": "(a) 5.4 m³\n(b) 1.92 m\n(c) 22.3 m²",
+  "markScheme": "(a) BP1 (1): ½ × 2.4 × 1.5 = 1.8 m²\nBP2 (1): 1.8 × 3 = 5.4 m³\n(b) BP1 (1): √(1.2² + 1.5²)\nBP2 (1): √3.69 = 1.92 m\n(c) BP1 (1): Two sloping rectangles 2 × 1.92 × 3 = 11.53 m²\nBP2 (1): Two ends 3.6 m² and floor 7.2 m²\nBP3 (1): Total 22.3 m² (1) accept 22.33",
+  "commandTerms": [
+   "Calculate",
+   "Show that"
+  ],
+  "criterion": "A",
+  "criteria": {
+   "A": 5,
+   "C": 2
+  },
+  "calculator": false,
+  "format": "A-SET",
+  "tags": [
+   "pp",
+   "A-SET"
+  ]
+ },
+ {
+  "id": "STD-PP-021",
+  "subject": "Standard Mathematics",
+  "topic": "Geometry and trigonometry",
+  "subtopic": "A-SET",
+  "difficulty": "EASY",
+  "qType": "STRUCTURED",
+  "maxMarks": 8,
+  "title": "Geometry and trigonometry: A window cleaner leans a 6.5 m ladder against a vertical wall. The foo",
+  "text": "A window cleaner leans a 6.5 m ladder against a vertical wall. The foot of the ladder is on level ground 2.5 m from the wall. Safety guidance says the angle between the ladder and the ground should be between 65° and 75°.\n\n(a) Calculate how high up the wall the ladder reaches. [2]\n(b) Calculate the angle between the ladder and the ground, to 1 decimal place. [2]\n(c) Determine whether the ladder meets the safety guidance. Justify your answer. [2]\n(d) The cleaner needs to reach a window 6.4 m high with the same ladder. Calculate the distance of the foot of the ladder from the wall. Give your answer to 2 decimal places. [2]",
+  "answer": "(a) 6 m\n(b) 67.4°\n(c) Yes\n(d) 1.14 m",
+  "markScheme": "(a) BP1 (1): 6.5² − 2.5² = 36\nBP2 (1): 6 m\n(b) BP1 (1): cos θ = 2.5/6.5\nBP2 (1): 67.4°\n(c) BP1 (1): Yes\nBP2 (1): 67.4° lies between 65° and 75° (1) (ECF)\n(d) BP1 (1): 6.5² − 6.4² = 1.29\nBP2 (1): 1.14 m",
+  "commandTerms": [
+   "Calculate",
+   "Determine",
+   "Justify"
+  ],
+  "criterion": "A",
+  "criteria": {
+   "A": 6,
+   "C": 2
+  },
+  "calculator": false,
+  "format": "A-SET",
+  "tags": [
+   "pp",
+   "A-SET"
+  ]
+ },
+ {
+  "id": "STD-PP-022",
+  "subject": "Standard Mathematics",
+  "topic": "Geometry and trigonometry",
+  "subtopic": "A-SET",
+  "difficulty": "HARD",
+  "qType": "STRUCTURED",
+  "maxMarks": 8,
+  "title": "Geometry and trigonometry: Diagram: a drone hovers at point D, 45 m vertically above level ground",
+  "text": "Diagram: a drone hovers at point D, 45 m vertically above level ground at point F. A landing pad is at point P on the ground. From D the angle of depression to P is 28°, so triangle DFP has a right angle at F.\n\n(a) State the size of angle DPF, giving a reason. [1]\n(b) Calculate the horizontal distance FP, to 1 decimal place. [2]\n(c) Calculate the direct distance DP from the drone to the pad, to 1 decimal place. [2]\n(d) The drone flies 30 m horizontally towards the pad at the same height. Hence calculate the new angle of depression to the pad, to 1 decimal place. [3]",
+  "answer": "(a) 28°\n(b) 84.6 m\n(c) 95.9 m\n(d) 39.5°",
+  "markScheme": "(a) BP1 (1): 28° because alternate angles with the angle of depression\n(b) BP1 (1): tan 28° = 45/FP\nBP2 (1): 84.6 m\n(c) BP1 (1): sin 28° = 45/DP\nBP2 (1): 95.9 m\n(d) BP1 (1): New horizontal distance 84.63 − 30 = 54.63 m\nBP2 (1): tan θ = 45/54.63\nBP3 (1): 39.5°",
+  "commandTerms": [
+   "Calculate",
+   "Hence",
+   "State"
+  ],
+  "criterion": "A",
+  "criteria": {
+   "A": 8
+  },
+  "calculator": false,
+  "format": "A-SET",
+  "tags": [
+   "pp",
+   "A-SET"
+  ]
+ },
+ {
+  "id": "STD-PP-023",
+  "subject": "Standard Mathematics",
+  "topic": "Geometry and trigonometry",
+  "subtopic": "A-SET",
+  "difficulty": "HARD",
+  "qType": "STRUCTURED",
+  "maxMarks": 8,
+  "title": "Geometry and trigonometry: Three marker buoys A, B and C are laid out for a sailing race. AB = 80",
+  "text": "Three marker buoys A, B and C are laid out for a sailing race. AB = 800 m, AC = 550 m and angle BAC = 52°. The triangle ABC is the race course.\n\n(a) Calculate the length BC, to the nearest metre. [3]\n(b) Calculate angle ABC, to 1 decimal place. [3]\n(c) Calculate the area of the race course, to the nearest square metre. [2]",
+  "answer": "(a) 633 m\n(b) 43.2°\n(c) 173362 m²",
+  "markScheme": "(a) BP1 (1): BC² = 800² + 550² − 2 × 800 × 550 × cos 52°\nBP2 (1): BC² = 400718\nBP3 (1): BC = 633 m\n(b) BP1 (1): sin B / 550 = sin 52° / BC\nBP2 (1): sin B = 0.6847\nBP3 (1): 43.2°\n(c) BP1 (1): ½ × 800 × 550 × sin 52°\nBP2 (1): 173362 m²",
+  "commandTerms": [
+   "Calculate"
+  ],
+  "criterion": "A",
+  "criteria": {
+   "A": 8
+  },
+  "calculator": false,
+  "format": "A-SET",
+  "tags": [
+   "pp",
+   "A-SET"
+  ]
+ },
+ {
+  "id": "STD-PP-024",
+  "subject": "Standard Mathematics",
+  "topic": "Geometry and trigonometry",
+  "subtopic": "A-SET",
+  "difficulty": "MEDIUM",
+  "qType": "STRUCTURED",
+  "maxMarks": 8,
+  "title": "Geometry and trigonometry: A forest ranger measures the height of a tree using shadows on level g",
+  "text": "A forest ranger measures the height of a tree using shadows on level ground. At one moment, a ranger who is 1.5 m tall casts a shadow 2.0 m long. At the same moment the tree casts a shadow 8.4 m long. Both the ranger and the tree stand vertically.\n\n(a) Explain why the triangle formed by the ranger and her shadow is similar to the triangle formed by the tree and its shadow. [2]\n(b) Calculate the height of the tree. [2]\n(c) Calculate the distance from the top of the tree to the tip of its shadow. [2]\n(d) Later the ranger's shadow is 3.0 m long. Calculate the length of the tree's shadow then. [2]",
+  "answer": "(a) Equal angles\n(b) 6.3 m\n(c) 10.5 m\n(d) 12.6 m",
+  "markScheme": "(a) BP1 (1): Both have a right angle at the ground\nBP2 (1): The sun's rays make the same angle with the ground, so all angles are equal\n(b) BP1 (1): Scale factor 8.4 ÷ 2.0 = 4.2\nBP2 (1): 1.5 × 4.2 = 6.3 m\n(c) BP1 (1): √(6.3² + 8.4²)\nBP2 (1): 10.5 m\n(d) BP1 (1): Scale factor tree/ranger = 4.2\nBP2 (1): 3.0 × 4.2 = 12.6 m",
+  "commandTerms": [
+   "Calculate",
+   "Explain"
+  ],
+  "criterion": "A",
+  "criteria": {
+   "C": 2,
+   "A": 6
+  },
+  "calculator": false,
+  "format": "A-SET",
+  "tags": [
+   "pp",
+   "A-SET"
+  ]
+ },
+ {
+  "id": "STD-PP-025",
+  "subject": "Standard Mathematics",
+  "topic": "Geometry and trigonometry",
+  "subtopic": "A-SET",
+  "difficulty": "MEDIUM",
+  "qType": "STRUCTURED",
+  "maxMarks": 7,
+  "title": "Geometry and trigonometry: A sculptor makes a clay model of a bronze statue for a town square. Th",
+  "text": "A sculptor makes a clay model of a bronze statue for a town square. The model is 12 cm tall and the statue will be 1.8 m tall. The model has a surface area of 150 cm² and a volume of 200 cm³. The statue is an exact enlargement of the model.\n\n(a) Calculate the linear scale factor of the enlargement. [1]\n(b) Calculate the surface area of the statue in m². [2]\n(c) Calculate the volume of the statue in m³. [2]\n(d) One litre of protective paint covers 2.5 m². Calculate the number of whole litres needed to paint the whole surface of the statue once. [2]",
+  "answer": "(a) 15\n(b) 3.375 m²\n(c) 0.675 m³\n(d) 2 litres",
+  "markScheme": "(a) BP1 (1): 180 ÷ 12 = 15\n(b) BP1 (1): 150 × 15² = 33 750 cm²\nBP2 (1): 3.375 m²\n(c) BP1 (1): 200 × 15³ = 675 000 cm³\nBP2 (1): 0.675 m³\n(d) BP1 (1): 3.375 ÷ 2.5 = 1.35\nBP2 (1): 2 litres",
+  "commandTerms": [
+   "Calculate"
+  ],
+  "criterion": "A",
+  "criteria": {
+   "A": 7
+  },
+  "calculator": false,
+  "format": "A-SET",
+  "tags": [
+   "pp",
+   "A-SET"
+  ]
+ },
+ {
+  "id": "STD-PP-026",
+  "subject": "Standard Mathematics",
+  "topic": "Geometry and trigonometry",
+  "subtopic": "A-SET",
+  "difficulty": "HARD",
+  "qType": "STRUCTURED",
+  "maxMarks": 8,
+  "title": "Geometry and trigonometry: Diagram: a roof truss is an isosceles triangle ABC with AB = BC = 5 m.",
+  "text": "Diagram: a roof truss is an isosceles triangle ABC with AB = BC = 5 m. A vertical beam BD joins the apex B to the midpoint D of the horizontal base AC, with AD = DC = 3 m. Angle BDA is a right angle.\n\n(a) Select the condition that proves triangles ABD and CBD are congruent. A: SSS   B: SAS   C: ASA   D: RHS. Justify your choice. [2]\n(b) Show that the beam BD is 4 m long. [2]\n(c) Calculate the size of angle BAD, to 1 decimal place. [2]\n(d) Hence calculate the size of the apex angle ABC, to 1 decimal place. [2]",
+  "answer": "(a) SSS (RHS also accepted)\n(b) 4 m\n(c) 53.1°\n(d) 73.7°",
+  "markScheme": "(a) BP1 (1): A (SSS) selected, accept D (RHS)\nBP2 (1): AB = CB, AD = CD and BD is common, so three pairs of equal sides\n(b) BP1 (1): BD² = 5² − 3² = 16\nBP2 (1): BD = 4 m\n(c) BP1 (1): cos A = 3/5\nBP2 (1): 53.1°\n(d) BP1 (1): Angle ABD = 90 − 53.1 = 36.9°\nBP2 (1): Angle ABC = 2 × 36.9 = 73.7°",
+  "commandTerms": [
+   "Calculate",
+   "Hence",
+   "Justify",
+   "Select",
+   "Show that"
+  ],
+  "criterion": "C",
+  "criteria": {
+   "C": 4,
+   "A": 4
+  },
+  "calculator": false,
+  "format": "A-SET",
+  "tags": [
+   "pp",
+   "A-SET"
+  ]
+ },
+ {
+  "id": "STD-PP-027",
+  "subject": "Standard Mathematics",
+  "topic": "Geometry and trigonometry",
+  "subtopic": "A-SET",
+  "difficulty": "EASY",
+  "qType": "STRUCTURED",
+  "maxMarks": 7,
+  "title": "Geometry and trigonometry: A tile designer is planning floor patterns using regular polygons. In ",
+  "text": "A tile designer is planning floor patterns using regular polygons. In a pattern, tiles meet at a point and the angles at that point must total 360° with no gaps or overlaps.\n\n(a) Calculate the exterior angle and the interior angle of a regular hexagon. [2]\n(b) Select the combination that fits together around a point. A: 2 regular octagons and 1 square   B: 2 regular pentagons and 1 square   C: 3 regular octagons   D: 1 octagon and 2 squares. Justify your choice. [2]\n(c) Show that regular pentagons alone cannot fill the floor with no gaps. [2]\n(d) A regular polygon has an exterior angle of 18°. Calculate its number of sides. [1]",
+  "answer": "(a) 60° and 120°\n(b) A\n(c) 360/108 = 3.33\n(d) 20",
+  "markScheme": "(a) BP1 (1): 360 ÷ 6 = 60° exterior\nBP2 (1): 180 − 60 = 120° interior\n(b) BP1 (1): A selected\nBP2 (1): 135 + 135 + 90 = 360°\n(c) BP1 (1): Interior angle of a pentagon = 108°\nBP2 (1): 360 ÷ 108 is not a whole number\n(d) BP1 (1): 360 ÷ 18 = 20",
+  "commandTerms": [
+   "Calculate",
+   "Justify",
+   "Select",
+   "Show that"
+  ],
+  "criterion": "C",
+  "criteria": {
+   "A": 3,
+   "C": 4
+  },
+  "calculator": false,
+  "format": "A-SET",
+  "tags": [
+   "pp",
+   "A-SET"
+  ]
+ },
+ {
+  "id": "STD-PP-028",
+  "subject": "Standard Mathematics",
+  "topic": "Geometry and trigonometry",
+  "subtopic": "A-SET",
+  "difficulty": "EASY",
+  "qType": "STRUCTURED",
+  "maxMarks": 8,
+  "title": "Geometry and trigonometry: A garden sprinkler waters a sector of a circle of radius 6.5 m, turnin",
+  "text": "A garden sprinkler waters a sector of a circle of radius 6.5 m, turning through an angle of 140°. The watered sector lies completely inside a rectangular lawn of area 120 m².\n\n(a) Calculate the area of lawn watered. Give your answer to 1 decimal place. [2]\n(b) Calculate the length of the curved edge of the watered sector, to 1 decimal place. [2]\n(c) Calculate the perimeter of the watered sector. [2]\n(d) Calculate the percentage of the lawn that is watered, to the nearest whole number. [2]",
+  "answer": "(a) 51.6 m²\n(b) 15.9 m\n(c) 28.9 m\n(d) 43%",
+  "markScheme": "(a) BP1 (1): 140/360 × π × 6.5²\nBP2 (1): 51.6 m²\n(b) BP1 (1): 140/360 × 2 × π × 6.5\nBP2 (1): 15.9 m\n(c) BP1 (1): Add two radii 13 m\nBP2 (1): 28.9 m (1) (ECF)\n(d) BP1 (1): 51.6 ÷ 120\nBP2 (1): 43%",
+  "commandTerms": [
+   "Calculate"
+  ],
+  "criterion": "A",
+  "criteria": {
+   "A": 8
+  },
+  "calculator": false,
+  "format": "A-SET",
+  "tags": [
+   "pp",
+   "A-SET"
+  ]
+ },
+ {
+  "id": "STD-PP-029",
+  "subject": "Standard Mathematics",
+  "topic": "Geometry and trigonometry",
+  "subtopic": "A-SET",
+  "difficulty": "HARD",
+  "qType": "STRUCTURED",
+  "maxMarks": 9,
+  "title": "Geometry and trigonometry: A grain silo is made of a cylinder with radius 2 m and height 6 m, top",
+  "text": "A grain silo is made of a cylinder with radius 2 m and height 6 m, topped by a solid hemisphere of the same radius 2 m. The silo is completely full of grain whose density is 0.75 tonnes per m³.\n\n(a) Calculate the volume of the hemispherical top. Give your answer to 2 decimal places. [2]\n(b) Calculate the total volume of the silo, to 2 decimal places. [2]\n(c) Hence calculate the mass of grain in the silo in tonnes, to 1 decimal place. [2]\n(d) The curved surface of the cylinder and the hemisphere (not the base) is painted. Calculate the area painted, to 1 decimal place. [3]",
+  "answer": "(a) 16.76 m³\n(b) 92.15 m³\n(c) 69.1 tonnes\n(d) 100.5 m²",
+  "markScheme": "(a) BP1 (1): ⅔ × π × 2³\nBP2 (1): 16.76 m³\n(b) BP1 (1): Cylinder π × 2² × 6 = 75.40 m³\nBP2 (1): Total 92.15 m³\n(c) BP1 (1): 92.15 × 0.75\nBP2 (1): 69.1 tonnes\n(d) BP1 (1): Cylinder 2π × 2 × 6 = 75.40 m²\nBP2 (1): Hemisphere 2π × 2² = 25.13 m²\nBP3 (1): Total 100.5 m²",
+  "commandTerms": [
+   "Calculate",
+   "Hence"
+  ],
+  "criterion": "A",
+  "criteria": {
+   "A": 9
+  },
+  "calculator": false,
+  "format": "A-SET",
+  "tags": [
+   "pp",
+   "A-SET"
+  ]
+ },
+ {
+  "id": "STD-PP-030",
+  "subject": "Standard Mathematics",
+  "topic": "Statistics and probability",
+  "subtopic": "A-SET",
+  "difficulty": "EASY",
+  "qType": "STRUCTURED",
+  "maxMarks": 8,
+  "title": "Statistics and probability: At a fairground stall, a player spins two fair spinners. Spinner X has",
+  "text": "At a fairground stall, a player spins two fair spinners. Spinner X has the numbers 1, 2, 3, 4 and spinner Y has the numbers 1, 2, 3. The player's score is the sum of the two numbers. Sample space table of sums (rows are spinner X, columns are spinner Y): X\\Y | 1 | 2 | 3 ; 1 | 2 | 3 | 4 ; 2 | 3 | __ | 5 ; 3 | 4 | 5 | __ ; 4 | __ | 6 | 7.\n\n(a) Write down the three missing values in the table. [2]\n(b) Write the probability that the score is at least 6. [1]\n(c) Calculate the probability that the score is an even number. [2]\n(d) The stall charges $2 to play and pays $6 when the score is at least 6. Calculate the expected payout per game and state whether the game favours the player or the stall. [3]",
+  "answer": "(a) 4, 6, 5\n(b) 1/4\n(c) 6/12\n(d) $1.50, favours the stall",
+  "markScheme": "(a) BP1 (1): X=2, Y=2 gives 4\nBP2 (1): X=3, Y=3 gives 6 and X=4, Y=1 gives 5\n(b) BP1 (1): 3/12 = 1/4\n(c) BP1 (1): Counts the even sums: 6 of 12\nBP2 (1): 6/12 = 1/2\n(d) BP1 (1): Expected payout 6 × 1/4\nBP2 (1): $1.50\nBP3 (1): Less than the $2 stake so it favours the stall",
+  "commandTerms": [
+   "Calculate",
+   "Write down"
+  ],
+  "criterion": "A",
+  "criteria": {
+   "A": 5,
+   "C": 3
+  },
+  "calculator": false,
+  "format": "A-SET",
+  "tags": [
+   "pp",
+   "A-SET"
+  ]
+ },
+ {
+  "id": "STD-PP-031",
+  "subject": "Standard Mathematics",
+  "topic": "Statistics and probability",
+  "subtopic": "A-SET",
+  "difficulty": "MEDIUM",
+  "qType": "STRUCTURED",
+  "maxMarks": 8,
+  "title": "Statistics and probability: A cafe runs a lucky dip. A bag holds 5 red tokens and 3 blue tokens. A",
+  "text": "A cafe runs a lucky dip. A bag holds 5 red tokens and 3 blue tokens. A customer takes two tokens one after the other without replacing the first. Tree diagram: first token red 5/8, blue 3/8. After a red first token: red __ , blue 3/7. After a blue first token: red __ , blue __.\n\n(a) Write down the three missing probabilities on the tree diagram. [2]\n(b) Calculate the probability that both tokens are red. [2]\n(c) Calculate the probability that the two tokens are different colours. [2]\n(d) Hence calculate the probability that at least one token is blue. [2]",
+  "answer": "(a) 4/7, 5/7, 2/7\n(b) 5/14\n(c) 15/28\n(d) 9/14",
+  "markScheme": "(a) BP1 (1): 4/7\nBP2 (1): 5/7 and 2/7\n(b) BP1 (1): 5/8 × 4/7\nBP2 (1): 5/14 (1) accept 20/56\n(c) BP1 (1): 5/8 × 3/7 + 3/8 × 5/7\nBP2 (1): 15/28 (1) accept 30/56\n(d) BP1 (1): 1 − P(both red)\nBP2 (1): 1 − 5/14 = 9/14",
+  "commandTerms": [
+   "Calculate",
+   "Hence",
+   "Write down"
+  ],
+  "criterion": "A",
+  "criteria": {
+   "A": 8
+  },
+  "calculator": false,
+  "format": "A-SET",
+  "tags": [
+   "pp",
+   "A-SET"
+  ]
+ },
+ {
+  "id": "STD-PP-032",
+  "subject": "Standard Mathematics",
+  "topic": "Statistics and probability",
+  "subtopic": "A-SET",
+  "difficulty": "HARD",
+  "qType": "STRUCTURED",
+  "maxMarks": 8,
+  "title": "Statistics and probability: A school surveys its Year 10 students about lunchtime clubs. Of the st",
+  "text": "A school surveys its Year 10 students about lunchtime clubs. Of the students, 22 attend the chess club, 18 attend the robotics club, 7 attend both clubs and 5 attend neither. Venn diagram: a rectangle with two overlapping circles C (chess) and R (robotics); the overlap holds 7 students.\n\n(a) Write down the number of students in C only, in R only, and the total number of students surveyed. [3]\n(b) A student is chosen at random. Calculate the probability that the student attends chess only. [1]\n(c) A chess club student is chosen at random. Calculate the probability that this student also attends robotics. [2]\n(d) Select the correct statement. A: P(chess or robotics) = 33/38   B: P(chess or robotics) = 40/38   C: P(chess or robotics) = 29/38. Justify your choice. [2]",
+  "answer": "(a) 15, 11, 38\n(b) 15/38\n(c) 7/22\n(d) A",
+  "markScheme": "(a) BP1 (1): C only 15\nBP2 (1): R only 11\nBP3 (1): Total 38\n(b) BP1 (1): 15/38\n(c) BP1 (1): Chess club total 22\nBP2 (1): 7/22\n(d) BP1 (1): A selected\nBP2 (1): 22 + 18 − 7 = 33 students attend at least one club, out of 38",
+  "commandTerms": [
+   "Calculate",
+   "Justify",
+   "Select",
+   "Write down"
+  ],
+  "criterion": "A",
+  "criteria": {
+   "A": 6,
+   "C": 2
+  },
+  "calculator": false,
+  "format": "A-SET",
+  "tags": [
+   "pp",
+   "A-SET"
+  ]
+ },
+ {
+  "id": "STD-PP-033",
+  "subject": "Standard Mathematics",
+  "topic": "Statistics and probability",
+  "subtopic": "A-SET",
+  "difficulty": "EASY",
+  "qType": "STRUCTURED",
+  "maxMarks": 9,
+  "title": "Statistics and probability: A farmers' market stallholder records her takings in dollars over 9 da",
+  "text": "A farmers' market stallholder records her takings in dollars over 9 days: 42, 55, 38, 47, 60, 41, 52, 45 and 120. The 120 was the day of a local festival.\n\n(a) Calculate the mean daily takings, to 2 decimal places. [2]\n(b) Find the median daily takings. [2]\n(c) Calculate the range of the takings. [1]\n(d) Select the average that best represents a typical day. A: the mean   B: the median. Justify your choice. [2]\n(e) On day 10 she wants the mean of all 10 days to be exactly $52. Calculate the takings she needs on day 10. [2]",
+  "answer": "(a) $55.56\n(b) $47\n(c) 82\n(d) Median\n(e) $20",
+  "markScheme": "(a) BP1 (1): Sum 500\nBP2 (1): 500/9 = 55.56\n(b) BP1 (1): Ordered: 38, 41, 42, 45, 47, 52, 55, 60, 120\nBP2 (1): Median $47\n(c) BP1 (1): 120 − 38 = 82\n(d) BP1 (1): B selected\nBP2 (1): The festival day 120 is an extreme value that pulls the mean up, the median is not affected\n(e) BP1 (1): 10 × 52 = 520\nBP2 (1): 520 − 500 = 20 dollars",
+  "commandTerms": [
+   "Calculate",
+   "Find",
+   "Justify",
+   "Select"
+  ],
+  "criterion": "A",
+  "criteria": {
+   "A": 7,
+   "C": 2
+  },
+  "calculator": false,
+  "format": "A-SET",
+  "tags": [
+   "pp",
+   "A-SET"
+  ]
+ },
+ {
+  "id": "STD-PP-034",
+  "subject": "Standard Mathematics",
+  "topic": "Statistics and probability",
+  "subtopic": "A-SET",
+  "difficulty": "HARD",
+  "qType": "STRUCTURED",
+  "maxMarks": 10,
+  "title": "Statistics and probability: An airport records the time t minutes that 80 passengers wait at secur",
+  "text": "An airport records the time t minutes that 80 passengers wait at security. Table: time | 0<t≤5 | 5<t≤10 | 10<t≤15 | 15<t≤20 | 20<t≤25 | 25<t≤30 and frequency | 6 | 14 | 26 | 22 | 8 | 4.\n\n(a) Write down the cumulative frequencies for the six classes. [2]\n(b) Estimate the median waiting time from a cumulative frequency graph, giving the cumulative frequency you use. [2]\n(c) Calculate the number of passengers who waited more than 20 minutes. [1]\n(d) Estimate the mean waiting time using mid-interval values. Give your answer to 1 decimal place. [3]\n(e) The airport aims for at least 90% of passengers to wait no more than 25 minutes. Comment on whether the data show the aim is met. [2]",
+  "answer": "(a) 6, 20, 46, 68, 76, 80\n(b) About 13.8 min\n(c) 12\n(d) 14.0 min\n(e) Aim met, 95%",
+  "markScheme": "(a) BP1 (1): 6, 20, 46\nBP2 (1): 68, 76, 80\n(b) BP1 (1): Uses the 40th value\nBP2 (1): About 13.8 minutes (1) accept 13 to 14.5\n(c) BP1 (1): 80 − 68 = 12\n(d) BP1 (1): Midpoints 2.5, 7.5, 12.5, 17.5, 22.5, 27.5\nBP2 (1): Σfx = 1120\nBP3 (1): 1120 ÷ 80 = 14.0 minutes\n(e) BP1 (1): 76 of 80 = 95% waited up to 25 minutes\nBP2 (1): 95% is at least 90% so the aim is met",
+  "commandTerms": [
+   "Calculate",
+   "Comment",
+   "Estimate",
+   "Write down"
+  ],
+  "criterion": "A",
+  "criteria": {
+   "A": 8,
+   "C": 2
+  },
+  "calculator": false,
+  "format": "A-SET",
+  "tags": [
+   "pp",
+   "A-SET"
+  ]
+ },
+ {
+  "id": "STD-PP-035",
+  "subject": "Standard Mathematics",
+  "topic": "Statistics and probability",
+  "subtopic": "A-SET",
+  "difficulty": "HARD",
+  "qType": "STRUCTURED",
+  "maxMarks": 9,
+  "title": "Statistics and probability: A beach kiosk records the daily maximum temperature (°C) and the numbe",
+  "text": "A beach kiosk records the daily maximum temperature (°C) and the number of ice creams sold over 8 days. Table: temperature | 18 | 20 | 22 | 24 | 26 | 28 | 30 | 32 and ice creams sold | 35 | 44 | 52 | 61 | 70 | 74 | 88 | 95. A line of best fit for the data is y = 4.26x − 41.5, where x is the temperature and y the number sold.\n\n(a) Describe the correlation between temperature and ice creams sold. [1]\n(b) Calculate the mean temperature and the mean number of ice creams sold. These give the mean point. [2]\n(c) Use the line of best fit to estimate the ice creams sold when the temperature is 27°C. Give your answer to the nearest whole number. [2]\n(d) Explain what the gradient 4.26 means in this situation. [2]\n(e) The owner uses the line to predict sales on a 10°C day and gets 1.1. Comment on whether this prediction is reliable. [2]",
+  "answer": "(a) Strong positive\n(b) (25, 64.875)\n(c) 74\n(d) About 4.26 more ice creams per degree\n(e) Not reliable, extrapolation",
+  "markScheme": "(a) BP1 (1): Strong positive correlation\n(b) BP1 (1): Mean temperature 25\nBP2 (1): Mean sales 64.875\n(c) BP1 (1): 4.26 × 27 − 41.5\nBP2 (1): 74 ice creams\n(d) BP1 (1): For each 1°C rise in temperature\nBP2 (1): about 4 more ice creams are sold\n(e) BP1 (1): 10°C is outside the data range 18 to 32°C\nBP2 (1): Extrapolation is unreliable, the relationship may not stay linear",
+  "commandTerms": [
+   "Calculate",
+   "Comment",
+   "Describe",
+   "Explain"
+  ],
+  "criterion": "A",
+  "criteria": {
+   "A": 5,
+   "C": 4
+  },
+  "calculator": false,
+  "format": "A-SET",
+  "tags": [
+   "pp",
+   "A-SET"
+  ]
+ },
+ {
+  "id": "STD-PP-036",
+  "subject": "Standard Mathematics",
+  "topic": "Statistics and probability",
+  "subtopic": "A-SET",
+  "difficulty": "HARD",
+  "qType": "STRUCTURED",
+  "maxMarks": 9,
+  "title": "Statistics and probability: A factory tests a random sample of 500 phone batteries and finds that ",
+  "text": "A factory tests a random sample of 500 phone batteries and finds that 18 are faulty. The factory then produces 12 000 batteries in a month. The quality manager claims that fewer than 5% of all its batteries are faulty. Assume batteries are faulty independently of each other.\n\n(a) Calculate the relative frequency of faulty batteries in the sample. [1]\n(b) Estimate the number of faulty batteries expected in the 12 000 produced. [2]\n(c) Two batteries are chosen at random. Calculate the probability that both are faulty. Give your answer to 2 significant figures. [2]\n(d) Calculate the probability that neither of the two batteries is faulty, to 3 significant figures. [2]\n(e) Comment on whether the sample supports the manager's claim. [2]",
+  "answer": "(a) 0.036\n(b) 432\n(c) 0.0013\n(d) 0.929\n(e) Supports the claim but only an estimate",
+  "markScheme": "(a) BP1 (1): 18/500 = 0.036\n(b) BP1 (1): 0.036 × 12 000\nBP2 (1): 432\n(c) BP1 (1): 0.036²\nBP2 (1): 0.0013 (1) accept 0.001296\n(d) BP1 (1): 0.964²\nBP2 (1): 0.929\n(e) BP1 (1): 3.6% is below 5%, so the sample is consistent with the claim\nBP2 (1): A sample of 500 is only an estimate, so a larger sample would give more confidence",
+  "commandTerms": [
+   "Calculate",
+   "Comment",
+   "Estimate"
+  ],
+  "criterion": "A",
+  "criteria": {
+   "A": 7,
+   "C": 2
+  },
+  "calculator": false,
+  "format": "A-SET",
+  "tags": [
+   "pp",
+   "A-SET"
+  ]
+ }
+]

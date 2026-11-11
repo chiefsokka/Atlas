@@ -1,0 +1,3533 @@
+[
+ {
+  "id": "CHE-001",
+  "subject": "Chemistry",
+  "topic": "Atomic structure and the periodic table",
+  "subtopic": "Atomic structure",
+  "difficulty": "EASY",
+  "qType": "STRUCTURED",
+  "maxMarks": 3,
+  "title": "Atomic structure: An atom of sodium has atomic number 11 and mass number 23.",
+  "text": "An atom of sodium has atomic number 11 and mass number 23.\n(a) State the number of protons, neutrons and electrons. [2]\n(b) Write its electronic configuration. [1]",
+  "answer": "(a) 11p, 12n, 11e  (b) 2,8,1",
+  "markScheme": "(a) BP1 (1): protons 11, electrons 11\nBP2 (1): neutrons 12\n(b) BP1 (1): 2,8,1",
+  "commandTerms": [
+   "State",
+   "Write"
+  ],
+  "criterion": "A",
+  "calculator": false,
+  "criteria": {
+   "A": 3
+  }
+ },
+ {
+  "id": "CHE-002",
+  "subject": "Chemistry",
+  "topic": "Atomic structure and the periodic table",
+  "subtopic": "Isotopes",
+  "difficulty": "MEDIUM",
+  "qType": "STRUCTURED",
+  "maxMarks": 4,
+  "title": "Isotopes: Chlorine has two isotopes: chlorine-35 (75%) and chlorine-37 (25%).",
+  "text": "Chlorine has two isotopes: chlorine-35 (75%) and chlorine-37 (25%).\n(a) State one difference and one similarity between them. [2]\n(b) Calculate the relative atomic mass of chlorine. [2]",
+  "answer": "(b) 35.5",
+  "markScheme": "(a) BP1 (1): different number of neutrons\nBP2 (1): same number of protons/electrons/chemical properties\n(b) BP1 (1): (35×75 + 37×25)/100\nBP2 (1): 35.5",
+  "commandTerms": [
+   "State",
+   "Calculate"
+  ],
+  "criterion": "A",
+  "calculator": false,
+  "criteria": {
+   "A": 4
+  }
+ },
+ {
+  "id": "CHE-003",
+  "subject": "Chemistry",
+  "topic": "Atomic structure and the periodic table",
+  "subtopic": "Periodic table trends",
+  "difficulty": "MEDIUM",
+  "qType": "STRUCTURED",
+  "maxMarks": 4,
+  "title": "Periodic table trends: Explain why potassium is more reactive than lithium.",
+  "text": "Explain why potassium is more reactive than lithium. [4]",
+  "answer": "see mark scheme",
+  "markScheme": "BP1 (1): both have one outer electron\nBP2 (1): potassium atom is larger / outer electron further from nucleus\nBP3 (1): weaker attraction (more shielding)\nBP4 (1): electron lost more easily",
+  "commandTerms": [
+   "Explain"
+  ],
+  "criterion": "A",
+  "calculator": false,
+  "criteria": {
+   "A": 4
+  }
+ },
+ {
+  "id": "CHE-004",
+  "subject": "Chemistry",
+  "topic": "Atomic structure and the periodic table",
+  "subtopic": "Periodic table trends",
+  "difficulty": "EASY",
+  "qType": "SHORT",
+  "maxMarks": 3,
+  "title": "Periodic table trends: State three properties of transition metals.",
+  "text": "State three properties of transition metals. [3]",
+  "answer": "see mark scheme",
+  "markScheme": "BP1 (1): high melting points / dense\nBP2 (1): form coloured compounds\nBP3 (1): act as catalysts / variable oxidation states (any three)",
+  "commandTerms": [
+   "State"
+  ],
+  "criterion": "A",
+  "calculator": false,
+  "criteria": {
+   "A": 3
+  }
+ },
+ {
+  "id": "CHE-005",
+  "subject": "Chemistry",
+  "topic": "Bonding and structure",
+  "subtopic": "Ionic bonding",
+  "difficulty": "EASY",
+  "qType": "STRUCTURED",
+  "maxMarks": 3,
+  "title": "Ionic bonding: Describe how magnesium and chlorine form magnesium chloride, MgCl₂.",
+  "text": "Describe how magnesium and chlorine form magnesium chloride, MgCl₂. [3]",
+  "answer": "see mark scheme",
+  "markScheme": "BP1 (1): magnesium loses two electrons forming Mg²⁺\nBP2 (1): each chlorine gains one electron forming Cl⁻\nBP3 (1): electrostatic attraction between oppositely charged ions",
+  "commandTerms": [
+   "Describe"
+  ],
+  "criterion": "A",
+  "calculator": false,
+  "criteria": {
+   "A": 3
+  }
+ },
+ {
+  "id": "CHE-006",
+  "subject": "Chemistry",
+  "topic": "Bonding and structure",
+  "subtopic": "Covalent bonding",
+  "difficulty": "EASY",
+  "qType": "SHORT",
+  "maxMarks": 2,
+  "title": "Covalent bonding: Draw a dot-and-cross diagram for a molecule of water.",
+  "text": "Draw a dot-and-cross diagram for a molecule of water. [2]",
+  "answer": "see mark scheme",
+  "markScheme": "BP1 (1): oxygen with two shared pairs and two lone pairs\nBP2 (1): two hydrogen atoms each sharing one pair",
+  "commandTerms": [
+   "Draw"
+  ],
+  "criterion": "A",
+  "calculator": false,
+  "criteria": {
+   "A": 2
+  }
+ },
+ {
+  "id": "CHE-007",
+  "subject": "Chemistry",
+  "topic": "Bonding and structure",
+  "subtopic": "Structure and properties",
+  "difficulty": "MEDIUM",
+  "qType": "STRUCTURED",
+  "maxMarks": 5,
+  "title": "Structure and properties: Explain why (a) sodium chloride conducts electricity only when molten ",
+  "text": "Explain why (a) sodium chloride conducts electricity only when molten or dissolved [2] (b) diamond has a very high melting point. [3]",
+  "answer": "see mark scheme",
+  "markScheme": "(a) BP1 (1): ions free to move when molten/dissolved\nBP2 (1): in the solid, ions are fixed in lattice\n(b) BP1 (1): giant covalent structure\nBP2 (1): many strong covalent bonds must be broken\nBP3 (1): requires a lot of energy",
+  "commandTerms": [
+   "Explain"
+  ],
+  "criterion": "A",
+  "calculator": false,
+  "criteria": {
+   "A": 5
+  }
+ },
+ {
+  "id": "CHE-008",
+  "subject": "Chemistry",
+  "topic": "Bonding and structure",
+  "subtopic": "Metallic bonding",
+  "difficulty": "MEDIUM",
+  "qType": "STRUCTURED",
+  "maxMarks": 3,
+  "title": "Metallic bonding: Explain why metals are malleable and good electrical conductors.",
+  "text": "Explain why metals are malleable and good electrical conductors. [3]",
+  "answer": "see mark scheme",
+  "markScheme": "BP1 (1): layers of positive ions slide over each other\nBP2 (1): sea of delocalised electrons\nBP3 (1): electrons carry charge through the metal",
+  "commandTerms": [
+   "Explain"
+  ],
+  "criterion": "A",
+  "calculator": false,
+  "criteria": {
+   "A": 3
+  }
+ },
+ {
+  "id": "CHE-009",
+  "subject": "Chemistry",
+  "topic": "Chemical calculations",
+  "subtopic": "Relative formula mass",
+  "difficulty": "EASY",
+  "qType": "SHORT",
+  "maxMarks": 2,
+  "title": "Relative formula mass: Calculate the relative formula mass of sodium sulfate, Na₂SO₄ (Ar: Na ",
+  "text": "Calculate the relative formula mass of sodium sulfate, Na₂SO₄ (Ar: Na = 23, S = 32, O = 16). [2]",
+  "answer": "142",
+  "markScheme": "BP1 (1): 2×23 + 32 + 4×16\nBP2 (1): 142",
+  "commandTerms": [
+   "Calculate"
+  ],
+  "criterion": "A",
+  "calculator": false,
+  "criteria": {
+   "A": 2
+  }
+ },
+ {
+  "id": "CHE-010",
+  "subject": "Chemistry",
+  "topic": "Chemical calculations",
+  "subtopic": "Moles",
+  "difficulty": "MEDIUM",
+  "qType": "STRUCTURED",
+  "maxMarks": 4,
+  "title": "Moles: Calculate the mass of carbon dioxide produced when 25.0 g of calcium c",
+  "text": "Calculate the mass of carbon dioxide produced when 25.0 g of calcium carbonate decomposes completely: CaCO₃ → CaO + CO₂ (Ar: Ca = 40, C = 12, O = 16). [4]",
+  "answer": "11.0 g",
+  "markScheme": "BP1 (1): Mr(CaCO₃) = 100\nBP2 (1): moles = 25/100 = 0.25\nBP3 (1): 1:1 ratio so 0.25 mol CO₂\nBP4 (1): 0.25 × 44 = 11.0 g",
+  "commandTerms": [
+   "Calculate"
+  ],
+  "criterion": "A",
+  "calculator": false,
+  "criteria": {
+   "A": 4
+  }
+ },
+ {
+  "id": "CHE-011",
+  "subject": "Chemistry",
+  "topic": "Chemical calculations",
+  "subtopic": "Percentage composition",
+  "difficulty": "MEDIUM",
+  "qType": "STRUCTURED",
+  "maxMarks": 3,
+  "title": "Percentage composition: Calculate the percentage by mass of iron in iron(III) oxide, Fe₂O₃ (Ar",
+  "text": "Calculate the percentage by mass of iron in iron(III) oxide, Fe₂O₃ (Ar: Fe = 56, O = 16). [3]",
+  "answer": "70%",
+  "markScheme": "BP1 (1): Mr = 160\nBP2 (1): 112/160 × 100\nBP3 (1): 70%",
+  "commandTerms": [
+   "Calculate"
+  ],
+  "criterion": "A",
+  "calculator": false,
+  "criteria": {
+   "A": 3
+  }
+ },
+ {
+  "id": "CHE-012",
+  "subject": "Chemistry",
+  "topic": "Chemical calculations",
+  "subtopic": "Empirical formula",
+  "difficulty": "HARD",
+  "qType": "STRUCTURED",
+  "maxMarks": 5,
+  "title": "Empirical formula: A compound contains 40.0% carbon, 6.7% hydrogen and 53.3% oxygen by ma",
+  "text": "A compound contains 40.0% carbon, 6.7% hydrogen and 53.3% oxygen by mass. Calculate its empirical formula. [5]",
+  "answer": "CH₂O",
+  "markScheme": "BP1 (1): moles C = 40/12 = 3.33\nBP2 (1): H = 6.7/1 = 6.7\nBP3 (1): O = 53.3/16 = 3.33\nBP4 (1): ratio 1 : 2 : 1\nBP5 (1): CH₂O",
+  "commandTerms": [
+   "Calculate"
+  ],
+  "criterion": "A",
+  "calculator": false,
+  "criteria": {
+   "A": 5
+  }
+ },
+ {
+  "id": "CHE-013",
+  "subject": "Chemistry",
+  "topic": "Chemical calculations",
+  "subtopic": "Concentration",
+  "difficulty": "MEDIUM",
+  "qType": "STRUCTURED",
+  "maxMarks": 3,
+  "title": "Concentration: 20.0 g of sodium hydroxide (Mr = 40) is dissolved to make 500 cm³ of s",
+  "text": "20.0 g of sodium hydroxide (Mr = 40) is dissolved to make 500 cm³ of solution. Calculate the concentration in mol/dm³. [3]",
+  "answer": "1.0 mol/dm³",
+  "markScheme": "BP1 (1): moles = 20/40 = 0.5\nBP2 (1): 0.5 ÷ 0.5 dm³\nBP3 (1): 1.0 mol/dm³",
+  "commandTerms": [
+   "Calculate"
+  ],
+  "criterion": "A",
+  "calculator": false,
+  "criteria": {
+   "A": 3
+  }
+ },
+ {
+  "id": "CHE-014",
+  "subject": "Chemistry",
+  "topic": "Chemical calculations",
+  "subtopic": "Titration",
+  "difficulty": "HARD",
+  "qType": "STRUCTURED",
+  "maxMarks": 6,
+  "title": "Titration: 25.0 cm³ of sodium hydroxide solution is neutralised by 20.0 cm³ of 0.",
+  "text": "25.0 cm³ of sodium hydroxide solution is neutralised by 20.0 cm³ of 0.100 mol/dm³ hydrochloric acid: NaOH + HCl → NaCl + H₂O.\n(a) Calculate the moles of HCl used. [2]\n(b) Calculate the concentration of the sodium hydroxide. [3]\n(c) State why a burette is used. [1]",
+  "answer": "(b) 0.080 mol/dm³",
+  "markScheme": "(a) BP1 (1): 0.100 × 0.0200\nBP2 (1): 0.002 mol\n(b) BP1 (1): 1:1 ratio so 0.002 mol NaOH\nBP2 (1): 0.002 ÷ 0.0250\nBP3 (1): 0.080 mol/dm³\n(c) BP1 (1): to measure variable volumes accurately / to add acid dropwise",
+  "commandTerms": [
+   "Calculate",
+   "State"
+  ],
+  "criterion": "A",
+  "calculator": false,
+  "criteria": {
+   "A": 6
+  }
+ },
+ {
+  "id": "CHE-015",
+  "subject": "Chemistry",
+  "topic": "Chemical calculations",
+  "subtopic": "Gas volumes",
+  "difficulty": "MEDIUM",
+  "qType": "STRUCTURED",
+  "maxMarks": 3,
+  "title": "Gas volumes: Calculate the volume of hydrogen at room temperature and pressure (24 ",
+  "text": "Calculate the volume of hydrogen at room temperature and pressure (24 dm³/mol) produced when 0.15 mol of magnesium reacts with excess acid. [3]",
+  "answer": "3.6 dm³",
+  "markScheme": "BP1 (1): Mg + 2HCl → MgCl₂ + H₂ (1:1)\nBP2 (1): 0.15 mol H₂\nBP3 (1): 0.15 × 24 = 3.6 dm³",
+  "commandTerms": [
+   "Calculate"
+  ],
+  "criterion": "A",
+  "calculator": false,
+  "criteria": {
+   "A": 3
+  }
+ },
+ {
+  "id": "CHE-016",
+  "subject": "Chemistry",
+  "topic": "Chemical reactions and energy",
+  "subtopic": "Equations",
+  "difficulty": "EASY",
+  "qType": "STRUCTURED",
+  "maxMarks": 3,
+  "title": "Equations: Balance: (a) H₂ + O₂ → H₂O  (b) Mg + HCl → MgCl₂ + H₂  (c) Fe + O₂ → F",
+  "text": "Balance: (a) H₂ + O₂ → H₂O [1]  (b) Mg + HCl → MgCl₂ + H₂ [1]  (c) Fe + O₂ → Fe₂O₃ [1]",
+  "answer": "see mark scheme",
+  "markScheme": "(a) BP1 (1): 2H₂ + O₂ → 2H₂O\n(b) BP1 (1): Mg + 2HCl → MgCl₂ + H₂\n(c) BP1 (1): 4Fe + 3O₂ → 2Fe₂O₃",
+  "commandTerms": [
+   "Balance"
+  ],
+  "criterion": "A",
+  "calculator": false,
+  "criteria": {
+   "A": 3
+  }
+ },
+ {
+  "id": "CHE-017",
+  "subject": "Chemistry",
+  "topic": "Chemical reactions and energy",
+  "subtopic": "Rates of reaction",
+  "difficulty": "MEDIUM",
+  "qType": "STRUCTURED",
+  "maxMarks": 4,
+  "title": "Rates of reaction: Explain, using collision theory, why increasing the temperature increa",
+  "text": "Explain, using collision theory, why increasing the temperature increases the rate of reaction. [4]",
+  "answer": "see mark scheme",
+  "markScheme": "BP1 (1): particles have more kinetic energy / move faster\nBP2 (1): more frequent collisions\nBP3 (1): more particles have energy ≥ activation energy\nBP4 (1): more successful collisions per second",
+  "commandTerms": [
+   "Explain"
+  ],
+  "criterion": "A",
+  "calculator": false,
+  "criteria": {
+   "A": 4
+  }
+ },
+ {
+  "id": "CHE-018",
+  "subject": "Chemistry",
+  "topic": "Chemical reactions and energy",
+  "subtopic": "Rates of reaction",
+  "difficulty": "HARD",
+  "qType": "STRUCTURED",
+  "maxMarks": 8,
+  "title": "Rates of reaction: A student investigates how the concentration of hydrochloric acid affe",
+  "text": "A student investigates how the concentration of hydrochloric acid affects the rate of reaction with marble chips by measuring the volume of gas produced.\n(a) State the IV, DV and two CVs. [4]\n(b) Describe how the rate can be determined from the results. [2]\n(c) Predict and explain the result when acid concentration is doubled. [2]",
+  "answer": "see mark scheme",
+  "markScheme": "(a) BP1 (1): IV = concentration of acid\nBP2 (1): DV = volume of gas (per time)\nBP3 (1): CV = mass/size of marble chips\nBP4 (1): CV = volume of acid / temperature\n(b) BP1 (1): plot volume against time\nBP2 (1): gradient of the graph / volume ÷ time\n(c) BP1 (1): rate increases\nBP2 (1): more particles per unit volume, more frequent collisions",
+  "commandTerms": [
+   "State",
+   "Describe",
+   "Predict",
+   "Explain"
+  ],
+  "criterion": "B",
+  "calculator": false,
+  "criteria": {
+   "A": 2,
+   "B": 4,
+   "C": 2
+  }
+ },
+ {
+  "id": "CHE-019",
+  "subject": "Chemistry",
+  "topic": "Chemical reactions and energy",
+  "subtopic": "Exothermic and endothermic",
+  "difficulty": "EASY",
+  "qType": "SHORT",
+  "maxMarks": 3,
+  "title": "Exothermic and endothermic: State what is meant by an exothermic reaction and give one example.",
+  "text": "State what is meant by an exothermic reaction and give one example. [3]",
+  "answer": "see mark scheme",
+  "markScheme": "BP1 (1): releases energy to the surroundings\nBP2 (1): temperature of surroundings increases\nBP3 (1): example - combustion / neutralisation",
+  "commandTerms": [
+   "State"
+  ],
+  "criterion": "A",
+  "calculator": false,
+  "criteria": {
+   "A": 3
+  }
+ },
+ {
+  "id": "CHE-020",
+  "subject": "Chemistry",
+  "topic": "Chemical reactions and energy",
+  "subtopic": "Energy changes",
+  "difficulty": "HARD",
+  "qType": "STRUCTURED",
+  "maxMarks": 5,
+  "title": "Energy changes: In a reaction, bonds broken require 2 600 kJ/mol and bonds formed rele",
+  "text": "In a reaction, bonds broken require 2 600 kJ/mol and bonds formed release 2 850 kJ/mol. Calculate the energy change and state whether the reaction is exothermic or endothermic. [5]",
+  "answer": "−250 kJ/mol, exothermic",
+  "markScheme": "BP1 (1): ΔH = energy in − energy out\nBP2 (1): 2600 − 2850\nBP3 (1): −250 kJ/mol\nBP4 (1): exothermic\nBP5 (1): more energy released than absorbed",
+  "commandTerms": [
+   "Calculate",
+   "State"
+  ],
+  "criterion": "A",
+  "calculator": false,
+  "criteria": {
+   "A": 5
+  }
+ },
+ {
+  "id": "CHE-021",
+  "subject": "Chemistry",
+  "topic": "Chemical reactions and energy",
+  "subtopic": "Electrolysis",
+  "difficulty": "MEDIUM",
+  "qType": "STRUCTURED",
+  "maxMarks": 4,
+  "title": "Electrolysis: Molten lead bromide is electrolysed. State what is formed at each elec",
+  "text": "Molten lead bromide is electrolysed. State what is formed at each electrode and write a half-equation for the cathode. [4]",
+  "answer": "cathode Pb, anode Br₂",
+  "markScheme": "BP1 (1): cathode - lead\nBP2 (1): anode - bromine\nBP3 (1): Pb²⁺ + 2e⁻ → Pb\nBP4 (1): ions free to move in molten state",
+  "commandTerms": [
+   "State",
+   "Write"
+  ],
+  "criterion": "A",
+  "calculator": false,
+  "criteria": {
+   "A": 4
+  }
+ },
+ {
+  "id": "CHE-022",
+  "subject": "Chemistry",
+  "topic": "Acids, bases and salts",
+  "subtopic": "pH",
+  "difficulty": "EASY",
+  "qType": "SHORT",
+  "maxMarks": 3,
+  "title": "pH: State the pH of (a) a strong acid (b) a neutral solution (c) a strong ",
+  "text": "State the pH of (a) a strong acid [1] (b) a neutral solution [1] (c) a strong alkali. [1]",
+  "answer": "(a) 0-2  (b) 7  (c) 12-14",
+  "markScheme": "(a) BP1 (1): 0-2\n(b) BP1 (1): 7\n(c) BP1 (1): 12-14",
+  "commandTerms": [
+   "State"
+  ],
+  "criterion": "A",
+  "calculator": false,
+  "criteria": {
+   "A": 3
+  }
+ },
+ {
+  "id": "CHE-023",
+  "subject": "Chemistry",
+  "topic": "Acids, bases and salts",
+  "subtopic": "Neutralisation",
+  "difficulty": "MEDIUM",
+  "qType": "STRUCTURED",
+  "maxMarks": 3,
+  "title": "Neutralisation: Write the word and balanced symbol equation for the reaction between s",
+  "text": "Write the word and balanced symbol equation for the reaction between sulfuric acid and sodium hydroxide. [3]",
+  "answer": "H₂SO₄ + 2NaOH → Na₂SO₄ + 2H₂O",
+  "markScheme": "BP1 (1): sulfuric acid + sodium hydroxide → sodium sulfate + water\nBP2 (1): H₂SO₄ + 2NaOH → Na₂SO₄ + 2H₂O\nBP3 (1): balanced",
+  "commandTerms": [
+   "Write"
+  ],
+  "criterion": "A",
+  "calculator": false,
+  "criteria": {
+   "A": 3
+  }
+ },
+ {
+  "id": "CHE-024",
+  "subject": "Chemistry",
+  "topic": "Acids, bases and salts",
+  "subtopic": "Making salts",
+  "difficulty": "HARD",
+  "qType": "STRUCTURED",
+  "maxMarks": 6,
+  "title": "Making salts: Describe how to prepare pure, dry crystals of copper(II) sulfate from ",
+  "text": "Describe how to prepare pure, dry crystals of copper(II) sulfate from copper(II) oxide and dilute sulfuric acid. [6]",
+  "answer": "see mark scheme",
+  "markScheme": "BP1 (1): warm the acid\nBP2 (1): add copper(II) oxide until in excess\nBP3 (1): filter off excess solid\nBP4 (1): heat filtrate to partly evaporate (crystallisation point)\nBP5 (1): leave to cool and crystallise\nBP6 (1): filter, wash and dry crystals",
+  "commandTerms": [
+   "Describe"
+  ],
+  "criterion": "B",
+  "calculator": false,
+  "criteria": {
+   "B": 6
+  }
+ },
+ {
+  "id": "CHE-025",
+  "subject": "Chemistry",
+  "topic": "Acids, bases and salts",
+  "subtopic": "Strong and weak acids",
+  "difficulty": "HARD",
+  "qType": "STRUCTURED",
+  "maxMarks": 4,
+  "title": "Strong and weak acids: Explain the difference between a strong acid and a concentrated acid.",
+  "text": "Explain the difference between a strong acid and a concentrated acid. [4]",
+  "answer": "see mark scheme",
+  "markScheme": "BP1 (1): strong acid fully ionises in water\nBP2 (1): weak acid partly ionises\nBP3 (1): concentrated means a lot of acid per unit volume\nBP4 (1): independent of strength",
+  "commandTerms": [
+   "Explain"
+  ],
+  "criterion": "A",
+  "calculator": false,
+  "criteria": {
+   "A": 4
+  }
+ },
+ {
+  "id": "CHE-026",
+  "subject": "Chemistry",
+  "topic": "Organic chemistry and the environment",
+  "subtopic": "Alkanes and alkenes",
+  "difficulty": "MEDIUM",
+  "qType": "STRUCTURED",
+  "maxMarks": 4,
+  "title": "Alkanes and alkenes: Describe a test to distinguish an alkane from an alkene and give the r",
+  "text": "Describe a test to distinguish an alkane from an alkene and give the result for each. [4]",
+  "answer": "bromine water test",
+  "markScheme": "BP1 (1): add bromine water\nBP2 (1): alkene - decolourises (orange to colourless)\nBP3 (1): alkane - stays orange\nBP4 (1): shake with the sample",
+  "commandTerms": [
+   "Describe"
+  ],
+  "criterion": "B",
+  "calculator": false,
+  "criteria": {
+   "B": 4
+  }
+ },
+ {
+  "id": "CHE-027",
+  "subject": "Chemistry",
+  "topic": "Organic chemistry and the environment",
+  "subtopic": "Fuels",
+  "difficulty": "EASY",
+  "qType": "STRUCTURED",
+  "maxMarks": 3,
+  "title": "Fuels: Write a balanced equation for the complete combustion of methane.",
+  "text": "Write a balanced equation for the complete combustion of methane. [3]",
+  "answer": "CH₄ + 2O₂ → CO₂ + 2H₂O",
+  "markScheme": "BP1 (1): CH₄ + 2O₂\nBP2 (1): → CO₂ + 2H₂O\nBP3 (1): balanced",
+  "commandTerms": [
+   "Write"
+  ],
+  "criterion": "A",
+  "calculator": false,
+  "criteria": {
+   "A": 3
+  }
+ },
+ {
+  "id": "CHE-028",
+  "subject": "Chemistry",
+  "topic": "Organic chemistry and the environment",
+  "subtopic": "Polymers",
+  "difficulty": "MEDIUM",
+  "qType": "STRUCTURED",
+  "maxMarks": 3,
+  "title": "Polymers: Poly(ethene) is made from ethene. Describe addition polymerisation.",
+  "text": "Poly(ethene) is made from ethene. Describe addition polymerisation. [3]",
+  "answer": "see mark scheme",
+  "markScheme": "BP1 (1): many small molecules (monomers) join\nBP2 (1): double bond opens\nBP3 (1): long chain forms with no other product",
+  "commandTerms": [
+   "Describe"
+  ],
+  "criterion": "A",
+  "calculator": false,
+  "criteria": {
+   "A": 3
+  }
+ },
+ {
+  "id": "CHE-029",
+  "subject": "Chemistry",
+  "topic": "Organic chemistry and the environment",
+  "subtopic": "Atmosphere",
+  "difficulty": "MEDIUM",
+  "qType": "STRUCTURED",
+  "maxMarks": 4,
+  "title": "Atmosphere: Explain how increasing the amount of carbon dioxide in the atmosphere ",
+  "text": "Explain how increasing the amount of carbon dioxide in the atmosphere leads to global warming. [4]",
+  "answer": "see mark scheme",
+  "markScheme": "BP1 (1): CO₂ is a greenhouse gas\nBP2 (1): absorbs infrared radiation reflected from Earth\nBP3 (1): re-emits heat to the surface\nBP4 (1): average temperature rises",
+  "commandTerms": [
+   "Explain"
+  ],
+  "criterion": "A",
+  "calculator": false,
+  "criteria": {
+   "A": 4
+  }
+ },
+ {
+  "id": "CHE-030",
+  "subject": "Chemistry",
+  "topic": "Organic chemistry and the environment",
+  "subtopic": "Metals and reactivity",
+  "difficulty": "MEDIUM",
+  "qType": "STRUCTURED",
+  "maxMarks": 4,
+  "title": "Metals and reactivity: Zinc is added to copper(II) sulfate solution. State two observations a",
+  "text": "Zinc is added to copper(II) sulfate solution. State two observations and write the ionic equation. Explain using reactivity. [4]",
+  "answer": "see mark scheme",
+  "markScheme": "BP1 (1): brown/pink solid forms\nBP2 (1): blue colour fades\nBP3 (1): Zn + Cu²⁺ → Zn²⁺ + Cu\nBP4 (1): zinc is more reactive than copper so displaces it",
+  "commandTerms": [
+   "State",
+   "Write",
+   "Explain"
+  ],
+  "criterion": "A",
+  "calculator": false,
+  "criteria": {
+   "A": 4
+  }
+ },
+ {
+  "id": "CHE-031",
+  "subject": "Chemistry",
+  "topic": "Atomic structure and the periodic table",
+  "subtopic": "Periodic table",
+  "difficulty": "EASY",
+  "qType": "MCQ",
+  "maxMarks": 1,
+  "title": "Periodic table: Which group contains the noble gases?",
+  "text": "Which group contains the noble gases?",
+  "options": [
+   "A. 1",
+   "B. 7",
+   "C. 0 (18)",
+   "D. 2"
+  ],
+  "answer": "C",
+  "markScheme": "BP1 (1): C",
+  "explanation": "Noble gases are in group 0/18.",
+  "commandTerms": [
+   "Select"
+  ],
+  "criterion": "A",
+  "calculator": false,
+  "criteria": {
+   "A": 1
+  }
+ },
+ {
+  "id": "CHE-032",
+  "subject": "Chemistry",
+  "topic": "Acids, bases and salts",
+  "subtopic": "pH",
+  "difficulty": "EASY",
+  "qType": "MCQ",
+  "maxMarks": 1,
+  "title": "pH: Which pH is most acidic?",
+  "text": "Which pH is most acidic?",
+  "options": [
+   "A. 2",
+   "B. 5",
+   "C. 7",
+   "D. 10"
+  ],
+  "answer": "A",
+  "markScheme": "BP1 (1): A",
+  "explanation": "Lowest pH is most acidic.",
+  "commandTerms": [
+   "Select"
+  ],
+  "criterion": "A",
+  "calculator": false,
+  "criteria": {
+   "A": 1
+  }
+ },
+ {
+  "id": "CHE-033",
+  "subject": "Chemistry",
+  "topic": "Bonding and structure",
+  "subtopic": "Bonding",
+  "difficulty": "MEDIUM",
+  "qType": "MCQ",
+  "maxMarks": 1,
+  "title": "Bonding: Which substance has simple molecular structure?",
+  "text": "Which substance has simple molecular structure?",
+  "options": [
+   "A. NaCl",
+   "B. SiO₂",
+   "C. CO₂",
+   "D. Cu"
+  ],
+  "answer": "C",
+  "markScheme": "BP1 (1): C",
+  "explanation": "CO₂ is a small covalent molecule.",
+  "commandTerms": [
+   "Select"
+  ],
+  "criterion": "A",
+  "calculator": false,
+  "criteria": {
+   "A": 1
+  }
+ },
+ {
+  "id": "CHE-034",
+  "subject": "Chemistry",
+  "topic": "Chemical calculations",
+  "subtopic": "Moles",
+  "difficulty": "MEDIUM",
+  "qType": "MCQ",
+  "maxMarks": 1,
+  "title": "Moles: How many moles are in 36 g of water (Mr = 18)?",
+  "text": "How many moles are in 36 g of water (Mr = 18)?",
+  "options": [
+   "A. 0.5",
+   "B. 1",
+   "C. 2",
+   "D. 18"
+  ],
+  "answer": "C",
+  "markScheme": "BP1 (1): C",
+  "explanation": "36/18 = 2.",
+  "commandTerms": [
+   "Select"
+  ],
+  "criterion": "A",
+  "calculator": false,
+  "criteria": {
+   "A": 1
+  }
+ },
+ {
+  "id": "CHE-035",
+  "subject": "Chemistry",
+  "topic": "Chemical reactions and energy",
+  "subtopic": "Rates",
+  "difficulty": "MEDIUM",
+  "qType": "MCQ",
+  "maxMarks": 1,
+  "title": "Rates: Which change does NOT increase the rate of reaction?",
+  "text": "Which change does NOT increase the rate of reaction?",
+  "options": [
+   "A. heating",
+   "B. using a catalyst",
+   "C. crushing a solid",
+   "D. diluting the acid"
+  ],
+  "answer": "D",
+  "markScheme": "BP1 (1): D",
+  "explanation": "Lower concentration decreases rate.",
+  "commandTerms": [
+   "Select"
+  ],
+  "criterion": "A",
+  "calculator": false,
+  "criteria": {
+   "A": 1
+  }
+ },
+ {
+  "id": "CHE-036",
+  "subject": "Chemistry",
+  "topic": "Organic chemistry and the environment",
+  "subtopic": "Alkenes",
+  "difficulty": "HARD",
+  "qType": "MCQ",
+  "maxMarks": 1,
+  "title": "Alkenes: What is the formula of the alkene with 4 carbon atoms?",
+  "text": "What is the formula of the alkene with 4 carbon atoms?",
+  "options": [
+   "A. C₄H₆",
+   "B. C₄H₈",
+   "C. C₄H₁₀",
+   "D. C₄H₁₂"
+  ],
+  "answer": "B",
+  "markScheme": "BP1 (1): B",
+  "explanation": "CₙH₂ₙ.",
+  "commandTerms": [
+   "Select"
+  ],
+  "criterion": "A",
+  "calculator": false,
+  "criteria": {
+   "A": 1
+  }
+ },
+ {
+  "id": "CHE-037",
+  "subject": "Chemistry",
+  "topic": "Particles and separation",
+  "subtopic": "States of matter",
+  "difficulty": "EASY",
+  "qType": "SHORT",
+  "maxMarks": 3,
+  "title": "States of matter: Name the changes of state (a) solid to liquid (b) gas to liquid (c) so",
+  "text": "Name the changes of state (a) solid to liquid [1] (b) gas to liquid [1] (c) solid to gas. [1]",
+  "answer": "melting, condensation, sublimation",
+  "markScheme": "(a) BP1 (1): melting\n(b) BP1 (1): condensation\n(c) BP1 (1): sublimation",
+  "commandTerms": [
+   "Name"
+  ],
+  "criterion": "A",
+  "calculator": false,
+  "criteria": {
+   "A": 3
+  }
+ },
+ {
+  "id": "CHE-038",
+  "subject": "Chemistry",
+  "topic": "Particles and separation",
+  "subtopic": "Diffusion",
+  "difficulty": "MEDIUM",
+  "qType": "STRUCTURED",
+  "maxMarks": 4,
+  "title": "Diffusion: Cotton wool soaked in ammonia and another soaked in hydrochloric acid ",
+  "text": "Cotton wool soaked in ammonia and another soaked in hydrochloric acid are placed at opposite ends of a glass tube. A white ring forms nearer the HCl end. Explain. [4]",
+  "answer": "see mark scheme",
+  "markScheme": "BP1 (1): ammonia and HCl gases diffuse and react to form ammonium chloride\nBP2 (1): ammonia has lower Mr\nBP3 (1): lighter particles diffuse faster\nBP4 (1): so ring forms nearer the HCl end",
+  "commandTerms": [
+   "Explain"
+  ],
+  "criterion": "A",
+  "calculator": false,
+  "criteria": {
+   "A": 4
+  }
+ },
+ {
+  "id": "CHE-039",
+  "subject": "Chemistry",
+  "topic": "Particles and separation",
+  "subtopic": "Separation techniques",
+  "difficulty": "EASY",
+  "qType": "SHORT",
+  "maxMarks": 3,
+  "title": "Separation techniques: Name a method to separate (a) sand from water (b) salt from salt solut",
+  "text": "Name a method to separate (a) sand from water [1] (b) salt from salt solution [1] (c) ink dyes. [1]",
+  "answer": "filtration, evaporation, chromatography",
+  "markScheme": "(a) BP1 (1): filtration\n(b) BP1 (1): evaporation/crystallisation\n(c) BP1 (1): chromatography",
+  "commandTerms": [
+   "Name"
+  ],
+  "criterion": "A",
+  "calculator": false,
+  "criteria": {
+   "A": 3
+  }
+ },
+ {
+  "id": "CHE-040",
+  "subject": "Chemistry",
+  "topic": "Particles and separation",
+  "subtopic": "Distillation",
+  "difficulty": "MEDIUM",
+  "qType": "STRUCTURED",
+  "maxMarks": 4,
+  "title": "Distillation: Describe how fractional distillation separates a mixture of ethanol (b",
+  "text": "Describe how fractional distillation separates a mixture of ethanol (bp 78°C) and water (bp 100°C). [4]",
+  "answer": "see mark scheme",
+  "markScheme": "BP1 (1): heat mixture in flask with fractionating column\nBP2 (1): ethanol evaporates first (lower boiling point)\nBP3 (1): vapour rises, condenses in condenser\nBP4 (1): ethanol collected, water remains",
+  "commandTerms": [
+   "Describe"
+  ],
+  "criterion": "A",
+  "calculator": false,
+  "criteria": {
+   "A": 4
+  }
+ },
+ {
+  "id": "CHE-041",
+  "subject": "Chemistry",
+  "topic": "Particles and separation",
+  "subtopic": "Chromatography",
+  "difficulty": "HARD",
+  "qType": "STRUCTURED",
+  "maxMarks": 4,
+  "title": "Chromatography: A mixture is spotted 2.0 cm from the bottom of the paper. After runnin",
+  "text": "A mixture is spotted 2.0 cm from the bottom of the paper. After running, the solvent front is 8.0 cm from the baseline and a dye is 5.0 cm from the baseline. Calculate the Rf value and explain why the baseline is drawn in pencil. [4]",
+  "answer": "0.63",
+  "markScheme": "BP1 (1): Rf = 5.0/8.0\nBP2 (1): 0.63\nBP3 (1): pencil does not dissolve\nBP4 (1): ink would run with the solvent",
+  "commandTerms": [
+   "Calculate",
+   "Explain"
+  ],
+  "criterion": "A",
+  "calculator": false,
+  "criteria": {
+   "A": 4
+  }
+ },
+ {
+  "id": "CHE-042",
+  "subject": "Chemistry",
+  "topic": "Particles and separation",
+  "subtopic": "Purity",
+  "difficulty": "MEDIUM",
+  "qType": "STRUCTURED",
+  "maxMarks": 3,
+  "title": "Purity: State how melting point can show whether a solid is pure.",
+  "text": "State how melting point can show whether a solid is pure. [3]",
+  "answer": "see mark scheme",
+  "markScheme": "BP1 (1): pure substance melts at a sharp, specific temperature\nBP2 (1): impure substance melts over a range\nBP3 (1): at a lower temperature",
+  "commandTerms": [
+   "State"
+  ],
+  "criterion": "A",
+  "calculator": false,
+  "criteria": {
+   "A": 3
+  }
+ },
+ {
+  "id": "CHE-043",
+  "subject": "Chemistry",
+  "topic": "Atomic structure and the periodic table",
+  "subtopic": "Group 1",
+  "difficulty": "MEDIUM",
+  "qType": "STRUCTURED",
+  "maxMarks": 4,
+  "title": "Group 1: Describe what is seen when sodium is added to water and write a balanc",
+  "text": "Describe what is seen when sodium is added to water and write a balanced equation. [4]",
+  "answer": "2Na + 2H₂O → 2NaOH + H₂",
+  "markScheme": "BP1 (1): fizzes / moves on surface\nBP2 (1): melts into a ball\nBP3 (1): 2Na + 2H₂O → 2NaOH + H₂\nBP4 (1): balanced",
+  "commandTerms": [
+   "Describe",
+   "Write"
+  ],
+  "criterion": "A",
+  "calculator": false,
+  "criteria": {
+   "A": 4
+  }
+ },
+ {
+  "id": "CHE-044",
+  "subject": "Chemistry",
+  "topic": "Atomic structure and the periodic table",
+  "subtopic": "Group 7",
+  "difficulty": "MEDIUM",
+  "qType": "STRUCTURED",
+  "maxMarks": 4,
+  "title": "Group 7: Predict and explain what happens when chlorine gas is bubbled through ",
+  "text": "Predict and explain what happens when chlorine gas is bubbled through potassium bromide solution. [4]",
+  "answer": "see mark scheme",
+  "markScheme": "BP1 (1): solution turns orange\nBP2 (1): chlorine displaces bromine\nBP3 (1): Cl₂ + 2KBr → 2KCl + Br₂\nBP4 (1): chlorine more reactive than bromine",
+  "commandTerms": [
+   "Predict",
+   "Explain"
+  ],
+  "criterion": "A",
+  "calculator": false,
+  "criteria": {
+   "A": 4
+  }
+ },
+ {
+  "id": "CHE-045",
+  "subject": "Chemistry",
+  "topic": "Atomic structure and the periodic table",
+  "subtopic": "Group 0",
+  "difficulty": "EASY",
+  "qType": "SHORT",
+  "maxMarks": 3,
+  "title": "Group 0: State why noble gases are unreactive and give one use of argon.",
+  "text": "State why noble gases are unreactive and give one use of argon. [3]",
+  "answer": "full outer shell",
+  "markScheme": "BP1 (1): full outer shell\nBP2 (1): do not need to gain or lose electrons\nBP3 (1): use - filament lamps / welding",
+  "commandTerms": [
+   "State",
+   "Give"
+  ],
+  "criterion": "A",
+  "calculator": false,
+  "criteria": {
+   "A": 3
+  }
+ },
+ {
+  "id": "CHE-046",
+  "subject": "Chemistry",
+  "topic": "Atomic structure and the periodic table",
+  "subtopic": "Electron configuration",
+  "difficulty": "EASY",
+  "qType": "SHORT",
+  "maxMarks": 3,
+  "title": "Electron configuration: Write the electronic configuration of (a) oxygen (b) magnesium (c) arg",
+  "text": "Write the electronic configuration of (a) oxygen [1] (b) magnesium [1] (c) argon. [1]",
+  "answer": "2,6; 2,8,2; 2,8,8",
+  "markScheme": "(a) BP1 (1): 2,6\n(b) BP1 (1): 2,8,2\n(c) BP1 (1): 2,8,8",
+  "commandTerms": [
+   "Write"
+  ],
+  "criterion": "A",
+  "calculator": false,
+  "criteria": {
+   "A": 3
+  }
+ },
+ {
+  "id": "CHE-047",
+  "subject": "Chemistry",
+  "topic": "Atomic structure and the periodic table",
+  "subtopic": "Periodic trends",
+  "difficulty": "HARD",
+  "qType": "STRUCTURED",
+  "maxMarks": 4,
+  "title": "Periodic trends: Across period 3 the atomic radius decreases. Explain why.",
+  "text": "Across period 3 the atomic radius decreases. Explain why. [4]",
+  "answer": "see mark scheme",
+  "markScheme": "BP1 (1): nuclear charge increases\nBP2 (1): same number of shells\nBP3 (1): similar shielding\nBP4 (1): outer electrons pulled closer",
+  "commandTerms": [
+   "Explain"
+  ],
+  "criterion": "A",
+  "calculator": false,
+  "criteria": {
+   "A": 4
+  }
+ },
+ {
+  "id": "CHE-048",
+  "subject": "Chemistry",
+  "topic": "Bonding and structure",
+  "subtopic": "Giant structures",
+  "difficulty": "MEDIUM",
+  "qType": "STRUCTURED",
+  "maxMarks": 4,
+  "title": "Giant structures: Explain why graphite conducts electricity but diamond does not.",
+  "text": "Explain why graphite conducts electricity but diamond does not. [4]",
+  "answer": "see mark scheme",
+  "markScheme": "BP1 (1): each carbon in graphite bonded to 3 others\nBP2 (1): one delocalised electron per carbon\nBP3 (1): electrons carry charge\nBP4 (1): in diamond all four electrons are in covalent bonds",
+  "commandTerms": [
+   "Explain"
+  ],
+  "criterion": "A",
+  "calculator": false,
+  "criteria": {
+   "A": 4
+  }
+ },
+ {
+  "id": "CHE-049",
+  "subject": "Chemistry",
+  "topic": "Bonding and structure",
+  "subtopic": "Simple molecular",
+  "difficulty": "MEDIUM",
+  "qType": "STRUCTURED",
+  "maxMarks": 3,
+  "title": "Simple molecular: Explain why iodine has a low melting point.",
+  "text": "Explain why iodine has a low melting point. [3]",
+  "answer": "see mark scheme",
+  "markScheme": "BP1 (1): simple molecular structure\nBP2 (1): weak intermolecular forces\nBP3 (1): little energy needed to overcome them",
+  "commandTerms": [
+   "Explain"
+  ],
+  "criterion": "A",
+  "calculator": false,
+  "criteria": {
+   "A": 3
+  }
+ },
+ {
+  "id": "CHE-050",
+  "subject": "Chemistry",
+  "topic": "Bonding and structure",
+  "subtopic": "Formulae",
+  "difficulty": "EASY",
+  "qType": "SHORT",
+  "maxMarks": 3,
+  "title": "Formulae: Write the formulae of (a) calcium oxide (b) aluminium chloride (c) sod",
+  "text": "Write the formulae of (a) calcium oxide [1] (b) aluminium chloride [1] (c) sodium carbonate. [1]",
+  "answer": "CaO; AlCl₃; Na₂CO₃",
+  "markScheme": "(a) BP1 (1): CaO\n(b) BP1 (1): AlCl₃\n(c) BP1 (1): Na₂CO₃",
+  "commandTerms": [
+   "Write"
+  ],
+  "criterion": "A",
+  "calculator": false,
+  "criteria": {
+   "A": 3
+  }
+ },
+ {
+  "id": "CHE-051",
+  "subject": "Chemistry",
+  "topic": "Bonding and structure",
+  "subtopic": "Alloys",
+  "difficulty": "MEDIUM",
+  "qType": "STRUCTURED",
+  "maxMarks": 3,
+  "title": "Alloys: Explain why alloys such as steel are harder than pure iron.",
+  "text": "Explain why alloys such as steel are harder than pure iron. [3]",
+  "answer": "see mark scheme",
+  "markScheme": "BP1 (1): different sized atoms\nBP2 (1): disrupt regular layers\nBP3 (1): layers cannot slide easily",
+  "commandTerms": [
+   "Explain"
+  ],
+  "criterion": "A",
+  "calculator": false,
+  "criteria": {
+   "A": 3
+  }
+ },
+ {
+  "id": "CHE-052",
+  "subject": "Chemistry",
+  "topic": "Chemical calculations",
+  "subtopic": "Limiting reactant",
+  "difficulty": "HARD",
+  "qType": "STRUCTURED",
+  "maxMarks": 5,
+  "title": "Limiting reactant: 2.4 g of magnesium reacts with 100 cm³ of 1.0 mol/dm³ HCl: Mg + 2HCl →",
+  "text": "2.4 g of magnesium reacts with 100 cm³ of 1.0 mol/dm³ HCl: Mg + 2HCl → MgCl₂ + H₂. Determine the limiting reactant and the volume of H₂ at RTP (24 dm³/mol). [5]",
+  "answer": "HCl limiting; 1.2 dm³",
+  "markScheme": "BP1 (1): moles Mg = 2.4/24 = 0.10\nBP2 (1): moles HCl = 0.10\nBP3 (1): HCl needs 0.20 mol for 0.10 mol Mg - HCl is limiting\nBP4 (1): H₂ = 0.05 mol\nBP5 (1): 1.2 dm³",
+  "commandTerms": [
+   "Determine"
+  ],
+  "criterion": "A",
+  "calculator": false,
+  "criteria": {
+   "A": 5
+  }
+ },
+ {
+  "id": "CHE-053",
+  "subject": "Chemistry",
+  "topic": "Chemical calculations",
+  "subtopic": "Percentage yield",
+  "difficulty": "MEDIUM",
+  "qType": "STRUCTURED",
+  "maxMarks": 3,
+  "title": "Percentage yield: In a reaction the theoretical yield is 12.0 g. 9.0 g is collected. Cal",
+  "text": "In a reaction the theoretical yield is 12.0 g. 9.0 g is collected. Calculate the percentage yield and give one reason it is below 100%. [3]",
+  "answer": "75%",
+  "markScheme": "BP1 (1): 9.0/12.0 × 100\nBP2 (1): 75%\nBP3 (1): losses in transfer / incomplete reaction / side reactions",
+  "commandTerms": [
+   "Calculate",
+   "Give"
+  ],
+  "criterion": "A",
+  "calculator": false,
+  "criteria": {
+   "A": 3
+  }
+ },
+ {
+  "id": "CHE-054",
+  "subject": "Chemistry",
+  "topic": "Chemical calculations",
+  "subtopic": "Molecular formula",
+  "difficulty": "HARD",
+  "qType": "STRUCTURED",
+  "maxMarks": 4,
+  "title": "Molecular formula: A compound has empirical formula CH₂ and relative molecular mass 56. F",
+  "text": "A compound has empirical formula CH₂ and relative molecular mass 56. Find its molecular formula. [4]",
+  "answer": "C₄H₈",
+  "markScheme": "BP1 (1): empirical mass 14\nBP2 (1): 56/14 = 4\nBP3 (1): C₄H₈\nBP4 (1): method shown",
+  "commandTerms": [
+   "Find"
+  ],
+  "criterion": "A",
+  "calculator": false,
+  "criteria": {
+   "A": 4
+  }
+ },
+ {
+  "id": "CHE-055",
+  "subject": "Chemistry",
+  "topic": "Chemical calculations",
+  "subtopic": "Avogadro",
+  "difficulty": "MEDIUM",
+  "qType": "STRUCTURED",
+  "maxMarks": 3,
+  "title": "Avogadro: Calculate the number of molecules in 0.50 mol of water (6.0 × 10²³ per",
+  "text": "Calculate the number of molecules in 0.50 mol of water (6.0 × 10²³ per mol). [3]",
+  "answer": "3.0 × 10²³",
+  "markScheme": "BP1 (1): 0.50 × 6.0×10²³\nBP2 (1): 3.0 × 10²³\nBP3 (1): standard form",
+  "commandTerms": [
+   "Calculate"
+  ],
+  "criterion": "A",
+  "calculator": false,
+  "criteria": {
+   "A": 3
+  }
+ },
+ {
+  "id": "CHE-056",
+  "subject": "Chemistry",
+  "topic": "Chemical calculations",
+  "subtopic": "Concentration in g/dm³",
+  "difficulty": "EASY",
+  "qType": "SHORT",
+  "maxMarks": 2,
+  "title": "Concentration in g/dm³: 5.0 g of salt is dissolved to make 250 cm³ of solution. Calculate the ",
+  "text": "5.0 g of salt is dissolved to make 250 cm³ of solution. Calculate the concentration in g/dm³. [2]",
+  "answer": "20 g/dm³",
+  "markScheme": "BP1 (1): 5.0 ÷ 0.250\nBP2 (1): 20 g/dm³",
+  "commandTerms": [
+   "Calculate"
+  ],
+  "criterion": "A",
+  "calculator": false,
+  "criteria": {
+   "A": 2
+  }
+ },
+ {
+  "id": "CHE-057",
+  "subject": "Chemistry",
+  "topic": "Chemical reactions and energy",
+  "subtopic": "Catalysts",
+  "difficulty": "MEDIUM",
+  "qType": "STRUCTURED",
+  "maxMarks": 3,
+  "title": "Catalysts: Explain how a catalyst speeds up a reaction.",
+  "text": "Explain how a catalyst speeds up a reaction. [3]",
+  "answer": "see mark scheme",
+  "markScheme": "BP1 (1): provides an alternative pathway\nBP2 (1): lower activation energy\nBP3 (1): more particles with enough energy to react",
+  "commandTerms": [
+   "Explain"
+  ],
+  "criterion": "A",
+  "calculator": false,
+  "criteria": {
+   "A": 3
+  }
+ },
+ {
+  "id": "CHE-058",
+  "subject": "Chemistry",
+  "topic": "Chemical reactions and energy",
+  "subtopic": "Equilibrium",
+  "difficulty": "HARD",
+  "qType": "STRUCTURED",
+  "maxMarks": 5,
+  "title": "Equilibrium: N₂ + 3H₂ ⇌ 2NH₃ (exothermic). Explain the effect on the position of eq",
+  "text": "N₂ + 3H₂ ⇌ 2NH₃ (exothermic). Explain the effect on the position of equilibrium of (a) increasing pressure [2] (b) increasing temperature. [3]",
+  "answer": "see mark scheme",
+  "markScheme": "(a) BP1 (1): fewer gas molecules on right (2 vs 4)\nBP2 (1): equilibrium shifts right, more NH₃\n(b) BP1 (1): reaction exothermic\nBP2 (1): shifts left (endothermic direction)\nBP3 (1): less NH₃",
+  "commandTerms": [
+   "Explain"
+  ],
+  "criterion": "A",
+  "calculator": false,
+  "criteria": {
+   "A": 5
+  }
+ },
+ {
+  "id": "CHE-059",
+  "subject": "Chemistry",
+  "topic": "Chemical reactions and energy",
+  "subtopic": "Redox",
+  "difficulty": "HARD",
+  "qType": "STRUCTURED",
+  "maxMarks": 4,
+  "title": "Redox: In Fe₂O₃ + 3CO → 2Fe + 3CO₂, identify what is oxidised and what is red",
+  "text": "In Fe₂O₃ + 3CO → 2Fe + 3CO₂, identify what is oxidised and what is reduced and explain. [4]",
+  "answer": "Fe₂O₃ reduced; CO oxidised",
+  "markScheme": "BP1 (1): iron(III) oxide is reduced\nBP2 (1): loses oxygen\nBP3 (1): carbon monoxide is oxidised\nBP4 (1): gains oxygen",
+  "commandTerms": [
+   "Identify",
+   "Explain"
+  ],
+  "criterion": "A",
+  "calculator": false,
+  "criteria": {
+   "A": 4
+  }
+ },
+ {
+  "id": "CHE-060",
+  "subject": "Chemistry",
+  "topic": "Chemical reactions and energy",
+  "subtopic": "Reversible reactions",
+  "difficulty": "MEDIUM",
+  "qType": "STRUCTURED",
+  "maxMarks": 3,
+  "title": "Reversible reactions: Describe what happens when blue hydrated copper(II) sulfate is heated ",
+  "text": "Describe what happens when blue hydrated copper(II) sulfate is heated and then water is added. [3]",
+  "answer": "see mark scheme",
+  "markScheme": "BP1 (1): turns white (anhydrous)\nBP2 (1): water driven off\nBP3 (1): turns blue again with water, exothermic",
+  "commandTerms": [
+   "Describe"
+  ],
+  "criterion": "A",
+  "calculator": false,
+  "criteria": {
+   "A": 3
+  }
+ },
+ {
+  "id": "CHE-061",
+  "subject": "Chemistry",
+  "topic": "Chemical reactions and energy",
+  "subtopic": "Fuel cells",
+  "difficulty": "MEDIUM",
+  "qType": "STRUCTURED",
+  "maxMarks": 3,
+  "title": "Fuel cells: State two advantages of hydrogen fuel cells compared with petrol engin",
+  "text": "State two advantages of hydrogen fuel cells compared with petrol engines. [3]",
+  "answer": "see mark scheme",
+  "markScheme": "BP1 (1): only product is water\nBP2 (1): no CO₂ or pollutants\nBP3 (1): more efficient (any two, max 2 + context)",
+  "commandTerms": [
+   "State"
+  ],
+  "criterion": "D",
+  "calculator": false,
+  "criteria": {
+   "D": 3
+  }
+ },
+ {
+  "id": "CHE-062",
+  "subject": "Chemistry",
+  "topic": "Chemical reactions and energy",
+  "subtopic": "Electrolysis of brine",
+  "difficulty": "HARD",
+  "qType": "STRUCTURED",
+  "maxMarks": 4,
+  "title": "Electrolysis of brine: Name the products at the cathode, anode and in solution when concentra",
+  "text": "Name the products at the cathode, anode and in solution when concentrated brine is electrolysed. [4]",
+  "answer": "H₂, Cl₂, NaOH",
+  "markScheme": "BP1 (1): cathode - hydrogen\nBP2 (1): anode - chlorine\nBP3 (1): solution - sodium hydroxide\nBP4 (1): Na⁺ stays in solution because H⁺ discharged",
+  "commandTerms": [
+   "Name"
+  ],
+  "criterion": "A",
+  "calculator": false,
+  "criteria": {
+   "A": 4
+  }
+ },
+ {
+  "id": "CHE-063",
+  "subject": "Chemistry",
+  "topic": "Acids, bases and salts",
+  "subtopic": "Tests for gases",
+  "difficulty": "EASY",
+  "qType": "STRUCTURED",
+  "maxMarks": 4,
+  "title": "Tests for gases: State the test and positive result for (a) hydrogen (b) oxygen (c) car",
+  "text": "State the test and positive result for (a) hydrogen [1] (b) oxygen [1] (c) carbon dioxide [1] (d) chlorine. [1]",
+  "answer": "see mark scheme",
+  "markScheme": "(a) BP1 (1): lighted splint - squeaky pop\n(b) BP1 (1): glowing splint relights\n(c) BP1 (1): limewater turns milky\n(d) BP1 (1): damp blue litmus bleached",
+  "commandTerms": [
+   "State"
+  ],
+  "criterion": "A",
+  "calculator": false,
+  "criteria": {
+   "A": 4
+  }
+ },
+ {
+  "id": "CHE-064",
+  "subject": "Chemistry",
+  "topic": "Acids, bases and salts",
+  "subtopic": "Tests for ions",
+  "difficulty": "MEDIUM",
+  "qType": "STRUCTURED",
+  "maxMarks": 4,
+  "title": "Tests for ions: Describe tests to identify (a) chloride ions (b) copper(II) ions.",
+  "text": "Describe tests to identify (a) chloride ions [2] (b) copper(II) ions. [2]",
+  "answer": "see mark scheme",
+  "markScheme": "(a) BP1 (1): add dilute nitric acid then silver nitrate\nBP2 (1): white precipitate\n(b) BP1 (1): add sodium hydroxide\nBP2 (1): blue precipitate",
+  "commandTerms": [
+   "Describe"
+  ],
+  "criterion": "A",
+  "calculator": false,
+  "criteria": {
+   "A": 4
+  }
+ },
+ {
+  "id": "CHE-065",
+  "subject": "Chemistry",
+  "topic": "Acids, bases and salts",
+  "subtopic": "Insoluble salts",
+  "difficulty": "MEDIUM",
+  "qType": "STRUCTURED",
+  "maxMarks": 3,
+  "title": "Insoluble salts: Describe how to prepare lead(II) iodide from lead(II) nitrate and pota",
+  "text": "Describe how to prepare lead(II) iodide from lead(II) nitrate and potassium iodide solutions. [3]",
+  "answer": "see mark scheme",
+  "markScheme": "BP1 (1): mix the solutions to form a yellow precipitate\nBP2 (1): filter and wash with distilled water\nBP3 (1): dry in a warm oven",
+  "commandTerms": [
+   "Describe"
+  ],
+  "criterion": "B",
+  "calculator": false,
+  "criteria": {
+   "B": 3
+  }
+ },
+ {
+  "id": "CHE-066",
+  "subject": "Chemistry",
+  "topic": "Acids, bases and salts",
+  "subtopic": "Metal oxides",
+  "difficulty": "EASY",
+  "qType": "SHORT",
+  "maxMarks": 3,
+  "title": "Metal oxides: State whether each is acidic or basic: sulfur dioxide, magnesium oxide",
+  "text": "State whether each is acidic or basic: sulfur dioxide, magnesium oxide, carbon dioxide. [3]",
+  "answer": "acidic, basic, acidic",
+  "markScheme": "BP1 (1): SO₂ acidic\nBP2 (1): MgO basic\nBP3 (1): CO₂ acidic",
+  "commandTerms": [
+   "State"
+  ],
+  "criterion": "A",
+  "calculator": false,
+  "criteria": {
+   "A": 3
+  }
+ },
+ {
+  "id": "CHE-067",
+  "subject": "Chemistry",
+  "topic": "Metals and reactivity",
+  "subtopic": "Reactivity series",
+  "difficulty": "EASY",
+  "qType": "SHORT",
+  "maxMarks": 3,
+  "title": "Reactivity series: Put these in order of reactivity, most first: copper, magnesium, zinc,",
+  "text": "Put these in order of reactivity, most first: copper, magnesium, zinc, iron. [3]",
+  "answer": "Mg, Zn, Fe, Cu",
+  "markScheme": "BP1 (1): magnesium\nBP2 (1): zinc, iron\nBP3 (1): copper last",
+  "commandTerms": [
+   "Put"
+  ],
+  "criterion": "A",
+  "calculator": false,
+  "criteria": {
+   "A": 3
+  }
+ },
+ {
+  "id": "CHE-068",
+  "subject": "Chemistry",
+  "topic": "Metals and reactivity",
+  "subtopic": "Extraction",
+  "difficulty": "MEDIUM",
+  "qType": "STRUCTURED",
+  "maxMarks": 4,
+  "title": "Extraction: Explain why iron is extracted by reduction with carbon but aluminium i",
+  "text": "Explain why iron is extracted by reduction with carbon but aluminium is extracted by electrolysis. [4]",
+  "answer": "see mark scheme",
+  "markScheme": "BP1 (1): carbon is more reactive than iron\nBP2 (1): carbon cannot displace aluminium\nBP3 (1): aluminium is more reactive than carbon\nBP4 (1): electrolysis is needed (expensive)",
+  "commandTerms": [
+   "Explain"
+  ],
+  "criterion": "A",
+  "calculator": false,
+  "criteria": {
+   "A": 4
+  }
+ },
+ {
+  "id": "CHE-069",
+  "subject": "Chemistry",
+  "topic": "Metals and reactivity",
+  "subtopic": "Rusting",
+  "difficulty": "MEDIUM",
+  "qType": "STRUCTURED",
+  "maxMarks": 4,
+  "title": "Rusting: State the conditions needed for iron to rust and give two ways of prev",
+  "text": "State the conditions needed for iron to rust and give two ways of preventing it. [4]",
+  "answer": "see mark scheme",
+  "markScheme": "BP1 (1): oxygen and water\nBP2 (1): painting / oiling\nBP3 (1): galvanising\nBP4 (1): sacrificial protection",
+  "commandTerms": [
+   "State",
+   "Give"
+  ],
+  "criterion": "A",
+  "calculator": false,
+  "criteria": {
+   "A": 4
+  }
+ },
+ {
+  "id": "CHE-070",
+  "subject": "Chemistry",
+  "topic": "Metals and reactivity",
+  "subtopic": "Metals with acid",
+  "difficulty": "MEDIUM",
+  "qType": "STRUCTURED",
+  "maxMarks": 3,
+  "title": "Metals with acid: Write the word equation for magnesium reacting with sulfuric acid and ",
+  "text": "Write the word equation for magnesium reacting with sulfuric acid and state two observations. [3]",
+  "answer": "see mark scheme",
+  "markScheme": "BP1 (1): magnesium + sulfuric acid → magnesium sulfate + hydrogen\nBP2 (1): fizzing\nBP3 (1): magnesium disappears / temperature rises",
+  "commandTerms": [
+   "Write",
+   "State"
+  ],
+  "criterion": "A",
+  "calculator": false,
+  "criteria": {
+   "A": 3
+  }
+ },
+ {
+  "id": "CHE-071",
+  "subject": "Chemistry",
+  "topic": "Metals and reactivity",
+  "subtopic": "Recycling",
+  "difficulty": "HARD",
+  "qType": "STRUCTURED",
+  "maxMarks": 4,
+  "title": "Recycling: Evaluate the recycling of aluminium cans.",
+  "text": "Evaluate the recycling of aluminium cans. [4]",
+  "answer": "balanced",
+  "markScheme": "BP1 (1): saves energy compared with extraction\nBP2 (1): conserves ore\nBP3 (1): collection and sorting costs\nBP4 (1): reasoned conclusion",
+  "commandTerms": [
+   "Evaluate"
+  ],
+  "criterion": "D",
+  "calculator": false,
+  "criteria": {
+   "D": 4
+  }
+ },
+ {
+  "id": "CHE-072",
+  "subject": "Chemistry",
+  "topic": "Organic chemistry and the environment",
+  "subtopic": "Crude oil",
+  "difficulty": "MEDIUM",
+  "qType": "STRUCTURED",
+  "maxMarks": 4,
+  "title": "Crude oil: Explain how fractions of crude oil are separated in a fractionating co",
+  "text": "Explain how fractions of crude oil are separated in a fractionating column. [4]",
+  "answer": "see mark scheme",
+  "markScheme": "BP1 (1): oil heated and vapour enters column\nBP2 (1): temperature decreases up the column\nBP3 (1): fractions condense at their boiling points\nBP4 (1): long chains at bottom, short chains at top",
+  "commandTerms": [
+   "Explain"
+  ],
+  "criterion": "A",
+  "calculator": false,
+  "criteria": {
+   "A": 4
+  }
+ },
+ {
+  "id": "CHE-073",
+  "subject": "Chemistry",
+  "topic": "Organic chemistry and the environment",
+  "subtopic": "Cracking",
+  "difficulty": "HARD",
+  "qType": "STRUCTURED",
+  "maxMarks": 4,
+  "title": "Cracking: Describe cracking and explain why it is done.",
+  "text": "Describe cracking and explain why it is done. [4]",
+  "answer": "see mark scheme",
+  "markScheme": "BP1 (1): long-chain alkane broken into shorter chains\nBP2 (1): conditions - heat and a catalyst\nBP3 (1): products include alkenes and shorter alkanes\nBP4 (1): demand for short chains/fuels and polymers",
+  "commandTerms": [
+   "Describe",
+   "Explain"
+  ],
+  "criterion": "A",
+  "calculator": false,
+  "criteria": {
+   "A": 4
+  }
+ },
+ {
+  "id": "CHE-074",
+  "subject": "Chemistry",
+  "topic": "Organic chemistry and the environment",
+  "subtopic": "Alcohols",
+  "difficulty": "MEDIUM",
+  "qType": "STRUCTURED",
+  "maxMarks": 4,
+  "title": "Alcohols: Describe how ethanol is made by fermentation and state the equation.",
+  "text": "Describe how ethanol is made by fermentation and state the equation. [4]",
+  "answer": "see mark scheme",
+  "markScheme": "BP1 (1): yeast and sugar solution\nBP2 (1): warm (about 30°C), no oxygen\nBP3 (1): C₆H₁₂O₆ → 2C₂H₅OH + 2CO₂\nBP4 (1): balanced",
+  "commandTerms": [
+   "Describe",
+   "State"
+  ],
+  "criterion": "A",
+  "calculator": false,
+  "criteria": {
+   "A": 4
+  }
+ },
+ {
+  "id": "CHE-075",
+  "subject": "Chemistry",
+  "topic": "Organic chemistry and the environment",
+  "subtopic": "Carboxylic acids",
+  "difficulty": "HARD",
+  "qType": "STRUCTURED",
+  "maxMarks": 3,
+  "title": "Carboxylic acids: Name the product of ethanol and ethanoic acid reacting with an acid ca",
+  "text": "Name the product of ethanol and ethanoic acid reacting with an acid catalyst and draw its structure type. [3]",
+  "answer": "ethyl ethanoate",
+  "markScheme": "BP1 (1): ethyl ethanoate\nBP2 (1): ester linkage -COO-\nBP3 (1): water as the other product",
+  "commandTerms": [
+   "Name",
+   "Draw"
+  ],
+  "criterion": "A",
+  "calculator": false,
+  "criteria": {
+   "A": 3
+  }
+ },
+ {
+  "id": "CHE-076",
+  "subject": "Chemistry",
+  "topic": "Organic chemistry and the environment",
+  "subtopic": "Air pollution",
+  "difficulty": "MEDIUM",
+  "qType": "STRUCTURED",
+  "maxMarks": 4,
+  "title": "Air pollution: Explain how acid rain forms and one effect it has.",
+  "text": "Explain how acid rain forms and one effect it has. [4]",
+  "answer": "see mark scheme",
+  "markScheme": "BP1 (1): fuels contain sulfur\nBP2 (1): burning forms sulfur dioxide\nBP3 (1): dissolves in rain to make acid\nBP4 (1): effect - damages buildings / trees / lakes",
+  "commandTerms": [
+   "Explain"
+  ],
+  "criterion": "A",
+  "calculator": false,
+  "criteria": {
+   "A": 4
+  }
+ },
+ {
+  "id": "CHE-077",
+  "subject": "Chemistry",
+  "topic": "Organic chemistry and the environment",
+  "subtopic": "Water treatment",
+  "difficulty": "MEDIUM",
+  "qType": "SHORT",
+  "maxMarks": 3,
+  "title": "Water treatment: State the three main stages of treating water for drinking.",
+  "text": "State the three main stages of treating water for drinking. [3]",
+  "answer": "see mark scheme",
+  "markScheme": "BP1 (1): filtration\nBP2 (1): sedimentation\nBP3 (1): chlorination",
+  "commandTerms": [
+   "State"
+  ],
+  "criterion": "A",
+  "calculator": false,
+  "criteria": {
+   "A": 3
+  }
+ },
+ {
+  "id": "CHE-078",
+  "subject": "Chemistry",
+  "topic": "Organic chemistry and the environment",
+  "subtopic": "Polymers",
+  "difficulty": "HARD",
+  "qType": "STRUCTURED",
+  "maxMarks": 4,
+  "title": "Polymers: Draw the repeat unit of poly(propene) and explain why plastics are a d",
+  "text": "Draw the repeat unit of poly(propene) and explain why plastics are a disposal problem. [4]",
+  "answer": "see mark scheme",
+  "markScheme": "BP1 (1): repeat unit with CH₃ side group\nBP2 (1): non-biodegradable\nBP3 (1): landfill and pollution\nBP4 (1): recycling or burning issues",
+  "commandTerms": [
+   "Draw",
+   "Explain"
+  ],
+  "criterion": "A",
+  "calculator": false,
+  "criteria": {
+   "A": 4
+  }
+ },
+ {
+  "id": "CHE-079",
+  "subject": "Chemistry",
+  "topic": "Particles and separation",
+  "subtopic": "Solubility",
+  "difficulty": "MEDIUM",
+  "qType": "STRUCTURED",
+  "maxMarks": 4,
+  "title": "Solubility: Describe how to find out whether a solid is more soluble in hot water ",
+  "text": "Describe how to find out whether a solid is more soluble in hot water than in cold water. [4]",
+  "answer": "see mark scheme",
+  "markScheme": "BP1 (1): add solid to a fixed volume of water in small amounts, stirring\nBP2 (1): until no more dissolves (saturated)\nBP3 (1): record the mass dissolved at each temperature\nBP4 (1): control volume of water and repeat",
+  "commandTerms": [
+   "Describe"
+  ],
+  "criterion": "B",
+  "calculator": false,
+  "criteria": {
+   "B": 4
+  }
+ },
+ {
+  "id": "CHE-080",
+  "subject": "Chemistry",
+  "topic": "Particles and separation",
+  "subtopic": "Gases",
+  "difficulty": "MEDIUM",
+  "qType": "STRUCTURED",
+  "maxMarks": 3,
+  "title": "Gases: Explain why a gas can be compressed but a liquid cannot.",
+  "text": "Explain why a gas can be compressed but a liquid cannot. [3]",
+  "answer": "see mark scheme",
+  "markScheme": "BP1 (1): gas particles are far apart\nBP2 (1): space between particles can be reduced\nBP3 (1): liquid particles are already touching",
+  "commandTerms": [
+   "Explain"
+  ],
+  "criterion": "A",
+  "calculator": false,
+  "criteria": {
+   "A": 3
+  }
+ },
+ {
+  "id": "CHE-081",
+  "subject": "Chemistry",
+  "topic": "Particles and separation",
+  "subtopic": "Separation techniques",
+  "difficulty": "EASY",
+  "qType": "MCQ",
+  "maxMarks": 1,
+  "title": "Separation techniques: Which method separates two liquids with different boiling points?",
+  "text": "Which method separates two liquids with different boiling points?",
+  "options": [
+   "A. filtration",
+   "B. chromatography",
+   "C. fractional distillation",
+   "D. crystallisation"
+  ],
+  "answer": "C",
+  "markScheme": "BP1 (1): C",
+  "explanation": "Fractional distillation.",
+  "commandTerms": [
+   "Select"
+  ],
+  "criterion": "A",
+  "calculator": false,
+  "criteria": {
+   "A": 1
+  }
+ },
+ {
+  "id": "CHE-082",
+  "subject": "Chemistry",
+  "topic": "Atomic structure and the periodic table",
+  "subtopic": "Isotopes and RAM",
+  "difficulty": "HARD",
+  "qType": "STRUCTURED",
+  "maxMarks": 4,
+  "title": "Isotopes and RAM: Copper has two isotopes, ⁶³Cu and ⁶⁵Cu. The relative atomic mass is 63",
+  "text": "Copper has two isotopes, ⁶³Cu and ⁶⁵Cu. The relative atomic mass is 63.5. Calculate the percentage abundance of ⁶³Cu. [4]",
+  "answer": "75%",
+  "markScheme": "BP1 (1): let ⁶³Cu = x%\nBP2 (1): 63x + 65(100 − x) = 6350\nBP3 (1): 6500 − 2x = 6350\nBP4 (1): x = 75%",
+  "commandTerms": [
+   "Calculate"
+  ],
+  "criterion": "A",
+  "calculator": false,
+  "criteria": {
+   "A": 4
+  }
+ },
+ {
+  "id": "CHE-083",
+  "subject": "Chemistry",
+  "topic": "Atomic structure and the periodic table",
+  "subtopic": "Group 1",
+  "difficulty": "HARD",
+  "qType": "STRUCTURED",
+  "maxMarks": 4,
+  "title": "Group 1: Predict how the reactivity of rubidium with water compares with potass",
+  "text": "Predict how the reactivity of rubidium with water compares with potassium and explain why. [4]",
+  "answer": "see mark scheme",
+  "markScheme": "BP1 (1): rubidium is more reactive\nBP2 (1): larger atom, outer electron further from nucleus\nBP3 (1): more shielding\nBP4 (1): outer electron lost more easily",
+  "commandTerms": [
+   "Predict",
+   "Explain"
+  ],
+  "criterion": "A",
+  "calculator": false,
+  "criteria": {
+   "A": 4
+  }
+ },
+ {
+  "id": "CHE-084",
+  "subject": "Chemistry",
+  "topic": "Atomic structure and the periodic table",
+  "subtopic": "Electron configuration",
+  "difficulty": "MEDIUM",
+  "qType": "STRUCTURED",
+  "maxMarks": 3,
+  "title": "Electron configuration: An element has electronic configuration 2,8,6. Identify its group and ",
+  "text": "An element has electronic configuration 2,8,6. Identify its group and period, and predict the charge on its ion. [3]",
+  "answer": "group 6, period 3, 2−",
+  "markScheme": "BP1 (1): group 6 (16)\nBP2 (1): period 3\nBP3 (1): 2− (gains two electrons)",
+  "commandTerms": [
+   "Identify",
+   "Predict"
+  ],
+  "criterion": "A",
+  "calculator": false,
+  "criteria": {
+   "A": 3
+  }
+ },
+ {
+  "id": "CHE-085",
+  "subject": "Chemistry",
+  "topic": "Bonding and structure",
+  "subtopic": "Covalent bonding",
+  "difficulty": "MEDIUM",
+  "qType": "STRUCTURED",
+  "maxMarks": 4,
+  "title": "Covalent bonding: Draw dot-and-cross diagrams for (a) hydrogen chloride (b) carbon dioxi",
+  "text": "Draw dot-and-cross diagrams for (a) hydrogen chloride [1] (b) carbon dioxide. [3]",
+  "answer": "see mark scheme",
+  "markScheme": "(a) BP1 (1): one shared pair, chlorine with three lone pairs\n(b) BP1 (1): two double bonds\nBP2 (1): each oxygen has two lone pairs\nBP3 (1): all outer shells full",
+  "commandTerms": [
+   "Draw"
+  ],
+  "criterion": "A",
+  "calculator": false,
+  "criteria": {
+   "A": 4
+  }
+ },
+ {
+  "id": "CHE-086",
+  "subject": "Chemistry",
+  "topic": "Bonding and structure",
+  "subtopic": "Structure and properties",
+  "difficulty": "HARD",
+  "qType": "STRUCTURED",
+  "maxMarks": 5,
+  "title": "Structure and properties: Compare the structure, melting point and conductivity of sodium chlori",
+  "text": "Compare the structure, melting point and conductivity of sodium chloride, silicon dioxide and carbon dioxide. [5]",
+  "answer": "see mark scheme",
+  "markScheme": "BP1 (1): NaCl - giant ionic, high mp\nBP2 (1): conducts when molten/dissolved\nBP3 (1): SiO₂ - giant covalent, very high mp, non-conductor\nBP4 (1): CO₂ - simple molecular, very low mp\nBP5 (1): CO₂ non-conductor, weak intermolecular forces",
+  "commandTerms": [
+   "Compare"
+  ],
+  "criterion": "A",
+  "calculator": false,
+  "criteria": {
+   "A": 5
+  }
+ },
+ {
+  "id": "CHE-087",
+  "subject": "Chemistry",
+  "topic": "Bonding and structure",
+  "subtopic": "Ionic formulae",
+  "difficulty": "MEDIUM",
+  "qType": "STRUCTURED",
+  "maxMarks": 3,
+  "title": "Ionic formulae: Write the formula of (a) magnesium nitrate (b) aluminium oxide (c) amm",
+  "text": "Write the formula of (a) magnesium nitrate [1] (b) aluminium oxide [1] (c) ammonium sulfate. [1]",
+  "answer": "see mark scheme",
+  "markScheme": "(a) BP1 (1): Mg(NO₃)₂\n(b) BP1 (1): Al₂O₃\n(c) BP1 (1): (NH₄)₂SO₄",
+  "commandTerms": [
+   "Write"
+  ],
+  "criterion": "A",
+  "calculator": false,
+  "criteria": {
+   "A": 3
+  }
+ },
+ {
+  "id": "CHE-088",
+  "subject": "Chemistry",
+  "topic": "Chemical calculations",
+  "subtopic": "Moles and mass",
+  "difficulty": "MEDIUM",
+  "qType": "STRUCTURED",
+  "maxMarks": 4,
+  "title": "Moles and mass: Calculate the mass of aluminium oxide formed when 5.4 g of aluminium b",
+  "text": "Calculate the mass of aluminium oxide formed when 5.4 g of aluminium burns in excess oxygen: 4Al + 3O₂ → 2Al₂O₃ (Ar: Al = 27, O = 16). [4]",
+  "answer": "10.2 g",
+  "markScheme": "BP1 (1): moles Al = 5.4/27 = 0.20\nBP2 (1): moles Al₂O₃ = 0.10\nBP3 (1): Mr = 102\nBP4 (1): 10.2 g",
+  "commandTerms": [
+   "Calculate"
+  ],
+  "criterion": "A",
+  "calculator": false,
+  "criteria": {
+   "A": 4
+  }
+ },
+ {
+  "id": "CHE-089",
+  "subject": "Chemistry",
+  "topic": "Chemical calculations",
+  "subtopic": "Concentration",
+  "difficulty": "MEDIUM",
+  "qType": "STRUCTURED",
+  "maxMarks": 4,
+  "title": "Concentration: Calculate the mass of sodium carbonate (Mr = 106) needed to make 250 c",
+  "text": "Calculate the mass of sodium carbonate (Mr = 106) needed to make 250 cm³ of a 0.200 mol/dm³ solution. [4]",
+  "answer": "5.30 g",
+  "markScheme": "BP1 (1): moles = 0.200 × 0.250\nBP2 (1): 0.0500 mol\nBP3 (1): 0.0500 × 106\nBP4 (1): 5.30 g",
+  "commandTerms": [
+   "Calculate"
+  ],
+  "criterion": "A",
+  "calculator": false,
+  "criteria": {
+   "A": 4
+  }
+ },
+ {
+  "id": "CHE-090",
+  "subject": "Chemistry",
+  "topic": "Chemical calculations",
+  "subtopic": "Titration",
+  "difficulty": "HARD",
+  "qType": "STRUCTURED",
+  "maxMarks": 6,
+  "title": "Titration: 20.0 cm³ of sulfuric acid is neutralised by 25.0 cm³ of 0.200 mol/dm³ ",
+  "text": "20.0 cm³ of sulfuric acid is neutralised by 25.0 cm³ of 0.200 mol/dm³ NaOH: H₂SO₄ + 2NaOH → Na₂SO₄ + 2H₂O. Calculate the concentration of the acid. [6]",
+  "answer": "0.125 mol/dm³",
+  "markScheme": "BP1 (1): moles NaOH = 0.200 × 0.0250 = 0.00500\nBP2 (1): ratio 1:2\nBP3 (1): moles acid 0.00250\nBP4 (1): ÷ 0.0200\nBP5 (1): 0.125 mol/dm³\nBP6 (1): units and sf",
+  "commandTerms": [
+   "Calculate"
+  ],
+  "criterion": "A",
+  "calculator": false,
+  "criteria": {
+   "A": 6
+  }
+ },
+ {
+  "id": "CHE-091",
+  "subject": "Chemistry",
+  "topic": "Chemical calculations",
+  "subtopic": "Gas volume",
+  "difficulty": "HARD",
+  "qType": "STRUCTURED",
+  "maxMarks": 4,
+  "title": "Gas volume: Calculate the volume of CO₂ at RTP (24 dm³/mol) produced when 10.0 g o",
+  "text": "Calculate the volume of CO₂ at RTP (24 dm³/mol) produced when 10.0 g of calcium carbonate reacts with excess acid (Mr = 100). [4]",
+  "answer": "2.4 dm³",
+  "markScheme": "BP1 (1): moles = 0.100\nBP2 (1): 1:1 ratio\nBP3 (1): 0.100 × 24\nBP4 (1): 2.4 dm³",
+  "commandTerms": [
+   "Calculate"
+  ],
+  "criterion": "A",
+  "calculator": false,
+  "criteria": {
+   "A": 4
+  }
+ },
+ {
+  "id": "CHE-092",
+  "subject": "Chemistry",
+  "topic": "Chemical reactions and energy",
+  "subtopic": "Energy diagrams",
+  "difficulty": "MEDIUM",
+  "qType": "STRUCTURED",
+  "maxMarks": 4,
+  "title": "Energy diagrams: Sketch and label a reaction profile for an exothermic reaction showing",
+  "text": "Sketch and label a reaction profile for an exothermic reaction showing activation energy and the overall energy change. [4]",
+  "answer": "see mark scheme",
+  "markScheme": "BP1 (1): reactants higher than products\nBP2 (1): peak above reactants labelled activation energy\nBP3 (1): arrow for energy released (ΔH negative)\nBP4 (1): axes labelled",
+  "commandTerms": [
+   "Sketch"
+  ],
+  "criterion": "A",
+  "calculator": false,
+  "criteria": {
+   "A": 4
+  }
+ },
+ {
+  "id": "CHE-093",
+  "subject": "Chemistry",
+  "topic": "Chemical reactions and energy",
+  "subtopic": "Rate graphs",
+  "difficulty": "HARD",
+  "qType": "STRUCTURED",
+  "maxMarks": 5,
+  "title": "Rate graphs: A graph of volume of gas against time for a reaction levels off after ",
+  "text": "A graph of volume of gas against time for a reaction levels off after 60 s at 48 cm³.\n(a) State why the graph levels off. [1]\n(b) Calculate the average rate over the first 30 s if 30 cm³ were produced. [2]\n(c) Describe how the curve would change with a catalyst. [2]",
+  "answer": "1.0 cm³/s",
+  "markScheme": "(a) BP1 (1): reactant used up\n(b) BP1 (1): 30/30\nBP2 (1): 1.0 cm³/s\n(c) BP1 (1): steeper initially\nBP2 (1): same final volume",
+  "commandTerms": [
+   "State",
+   "Calculate",
+   "Describe"
+  ],
+  "criterion": "A",
+  "calculator": false,
+  "criteria": {
+   "A": 4,
+   "C": 1
+  }
+ },
+ {
+  "id": "CHE-094",
+  "subject": "Chemistry",
+  "topic": "Chemical reactions and energy",
+  "subtopic": "Electrolysis",
+  "difficulty": "HARD",
+  "qType": "STRUCTURED",
+  "maxMarks": 5,
+  "title": "Electrolysis: Copper(II) sulfate solution is electrolysed using inert electrodes.",
+  "text": "Copper(II) sulfate solution is electrolysed using inert electrodes.\n(a) State the product at each electrode. [2]\n(b) Write the half-equation at the cathode. [1]\n(c) Explain why the blue colour fades. [2]",
+  "answer": "see mark scheme",
+  "markScheme": "(a) BP1 (1): cathode - copper\nBP2 (1): anode - oxygen\n(b) BP1 (1): Cu²⁺ + 2e⁻ → Cu\n(c) BP1 (1): Cu²⁺ ions are removed from solution\nBP2 (1): blue colour caused by Cu²⁺",
+  "commandTerms": [
+   "State",
+   "Write",
+   "Explain"
+  ],
+  "criterion": "A",
+  "calculator": false,
+  "criteria": {
+   "A": 5
+  }
+ },
+ {
+  "id": "CHE-095",
+  "subject": "Chemistry",
+  "topic": "Chemical reactions and energy",
+  "subtopic": "Exothermic and endothermic",
+  "difficulty": "MEDIUM",
+  "qType": "STRUCTURED",
+  "maxMarks": 4,
+  "title": "Exothermic and endothermic: A student mixes citric acid and sodium hydrogencarbonate and records t",
+  "text": "A student mixes citric acid and sodium hydrogencarbonate and records the temperature falling from 22°C to 12°C. State the type of reaction and describe one safety precaution and one improvement to the method. [4]",
+  "answer": "endothermic",
+  "markScheme": "BP1 (1): endothermic\nBP2 (1): wear eye protection\nBP3 (1): use a polystyrene cup / lid to reduce heat gain\nBP4 (1): repeat and average",
+  "commandTerms": [
+   "State",
+   "Describe"
+  ],
+  "criterion": "C",
+  "calculator": false,
+  "criteria": {
+   "C": 4
+  }
+ },
+ {
+  "id": "CHE-096",
+  "subject": "Chemistry",
+  "topic": "Acids, bases and salts",
+  "subtopic": "Salts",
+  "difficulty": "MEDIUM",
+  "qType": "STRUCTURED",
+  "maxMarks": 4,
+  "title": "Salts: Name the salt formed and give an equation for (a) zinc + hydrochloric ",
+  "text": "Name the salt formed and give an equation for (a) zinc + hydrochloric acid [2] (b) copper(II) oxide + sulfuric acid. [2]",
+  "answer": "see mark scheme",
+  "markScheme": "(a) BP1 (1): zinc chloride\nBP2 (1): Zn + 2HCl → ZnCl₂ + H₂\n(b) BP1 (1): copper(II) sulfate\nBP2 (1): CuO + H₂SO₄ → CuSO₄ + H₂O",
+  "commandTerms": [
+   "Name",
+   "Write"
+  ],
+  "criterion": "A",
+  "calculator": false,
+  "criteria": {
+   "A": 4
+  }
+ },
+ {
+  "id": "CHE-097",
+  "subject": "Chemistry",
+  "topic": "Acids, bases and salts",
+  "subtopic": "Strong vs weak",
+  "difficulty": "MEDIUM",
+  "qType": "STRUCTURED",
+  "maxMarks": 3,
+  "title": "Strong vs weak: Two acids have the same concentration. HCl has pH 1 and ethanoic acid ",
+  "text": "Two acids have the same concentration. HCl has pH 1 and ethanoic acid has pH 3. Explain the difference. [3]",
+  "answer": "see mark scheme",
+  "markScheme": "BP1 (1): HCl is a strong acid, fully ionised\nBP2 (1): ethanoic acid partly ionised (weak)\nBP3 (1): fewer H⁺ ions so higher pH",
+  "commandTerms": [
+   "Explain"
+  ],
+  "criterion": "A",
+  "calculator": false,
+  "criteria": {
+   "A": 3
+  }
+ },
+ {
+  "id": "CHE-098",
+  "subject": "Chemistry",
+  "topic": "Metals and reactivity",
+  "subtopic": "Displacement",
+  "difficulty": "HARD",
+  "qType": "STRUCTURED",
+  "maxMarks": 4,
+  "title": "Displacement: Predict whether iron displaces zinc from zinc sulfate solution and exp",
+  "text": "Predict whether iron displaces zinc from zinc sulfate solution and explain with reference to the reactivity series. [4]",
+  "answer": "no reaction",
+  "markScheme": "BP1 (1): no reaction\nBP2 (1): iron is less reactive than zinc\nBP3 (1): cannot displace a more reactive metal\nBP4 (1): reactivity order stated",
+  "commandTerms": [
+   "Predict",
+   "Explain"
+  ],
+  "criterion": "A",
+  "calculator": false,
+  "criteria": {
+   "A": 4
+  }
+ },
+ {
+  "id": "CHE-099",
+  "subject": "Chemistry",
+  "topic": "Metals and reactivity",
+  "subtopic": "Corrosion",
+  "difficulty": "MEDIUM",
+  "qType": "STRUCTURED",
+  "maxMarks": 4,
+  "title": "Corrosion: Explain how galvanising and a sacrificial magnesium block both protect",
+  "text": "Explain how galvanising and a sacrificial magnesium block both protect steel from rusting. [4]",
+  "answer": "see mark scheme",
+  "markScheme": "BP1 (1): galvanising - zinc coat acts as a barrier\nBP2 (1): zinc corrodes first (more reactive)\nBP3 (1): magnesium more reactive than iron\nBP4 (1): magnesium corrodes instead (sacrificial)",
+  "commandTerms": [
+   "Explain"
+  ],
+  "criterion": "A",
+  "calculator": false,
+  "criteria": {
+   "A": 4
+  }
+ },
+ {
+  "id": "CHE-100",
+  "subject": "Chemistry",
+  "topic": "Organic chemistry and the environment",
+  "subtopic": "Alkenes",
+  "difficulty": "MEDIUM",
+  "qType": "STRUCTURED",
+  "maxMarks": 4,
+  "title": "Alkenes: Draw the structure of propene and write an equation for its reaction w",
+  "text": "Draw the structure of propene and write an equation for its reaction with bromine. [4]",
+  "answer": "see mark scheme",
+  "markScheme": "BP1 (1): C=C double bond in a three-carbon chain\nBP2 (1): C₃H₆ + Br₂ → C₃H₆Br₂\nBP3 (1): 1,2-dibromopropane\nBP4 (1): orange to colourless",
+  "commandTerms": [
+   "Draw",
+   "Write"
+  ],
+  "criterion": "A",
+  "calculator": false,
+  "criteria": {
+   "A": 4
+  }
+ },
+ {
+  "id": "CHE-101",
+  "subject": "Chemistry",
+  "topic": "Organic chemistry and the environment",
+  "subtopic": "Organic reactions",
+  "difficulty": "HARD",
+  "qType": "STRUCTURED",
+  "maxMarks": 4,
+  "title": "Organic reactions: Name the process and conditions to convert ethene to ethanol.",
+  "text": "Name the process and conditions to convert ethene to ethanol. [4]",
+  "answer": "hydration",
+  "markScheme": "BP1 (1): hydration\nBP2 (1): steam\nBP3 (1): phosphoric acid catalyst\nBP4 (1): high temperature and pressure",
+  "commandTerms": [
+   "Name"
+  ],
+  "criterion": "A",
+  "calculator": false,
+  "criteria": {
+   "A": 4
+  }
+ },
+ {
+  "id": "CHE-102",
+  "subject": "Chemistry",
+  "topic": "Organic chemistry and the environment",
+  "subtopic": "Atmosphere",
+  "difficulty": "MEDIUM",
+  "qType": "STRUCTURED",
+  "maxMarks": 3,
+  "title": "Atmosphere: State the approximate percentage of nitrogen and oxygen in dry air and",
+  "text": "State the approximate percentage of nitrogen and oxygen in dry air and one gas present in small amounts. [3]",
+  "answer": "78% N₂; 21% O₂",
+  "markScheme": "BP1 (1): nitrogen about 78%\nBP2 (1): oxygen about 21%\nBP3 (1): argon/CO₂ about 1%",
+  "commandTerms": [
+   "State"
+  ],
+  "criterion": "A",
+  "calculator": false,
+  "criteria": {
+   "A": 3
+  }
+ },
+ {
+  "id": "CHE-103",
+  "subject": "Chemistry",
+  "topic": "Chemical reactions and energy",
+  "subtopic": "Rate data",
+  "difficulty": "MEDIUM",
+  "qType": "STRUCTURED",
+  "maxMarks": 8,
+  "title": "Analysing rate of reaction data",
+  "text": "Magnesium reacts with 0.5 mol/dm³ and 1.0 mol/dm³ hydrochloric acid. The volume of hydrogen collected (cm³) is measured every 20 s.\n\n(a) Use the data to calculate the average rate over the first 20 s for each acid. [2]\n\n| Time (s) | 0.5 mol/dm³ (cm³) | 1.0 mol/dm³ (cm³) |\n|---|---|---|\n| 0 | 0 | 0 |\n| 20 | 12 | 20 |\n| 40 | 21 | 34 |\n| 60 | 28 | 42 |\n| 80 | 33 | 46 |\n| 100 | 36 | 47 |\n(b) Describe the trend in the results for each acid. [2]\n(c) Write a conclusion linking concentration to rate, supported by the data, and explain using collision theory. [2]\n(d) The final volumes differ (36 and 47 cm³). Suggest a reason and an improvement to the method. [2]",
+  "answer": "see mark scheme",
+  "markScheme": "(a) BP1 (1): 0.5: 12/20 = 0.60 cm³/s\n(a) BP2 (1): 1.0: 20/20 = 1.0 cm³/s\n(b) BP1 (1): gas produced faster at the start then slows\n(b) BP2 (1): 1.0 mol/dm³ is faster at every interval and levels off higher\n(c) BP1 (1): higher concentration gives a faster rate (1.0 vs 0.5 mol/dm³)\n(c) BP2 (1): more particles per volume so more frequent collisions\n(d) BP1 (1): more acid or not all of the magnesium reacted, or gas escaped before collection\n(d) BP2 (1): use excess acid and a gas syringe with a bung fitted immediately",
+  "commandTerms": [
+   "Analyse",
+   "Evaluate",
+   "Calculate"
+  ],
+  "criterion": "C",
+  "calculator": false,
+  "tags": [
+   "data-analysis",
+   "criterion-C"
+  ],
+  "criteria": {
+   "C": 8
+  }
+ },
+ {
+  "id": "CHE-104",
+  "subject": "Chemistry",
+  "topic": "Chemical calculations",
+  "subtopic": "Titration data",
+  "difficulty": "HARD",
+  "qType": "STRUCTURED",
+  "maxMarks": 8,
+  "title": "Analysing titration results",
+  "text": "A student titrates 25.0 cm³ of sodium hydroxide with 0.100 mol/dm³ hydrochloric acid. The titres are 24.3, 23.6, 23.5, 23.7 and 25.1 cm³.\n\n(a) Identify the results that should be rejected when calculating the mean and give a reason. [2]\n(b) Calculate the mean titre from the data and the concentration of the sodium hydroxide. [3]\n(c) Evaluate the accuracy of the result and suggest two improvements. [3]",
+  "answer": "see mark scheme",
+  "markScheme": "(a) BP1 (1): 24.3 and 25.1 cm³ are anomalous\n(a) BP2 (1): not concordant (within 0.2 cm³)\n(b) BP1 (1): mean = 23.60 cm³\n(b) BP2 (1): moles HCl = 0.100 × 0.02360 = 0.00236\n(b) BP3 (1): 1:1 ratio, concentration = 0.00236/0.0250 = 0.0944 mol/dm³\n(c) BP1 (1): the first titre was probably a rough run or the end-point overshot\n(c) BP2 (1): add acid dropwise near the end-point\n(c) BP3 (1): repeat until three concordant titres are obtained",
+  "commandTerms": [
+   "Analyse",
+   "Evaluate",
+   "Calculate"
+  ],
+  "criterion": "C",
+  "calculator": false,
+  "tags": [
+   "data-analysis",
+   "criterion-C"
+  ],
+  "criteria": {
+   "C": 8
+  }
+ },
+ {
+  "id": "CHE-105",
+  "subject": "Chemistry",
+  "topic": "Chemical reactions and energy",
+  "subtopic": "Neutralisation temperature data",
+  "difficulty": "MEDIUM",
+  "qType": "STRUCTURED",
+  "maxMarks": 6,
+  "title": "Analysing a neutralisation experiment",
+  "text": "Sodium hydroxide solution is added to hydrochloric acid and the temperature is measured after each 5 cm³ addition.\n\n(a) Use the data to describe the trend and state the maximum temperature rise. [2]\n\n| Volume NaOH (cm³) | Temperature (°C) |\n|---|---|\n| 0 | 21.0 |\n| 5 | 24.5 |\n| 10 | 28.0 |\n| 15 | 31.5 |\n| 20 | 33.0 |\n| 25 | 31.0 |\n(b) State the conclusion about the volume of alkali needed for neutralisation and explain why the temperature falls afterwards. [2]\n(c) Evaluate the method and suggest an improvement to reduce heat loss. [2]",
+  "answer": "see mark scheme",
+  "markScheme": "(a) BP1 (1): temperature rises then falls after the peak\n(a) BP2 (1): maximum rise = 33.0 − 21.0 = 12.0°C\n(b) BP1 (1): neutralisation at about 20 cm³\n(b) BP2 (1): excess cold solution dilutes and cools the mixture\n(c) BP1 (1): heat lost to the surroundings means the rise is under-estimated\n(c) BP2 (1): use a polystyrene cup with a lid",
+  "commandTerms": [
+   "Analyse",
+   "Evaluate",
+   "Calculate"
+  ],
+  "criterion": "C",
+  "calculator": false,
+  "tags": [
+   "data-analysis",
+   "criterion-C"
+  ],
+  "criteria": {
+   "C": 6
+  }
+ },
+ {
+  "id": "CHE-106",
+  "subject": "Chemistry",
+  "topic": "Particles and separation",
+  "subtopic": "Solubility data",
+  "difficulty": "MEDIUM",
+  "qType": "STRUCTURED",
+  "maxMarks": 6,
+  "title": "Analysing solubility data",
+  "text": "The mass of a salt that dissolves in 100 g of water was measured at different temperatures.\n\n| Temperature (°C) | Solubility (g/100 g) |\n|---|---|\n| 10 | 22 |\n| 30 | 35 |\n| 50 | 52 |\n| 70 | 74 |\n| 90 | 99 |\n\n(a) Describe the trend in the results and calculate the average increase in solubility per 20°C. [2]\n(b) Use the data to estimate the solubility at 60°C and explain how reliable this is. [2]\n(c) Suggest how the reliability of the data could be improved. [2]",
+  "answer": "see mark scheme",
+  "markScheme": "(a) BP1 (1): solubility increases with temperature\n(a) BP2 (1): (99 − 22)/4 ≈ 19 g per 20°C\n(b) BP1 (1): between 52 and 74, about 63 g\n(b) BP2 (1): interpolation within the range is fairly reliable but the line may not be straight\n(c) BP1 (1): repeat each temperature and average\n(c) BP2 (1): control the volume of water and stirring time",
+  "commandTerms": [
+   "Analyse",
+   "Evaluate",
+   "Calculate"
+  ],
+  "criterion": "C",
+  "calculator": false,
+  "tags": [
+   "data-analysis",
+   "criterion-C"
+  ],
+  "criteria": {
+   "C": 6
+  }
+ },
+ {
+  "id": "CHE-107",
+  "subject": "Chemistry",
+  "topic": "Chemical calculations",
+  "subtopic": "Relative formula mass",
+  "difficulty": "EASY",
+  "qType": "SHORT",
+  "maxMarks": 2,
+  "title": "Relative formula mass: Calculate the relative formula mass (Mr) of H₂SO₄. (Ar: H = 1, S = 32,",
+  "text": "Calculate the relative formula mass (Mr) of H₂SO₄. (Ar: H = 1, S = 32, O = 16) [2]",
+  "answer": "98",
+  "markScheme": "BP1 (1): sum of Ar × number of each atom\nBP2 (1): Mr = 98",
+  "commandTerms": [
+   "Calculate"
+  ],
+  "calculator": false,
+  "criteria": {
+   "A": 2
+  },
+  "criterion": "A"
+ },
+ {
+  "id": "CHE-108",
+  "subject": "Chemistry",
+  "topic": "Chemical calculations",
+  "subtopic": "Moles from mass",
+  "difficulty": "EASY",
+  "qType": "SHORT",
+  "maxMarks": 3,
+  "title": "Moles from mass: Calculate the number of moles in 155 g of H₂SO₄. (Ar: H = 1, S = 32, O",
+  "text": "Calculate the number of moles in 155 g of H₂SO₄. (Ar: H = 1, S = 32, O = 16) [3]",
+  "answer": "1.58 mol",
+  "markScheme": "BP1 (1): Mr = 98\nBP2 (1): moles = mass ÷ Mr\nBP3 (1): 155 ÷ 98 = 1.58 mol",
+  "commandTerms": [
+   "Calculate"
+  ],
+  "calculator": true,
+  "criteria": {
+   "A": 3
+  },
+  "criterion": "A"
+ },
+ {
+  "id": "CHE-109",
+  "subject": "Chemistry",
+  "topic": "Chemical calculations",
+  "subtopic": "Concentration and moles",
+  "difficulty": "EASY",
+  "qType": "SHORT",
+  "maxMarks": 3,
+  "title": "Concentration and moles: A solution has concentration 0.5 mol/dm³. Calculate the moles of solut",
+  "text": "A solution has concentration 0.5 mol/dm³. Calculate the moles of solute in 250 cm³ of this solution. [3]",
+  "answer": "0.125 mol",
+  "markScheme": "BP1 (1): convert volume: 250/1000 dm³\nBP2 (1): moles = concentration × volume\nBP3 (1): 0.125 mol",
+  "commandTerms": [
+   "Calculate"
+  ],
+  "calculator": true,
+  "criteria": {
+   "A": 3
+  },
+  "criterion": "A"
+ },
+ {
+  "id": "CHE-110",
+  "subject": "Chemistry",
+  "topic": "Chemical calculations",
+  "subtopic": "Reacting masses",
+  "difficulty": "EASY",
+  "qType": "STRUCTURED",
+  "maxMarks": 4,
+  "title": "Reacting masses: Calcium carbonate decomposes on heating: CaCO₃ → CaO + CO₂. (Ar: Ca = ",
+  "text": "Calcium carbonate decomposes on heating: CaCO₃ → CaO + CO₂. (Ar: Ca = 40, C = 12, O = 16)\nCalculate the mass of calcium oxide formed when 180 g of calcium carbonate decomposes completely. [4]",
+  "answer": "100.8 g",
+  "markScheme": "BP1 (1): Mr CaCO₃ = 100, Mr CaO = 56\nBP2 (1): moles CaCO₃ = 180/100 = 1.8\nBP3 (1): 1 : 1 ratio so moles CaO equal\nBP4 (1): mass = 1.8 × 56 = 100.8 g",
+  "commandTerms": [
+   "Calculate"
+  ],
+  "calculator": false,
+  "criteria": {
+   "A": 4
+  },
+  "criterion": "A"
+ },
+ {
+  "id": "CHE-111",
+  "subject": "Chemistry",
+  "topic": "Chemical calculations",
+  "subtopic": "Percentage composition",
+  "difficulty": "EASY",
+  "qType": "SHORT",
+  "maxMarks": 3,
+  "title": "Percentage composition: Calculate the percentage by mass of H in H₂SO₄. (Ar: H = 1, S = 32, O ",
+  "text": "Calculate the percentage by mass of H in H₂SO₄. (Ar: H = 1, S = 32, O = 16) [3]",
+  "answer": "2.04%",
+  "markScheme": "BP1 (1): Mr = 98\nBP2 (1): 1 × 2 ÷ 98 × 100\nBP3 (1): 2.04%",
+  "commandTerms": [
+   "Calculate"
+  ],
+  "calculator": true,
+  "criteria": {
+   "A": 3
+  },
+  "criterion": "A"
+ },
+ {
+  "id": "CHE-112",
+  "subject": "Chemistry",
+  "topic": "Chemical calculations",
+  "subtopic": "Gas volumes",
+  "difficulty": "EASY",
+  "qType": "SHORT",
+  "maxMarks": 2,
+  "title": "Gas volumes: At room temperature and pressure 1 mol of gas occupies 24 dm³. Calcula",
+  "text": "At room temperature and pressure 1 mol of gas occupies 24 dm³. Calculate the volume of 2 mol of gas. [2]",
+  "answer": "48 dm³",
+  "markScheme": "BP1 (1): volume = moles × 24\nBP2 (1): 48 dm³",
+  "commandTerms": [
+   "Calculate"
+  ],
+  "calculator": false,
+  "criteria": {
+   "A": 2
+  },
+  "criterion": "A"
+ },
+ {
+  "id": "CHE-113",
+  "subject": "Chemistry",
+  "topic": "Chemical calculations",
+  "subtopic": "Relative formula mass",
+  "difficulty": "EASY",
+  "qType": "SHORT",
+  "maxMarks": 2,
+  "title": "Relative formula mass: Calculate the relative formula mass (Mr) of CaO. (Ar: Ca = 40, O = 16)",
+  "text": "Calculate the relative formula mass (Mr) of CaO. (Ar: Ca = 40, O = 16) [2]",
+  "answer": "56",
+  "markScheme": "BP1 (1): sum of Ar × number of each atom\nBP2 (1): Mr = 56",
+  "commandTerms": [
+   "Calculate"
+  ],
+  "calculator": false,
+  "criteria": {
+   "A": 2
+  },
+  "criterion": "A"
+ },
+ {
+  "id": "CHE-114",
+  "subject": "Chemistry",
+  "topic": "Chemical calculations",
+  "subtopic": "Moles from mass",
+  "difficulty": "EASY",
+  "qType": "SHORT",
+  "maxMarks": 3,
+  "title": "Moles from mass: Calculate the number of moles in 215 g of CaO. (Ar: Ca = 40, O = 16)",
+  "text": "Calculate the number of moles in 215 g of CaO. (Ar: Ca = 40, O = 16) [3]",
+  "answer": "3.84 mol",
+  "markScheme": "BP1 (1): Mr = 56\nBP2 (1): moles = mass ÷ Mr\nBP3 (1): 215 ÷ 56 = 3.84 mol",
+  "commandTerms": [
+   "Calculate"
+  ],
+  "calculator": true,
+  "criteria": {
+   "A": 3
+  },
+  "criterion": "A"
+ },
+ {
+  "id": "CHE-117",
+  "subject": "Chemistry",
+  "topic": "Chemical calculations",
+  "subtopic": "Percentage composition",
+  "difficulty": "EASY",
+  "qType": "SHORT",
+  "maxMarks": 3,
+  "title": "Percentage composition: Calculate the percentage by mass of Ca in CaO. (Ar: Ca = 40, O = 16)",
+  "text": "Calculate the percentage by mass of Ca in CaO. (Ar: Ca = 40, O = 16) [3]",
+  "answer": "71.4%",
+  "markScheme": "BP1 (1): Mr = 56\nBP2 (1): 40 × 1 ÷ 56 × 100\nBP3 (1): 71.4%",
+  "commandTerms": [
+   "Calculate"
+  ],
+  "calculator": true,
+  "criteria": {
+   "A": 3
+  },
+  "criterion": "A"
+ },
+ {
+  "id": "CHE-119",
+  "subject": "Chemistry",
+  "topic": "Chemical calculations",
+  "subtopic": "Relative formula mass",
+  "difficulty": "EASY",
+  "qType": "SHORT",
+  "maxMarks": 2,
+  "title": "Relative formula mass: Calculate the relative formula mass (Mr) of HCl. (Ar: H = 1, Cl = 35.5",
+  "text": "Calculate the relative formula mass (Mr) of HCl. (Ar: H = 1, Cl = 35.5) [2]",
+  "answer": "36.5",
+  "markScheme": "BP1 (1): sum of Ar × number of each atom\nBP2 (1): Mr = 36.5",
+  "commandTerms": [
+   "Calculate"
+  ],
+  "calculator": false,
+  "criteria": {
+   "A": 2
+  },
+  "criterion": "A"
+ },
+ {
+  "id": "CHE-120",
+  "subject": "Chemistry",
+  "topic": "Chemical calculations",
+  "subtopic": "Moles from mass",
+  "difficulty": "EASY",
+  "qType": "SHORT",
+  "maxMarks": 3,
+  "title": "Moles from mass: Calculate the number of moles in 270 g of HCl. (Ar: H = 1, Cl = 35.5)",
+  "text": "Calculate the number of moles in 270 g of HCl. (Ar: H = 1, Cl = 35.5) [3]",
+  "answer": "7.40 mol",
+  "markScheme": "BP1 (1): Mr = 36.5\nBP2 (1): moles = mass ÷ Mr\nBP3 (1): 270 ÷ 36.5 = 7.40 mol",
+  "commandTerms": [
+   "Calculate"
+  ],
+  "calculator": true,
+  "criteria": {
+   "A": 3
+  },
+  "criterion": "A"
+ },
+ {
+  "id": "CHE-123",
+  "subject": "Chemistry",
+  "topic": "Chemical calculations",
+  "subtopic": "Percentage composition",
+  "difficulty": "EASY",
+  "qType": "SHORT",
+  "maxMarks": 3,
+  "title": "Percentage composition: Calculate the percentage by mass of H in HCl. (Ar: H = 1, Cl = 35.5)",
+  "text": "Calculate the percentage by mass of H in HCl. (Ar: H = 1, Cl = 35.5) [3]",
+  "answer": "2.74%",
+  "markScheme": "BP1 (1): Mr = 36.5\nBP2 (1): 1 × 1 ÷ 36.5 × 100\nBP3 (1): 2.74%",
+  "commandTerms": [
+   "Calculate"
+  ],
+  "calculator": true,
+  "criteria": {
+   "A": 3
+  },
+  "criterion": "A"
+ },
+ {
+  "id": "CHE-125",
+  "subject": "Chemistry",
+  "topic": "Chemical calculations",
+  "subtopic": "Relative formula mass",
+  "difficulty": "EASY",
+  "qType": "SHORT",
+  "maxMarks": 2,
+  "title": "Relative formula mass: Calculate the relative formula mass (Mr) of CH₄. (Ar: C = 12, H = 1)",
+  "text": "Calculate the relative formula mass (Mr) of CH₄. (Ar: C = 12, H = 1) [2]",
+  "answer": "16",
+  "markScheme": "BP1 (1): sum of Ar × number of each atom\nBP2 (1): Mr = 16",
+  "commandTerms": [
+   "Calculate"
+  ],
+  "calculator": false,
+  "criteria": {
+   "A": 2
+  },
+  "criterion": "A"
+ },
+ {
+  "id": "CHE-126",
+  "subject": "Chemistry",
+  "topic": "Chemical calculations",
+  "subtopic": "Moles from mass",
+  "difficulty": "EASY",
+  "qType": "SHORT",
+  "maxMarks": 3,
+  "title": "Moles from mass: Calculate the number of moles in 185 g of CH₄. (Ar: C = 12, H = 1)",
+  "text": "Calculate the number of moles in 185 g of CH₄. (Ar: C = 12, H = 1) [3]",
+  "answer": "11.6 mol",
+  "markScheme": "BP1 (1): Mr = 16\nBP2 (1): moles = mass ÷ Mr\nBP3 (1): 185 ÷ 16 = 11.6 mol",
+  "commandTerms": [
+   "Calculate"
+  ],
+  "calculator": true,
+  "criteria": {
+   "A": 3
+  },
+  "criterion": "A"
+ },
+ {
+  "id": "CHE-129",
+  "subject": "Chemistry",
+  "topic": "Chemical calculations",
+  "subtopic": "Percentage composition",
+  "difficulty": "EASY",
+  "qType": "SHORT",
+  "maxMarks": 3,
+  "title": "Percentage composition: Calculate the percentage by mass of C in CH₄. (Ar: C = 12, H = 1)",
+  "text": "Calculate the percentage by mass of C in CH₄. (Ar: C = 12, H = 1) [3]",
+  "answer": "75.0%",
+  "markScheme": "BP1 (1): Mr = 16\nBP2 (1): 12 × 1 ÷ 16 × 100\nBP3 (1): 75.0%",
+  "commandTerms": [
+   "Calculate"
+  ],
+  "calculator": true,
+  "criteria": {
+   "A": 3
+  },
+  "criterion": "A"
+ },
+ {
+  "id": "CHE-143",
+  "subject": "Chemistry",
+  "topic": "Chemical calculations",
+  "subtopic": "Relative formula mass",
+  "difficulty": "EASY",
+  "qType": "SHORT",
+  "maxMarks": 2,
+  "title": "Relative formula mass: Calculate the relative formula mass (Mr) of Na₂CO₃. (Ar: Na = 23, C = ",
+  "text": "Calculate the relative formula mass (Mr) of Na₂CO₃. (Ar: Na = 23, C = 12, O = 16) [2]",
+  "answer": "106",
+  "markScheme": "BP1 (1): sum of Ar × number of each atom\nBP2 (1): Mr = 106",
+  "commandTerms": [
+   "Calculate"
+  ],
+  "calculator": false,
+  "criteria": {
+   "A": 2
+  },
+  "criterion": "A"
+ },
+ {
+  "id": "CHE-144",
+  "subject": "Chemistry",
+  "topic": "Chemical calculations",
+  "subtopic": "Moles from mass",
+  "difficulty": "EASY",
+  "qType": "SHORT",
+  "maxMarks": 3,
+  "title": "Moles from mass: Calculate the number of moles in 260 g of Na₂CO₃. (Ar: Na = 23, C = 12",
+  "text": "Calculate the number of moles in 260 g of Na₂CO₃. (Ar: Na = 23, C = 12, O = 16) [3]",
+  "answer": "2.45 mol",
+  "markScheme": "BP1 (1): Mr = 106\nBP2 (1): moles = mass ÷ Mr\nBP3 (1): 260 ÷ 106 = 2.45 mol",
+  "commandTerms": [
+   "Calculate"
+  ],
+  "calculator": true,
+  "criteria": {
+   "A": 3
+  },
+  "criterion": "A"
+ },
+ {
+  "id": "CHE-147",
+  "subject": "Chemistry",
+  "topic": "Chemical calculations",
+  "subtopic": "Percentage composition",
+  "difficulty": "EASY",
+  "qType": "SHORT",
+  "maxMarks": 3,
+  "title": "Percentage composition: Calculate the percentage by mass of Na in Na₂CO₃. (Ar: Na = 23, C = 12",
+  "text": "Calculate the percentage by mass of Na in Na₂CO₃. (Ar: Na = 23, C = 12, O = 16) [3]",
+  "answer": "43.4%",
+  "markScheme": "BP1 (1): Mr = 106\nBP2 (1): 23 × 2 ÷ 106 × 100\nBP3 (1): 43.4%",
+  "commandTerms": [
+   "Calculate"
+  ],
+  "calculator": true,
+  "criteria": {
+   "A": 3
+  },
+  "criterion": "A"
+ },
+ {
+  "id": "CHE-155",
+  "subject": "Chemistry",
+  "topic": "Chemical calculations",
+  "subtopic": "Relative formula mass",
+  "difficulty": "EASY",
+  "qType": "SHORT",
+  "maxMarks": 2,
+  "title": "Relative formula mass: Calculate the relative formula mass (Mr) of NaCl. (Ar: Na = 23, Cl = 3",
+  "text": "Calculate the relative formula mass (Mr) of NaCl. (Ar: Na = 23, Cl = 35.5) [2]",
+  "answer": "58.5",
+  "markScheme": "BP1 (1): sum of Ar × number of each atom\nBP2 (1): Mr = 58.5",
+  "commandTerms": [
+   "Calculate"
+  ],
+  "calculator": false,
+  "criteria": {
+   "A": 2
+  },
+  "criterion": "A"
+ },
+ {
+  "id": "CHE-156",
+  "subject": "Chemistry",
+  "topic": "Chemical calculations",
+  "subtopic": "Moles from mass",
+  "difficulty": "EASY",
+  "qType": "SHORT",
+  "maxMarks": 3,
+  "title": "Moles from mass: Calculate the number of moles in 45 g of NaCl. (Ar: Na = 23, Cl = 35.5",
+  "text": "Calculate the number of moles in 45 g of NaCl. (Ar: Na = 23, Cl = 35.5) [3]",
+  "answer": "0.769 mol",
+  "markScheme": "BP1 (1): Mr = 58.5\nBP2 (1): moles = mass ÷ Mr\nBP3 (1): 45 ÷ 58.5 = 0.769 mol",
+  "commandTerms": [
+   "Calculate"
+  ],
+  "calculator": true,
+  "criteria": {
+   "A": 3
+  },
+  "criterion": "A"
+ },
+ {
+  "id": "CHE-159",
+  "subject": "Chemistry",
+  "topic": "Chemical calculations",
+  "subtopic": "Percentage composition",
+  "difficulty": "EASY",
+  "qType": "SHORT",
+  "maxMarks": 3,
+  "title": "Percentage composition: Calculate the percentage by mass of Na in NaCl. (Ar: Na = 23, Cl = 35.",
+  "text": "Calculate the percentage by mass of Na in NaCl. (Ar: Na = 23, Cl = 35.5) [3]",
+  "answer": "39.3%",
+  "markScheme": "BP1 (1): Mr = 58.5\nBP2 (1): 23 × 1 ÷ 58.5 × 100\nBP3 (1): 39.3%",
+  "commandTerms": [
+   "Calculate"
+  ],
+  "calculator": true,
+  "criteria": {
+   "A": 3
+  },
+  "criterion": "A"
+ },
+ {
+  "id": "CHE-161",
+  "subject": "Chemistry",
+  "topic": "Chemical calculations",
+  "subtopic": "Relative formula mass",
+  "difficulty": "EASY",
+  "qType": "SHORT",
+  "maxMarks": 2,
+  "title": "Relative formula mass: Calculate the relative formula mass (Mr) of NH₃. (Ar: N = 14, H = 1)",
+  "text": "Calculate the relative formula mass (Mr) of NH₃. (Ar: N = 14, H = 1) [2]",
+  "answer": "17",
+  "markScheme": "BP1 (1): sum of Ar × number of each atom\nBP2 (1): Mr = 17",
+  "commandTerms": [
+   "Calculate"
+  ],
+  "calculator": false,
+  "criteria": {
+   "A": 2
+  },
+  "criterion": "A"
+ },
+ {
+  "id": "CHE-162",
+  "subject": "Chemistry",
+  "topic": "Chemical calculations",
+  "subtopic": "Moles from mass",
+  "difficulty": "EASY",
+  "qType": "SHORT",
+  "maxMarks": 3,
+  "title": "Moles from mass: Calculate the number of moles in 300 g of NH₃. (Ar: N = 14, H = 1)",
+  "text": "Calculate the number of moles in 300 g of NH₃. (Ar: N = 14, H = 1) [3]",
+  "answer": "17.6 mol",
+  "markScheme": "BP1 (1): Mr = 17\nBP2 (1): moles = mass ÷ Mr\nBP3 (1): 300 ÷ 17 = 17.6 mol",
+  "commandTerms": [
+   "Calculate"
+  ],
+  "calculator": true,
+  "criteria": {
+   "A": 3
+  },
+  "criterion": "A"
+ },
+ {
+  "id": "CHE-165",
+  "subject": "Chemistry",
+  "topic": "Chemical calculations",
+  "subtopic": "Percentage composition",
+  "difficulty": "EASY",
+  "qType": "SHORT",
+  "maxMarks": 3,
+  "title": "Percentage composition: Calculate the percentage by mass of N in NH₃. (Ar: N = 14, H = 1)",
+  "text": "Calculate the percentage by mass of N in NH₃. (Ar: N = 14, H = 1) [3]",
+  "answer": "82.4%",
+  "markScheme": "BP1 (1): Mr = 17\nBP2 (1): 14 × 1 ÷ 17 × 100\nBP3 (1): 82.4%",
+  "commandTerms": [
+   "Calculate"
+  ],
+  "calculator": true,
+  "criteria": {
+   "A": 3
+  },
+  "criterion": "A"
+ },
+ {
+  "id": "CHE-167",
+  "subject": "Chemistry",
+  "topic": "Chemical calculations",
+  "subtopic": "Relative formula mass",
+  "difficulty": "EASY",
+  "qType": "SHORT",
+  "maxMarks": 2,
+  "title": "Relative formula mass: Calculate the relative formula mass (Mr) of KOH. (Ar: K = 39, O = 16, ",
+  "text": "Calculate the relative formula mass (Mr) of KOH. (Ar: K = 39, O = 16, H = 1) [2]",
+  "answer": "56",
+  "markScheme": "BP1 (1): sum of Ar × number of each atom\nBP2 (1): Mr = 56",
+  "commandTerms": [
+   "Calculate"
+  ],
+  "calculator": false,
+  "criteria": {
+   "A": 2
+  },
+  "criterion": "A"
+ },
+ {
+  "id": "CHE-168",
+  "subject": "Chemistry",
+  "topic": "Chemical calculations",
+  "subtopic": "Moles from mass",
+  "difficulty": "EASY",
+  "qType": "SHORT",
+  "maxMarks": 3,
+  "title": "Moles from mass: Calculate the number of moles in 205 g of KOH. (Ar: K = 39, O = 16, H ",
+  "text": "Calculate the number of moles in 205 g of KOH. (Ar: K = 39, O = 16, H = 1) [3]",
+  "answer": "3.66 mol",
+  "markScheme": "BP1 (1): Mr = 56\nBP2 (1): moles = mass ÷ Mr\nBP3 (1): 205 ÷ 56 = 3.66 mol",
+  "commandTerms": [
+   "Calculate"
+  ],
+  "calculator": true,
+  "criteria": {
+   "A": 3
+  },
+  "criterion": "A"
+ },
+ {
+  "id": "CHE-171",
+  "subject": "Chemistry",
+  "topic": "Chemical calculations",
+  "subtopic": "Percentage composition",
+  "difficulty": "EASY",
+  "qType": "SHORT",
+  "maxMarks": 3,
+  "title": "Percentage composition: Calculate the percentage by mass of K in KOH. (Ar: K = 39, O = 16, H =",
+  "text": "Calculate the percentage by mass of K in KOH. (Ar: K = 39, O = 16, H = 1) [3]",
+  "answer": "69.6%",
+  "markScheme": "BP1 (1): Mr = 56\nBP2 (1): 39 × 1 ÷ 56 × 100\nBP3 (1): 69.6%",
+  "commandTerms": [
+   "Calculate"
+  ],
+  "calculator": true,
+  "criteria": {
+   "A": 3
+  },
+  "criterion": "A"
+ },
+ {
+  "id": "CHE-179",
+  "subject": "Chemistry",
+  "topic": "Chemical calculations",
+  "subtopic": "Relative formula mass",
+  "difficulty": "EASY",
+  "qType": "SHORT",
+  "maxMarks": 2,
+  "title": "Relative formula mass: Calculate the relative formula mass (Mr) of CuSO₄. (Ar: Cu = 63.5, S =",
+  "text": "Calculate the relative formula mass (Mr) of CuSO₄. (Ar: Cu = 63.5, S = 32, O = 16) [2]",
+  "answer": "159.5",
+  "markScheme": "BP1 (1): sum of Ar × number of each atom\nBP2 (1): Mr = 159.5",
+  "commandTerms": [
+   "Calculate"
+  ],
+  "calculator": false,
+  "criteria": {
+   "A": 2
+  },
+  "criterion": "A"
+ },
+ {
+  "id": "CHE-180",
+  "subject": "Chemistry",
+  "topic": "Chemical calculations",
+  "subtopic": "Moles from mass",
+  "difficulty": "EASY",
+  "qType": "SHORT",
+  "maxMarks": 3,
+  "title": "Moles from mass: Calculate the number of moles in 110 g of CuSO₄. (Ar: Cu = 63.5, S = 3",
+  "text": "Calculate the number of moles in 110 g of CuSO₄. (Ar: Cu = 63.5, S = 32, O = 16) [3]",
+  "answer": "0.690 mol",
+  "markScheme": "BP1 (1): Mr = 159.5\nBP2 (1): moles = mass ÷ Mr\nBP3 (1): 110 ÷ 159.5 = 0.690 mol",
+  "commandTerms": [
+   "Calculate"
+  ],
+  "calculator": true,
+  "criteria": {
+   "A": 3
+  },
+  "criterion": "A"
+ },
+ {
+  "id": "CHE-183",
+  "subject": "Chemistry",
+  "topic": "Chemical calculations",
+  "subtopic": "Percentage composition",
+  "difficulty": "EASY",
+  "qType": "SHORT",
+  "maxMarks": 3,
+  "title": "Percentage composition: Calculate the percentage by mass of Cu in CuSO₄. (Ar: Cu = 63.5, S = 3",
+  "text": "Calculate the percentage by mass of Cu in CuSO₄. (Ar: Cu = 63.5, S = 32, O = 16) [3]",
+  "answer": "39.8%",
+  "markScheme": "BP1 (1): Mr = 159.5\nBP2 (1): 63.5 × 1 ÷ 159.5 × 100\nBP3 (1): 39.8%",
+  "commandTerms": [
+   "Calculate"
+  ],
+  "calculator": true,
+  "criteria": {
+   "A": 3
+  },
+  "criterion": "A"
+ },
+ {
+  "id": "CHE-191",
+  "subject": "Chemistry",
+  "topic": "Chemical calculations",
+  "subtopic": "Relative formula mass",
+  "difficulty": "EASY",
+  "qType": "SHORT",
+  "maxMarks": 2,
+  "title": "Relative formula mass: Calculate the relative formula mass (Mr) of Fe₂O₃. (Ar: Fe = 56, O = 1",
+  "text": "Calculate the relative formula mass (Mr) of Fe₂O₃. (Ar: Fe = 56, O = 16) [2]",
+  "answer": "160",
+  "markScheme": "BP1 (1): sum of Ar × number of each atom\nBP2 (1): Mr = 160",
+  "commandTerms": [
+   "Calculate"
+  ],
+  "calculator": false,
+  "criteria": {
+   "A": 2
+  },
+  "criterion": "A"
+ },
+ {
+  "id": "CHE-192",
+  "subject": "Chemistry",
+  "topic": "Chemical calculations",
+  "subtopic": "Moles from mass",
+  "difficulty": "EASY",
+  "qType": "SHORT",
+  "maxMarks": 3,
+  "title": "Moles from mass: Calculate the number of moles in 315 g of Fe₂O₃. (Ar: Fe = 56, O = 16)",
+  "text": "Calculate the number of moles in 315 g of Fe₂O₃. (Ar: Fe = 56, O = 16) [3]",
+  "answer": "1.97 mol",
+  "markScheme": "BP1 (1): Mr = 160\nBP2 (1): moles = mass ÷ Mr\nBP3 (1): 315 ÷ 160 = 1.97 mol",
+  "commandTerms": [
+   "Calculate"
+  ],
+  "calculator": true,
+  "criteria": {
+   "A": 3
+  },
+  "criterion": "A"
+ },
+ {
+  "id": "CHE-195",
+  "subject": "Chemistry",
+  "topic": "Chemical calculations",
+  "subtopic": "Percentage composition",
+  "difficulty": "EASY",
+  "qType": "SHORT",
+  "maxMarks": 3,
+  "title": "Percentage composition: Calculate the percentage by mass of Fe in Fe₂O₃. (Ar: Fe = 56, O = 16)",
+  "text": "Calculate the percentage by mass of Fe in Fe₂O₃. (Ar: Fe = 56, O = 16) [3]",
+  "answer": "70.0%",
+  "markScheme": "BP1 (1): Mr = 160\nBP2 (1): 56 × 2 ÷ 160 × 100\nBP3 (1): 70.0%",
+  "commandTerms": [
+   "Calculate"
+  ],
+  "calculator": true,
+  "criteria": {
+   "A": 3
+  },
+  "criterion": "A"
+ },
+ {
+  "id": "CHE-209",
+  "subject": "Chemistry",
+  "topic": "Chemical calculations",
+  "subtopic": "Relative formula mass",
+  "difficulty": "EASY",
+  "qType": "SHORT",
+  "maxMarks": 2,
+  "title": "Relative formula mass: Calculate the relative formula mass (Mr) of Mg(OH)₂. (Ar: Mg = 24, O =",
+  "text": "Calculate the relative formula mass (Mr) of Mg(OH)₂. (Ar: Mg = 24, O = 16, H = 1) [2]",
+  "answer": "58",
+  "markScheme": "BP1 (1): sum of Ar × number of each atom\nBP2 (1): Mr = 58",
+  "commandTerms": [
+   "Calculate"
+  ],
+  "calculator": false,
+  "criteria": {
+   "A": 2
+  },
+  "criterion": "A"
+ },
+ {
+  "id": "CHE-210",
+  "subject": "Chemistry",
+  "topic": "Chemical calculations",
+  "subtopic": "Moles from mass",
+  "difficulty": "EASY",
+  "qType": "SHORT",
+  "maxMarks": 3,
+  "title": "Moles from mass: Calculate the number of moles in 315 g of Mg(OH)₂. (Ar: Mg = 24, O = 1",
+  "text": "Calculate the number of moles in 315 g of Mg(OH)₂. (Ar: Mg = 24, O = 16, H = 1) [3]",
+  "answer": "5.43 mol",
+  "markScheme": "BP1 (1): Mr = 58\nBP2 (1): moles = mass ÷ Mr\nBP3 (1): 315 ÷ 58 = 5.43 mol",
+  "commandTerms": [
+   "Calculate"
+  ],
+  "calculator": true,
+  "criteria": {
+   "A": 3
+  },
+  "criterion": "A"
+ },
+ {
+  "id": "CHE-213",
+  "subject": "Chemistry",
+  "topic": "Chemical calculations",
+  "subtopic": "Percentage composition",
+  "difficulty": "EASY",
+  "qType": "SHORT",
+  "maxMarks": 3,
+  "title": "Percentage composition: Calculate the percentage by mass of Mg in Mg(OH)₂. (Ar: Mg = 24, O = 1",
+  "text": "Calculate the percentage by mass of Mg in Mg(OH)₂. (Ar: Mg = 24, O = 16, H = 1) [3]",
+  "answer": "41.4%",
+  "markScheme": "BP1 (1): Mr = 58\nBP2 (1): 24 × 1 ÷ 58 × 100\nBP3 (1): 41.4%",
+  "commandTerms": [
+   "Calculate"
+  ],
+  "calculator": true,
+  "criteria": {
+   "A": 3
+  },
+  "criterion": "A"
+ },
+ {
+  "id": "CHE-215",
+  "subject": "Chemistry",
+  "topic": "Chemical calculations",
+  "subtopic": "Relative formula mass",
+  "difficulty": "EASY",
+  "qType": "SHORT",
+  "maxMarks": 2,
+  "title": "Relative formula mass: Calculate the relative formula mass (Mr) of MgO. (Ar: Mg = 24, O = 16)",
+  "text": "Calculate the relative formula mass (Mr) of MgO. (Ar: Mg = 24, O = 16) [2]",
+  "answer": "40",
+  "markScheme": "BP1 (1): sum of Ar × number of each atom\nBP2 (1): Mr = 40",
+  "commandTerms": [
+   "Calculate"
+  ],
+  "calculator": false,
+  "criteria": {
+   "A": 2
+  },
+  "criterion": "A"
+ },
+ {
+  "id": "CHE-216",
+  "subject": "Chemistry",
+  "topic": "Chemical calculations",
+  "subtopic": "Moles from mass",
+  "difficulty": "EASY",
+  "qType": "SHORT",
+  "maxMarks": 3,
+  "title": "Moles from mass: Calculate the number of moles in 135 g of MgO. (Ar: Mg = 24, O = 16)",
+  "text": "Calculate the number of moles in 135 g of MgO. (Ar: Mg = 24, O = 16) [3]",
+  "answer": "3.38 mol",
+  "markScheme": "BP1 (1): Mr = 40\nBP2 (1): moles = mass ÷ Mr\nBP3 (1): 135 ÷ 40 = 3.38 mol",
+  "commandTerms": [
+   "Calculate"
+  ],
+  "calculator": true,
+  "criteria": {
+   "A": 3
+  },
+  "criterion": "A"
+ },
+ {
+  "id": "CHE-219",
+  "subject": "Chemistry",
+  "topic": "Chemical calculations",
+  "subtopic": "Percentage composition",
+  "difficulty": "EASY",
+  "qType": "SHORT",
+  "maxMarks": 3,
+  "title": "Percentage composition: Calculate the percentage by mass of Mg in MgO. (Ar: Mg = 24, O = 16)",
+  "text": "Calculate the percentage by mass of Mg in MgO. (Ar: Mg = 24, O = 16) [3]",
+  "answer": "60.0%",
+  "markScheme": "BP1 (1): Mr = 40\nBP2 (1): 24 × 1 ÷ 40 × 100\nBP3 (1): 60.0%",
+  "commandTerms": [
+   "Calculate"
+  ],
+  "calculator": true,
+  "criteria": {
+   "A": 3
+  },
+  "criterion": "A"
+ },
+ {
+  "id": "CHE-233",
+  "subject": "Chemistry",
+  "topic": "Chemical calculations",
+  "subtopic": "Relative formula mass",
+  "difficulty": "EASY",
+  "qType": "SHORT",
+  "maxMarks": 2,
+  "title": "Relative formula mass: Calculate the relative formula mass (Mr) of NaOH. (Ar: Na = 23, O = 16",
+  "text": "Calculate the relative formula mass (Mr) of NaOH. (Ar: Na = 23, O = 16, H = 1) [2]",
+  "answer": "40",
+  "markScheme": "BP1 (1): sum of Ar × number of each atom\nBP2 (1): Mr = 40",
+  "commandTerms": [
+   "Calculate"
+  ],
+  "calculator": false,
+  "criteria": {
+   "A": 2
+  },
+  "criterion": "A"
+ },
+ {
+  "id": "CHE-234",
+  "subject": "Chemistry",
+  "topic": "Chemical calculations",
+  "subtopic": "Moles from mass",
+  "difficulty": "EASY",
+  "qType": "SHORT",
+  "maxMarks": 3,
+  "title": "Moles from mass: Calculate the number of moles in 365 g of NaOH. (Ar: Na = 23, O = 16, ",
+  "text": "Calculate the number of moles in 365 g of NaOH. (Ar: Na = 23, O = 16, H = 1) [3]",
+  "answer": "9.12 mol",
+  "markScheme": "BP1 (1): Mr = 40\nBP2 (1): moles = mass ÷ Mr\nBP3 (1): 365 ÷ 40 = 9.12 mol",
+  "commandTerms": [
+   "Calculate"
+  ],
+  "calculator": true,
+  "criteria": {
+   "A": 3
+  },
+  "criterion": "A"
+ },
+ {
+  "id": "CHE-237",
+  "subject": "Chemistry",
+  "topic": "Chemical calculations",
+  "subtopic": "Percentage composition",
+  "difficulty": "EASY",
+  "qType": "SHORT",
+  "maxMarks": 3,
+  "title": "Percentage composition: Calculate the percentage by mass of Na in NaOH. (Ar: Na = 23, O = 16, ",
+  "text": "Calculate the percentage by mass of Na in NaOH. (Ar: Na = 23, O = 16, H = 1) [3]",
+  "answer": "57.5%",
+  "markScheme": "BP1 (1): Mr = 40\nBP2 (1): 23 × 1 ÷ 40 × 100\nBP3 (1): 57.5%",
+  "commandTerms": [
+   "Calculate"
+  ],
+  "calculator": true,
+  "criteria": {
+   "A": 3
+  },
+  "criterion": "A"
+ },
+ {
+  "id": "CHE-263",
+  "subject": "Chemistry",
+  "topic": "Chemical calculations",
+  "subtopic": "Relative formula mass",
+  "difficulty": "EASY",
+  "qType": "SHORT",
+  "maxMarks": 2,
+  "title": "Relative formula mass: Calculate the relative formula mass (Mr) of CaCO₃. (Ar: Ca = 40, C = 1",
+  "text": "Calculate the relative formula mass (Mr) of CaCO₃. (Ar: Ca = 40, C = 12, O = 16) [2]",
+  "answer": "100",
+  "markScheme": "BP1 (1): sum of Ar × number of each atom\nBP2 (1): Mr = 100",
+  "commandTerms": [
+   "Calculate"
+  ],
+  "calculator": false,
+  "criteria": {
+   "A": 2
+  },
+  "criterion": "A"
+ },
+ {
+  "id": "CHE-264",
+  "subject": "Chemistry",
+  "topic": "Chemical calculations",
+  "subtopic": "Moles from mass",
+  "difficulty": "EASY",
+  "qType": "SHORT",
+  "maxMarks": 3,
+  "title": "Moles from mass: Calculate the number of moles in 95 g of CaCO₃. (Ar: Ca = 40, C = 12, ",
+  "text": "Calculate the number of moles in 95 g of CaCO₃. (Ar: Ca = 40, C = 12, O = 16) [3]",
+  "answer": "0.950 mol",
+  "markScheme": "BP1 (1): Mr = 100\nBP2 (1): moles = mass ÷ Mr\nBP3 (1): 95 ÷ 100 = 0.950 mol",
+  "commandTerms": [
+   "Calculate"
+  ],
+  "calculator": true,
+  "criteria": {
+   "A": 3
+  },
+  "criterion": "A"
+ },
+ {
+  "id": "CHE-267",
+  "subject": "Chemistry",
+  "topic": "Chemical calculations",
+  "subtopic": "Percentage composition",
+  "difficulty": "EASY",
+  "qType": "SHORT",
+  "maxMarks": 3,
+  "title": "Percentage composition: Calculate the percentage by mass of Ca in CaCO₃. (Ar: Ca = 40, C = 12,",
+  "text": "Calculate the percentage by mass of Ca in CaCO₃. (Ar: Ca = 40, C = 12, O = 16) [3]",
+  "answer": "40.0%",
+  "markScheme": "BP1 (1): Mr = 100\nBP2 (1): 40 × 1 ÷ 100 × 100\nBP3 (1): 40.0%",
+  "commandTerms": [
+   "Calculate"
+  ],
+  "calculator": true,
+  "criteria": {
+   "A": 3
+  },
+  "criterion": "A"
+ },
+ {
+  "id": "CHE-287",
+  "subject": "Chemistry",
+  "topic": "Chemical calculations",
+  "subtopic": "Relative formula mass",
+  "difficulty": "EASY",
+  "qType": "SHORT",
+  "maxMarks": 2,
+  "title": "Relative formula mass: Calculate the relative formula mass (Mr) of H₂O. (Ar: H = 1, O = 16)",
+  "text": "Calculate the relative formula mass (Mr) of H₂O. (Ar: H = 1, O = 16) [2]",
+  "answer": "18",
+  "markScheme": "BP1 (1): sum of Ar × number of each atom\nBP2 (1): Mr = 18",
+  "commandTerms": [
+   "Calculate"
+  ],
+  "calculator": false,
+  "criteria": {
+   "A": 2
+  },
+  "criterion": "A"
+ },
+ {
+  "id": "CHE-288",
+  "subject": "Chemistry",
+  "topic": "Chemical calculations",
+  "subtopic": "Moles from mass",
+  "difficulty": "EASY",
+  "qType": "SHORT",
+  "maxMarks": 3,
+  "title": "Moles from mass: Calculate the number of moles in 190 g of H₂O. (Ar: H = 1, O = 16)",
+  "text": "Calculate the number of moles in 190 g of H₂O. (Ar: H = 1, O = 16) [3]",
+  "answer": "10.6 mol",
+  "markScheme": "BP1 (1): Mr = 18\nBP2 (1): moles = mass ÷ Mr\nBP3 (1): 190 ÷ 18 = 10.6 mol",
+  "commandTerms": [
+   "Calculate"
+  ],
+  "calculator": true,
+  "criteria": {
+   "A": 3
+  },
+  "criterion": "A"
+ },
+ {
+  "id": "CHE-291",
+  "subject": "Chemistry",
+  "topic": "Chemical calculations",
+  "subtopic": "Percentage composition",
+  "difficulty": "EASY",
+  "qType": "SHORT",
+  "maxMarks": 3,
+  "title": "Percentage composition: Calculate the percentage by mass of H in H₂O. (Ar: H = 1, O = 16)",
+  "text": "Calculate the percentage by mass of H in H₂O. (Ar: H = 1, O = 16) [3]",
+  "answer": "11.1%",
+  "markScheme": "BP1 (1): Mr = 18\nBP2 (1): 1 × 2 ÷ 18 × 100\nBP3 (1): 11.1%",
+  "commandTerms": [
+   "Calculate"
+  ],
+  "calculator": true,
+  "criteria": {
+   "A": 3
+  },
+  "criterion": "A"
+ },
+ {
+  "id": "CHE-383",
+  "subject": "Chemistry",
+  "topic": "Chemical calculations",
+  "subtopic": "Relative formula mass",
+  "difficulty": "EASY",
+  "qType": "SHORT",
+  "maxMarks": 2,
+  "title": "Relative formula mass: Calculate the relative formula mass (Mr) of ZnO. (Ar: Zn = 65, O = 16)",
+  "text": "Calculate the relative formula mass (Mr) of ZnO. (Ar: Zn = 65, O = 16) [2]",
+  "answer": "81",
+  "markScheme": "BP1 (1): sum of Ar × number of each atom\nBP2 (1): Mr = 81",
+  "commandTerms": [
+   "Calculate"
+  ],
+  "calculator": false,
+  "criteria": {
+   "A": 2
+  },
+  "criterion": "A"
+ },
+ {
+  "id": "CHE-384",
+  "subject": "Chemistry",
+  "topic": "Chemical calculations",
+  "subtopic": "Moles from mass",
+  "difficulty": "EASY",
+  "qType": "SHORT",
+  "maxMarks": 3,
+  "title": "Moles from mass: Calculate the number of moles in 25 g of ZnO. (Ar: Zn = 65, O = 16)",
+  "text": "Calculate the number of moles in 25 g of ZnO. (Ar: Zn = 65, O = 16) [3]",
+  "answer": "0.309 mol",
+  "markScheme": "BP1 (1): Mr = 81\nBP2 (1): moles = mass ÷ Mr\nBP3 (1): 25 ÷ 81 = 0.309 mol",
+  "commandTerms": [
+   "Calculate"
+  ],
+  "calculator": true,
+  "criteria": {
+   "A": 3
+  },
+  "criterion": "A"
+ },
+ {
+  "id": "CHE-387",
+  "subject": "Chemistry",
+  "topic": "Chemical calculations",
+  "subtopic": "Percentage composition",
+  "difficulty": "EASY",
+  "qType": "SHORT",
+  "maxMarks": 3,
+  "title": "Percentage composition: Calculate the percentage by mass of Zn in ZnO. (Ar: Zn = 65, O = 16)",
+  "text": "Calculate the percentage by mass of Zn in ZnO. (Ar: Zn = 65, O = 16) [3]",
+  "answer": "80.2%",
+  "markScheme": "BP1 (1): Mr = 81\nBP2 (1): 65 × 1 ÷ 81 × 100\nBP3 (1): 80.2%",
+  "commandTerms": [
+   "Calculate"
+  ],
+  "calculator": true,
+  "criteria": {
+   "A": 3
+  },
+  "criterion": "A"
+ },
+ {
+  "id": "CHE-407",
+  "subject": "Chemistry",
+  "topic": "Chemical calculations",
+  "subtopic": "Relative formula mass",
+  "difficulty": "EASY",
+  "qType": "SHORT",
+  "maxMarks": 2,
+  "title": "Relative formula mass: Calculate the relative formula mass (Mr) of Al₂O₃. (Ar: Al = 27, O = 1",
+  "text": "Calculate the relative formula mass (Mr) of Al₂O₃. (Ar: Al = 27, O = 16) [2]",
+  "answer": "102",
+  "markScheme": "BP1 (1): sum of Ar × number of each atom\nBP2 (1): Mr = 102",
+  "commandTerms": [
+   "Calculate"
+  ],
+  "calculator": false,
+  "criteria": {
+   "A": 2
+  },
+  "criterion": "A"
+ },
+ {
+  "id": "CHE-408",
+  "subject": "Chemistry",
+  "topic": "Chemical calculations",
+  "subtopic": "Moles from mass",
+  "difficulty": "EASY",
+  "qType": "SHORT",
+  "maxMarks": 3,
+  "title": "Moles from mass: Calculate the number of moles in 295 g of Al₂O₃. (Ar: Al = 27, O = 16)",
+  "text": "Calculate the number of moles in 295 g of Al₂O₃. (Ar: Al = 27, O = 16) [3]",
+  "answer": "2.89 mol",
+  "markScheme": "BP1 (1): Mr = 102\nBP2 (1): moles = mass ÷ Mr\nBP3 (1): 295 ÷ 102 = 2.89 mol",
+  "commandTerms": [
+   "Calculate"
+  ],
+  "calculator": true,
+  "criteria": {
+   "A": 3
+  },
+  "criterion": "A"
+ },
+ {
+  "id": "CHE-411",
+  "subject": "Chemistry",
+  "topic": "Chemical calculations",
+  "subtopic": "Percentage composition",
+  "difficulty": "EASY",
+  "qType": "SHORT",
+  "maxMarks": 3,
+  "title": "Percentage composition: Calculate the percentage by mass of Al in Al₂O₃. (Ar: Al = 27, O = 16)",
+  "text": "Calculate the percentage by mass of Al in Al₂O₃. (Ar: Al = 27, O = 16) [3]",
+  "answer": "52.9%",
+  "markScheme": "BP1 (1): Mr = 102\nBP2 (1): 27 × 2 ÷ 102 × 100\nBP3 (1): 52.9%",
+  "commandTerms": [
+   "Calculate"
+  ],
+  "calculator": true,
+  "criteria": {
+   "A": 3
+  },
+  "criterion": "A"
+ },
+ {
+  "id": "CHE-509",
+  "subject": "Chemistry",
+  "topic": "Chemical calculations",
+  "subtopic": "Relative formula mass",
+  "difficulty": "EASY",
+  "qType": "SHORT",
+  "maxMarks": 2,
+  "title": "Relative formula mass: Calculate the relative formula mass (Mr) of CO₂. (Ar: C = 12, O = 16)",
+  "text": "Calculate the relative formula mass (Mr) of CO₂. (Ar: C = 12, O = 16) [2]",
+  "answer": "44",
+  "markScheme": "BP1 (1): sum of Ar × number of each atom\nBP2 (1): Mr = 44",
+  "commandTerms": [
+   "Calculate"
+  ],
+  "calculator": false,
+  "criteria": {
+   "A": 2
+  },
+  "criterion": "A"
+ },
+ {
+  "id": "CHE-510",
+  "subject": "Chemistry",
+  "topic": "Chemical calculations",
+  "subtopic": "Moles from mass",
+  "difficulty": "EASY",
+  "qType": "SHORT",
+  "maxMarks": 3,
+  "title": "Moles from mass: Calculate the number of moles in 135 g of CO₂. (Ar: C = 12, O = 16)",
+  "text": "Calculate the number of moles in 135 g of CO₂. (Ar: C = 12, O = 16) [3]",
+  "answer": "3.07 mol",
+  "markScheme": "BP1 (1): Mr = 44\nBP2 (1): moles = mass ÷ Mr\nBP3 (1): 135 ÷ 44 = 3.07 mol",
+  "commandTerms": [
+   "Calculate"
+  ],
+  "calculator": true,
+  "criteria": {
+   "A": 3
+  },
+  "criterion": "A"
+ },
+ {
+  "id": "CHE-513",
+  "subject": "Chemistry",
+  "topic": "Chemical calculations",
+  "subtopic": "Percentage composition",
+  "difficulty": "EASY",
+  "qType": "SHORT",
+  "maxMarks": 3,
+  "title": "Percentage composition: Calculate the percentage by mass of C in CO₂. (Ar: C = 12, O = 16)",
+  "text": "Calculate the percentage by mass of C in CO₂. (Ar: C = 12, O = 16) [3]",
+  "answer": "27.3%",
+  "markScheme": "BP1 (1): Mr = 44\nBP2 (1): 12 × 1 ÷ 44 × 100\nBP3 (1): 27.3%",
+  "commandTerms": [
+   "Calculate"
+  ],
+  "calculator": true,
+  "criteria": {
+   "A": 3
+  },
+  "criterion": "A"
+ }
+]

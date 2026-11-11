@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Atlas · Institution concept</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter+Tight:wght@300;400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/atlas-ui.css">
+<link rel="stylesheet" href="assets/atlas-lux.css">
+<script>
+window.ATLAS = {
+  portal: "institution", label: "School", home: "dashboard", user: { init: "NH" },
+  nav: [
+    { label: "Overview", page: "dashboard" },
+    { label: "People", items: [
+      { label: "Students", page: "students", icon: "users", d: "412 enrolled" },
+      { label: "Teachers", page: "teachers", icon: "user", d: "18 staff" } ] },
+    { label: "Classrooms", page: "classrooms" },
+    { label: "Reports", page: "reports" },
+    { label: "Billing", page: "billing" }
+  ],
+  tabs: [
+    { label: "Overview", page: "dashboard", icon: "home" }, { label: "Students", page: "students", icon: "users" },
+    { label: "Teachers", page: "teachers", icon: "user" }, { label: "Reports", page: "reports", icon: "chart" }, { label: "Billing", page: "billing", icon: "card" }
+  ]
+};
+</script>
+</head>
+<body>
+<main class="app"><div class="wrap">
+
+<section class="page" data-page="dashboard" data-title="Overview">
+  <div class="head"><div><span class="mono">Harbour International School</span><h1 class="words">Your school, <em>at a glance.</em></h1><p>412 students and 18 teachers are on Atlas. Seat usage is at 82%.</p></div><button class="btn grad" data-toast="Invites sent to 12 teachers">Invite teachers</button></div>
+  <div class="bento">
+    <div class="card fill-blue s4 rv" style="min-height:230px;display:flex;flex-direction:column;justify-content:space-between"><span class="eyebrow">Active students</span><div><div class="big-num" data-count="338">0</div><span class="mono">of 412 this week</span></div></div>
+    <div class="card s4 rv"><span class="eyebrow">Seat usage</span><div class="row" style="margin-top:16px;gap:20px"><div class="ring-wrap" style="--s:120px" data-ring="82"><div class="ring" style="--c1:var(--pink-hi);--c2:var(--orange)"></div><b>0%</b></div><div><b>412 / 500</b><p class="tiny">seats in use</p></div></div></div>
+    <div class="card fill-pink s4 rv" style="min-height:230px;display:flex;flex-direction:column;justify-content:space-between"><span class="eyebrow">Average grade</span><div><div class="big-num">5.3</div><span class="mono">Up 0.4 on last term</span></div></div>
+    <div class="card s12 rv"><div class="row" style="justify-content:space-between"><span class="eyebrow">Weekly active students</span><div class="seg" data-group="w"><button class="on" data-tab="a">12 weeks</button><button data-tab="b">Year</button></div></div><div class="bars" style="margin-top:22px" data-bars="180,210,244,230,268,290,301,288,312,330,326,338" data-hot="11" data-h="170"></div></div>
+  </div>
+</section>
+
+<section class="page" data-page="students" data-title="Students">
+  <div class="head"><div><span class="eyebrow">People</span><h1><em>Students.</em></h1></div><div class="row"><div class="search" style="min-width:240px"><svg viewBox="0 0 24 24"><path d="M11 18a7 7 0 1 0 0-14 7 7 0 0 0 0 14zM21 21l-5-5"/></svg><input class="in" placeholder="Search students" data-filter="stu"></div><button class="btn ghost" data-toast="CSV exported">Export</button></div></div>
+  <div class="tbl-wrap" id="stu"><table class="tbl"><thead><tr><th>Student</th><th>Year</th><th>Average</th><th>Plan</th></tr></thead><tbody>
+    <tr data-row><td><div class="who"><span class="avatar">AT</span><div><b>Affan Tariq</b><small>MYP 5A</small></div></div></td><td>MYP 5</td><td class="num">82%</td><td><span class="badge g">School</span></td></tr>
+    <tr data-row><td><div class="who"><span class="avatar">FA</span><div><b>Fabiha Aman</b><small>MYP 5A</small></div></div></td><td>MYP 5</td><td class="num">91%</td><td><span class="badge g">School</span></td></tr>
+    <tr data-row><td><div class="who"><span class="avatar">NS</span><div><b>Noor Sadiq</b><small>MYP 4C</small></div></div></td><td>MYP 4</td><td class="num">64%</td><td><span class="badge g">School</span></td></tr>
+  </tbody></table></div>
+</section>
+
+<section class="page" data-page="teachers" data-title="Teachers">
+  <div class="head"><div><span class="eyebrow">People</span><h1><em>Teachers.</em></h1></div><button class="btn grad" data-open="inv">+ Invite</button></div>
+  <div class="grid g3"><div class="card lift rv"><div class="who"><span class="avatar">MR</span><div><b>Ms Rahman</b><small>Chemistry, Physics</small></div></div><div class="row" style="margin-top:16px;justify-content:space-between"><span class="tiny">3 classes</span><span class="badge g">Active</span></div></div><div class="card lift rv"><div class="who"><span class="avatar">DP</span><div><b>Mr Patel</b><small>Mathematics</small></div></div><div class="row" style="margin-top:16px;justify-content:space-between"><span class="tiny">4 classes</span><span class="badge g">Active</span></div></div><div class="card lift rv"><div class="who"><span class="avatar">LC</span><div><b>Ms Chen</b><small>Language and Literature</small></div></div><div class="row" style="margin-top:16px;justify-content:space-between"><span class="tiny">2 classes</span><span class="badge o">Invited</span></div></div></div>
+  <div class="modal" id="inv"><div class="box"><div class="row" style="justify-content:space-between"><h3>Invite a teacher</h3><button class="ibtn" data-close>✕</button></div><form class="stack" style="margin-top:18px" onsubmit="event.preventDefault()"><label class="field"><span>Email</span><input class="in" type="email"></label><button class="btn grad" data-close data-toast="Invite sent">Send invite</button></form></div></div>
+</section>
+
+<section class="page" data-page="classrooms" data-title="Classrooms">
+  <div class="head"><div><span class="eyebrow">School</span><h1>Class<em>rooms.</em></h1></div></div>
+  <div class="tbl-wrap"><table class="tbl"><thead><tr><th>Class</th><th>Teacher</th><th>Students</th><th>Average</th></tr></thead><tbody><tr><td>Chemistry 5A</td><td>Ms Rahman</td><td class="num">28</td><td class="num">74%</td></tr><tr><td>Physics 5B</td><td>Ms Rahman</td><td class="num">24</td><td class="num">68%</td></tr><tr><td>Mathematics 5A</td><td>Mr Patel</td><td class="num">30</td><td class="num">79%</td></tr></tbody></table></div>
+</section>
+
+<section class="page" data-page="reports" data-title="Reports">
+  <div class="head"><div><span class="eyebrow">School</span><h1><em>Reports.</em></h1></div><button class="btn ghost" data-toast="Report generating…">Generate PDF</button></div>
+  <div class="bento"><div class="card s7 rv"><span class="eyebrow">Grade distribution</span><div class="bars" style="margin-top:20px" data-bars="4,12,38,74,98,64,22" data-hot="4" data-h="170"></div><div class="axis"><span>1</span><span>2</span><span>3</span><span>4</span><span>5</span><span>6</span><span>7</span></div></div><div class="card s5 rv"><span class="eyebrow">By subject</span><ul class="list" style="margin-top:8px"><li><div class="grow">Mathematics</div><span class="num">5.8</span></li><li><div class="grow">Sciences</div><span class="num">5.4</span></li><li><div class="grow">Languages</div><span class="num">5.1</span></li></ul></div></div>
+</section>
+
+<section class="page" data-page="billing" data-title="Billing">
+  <div class="head"><div><span class="eyebrow">School</span><h1><em>Billing.</em></h1></div></div>
+  <div class="bento"><div class="card glow s7 rv"><div class="row" style="justify-content:space-between"><span class="eyebrow">School plan</span><span class="badge g">Active</span></div><div class="big-num" style="margin:14px 0">500 <small class="muted" style="font-size:1.2rem">seats</small></div><div class="progress" data-prog="82"><i></i></div><p class="tiny" style="margin-top:8px">412 in use · renews 1 Jan</p><div class="row" style="margin-top:18px"><button class="btn grad">Add seats</button><button class="btn ghost">Download invoice</button></div></div><div class="card s5 rv"><span class="eyebrow">Invoices</span><ul class="list" style="margin-top:8px"><li><div class="grow">Jan 2026</div><span class="num">$3,900</span></li><li><div class="grow">Jan 2025</div><span class="num">$3,200</span></li></ul></div></div>
+</section>
+
+</div></main>
+<script src="assets/atlas-ui.js"></script>
+<script src="assets/atlas-lux.js"></script>
+</body>
+</html>

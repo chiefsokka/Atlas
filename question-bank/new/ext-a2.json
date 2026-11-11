@@ -1,0 +1,1312 @@
+[
+ {
+  "id": "EXT-PP-001",
+  "subject": "Extended Mathematics",
+  "topic": "Functions and graphs",
+  "subtopic": "A-SET",
+  "difficulty": "EASY",
+  "qType": "STRUCTURED",
+  "maxMarks": 9,
+  "title": "Functions and graphs: In a nursery in Kerala, a bamboo shoot is 18 cm tall when first measur",
+  "text": "In a nursery in Kerala, a bamboo shoot is 18 cm tall when first measured and then grows at a steady 7.5 cm per day. Its height h cm after d days is modelled by h = 18 + 7.5d.\n\n(a) Select the description of the graph of h against d.  A: straight line through (0, 18) with gradient 7.5   B: straight line through (18, 0) with gradient 7.5   C: curve that rises more steeply each day   D: straight line through (0, 0) with gradient 18.  Justify your choice. [2]\n(b) Complete the table.  d: 0, 4, 10   h: 18, ?, ? [2]\n(c) State what the number 7.5 represents in this model. [1]\n(d) Find the number of days for the shoot to reach 123 cm. [2]\n(e) Rearrange the formula to make d the subject. [2]",
+  "answer": "(a) A\n(b) 48 and 93\n(c) 7.5 cm per day\n(d) 14 days\n(e) d = (h − 18)/7.5",
+  "markScheme": "(a) BP1 (1): Selects A\nBP2 (1): At d = 0, h = 18 so the line passes through (0, 18); constant growth gives a straight line of gradient 7.5\n(b) BP1 (1): h = 48 when d = 4\nBP2 (1): h = 93 when d = 10\n(c) BP1 (1): Growth rate: the shoot grows 7.5 cm each day\n(d) BP1 (1): 7.5d = 105\nBP2 (1): d = 14 days\n(e) BP1 (1): h − 18 = 7.5d\nBP2 (1): d = (h − 18)/7.5",
+  "commandTerms": [
+   "Calculate",
+   "Complete",
+   "Rearrange",
+   "Select",
+   "State"
+  ],
+  "criterion": "A",
+  "criteria": {
+   "C": 2,
+   "A": 7
+  },
+  "calculator": false,
+  "format": "A-SET",
+  "tags": [
+   "pp",
+   "A-SET"
+  ]
+ },
+ {
+  "id": "EXT-PP-002",
+  "subject": "Extended Mathematics",
+  "topic": "Sequences and series",
+  "subtopic": "A-SET",
+  "difficulty": "EASY",
+  "qType": "STRUCTURED",
+  "maxMarks": 7,
+  "title": "Sequences and series: Stone markers along a trail in the Tatra Mountains show the distance f",
+  "text": "Stone markers along a trail in the Tatra Mountains show the distance from the trailhead. The first three markers read 120 m, 135 m and 150 m, and the readings continue in the same pattern.\n\n(a) Write down the common difference of this sequence. [1]\n(b) Select the formula for the reading u_n on marker n.  A: u_n = 15n + 120   B: u_n = 15n + 105   C: u_n = 120n + 15   D: u_n = 105n + 15.  Justify your choice. [3]\n(c) Find the reading on marker 20. [1]\n(d) A mountain hut stands at 600 m. Find which marker is at the hut. [2]",
+  "answer": "(a) 15\n(b) B: u_n = 15n + 105\n(c) 405 m\n(d) Marker 33",
+  "markScheme": "(a) BP1 (1): 15\n(b) BP1 (1): Selects B\nBP2 (1): u_1 = 15 + 105 = 120\nBP3 (1): u_2 = 135, so common difference 15 matches\n(c) BP1 (1): u_20 = 15 × 20 + 105 = 405 m\n(d) BP1 (1): 15n + 105 = 600\nBP2 (1): n = 33",
+  "commandTerms": [
+   "Calculate",
+   "Select",
+   "State"
+  ],
+  "criterion": "A",
+  "criteria": {
+   "A": 4,
+   "C": 3
+  },
+  "calculator": false,
+  "format": "A-SET",
+  "tags": [
+   "pp",
+   "A-SET"
+  ]
+ },
+ {
+  "id": "EXT-PP-003",
+  "subject": "Extended Mathematics",
+  "topic": "Sequences and series",
+  "subtopic": "A-SET",
+  "difficulty": "EASY",
+  "qType": "STRUCTURED",
+  "maxMarks": 7,
+  "title": "Sequences and series: A rumour about a school holiday spreads through a village messaging gr",
+  "text": "A rumour about a school holiday spreads through a village messaging group in Dhaka. On day 1 it is seen by 3 people. Each day the number of people who see it for the first time is three times the number on the previous day.\n\n(a) Write down the number of new people on day 2 and on day 3. [2]\n(b) State the common ratio of the sequence. [1]\n(c) Find the number of new people on day 6. [2]\n(d) Find the first day on which more than 1000 people see the rumour for the first time. [2]",
+  "answer": "(a) 9 and 27\n(b) 3\n(c) 729\n(d) Day 7",
+  "markScheme": "(a) BP1 (1): 9\nBP2 (1): 27\n(b) BP1 (1): 3\n(c) BP1 (1): 3 × 3^5 or 3^6\nBP2 (1): 729\n(d) BP1 (1): Day 6 gives 729 < 1000\nBP2 (1): Day 7 gives 2187 > 1000, so day 7",
+  "commandTerms": [
+   "Calculate",
+   "Complete",
+   "Determine",
+   "State"
+  ],
+  "criterion": "A",
+  "criteria": {
+   "A": 7
+  },
+  "calculator": false,
+  "format": "A-SET",
+  "tags": [
+   "pp",
+   "A-SET"
+  ]
+ },
+ {
+  "id": "EXT-PP-004",
+  "subject": "Extended Mathematics",
+  "topic": "Functions and graphs",
+  "subtopic": "A-SET",
+  "difficulty": "EASY",
+  "qType": "STRUCTURED",
+  "maxMarks": 7,
+  "title": "Functions and graphs: A decorative water jet in a botanical garden in Kunming follows the pa",
+  "text": "A decorative water jet in a botanical garden in Kunming follows the path h = −(x − 2)(x − 8), where h is the height in metres above the pool surface and x is the horizontal distance in metres from the nozzle.\n\n(a) Write down the two values of x where the water is at pool level (h = 0). [1]\n(b) Find the equation of the axis of symmetry of the path. [2]\n(c) Find the maximum height of the jet. [2]\n(d) Write the equation of the path in the form h = −(x − p)² + q. [2]",
+  "answer": "(a) 2 and 8\n(b) x = 5\n(c) 9 m\n(d) h = −(x − 5)² + 9",
+  "markScheme": "(a) BP1 (1): x = 2 and x = 8\n(b) BP1 (1): Midpoint of 2 and 8\nBP2 (1): x = 5\n(c) BP1 (1): h = −(5 − 2)(5 − 8)\nBP2 (1): 9 m\n(d) BP1 (1): p = 5\nBP2 (1): h = −(x − 5)² + 9",
+  "commandTerms": [
+   "Calculate",
+   "Determine",
+   "State",
+   "Write"
+  ],
+  "criterion": "A",
+  "criteria": {
+   "A": 7
+  },
+  "calculator": false,
+  "format": "A-SET",
+  "tags": [
+   "pp",
+   "A-SET"
+  ]
+ },
+ {
+  "id": "EXT-PP-005",
+  "subject": "Extended Mathematics",
+  "topic": "Functions and graphs",
+  "subtopic": "A-SET",
+  "difficulty": "EASY",
+  "qType": "STRUCTURED",
+  "maxMarks": 6,
+  "title": "Functions and graphs: A game developer draws a ramp using the curve y = f(x) = x³. The point",
+  "text": "A game developer draws a ramp using the curve y = f(x) = x³. The point P(2, 8) lies on the curve. The developer then creates new ramps g(x) = f(x) + 4, h(x) = −f(x) and k(x) = f(x − 3).\n\n(a) Select the transformation that maps y = f(x) onto y = g(x).  A: translation 4 units right   B: translation 4 units up   C: reflection in the x-axis   D: translation 4 units down.  Justify your choice. [2]\n(b) Describe fully the transformation that maps y = f(x) onto y = h(x). [1]\n(c) Write down the coordinates of the image of P under the transformation to g(x). [1]\n(d) Write down the coordinates of the image of P under the transformation to k(x). [2]",
+  "answer": "(a) B\n(b) Reflection in the x-axis\n(c) (2, 12)\n(d) (5, 8)",
+  "markScheme": "(a) BP1 (1): Selects B\nBP2 (1): Adding 4 to every output moves each point up by 4\n(b) BP1 (1): Reflection in the x-axis\n(c) BP1 (1): (2, 12)\n(d) BP1 (1): Translation 3 units right\nBP2 (1): (5, 8)",
+  "commandTerms": [
+   "Describe",
+   "Determine",
+   "Select"
+  ],
+  "criterion": "A",
+  "criteria": {
+   "C": 2,
+   "A": 4
+  },
+  "calculator": false,
+  "format": "A-SET",
+  "tags": [
+   "pp",
+   "A-SET"
+  ]
+ },
+ {
+  "id": "EXT-PP-006",
+  "subject": "Extended Mathematics",
+  "topic": "Functions and graphs",
+  "subtopic": "A-SET",
+  "difficulty": "EASY",
+  "qType": "STRUCTURED",
+  "maxMarks": 6,
+  "title": "Functions and graphs: A traveller exchanges US dollars (x) for Japanese yen at a kiosk using",
+  "text": "A traveller exchanges US dollars (x) for Japanese yen at a kiosk using f(x) = 130x. The kiosk then takes a fixed fee of 500 yen using g(y) = y − 500.\n\n(a) Find gf(40), the number of yen received after the fee when exchanging $40. [2]\n(b) Find an expression for gf(x). [1]\n(c) Find the number of dollars needed to receive 6000 yen after the fee. [2]\n(d) Explain why the traveller cannot use gf(x) to find the yen received for $3. [1]",
+  "answer": "(a) 4700 yen\n(b) 130x − 500\n(c) $50\n(d) gf(3) = −110, negative",
+  "markScheme": "(a) BP1 (1): f(40) = 5200\nBP2 (1): g(5200) = 4700 yen\n(b) BP1 (1): gf(x) = 130x − 500\n(c) BP1 (1): 130x − 500 = 6000\nBP2 (1): x = 50 dollars\n(d) BP1 (1): 130 × 3 = 390 < 500, so the fee exceeds the amount and gf(3) is negative",
+  "commandTerms": [
+   "Calculate",
+   "Determine",
+   "Explain"
+  ],
+  "criterion": "A",
+  "criteria": {
+   "A": 5,
+   "C": 1
+  },
+  "calculator": false,
+  "format": "A-SET",
+  "tags": [
+   "pp",
+   "A-SET"
+  ]
+ },
+ {
+  "id": "EXT-PP-007",
+  "subject": "Extended Mathematics",
+  "topic": "Functions and graphs",
+  "subtopic": "A-SET",
+  "difficulty": "EASY",
+  "qType": "STRUCTURED",
+  "maxMarks": 6,
+  "title": "Functions and graphs: Members of a secret-code club encode a whole number x by multiplying i",
+  "text": "Members of a secret-code club encode a whole number x by multiplying it by 3 and then subtracting 5. This is written f(x) = 3x − 5.\n\n(a) Find the coded form of 7. [1]\n(b) Find the inverse function f⁻¹(x). [2]\n(c) A coded message reads 22. Decode it. [1]\n(d) Select the true statement.  A: f⁻¹(f(x)) = x   B: f⁻¹(f(x)) = 3x − 5   C: f⁻¹(f(x)) = 1/f(x)   D: f⁻¹(f(x)) = 0.  Justify your choice. [2]",
+  "answer": "(a) 16\n(b) f⁻¹(x) = (x + 5)/3\n(c) 9\n(d) A",
+  "markScheme": "(a) BP1 (1): f(7) = 16\n(b) BP1 (1): y = 3x − 5, so x = (y + 5)/3\nBP2 (1): f⁻¹(x) = (x + 5)/3\n(c) BP1 (1): f⁻¹(22) = 27/3 = 9\n(d) BP1 (1): Selects A\nBP2 (1): An inverse function undoes the original, returning the input",
+  "commandTerms": [
+   "Calculate",
+   "Determine",
+   "Select"
+  ],
+  "criterion": "A",
+  "criteria": {
+   "A": 4,
+   "C": 2
+  },
+  "calculator": false,
+  "format": "A-SET",
+  "tags": [
+   "pp",
+   "A-SET"
+  ]
+ },
+ {
+  "id": "EXT-PP-008",
+  "subject": "Extended Mathematics",
+  "topic": "Functions and graphs",
+  "subtopic": "A-SET",
+  "difficulty": "EASY",
+  "qType": "STRUCTURED",
+  "maxMarks": 6,
+  "title": "Functions and graphs: A cup of tea is poured at 80 °C in a room at 20 °C. Its temperature T ",
+  "text": "A cup of tea is poured at 80 °C in a room at 20 °C. Its temperature T °C after t minutes is modelled by T = 20 + 60 × 0.9^t.\n\n(a) Show that the model gives T = 80 when t = 0. [1]\n(b) Find the temperature after 5 minutes, correct to 1 decimal place. [2]\n(c) Write down the equation of the horizontal asymptote of the graph of T against t. [1]\n(d) Explain what the asymptote means for the tea. [2]",
+  "answer": "(a) 80\n(b) 55.4 °C\n(c) T = 20\n(d) Tea approaches room temperature",
+  "markScheme": "(a) BP1 (1): 20 + 60 × 1 = 80\n(b) BP1 (1): 20 + 60 × 0.9^5\nBP2 (1): 55.4 °C\n(c) BP1 (1): T = 20\n(d) BP1 (1): The tea cools towards room temperature\nBP2 (1): It never falls below 20 °C in this model",
+  "commandTerms": [
+   "Calculate",
+   "Explain",
+   "State",
+   "Verify"
+  ],
+  "criterion": "A",
+  "criteria": {
+   "A": 4,
+   "C": 2
+  },
+  "calculator": false,
+  "format": "A-SET",
+  "tags": [
+   "pp",
+   "A-SET"
+  ]
+ },
+ {
+  "id": "EXT-PP-009",
+  "subject": "Extended Mathematics",
+  "topic": "Functions and graphs",
+  "subtopic": "A-SET",
+  "difficulty": "EASY",
+  "qType": "STRUCTURED",
+  "maxMarks": 6,
+  "title": "Functions and graphs: A cyclist rides a 60 km stage of a tour across the Netherlands at a co",
+  "text": "A cyclist rides a 60 km stage of a tour across the Netherlands at a constant speed v km/h. The time taken is t = 60/v hours.\n\n(a) Complete the table.  v: 10, 20, 30   t: ?, ?, ? [2]\n(b) Find the speed needed to complete the stage in 2.5 hours. [2]\n(c) Select the shape of the graph of t against v for v > 0.  A: straight line   B: parabola   C: curve decreasing and approaching the v-axis   D: curve increasing and approaching the t-axis.  Justify your choice. [2]",
+  "answer": "(a) 6, 3, 2\n(b) 24 km/h\n(c) C",
+  "markScheme": "(a) BP1 (1): 6 and 3\nBP2 (1): 2\n(b) BP1 (1): 60/v = 2.5\nBP2 (1): v = 24 km/h\n(c) BP1 (1): Selects C\nBP2 (1): As v increases the time falls but never reaches 0",
+  "commandTerms": [
+   "Calculate",
+   "Complete",
+   "Select"
+  ],
+  "criterion": "A",
+  "criteria": {
+   "A": 4,
+   "C": 2
+  },
+  "calculator": false,
+  "format": "A-SET",
+  "tags": [
+   "pp",
+   "A-SET"
+  ]
+ },
+ {
+  "id": "EXT-PP-010",
+  "subject": "Extended Mathematics",
+  "topic": "Functions and graphs",
+  "subtopic": "A-SET",
+  "difficulty": "EASY",
+  "qType": "STRUCTURED",
+  "maxMarks": 6,
+  "title": "Functions and graphs: A designer sketches the middle section of a roller coaster using the c",
+  "text": "A designer sketches the middle section of a roller coaster using the cubic y = x³ − 4x, where x and y are measured in tens of metres.\n\n(a) Factorise x³ − 4x fully and hence write down the three x-intercepts. [3]\n(b) Find the value of y when x = 1. [1]\n(c) Select the end behaviour of the curve.  A: falls on the left, rises on the right   B: rises on both sides   C: rises on the left, falls on the right   D: falls on both sides.  Justify your choice. [2]",
+  "answer": "(a) x = −2, 0, 2\n(b) −3\n(c) A",
+  "markScheme": "(a) BP1 (1): x(x² − 4)\nBP2 (1): x(x − 2)(x + 2)\nBP3 (1): x = −2, 0, 2\n(b) BP1 (1): 1 − 4 = −3\n(c) BP1 (1): Selects A\nBP2 (1): The x³ term has positive coefficient: y is large and positive for large x, large and negative for very negative x",
+  "commandTerms": [
+   "Calculate",
+   "Determine",
+   "Select"
+  ],
+  "criterion": "A",
+  "criteria": {
+   "A": 4,
+   "C": 2
+  },
+  "calculator": false,
+  "format": "A-SET",
+  "tags": [
+   "pp",
+   "A-SET"
+  ]
+ },
+ {
+  "id": "EXT-PP-011",
+  "subject": "Extended Mathematics",
+  "topic": "Sequences and series",
+  "subtopic": "A-SET",
+  "difficulty": "EASY",
+  "qType": "STRUCTURED",
+  "maxMarks": 7,
+  "title": "Sequences and series: A chess tournament in Reykjavik pays prizes of $500 for first place, $",
+  "text": "A chess tournament in Reykjavik pays prizes of $500 for first place, $450 for second place, $400 for third place and so on, falling by the same amount each place.\n\n(a) State the common difference. [1]\n(b) Find an expression for the prize u_n for place n. [2]\n(c) Find the last place that wins a prize greater than $0. [2]\n(d) Find the total prize money paid to the first 8 places. [2]",
+  "answer": "(a) −50\n(b) 550 − 50n\n(c) 10th place\n(d) $2600",
+  "markScheme": "(a) BP1 (1): −50\n(b) BP1 (1): u_n = 500 + (n − 1)(−50)\nBP2 (1): u_n = 550 − 50n\n(c) BP1 (1): 550 − 50n > 0 so n < 11\nBP2 (1): 10th place\n(d) BP1 (1): S_8 = 8/2 (500 + 150)\nBP2 (1): $2600",
+  "commandTerms": [
+   "Calculate",
+   "Determine",
+   "State"
+  ],
+  "criterion": "A",
+  "criteria": {
+   "A": 7
+  },
+  "calculator": false,
+  "format": "A-SET",
+  "tags": [
+   "pp",
+   "A-SET"
+  ]
+ },
+ {
+  "id": "EXT-PP-012",
+  "subject": "Extended Mathematics",
+  "topic": "Calculus",
+  "subtopic": "A-SET",
+  "difficulty": "EASY",
+  "qType": "STRUCTURED",
+  "maxMarks": 7,
+  "title": "Calculus: During a storm in Zermatt, the depth of snow d cm on a measuring post ",
+  "text": "During a storm in Zermatt, the depth of snow d cm on a measuring post is modelled by d = 0.5t² + 3t, where t is the time in hours after the snowfall began.\n\n(a) Find the depth of snow after 2 hours and after 6 hours. [2]\n(b) Find the average rate of snowfall between t = 2 and t = 6. [2]\n(c) Differentiate d with respect to t and find the instantaneous rate of snowfall when t = 5. [3]",
+  "answer": "(a) 8 cm and 36 cm\n(b) 7 cm/h\n(c) 8 cm/h",
+  "markScheme": "(a) BP1 (1): d(2) = 8 cm\nBP2 (1): d(6) = 36 cm\n(b) BP1 (1): (36 − 8)/4\nBP2 (1): 7 cm per hour\n(c) BP1 (2): dd/dt = t + 3\nBP2 (1): 8 cm per hour",
+  "commandTerms": [
+   "Calculate",
+   "Determine"
+  ],
+  "criterion": "A",
+  "criteria": {
+   "A": 7
+  },
+  "calculator": false,
+  "format": "A-SET",
+  "tags": [
+   "pp",
+   "A-SET"
+  ]
+ },
+ {
+  "id": "EXT-PP-013",
+  "subject": "Extended Mathematics",
+  "topic": "Functions and graphs",
+  "subtopic": "A-SET",
+  "difficulty": "EASY",
+  "qType": "STRUCTURED",
+  "maxMarks": 7,
+  "title": "Functions and graphs: A school in Nairobi plans a rectangular vegetable bed. The width is x ",
+  "text": "A school in Nairobi plans a rectangular vegetable bed. The width is x metres and the length is 3 metres more than the width. The area of the bed must be 54 m².\n\n(a) Show that x² + 3x − 54 = 0. [2]\n(b) Solve the equation by factorising. [2]\n(c) State the perimeter of the bed, giving a reason for rejecting one solution. [3]",
+  "answer": "(a) x(x + 3) = 54\n(b) x = 6 (or −9)\n(c) 30 m",
+  "markScheme": "(a) BP1 (1): Area = x(x + 3)\nBP2 (1): x² + 3x = 54 so x² + 3x − 54 = 0\n(b) BP1 (1): (x + 9)(x − 6) = 0\nBP2 (1): x = −9 or x = 6\n(c) BP1 (1): Reject x = −9 since a length cannot be negative\nBP2 (1): Width 6, length 9\nBP3 (1): Perimeter 30 m",
+  "commandTerms": [
+   "Calculate",
+   "Show",
+   "Solve"
+  ],
+  "criterion": "A",
+  "criteria": {
+   "A": 4,
+   "C": 3
+  },
+  "calculator": false,
+  "format": "A-SET",
+  "tags": [
+   "pp",
+   "A-SET"
+  ]
+ },
+ {
+  "id": "EXT-PP-014",
+  "subject": "Extended Mathematics",
+  "topic": "Sequences and series",
+  "subtopic": "A-SET",
+  "difficulty": "EASY",
+  "qType": "STRUCTURED",
+  "maxMarks": 6,
+  "title": "Sequences and series: A padel knockout tournament starts with 128 players. In each round hal",
+  "text": "A padel knockout tournament starts with 128 players. In each round half of the players are eliminated, so the numbers of players at the start of each round form a sequence 128, 64, 32, ... .\n\n(a) Write down the common ratio. [1]\n(b) Find the number of players at the start of round 5. [2]\n(c) Find the number of rounds needed until one winner remains. [2]\n(d) Each match eliminates exactly one player. Find the total number of matches played. [1]",
+  "answer": "(a) 0.5\n(b) 8\n(c) 8 rounds\n(d) 127",
+  "markScheme": "(a) BP1 (1): 1/2 or 0.5\n(b) BP1 (1): 128 × (1/2)^4\nBP2 (1): 8\n(c) BP1 (1): 128 × 0.5^(n − 1) = 1 so 2^7 = 2^(n − 1)\nBP2 (1): n = 8 rounds\n(d) BP1 (1): 127",
+  "commandTerms": [
+   "Calculate",
+   "Determine",
+   "State"
+  ],
+  "criterion": "A",
+  "criteria": {
+   "A": 6
+  },
+  "calculator": false,
+  "format": "A-SET",
+  "tags": [
+   "pp",
+   "A-SET"
+  ]
+ },
+ {
+  "id": "EXT-PP-015",
+  "subject": "Extended Mathematics",
+  "topic": "Functions and graphs",
+  "subtopic": "A-SET",
+  "difficulty": "EASY",
+  "qType": "STRUCTURED",
+  "maxMarks": 6,
+  "title": "Functions and graphs: The cross-section of a small satellite dish at a research station in S",
+  "text": "The cross-section of a small satellite dish at a research station in Svalbard is modelled by y = 0.25x², where x and y are in centimetres and the vertex is at the origin.\n\n(a) Complete the table.  x: −4, 0, 6   y: ?, ?, ? [2]\n(b) Find the width of the dish at the height y = 16. [2]\n(c) Select the line of symmetry.  A: y = 0   B: x = 0   C: x = 0.25   D: y = x.  Justify your choice. [2]",
+  "answer": "(a) 4, 0, 9\n(b) 16 cm\n(c) B",
+  "markScheme": "(a) BP1 (1): 4 and 0\nBP2 (1): 9\n(b) BP1 (1): 0.25x² = 16 so x = ±8\nBP2 (1): 16 cm\n(c) BP1 (1): Selects B\nBP2 (1): Replacing x by −x gives the same y, so the graph is a mirror image in the y-axis",
+  "commandTerms": [
+   "Calculate",
+   "Complete",
+   "Select"
+  ],
+  "criterion": "A",
+  "criteria": {
+   "A": 4,
+   "C": 2
+  },
+  "calculator": false,
+  "format": "A-SET",
+  "tags": [
+   "pp",
+   "A-SET"
+  ]
+ },
+ {
+  "id": "EXT-PP-016",
+  "subject": "Extended Mathematics",
+  "topic": "Functions and graphs",
+  "subtopic": "A-SET",
+  "difficulty": "MEDIUM",
+  "qType": "STRUCTURED",
+  "maxMarks": 8,
+  "title": "Functions and graphs: The profile of a skatepark bowl in Malmö is modelled by h = x² − 8x + ",
+  "text": "The profile of a skatepark bowl in Malmö is modelled by h = x² − 8x + 19, where h is the height in metres of the surface above the ground and x is the horizontal distance in metres from the left edge.\n\n(a) Select the vertex form of h.  A: (x − 8)² + 19   B: (x − 4)² + 3   C: (x + 4)² + 3   D: (x − 4)² + 35.  Justify your choice. [3]\n(b) Write down the coordinates of the lowest point of the bowl. [1]\n(c) Find the values of x at which the surface is 12 m above the ground. [3]\n(d) Explain why the surface is never lower than 3 m. [1]",
+  "answer": "(a) B\n(b) (4, 3)\n(c) x = 1, 7\n(d) (x − 4)² ≥ 0",
+  "markScheme": "(a) BP1 (1): Selects B\nBP2 (1): x² − 8x = (x − 4)² − 16\nBP3 (1): −16 + 19 = 3 so h = (x − 4)² + 3\n(b) BP1 (1): (4, 3)\n(c) BP1 (1): (x − 4)² = 9\nBP2 (1): x − 4 = ±3\nBP3 (1): x = 1 or x = 7\n(d) BP1 (1): (x − 4)² ≥ 0 so h ≥ 3",
+  "commandTerms": [
+   "Explain",
+   "Select",
+   "Solve",
+   "State"
+  ],
+  "criterion": "C",
+  "criteria": {
+   "C": 4,
+   "A": 4
+  },
+  "calculator": false,
+  "format": "A-SET",
+  "tags": [
+   "pp",
+   "A-SET"
+  ]
+ },
+ {
+  "id": "EXT-PP-017",
+  "subject": "Extended Mathematics",
+  "topic": "Functions and graphs",
+  "subtopic": "A-SET",
+  "difficulty": "MEDIUM",
+  "qType": "STRUCTURED",
+  "maxMarks": 8,
+  "title": "Functions and graphs: A print shop in Porto sells n = 50 − 2p posters per week when the pric",
+  "text": "A print shop in Porto sells n = 50 − 2p posters per week when the price is $p. Each poster costs $3 to print. The weekly profit is P = (p − 3)(50 − 2p) dollars.\n\n(a) Show that P = −2p² + 56p − 150. [2]\n(b) Find the price that gives the maximum weekly profit. [2]\n(c) Find the maximum weekly profit. [2]\n(d) Explain why the shop makes a loss if it sets the price at $2. [2]",
+  "answer": "(a) P = −2p² + 56p − 150\n(b) $14\n(c) $242\n(d) P = −46",
+  "markScheme": "(a) BP1 (1): Expands p × 50 − 2p² − 150 + 6p\nBP2 (1): −2p² + 56p − 150\n(b) BP1 (1): Roots at p = 3 and p = 25, axis through midpoint, or p = −b/2a = −56/(−4)\nBP2 (1): p = $14\n(c) BP1 (1): −2(196) + 56(14) − 150\nBP2 (1): $242\n(d) BP1 (1): P = (2 − 3)(46)\nBP2 (1): = −46, a loss, because the price is less than the $3 printing cost",
+  "commandTerms": [
+   "Calculate",
+   "Determine",
+   "Explain",
+   "Show"
+  ],
+  "criterion": "A",
+  "criteria": {
+   "A": 6,
+   "C": 2
+  },
+  "calculator": false,
+  "format": "A-SET",
+  "tags": [
+   "pp",
+   "A-SET"
+  ]
+ },
+ {
+  "id": "EXT-PP-018",
+  "subject": "Extended Mathematics",
+  "topic": "Functions and graphs",
+  "subtopic": "A-SET",
+  "difficulty": "MEDIUM",
+  "qType": "STRUCTURED",
+  "maxMarks": 8,
+  "title": "Functions and graphs: In a theme-park design tool a hill is drawn as y = f(x) = x³. The poin",
+  "text": "In a theme-park design tool a hill is drawn as y = f(x) = x³. The point A(1, 1) is on the curve. The designer creates g(x) = f(x − 2) + 1, h(x) = 2f(x) and k(x) = −f(x).\n\n(a) Describe the single transformation that maps y = f(x) onto y = h(x). [2]\n(b) Write down the coordinates of the image of A on y = g(x). [2]\n(c) Write g(x) in terms of x and show that g(3) = 2. [2]\n(d) Select the image of A on y = k(x).  A: (−1, 1)   B: (1, −1)   C: (−1, −1)   D: (1, 1).  Justify your choice. [2]",
+  "answer": "(a) Vertical stretch, factor 2\n(b) (3, 2)\n(c) g(x) = (x − 2)³ + 1\n(d) B",
+  "markScheme": "(a) BP1 (1): Vertical stretch\nBP2 (1): Scale factor 2\n(b) BP1 (1): Moves 2 right\nBP2 (1): Moves 1 up: (3, 2)\n(c) BP1 (1): g(x) = (x − 2)³ + 1\nBP2 (1): g(3) = 1 + 1 = 2\n(d) BP1 (1): Selects B\nBP2 (1): Reflection in the x-axis changes the sign of y only",
+  "commandTerms": [
+   "Describe",
+   "Determine",
+   "Select"
+  ],
+  "criterion": "A",
+  "criteria": {
+   "A": 6,
+   "C": 2
+  },
+  "calculator": false,
+  "format": "A-SET",
+  "tags": [
+   "pp",
+   "A-SET"
+  ]
+ },
+ {
+  "id": "EXT-PP-019",
+  "subject": "Extended Mathematics",
+  "topic": "Functions and graphs",
+  "subtopic": "A-SET",
+  "difficulty": "MEDIUM",
+  "qType": "STRUCTURED",
+  "maxMarks": 8,
+  "title": "Functions and graphs: In a pixel-art editor, a brightness filter is f(x) = 2x + 1 and a cont",
+  "text": "In a pixel-art editor, a brightness filter is f(x) = 2x + 1 and a contrast filter is g(x) = x² − 3, where x is a pixel value. Filters can be applied in either order.\n\n(a) Show that gf(x) = 4x² + 4x − 2. [2]\n(b) Find fg(x). [2]\n(c) Solve fg(x) = 45. [2]\n(d) Select the correct statement.  A: gf(x) = fg(x) for all x   B: gf(x) and fg(x) are different functions   C: gf(x) is always larger than fg(x).  Justify your choice with a value. [2]",
+  "answer": "(a) 4x² + 4x − 2\n(b) 2x² − 5\n(c) x = ±5\n(d) B",
+  "markScheme": "(a) BP1 (1): gf(x) = (2x + 1)² − 3\nBP2 (1): 4x² + 4x + 1 − 3 = 4x² + 4x − 2\n(b) BP1 (1): 2(x² − 3) + 1\nBP2 (1): 2x² − 5\n(c) BP1 (1): 2x² = 50\nBP2 (1): x = 5 or x = −5\n(d) BP1 (1): Selects B\nBP2 (1): e.g. gf(1) = 6 but fg(1) = −3",
+  "commandTerms": [
+   "Determine",
+   "Select",
+   "Show",
+   "Solve"
+  ],
+  "criterion": "A",
+  "criteria": {
+   "A": 6,
+   "C": 2
+  },
+  "calculator": false,
+  "format": "A-SET",
+  "tags": [
+   "pp",
+   "A-SET"
+  ]
+ },
+ {
+  "id": "EXT-PP-020",
+  "subject": "Extended Mathematics",
+  "topic": "Functions and graphs",
+  "subtopic": "A-SET",
+  "difficulty": "MEDIUM",
+  "qType": "STRUCTURED",
+  "maxMarks": 7,
+  "title": "Functions and graphs: The signal strength S at distance d metres (d > 1) from a transmitter ",
+  "text": "The signal strength S at distance d metres (d > 1) from a transmitter in a concert hall is modelled by S = 2 + 3/(d − 1).\n\n(a) Write down the equations of the vertical and horizontal asymptotes of the graph of S against d. [2]\n(b) Find the signal strength at d = 4. [1]\n(c) Find d in terms of S. [3]\n(d) Find the distance at which the signal strength is 2.5. [1]",
+  "answer": "(a) d = 1, S = 2\n(b) 3\n(c) d = 1 + 3/(S − 2)\n(d) 7 m",
+  "markScheme": "(a) BP1 (1): d = 1\nBP2 (1): S = 2\n(b) BP1 (1): 2 + 3/3 = 3\n(c) BP1 (1): S − 2 = 3/(d − 1)\nBP2 (1): d − 1 = 3/(S − 2)\nBP3 (1): d = 1 + 3/(S − 2)\n(d) BP1 (1): d = 1 + 3/0.5 = 7 m",
+  "commandTerms": [
+   "Calculate",
+   "Determine",
+   "State"
+  ],
+  "criterion": "A",
+  "criteria": {
+   "A": 7
+  },
+  "calculator": false,
+  "format": "A-SET",
+  "tags": [
+   "pp",
+   "A-SET"
+  ]
+ },
+ {
+  "id": "EXT-PP-021",
+  "subject": "Extended Mathematics",
+  "topic": "Functions and graphs",
+  "subtopic": "A-SET",
+  "difficulty": "MEDIUM",
+  "qType": "STRUCTURED",
+  "maxMarks": 6,
+  "title": "Functions and graphs: A drone-delivery service in Lagos has 1200 subscribers at launch. The ",
+  "text": "A drone-delivery service in Lagos has 1200 subscribers at launch. The number of subscribers grows by 15% each month and is modelled by N = 1200 × 1.15^t, where t is the number of months since launch.\n\n(a) Explain why the base of the exponential is 1.15. [1]\n(b) Find the number of subscribers after 6 months, to the nearest whole number. [2]\n(c) Find the smallest whole number of months after which there are more than 4000 subscribers. [3]",
+  "answer": "(a) 100% + 15%\n(b) 2776\n(c) 9 months",
+  "markScheme": "(a) BP1 (1): A 15% increase multiplies the number by 1 + 0.15 = 1.15 each month\n(b) BP1 (1): 1200 × 1.15^6\nBP2 (1): 2776\n(c) BP1 (1): t = 8: 3671 ≤ 4000\nBP2 (1): t = 9: 4221 > 4000\nBP3 (1): 9 months",
+  "commandTerms": [
+   "Calculate",
+   "Determine",
+   "Explain"
+  ],
+  "criterion": "A",
+  "criteria": {
+   "C": 1,
+   "A": 5
+  },
+  "calculator": false,
+  "format": "A-SET",
+  "tags": [
+   "pp",
+   "A-SET"
+  ]
+ },
+ {
+  "id": "EXT-PP-022",
+  "subject": "Extended Mathematics",
+  "topic": "Functions and graphs",
+  "subtopic": "A-SET",
+  "difficulty": "MEDIUM",
+  "qType": "STRUCTURED",
+  "maxMarks": 8,
+  "title": "Functions and graphs: The amount of caffeine C mg in a student's blood t hours after drinkin",
+  "text": "The amount of caffeine C mg in a student's blood t hours after drinking an energy shot containing 200 mg halves every 5 hours. It is modelled by C = 200 × (1/2)^(t/5).\n\n(a) Complete the table.  t: 0, 5, 10, 15   C: ?, ?, ?, ? [2]\n(b) Find C when t = 7, correct to 3 significant figures. [2]\n(c) Find the time at which 12.5 mg remains. [2]\n(d) Select the true statement about the graph.  A: C reaches 0 after 40 hours   B: C approaches 0 but never reaches it   C: C is increasing   D: the graph is a straight line.  Justify your choice. [2]",
+  "answer": "(a) 200, 100, 50, 25\n(b) 75.8 mg\n(c) 20 hours\n(d) B",
+  "markScheme": "(a) BP1 (1): 200 and 100\nBP2 (1): 50 and 25\n(b) BP1 (1): 200 × 0.5^1.4\nBP2 (1): 75.8 mg\n(c) BP1 (1): 12.5 = 200/16 so (1/2)^4\nBP2 (1): t = 20 hours\n(d) BP1 (1): Selects B\nBP2 (1): Halving repeatedly never gives zero; the graph has the t-axis as an asymptote",
+  "commandTerms": [
+   "Calculate",
+   "Complete",
+   "Determine",
+   "Select"
+  ],
+  "criterion": "A",
+  "criteria": {
+   "A": 6,
+   "C": 2
+  },
+  "calculator": false,
+  "format": "A-SET",
+  "tags": [
+   "pp",
+   "A-SET"
+  ]
+ },
+ {
+  "id": "EXT-PP-023",
+  "subject": "Extended Mathematics",
+  "topic": "Functions and graphs",
+  "subtopic": "A-SET",
+  "difficulty": "MEDIUM",
+  "qType": "STRUCTURED",
+  "maxMarks": 8,
+  "title": "Functions and graphs: A group hires a ferry for a day trip around the Croatian islands. The ",
+  "text": "A group hires a ferry for a day trip around the Croatian islands. The hire costs $360 shared equally between n friends, plus a $4 snack pack each. The cost per person is c = 360/n + 4.\n\n(a) Find the cost per person when 12 friends go. [2]\n(b) Each friend can pay at most $19. Find the smallest number of friends needed. [3]\n(c) Write down the equation of the horizontal asymptote of c against n. [1]\n(d) Explain what the asymptote means for the group. [2]",
+  "answer": "(a) $34\n(b) 24\n(c) c = 4\n(d) Snack pack cost remains",
+  "markScheme": "(a) BP1 (1): 360/12 + 4\nBP2 (1): $34\n(b) BP1 (1): 360/n + 4 ≤ 19\nBP2 (1): 360/n ≤ 15 so n ≥ 24\nBP3 (1): 24 friends\n(c) BP1 (1): c = 4\n(d) BP1 (1): However many friends join, the cost per person stays above $4\nBP2 (1): The $4 snack pack is a fixed cost per person that is not shared",
+  "commandTerms": [
+   "Calculate",
+   "Explain",
+   "Solve",
+   "State"
+  ],
+  "criterion": "A",
+  "criteria": {
+   "A": 6,
+   "C": 2
+  },
+  "calculator": false,
+  "format": "A-SET",
+  "tags": [
+   "pp",
+   "A-SET"
+  ]
+ },
+ {
+  "id": "EXT-PP-024",
+  "subject": "Extended Mathematics",
+  "topic": "Sequences and series",
+  "subtopic": "A-SET",
+  "difficulty": "MEDIUM",
+  "qType": "STRUCTURED",
+  "maxMarks": 7,
+  "title": "Sequences and series: The rungs of a tapering step-ladder in a lighthouse increase in width ",
+  "text": "The rungs of a tapering step-ladder in a lighthouse increase in width in an arithmetic sequence. Rung 4 is 23 cm wide and rung 9 is 33 cm wide.\n\n(a) Find the common difference and the width of rung 1. [3]\n(b) Find the formula for the width of rung n. [1]\n(c) The ladder has 30 rungs. Find the total width of all 30 rungs. [3]",
+  "answer": "(a) d = 2, u1 = 17\n(b) 2n + 15\n(c) 1380 cm",
+  "markScheme": "(a) BP1 (1): 5d = 10\nBP2 (1): d = 2\nBP3 (1): u_1 = 17 cm\n(b) BP1 (1): u_n = 2n + 15\n(c) BP1 (1): u_30 = 75\nBP2 (1): S_30 = 30/2 (17 + 75)\nBP3 (1): 1380 cm",
+  "commandTerms": [
+   "Calculate",
+   "Determine"
+  ],
+  "criterion": "A",
+  "criteria": {
+   "A": 7
+  },
+  "calculator": false,
+  "format": "A-SET",
+  "tags": [
+   "pp",
+   "A-SET"
+  ]
+ },
+ {
+  "id": "EXT-PP-025",
+  "subject": "Extended Mathematics",
+  "topic": "Sequences and series",
+  "subtopic": "A-SET",
+  "difficulty": "MEDIUM",
+  "qType": "STRUCTURED",
+  "maxMarks": 7,
+  "title": "Sequences and series: The number of weekly sign-ups to a city bike-share scheme in Medellín ",
+  "text": "The number of weekly sign-ups to a city bike-share scheme in Medellín forms a geometric sequence. In week 2 there are 12 sign-ups and in week 5 there are 96 sign-ups.\n\n(a) Show that the common ratio is 2. [2]\n(b) Find the number of sign-ups in week 1. [1]\n(c) Find the number of sign-ups in week 8. [2]\n(d) Find the total number of sign-ups in the first 8 weeks. [2]",
+  "answer": "(a) r = 2\n(b) 6\n(c) 768\n(d) 1530",
+  "markScheme": "(a) BP1 (1): r³ = 96/12 = 8\nBP2 (1): r = 2\n(b) BP1 (1): 12/2 = 6\n(c) BP1 (1): 6 × 2^7\nBP2 (1): 768\n(d) BP1 (1): S_8 = 6(2^8 − 1)/(2 − 1)\nBP2 (1): 1530",
+  "commandTerms": [
+   "Calculate",
+   "Determine",
+   "Show"
+  ],
+  "criterion": "A",
+  "criteria": {
+   "A": 7
+  },
+  "calculator": false,
+  "format": "A-SET",
+  "tags": [
+   "pp",
+   "A-SET"
+  ]
+ },
+ {
+  "id": "EXT-PP-026",
+  "subject": "Extended Mathematics",
+  "topic": "Functions and graphs",
+  "subtopic": "A-SET",
+  "difficulty": "MEDIUM",
+  "qType": "STRUCTURED",
+  "maxMarks": 6,
+  "title": "Functions and graphs: A farm in Alberta buys a tractor for $48 000. Its value falls by 12% o",
+  "text": "A farm in Alberta buys a tractor for $48 000. Its value falls by 12% of its previous value each year. The value after n years is V = 48 000 × 0.88^n dollars.\n\n(a) Explain why the factor in the model is 0.88. [1]\n(b) Find the value after 5 years, to the nearest dollar. [2]\n(c) Find the number of whole years until the value first falls below half of its original value. [3]",
+  "answer": "(a) 100% − 12%\n(b) $25331\n(c) 6 years",
+  "markScheme": "(a) BP1 (1): Losing 12% leaves 88% = 0.88 of the value each year\n(b) BP1 (1): 48 000 × 0.88^5\nBP2 (1): $25331\n(c) BP1 (1): n = 5: 25331 ≥ 24 000\nBP2 (1): n = 6: 22291 < 24 000\nBP3 (1): 6 years",
+  "commandTerms": [
+   "Calculate",
+   "Determine",
+   "Explain"
+  ],
+  "criterion": "A",
+  "criteria": {
+   "C": 1,
+   "A": 5
+  },
+  "calculator": false,
+  "format": "A-SET",
+  "tags": [
+   "pp",
+   "A-SET"
+  ]
+ },
+ {
+  "id": "EXT-PP-027",
+  "subject": "Extended Mathematics",
+  "topic": "Calculus",
+  "subtopic": "A-SET",
+  "difficulty": "MEDIUM",
+  "qType": "STRUCTURED",
+  "maxMarks": 8,
+  "title": "Calculus: The volume of water V (thousand cubic metres) held in a reservoir in t",
+  "text": "The volume of water V (thousand cubic metres) held in a reservoir in the Atlas Mountains during a dry spell is modelled by V = t³ − 6t² + 9t, where t is the time in months, 0 ≤ t ≤ 4.\n\n(a) Find dV/dt. [2]\n(b) Find the values of t at which the volume is neither increasing nor decreasing. [3]\n(c) Find the volume at each of these times. [2]\n(d) Comment on what happens to the reservoir at t = 3. [1]",
+  "answer": "(a) 3t² − 12t + 9\n(b) t = 1, 3\n(c) 4 and 0\n(d) Empty at t = 3",
+  "markScheme": "(a) BP1 (1): 3t²\nBP2 (1): −12t + 9\n(b) BP1 (1): 3t² − 12t + 9 = 0\nBP2 (1): 3(t − 1)(t − 3) = 0\nBP3 (1): t = 1 and t = 3\n(c) BP1 (1): V(1) = 4 thousand m³\nBP2 (1): V(3) = 0\n(d) BP1 (1): It is empty at t = 3 (volume 0), after which it starts to refill",
+  "commandTerms": [
+   "Calculate",
+   "Comment",
+   "Determine",
+   "Differentiate"
+  ],
+  "criterion": "A",
+  "criteria": {
+   "A": 7,
+   "C": 1
+  },
+  "calculator": false,
+  "format": "A-SET",
+  "tags": [
+   "pp",
+   "A-SET"
+  ]
+ },
+ {
+  "id": "EXT-PP-028",
+  "subject": "Extended Mathematics",
+  "topic": "Functions and graphs",
+  "subtopic": "A-SET",
+  "difficulty": "MEDIUM",
+  "qType": "STRUCTURED",
+  "maxMarks": 8,
+  "title": "Functions and graphs: A zip-line in a Costa Rican forest is modelled by the straight line y ",
+  "text": "A zip-line in a Costa Rican forest is modelled by the straight line y = 2x + c. It must just touch (be a tangent to) a ridge modelled by the curve y = x² − 4x + 7, where distances are in tens of metres.\n\n(a) Show that the x-coordinates of intersection satisfy x² − 6x + 7 − c = 0. [2]\n(b) Explain why the discriminant of this equation must equal zero for the line to touch the curve. [2]\n(c) Find the value of c. [3]\n(d) Find the x-coordinate of the point of contact. [1]",
+  "answer": "(a) x² − 6x + 7 − c = 0\n(b) One repeated root\n(c) c = −2\n(d) x = 3",
+  "markScheme": "(a) BP1 (1): x² − 4x + 7 = 2x + c\nBP2 (1): x² − 6x + 7 − c = 0\n(b) BP1 (1): A tangent meets the curve at exactly one point\nBP2 (1): One repeated root means b² − 4ac = 0\n(c) BP1 (1): (−6)² − 4(1)(7 − c) = 0\nBP2 (1): 36 − 28 + 4c = 0\nBP3 (1): c = −2\n(d) BP1 (1): x = 3",
+  "commandTerms": [
+   "Calculate",
+   "Determine",
+   "Explain",
+   "Show"
+  ],
+  "criterion": "A",
+  "criteria": {
+   "A": 6,
+   "C": 2
+  },
+  "calculator": false,
+  "format": "A-SET",
+  "tags": [
+   "pp",
+   "A-SET"
+  ]
+ },
+ {
+  "id": "EXT-PP-029",
+  "subject": "Extended Mathematics",
+  "topic": "Sequences and series",
+  "subtopic": "A-SET",
+  "difficulty": "MEDIUM",
+  "qType": "STRUCTURED",
+  "maxMarks": 8,
+  "title": "Sequences and series: A company in Accra offers a new employee two 10-year salary plans. Pla",
+  "text": "A company in Accra offers a new employee two 10-year salary plans. Plan A starts at $32 000 and rises by $1500 each year. Plan B starts at $32 000 and rises by 4% each year.\n\n(a) Find the salary in year 10 under each plan, to the nearest dollar. [3]\n(b) Find the total earned over 10 years under each plan, to the nearest dollar. [3]\n(c) Select the plan that earns more over 10 years and justify your choice using your answers.  A: Plan A   B: Plan B. [2]",
+  "answer": "(a) A $45500; B $45546\n(b) A $387500; B $384195\n(c) Plan A",
+  "markScheme": "(a) BP1 (1): Plan A: 32 000 + 9 × 1500\nBP2 (1): $45500\nBP3 (1): Plan B: 32 000 × 1.04^9 = $45546\n(b) BP1 (1): Plan A: S_10 = 5(64 000 + 13 500) = $387500\nBP2 (1): Plan B: S_10 = 32 000(1.04^10 − 1)/0.04\nBP3 (1): $384195\n(c) BP1 (1): Selects Plan A\nBP2 (1): Total $387500 is greater than $384195, although Plan B pays slightly more in year 10",
+  "commandTerms": [
+   "Calculate",
+   "Justify"
+  ],
+  "criterion": "A",
+  "criteria": {
+   "A": 6,
+   "C": 2
+  },
+  "calculator": false,
+  "format": "A-SET",
+  "tags": [
+   "pp",
+   "A-SET"
+  ]
+ },
+ {
+  "id": "EXT-PP-030",
+  "subject": "Extended Mathematics",
+  "topic": "Functions and graphs",
+  "subtopic": "A-SET",
+  "difficulty": "MEDIUM",
+  "qType": "STRUCTURED",
+  "maxMarks": 8,
+  "title": "Functions and graphs: A graphic designer builds a logo from the curve y = g(x) = 1/(x − 2) +",
+  "text": "A graphic designer builds a logo from the curve y = g(x) = 1/(x − 2) + 3, obtained by transforming the graph of y = 1/x.\n\n(a) Describe the transformation that maps y = 1/x onto y = g(x). [2]\n(b) Write down the equations of the asymptotes of y = g(x). [2]\n(c) Find the coordinates of the y-intercept. [2]\n(d) Find the x-intercept. [2]",
+  "answer": "(a) Translation (2, 3)\n(b) x = 2, y = 3\n(c) (0, 2.5)\n(d) 5/3",
+  "markScheme": "(a) BP1 (1): Translation 2 units right\nBP2 (1): Translation 3 units up, vector (2, 3)\n(b) BP1 (1): x = 2\nBP2 (1): y = 3\n(c) BP1 (1): g(0) = −1/2 + 3\nBP2 (1): (0, 2.5)\n(d) BP1 (1): 1/(x − 2) = −3\nBP2 (1): x = 5/3",
+  "commandTerms": [
+   "Calculate",
+   "Describe",
+   "State"
+  ],
+  "criterion": "A",
+  "criteria": {
+   "A": 8
+  },
+  "calculator": false,
+  "format": "A-SET",
+  "tags": [
+   "pp",
+   "A-SET"
+  ]
+ },
+ {
+  "id": "EXT-PP-031",
+  "subject": "Extended Mathematics",
+  "topic": "Functions and graphs",
+  "subtopic": "A-SET",
+  "difficulty": "HARD",
+  "qType": "STRUCTURED",
+  "maxMarks": 9,
+  "title": "Functions and graphs: An alpaca farmer in Peru has 60 m of fencing to make a rectangular pad",
+  "text": "An alpaca farmer in Peru has 60 m of fencing to make a rectangular paddock against a straight stone wall. The wall forms one side, so fencing is needed for the other three sides. The two sides at right angles to the wall are each x metres long.\n\n(a) Show that the area of the paddock is A = 60x − 2x². [2]\n(b) Find the value of x that gives the maximum area and state this maximum area. [3]\n(c) The farmer needs an area of at least 400 m². Solve 60x − 2x² ≥ 400. [3]\n(d) State the possible values of x for a paddock to exist. [1]",
+  "answer": "(a) A = 60x − 2x²\n(b) x = 15, 450 m²\n(c) 10 ≤ x ≤ 20\n(d) 0 < x < 30",
+  "markScheme": "(a) BP1 (1): Side parallel to wall = 60 − 2x\nBP2 (1): A = x(60 − 2x) = 60x − 2x²\n(b) BP1 (1): x = −60/(2 × −2) or roots 0 and 30, midpoint\nBP2 (1): x = 15\nBP3 (1): 450 m²\n(c) BP1 (1): x² − 30x + 200 ≤ 0\nBP2 (1): (x − 10)(x − 20) ≤ 0\nBP3 (1): 10 ≤ x ≤ 20\n(d) BP1 (1): 0 < x < 30",
+  "commandTerms": [
+   "Determine",
+   "Show",
+   "Solve",
+   "State"
+  ],
+  "criterion": "A",
+  "criteria": {
+   "A": 8,
+   "C": 1
+  },
+  "calculator": false,
+  "format": "A-SET",
+  "tags": [
+   "pp",
+   "A-SET"
+  ]
+ },
+ {
+  "id": "EXT-PP-032",
+  "subject": "Extended Mathematics",
+  "topic": "Functions and graphs",
+  "subtopic": "A-SET",
+  "difficulty": "HARD",
+  "qType": "STRUCTURED",
+  "maxMarks": 8,
+  "title": "Functions and graphs: A pedestrian tunnel under a railway in Utrecht has a parabolic roof. T",
+  "text": "A pedestrian tunnel under a railway in Utrecht has a parabolic roof. Taking the left foot of the arch as the origin, the roof is y = ax(x − 10), where x and y are in metres. The tunnel is 5 m high at its centre.\n\n(a) Show that a = −0.2. [2]\n(b) Find the two values of x at which the roof is 3 m high. [3]\n(c) Hence find the width of the tunnel at a height of 3 m. [1]\n(d) A service truck is 3 m tall and 6.5 m wide (including mirrors). Select whether it can pass through the tunnel.  A: yes   B: no.  Justify your choice. [2]",
+  "answer": "(a) a = −0.2\n(b) 1.84 and 8.16\n(c) 6.32 m\n(d) No",
+  "markScheme": "(a) BP1 (1): At x = 5, y = 5: 5 = a(5)(−5)\nBP2 (1): a = −0.2\n(b) BP1 (1): −0.2x² + 2x = 3 so x² − 10x + 15 = 0\nBP2 (1): x = (10 ± √40)/2 = 5 ± √10\nBP3 (1): x = 1.84 or 8.16\n(c) BP1 (1): 2√10 = 6.32 m\n(d) BP1 (1): Selects B\nBP2 (1): Width of tunnel at 3 m height is 6.32 m < 6.5 m",
+  "commandTerms": [
+   "Calculate",
+   "Determine",
+   "Select",
+   "Show"
+  ],
+  "criterion": "A",
+  "criteria": {
+   "A": 6,
+   "C": 2
+  },
+  "calculator": false,
+  "format": "A-SET",
+  "tags": [
+   "pp",
+   "A-SET"
+  ]
+ },
+ {
+  "id": "EXT-PP-033",
+  "subject": "Extended Mathematics",
+  "topic": "Functions and graphs",
+  "subtopic": "A-SET",
+  "difficulty": "HARD",
+  "qType": "STRUCTURED",
+  "maxMarks": 10,
+  "title": "Functions and graphs: A data-encryption routine in a hospital system scrambles a code number",
+  "text": "A data-encryption routine in a hospital system scrambles a code number x using the function f(x) = (x + 3)/(x − 1), where x ≠ 1.\n\n(a) Find f(5) and f(f(5)). [2]\n(b) Show that f(f(x)) = x. [3]\n(c) Explain what f(f(x)) = x tells you about the inverse function f⁻¹. [1]\n(d) Write down the equations of the asymptotes of y = f(x). [2]\n(e) Hence, or otherwise, solve f(x) = x. [2]",
+  "answer": "(a) 2 and 5\n(b) f(f(x)) = x\n(c) f⁻¹ = f\n(d) x = 1, y = 1\n(e) x = 3, −1",
+  "markScheme": "(a) BP1 (1): f(5) = 2\nBP2 (1): f(2) = 5\n(b) BP1 (1): f(f(x)) = ((x + 3)/(x − 1) + 3) / ((x + 3)/(x − 1) − 1)\nBP2 (1): = (x + 3 + 3x − 3)/(x + 3 − x + 1)\nBP3 (1): = 4x/4 = x\n(c) BP1 (1): f is its own inverse, f⁻¹(x) = f(x)\n(d) BP1 (1): x = 1\nBP2 (1): y = 1\n(e) BP1 (1): x + 3 = x² − x so x² − 2x − 3 = 0\nBP2 (1): x = 3 or x = −1",
+  "commandTerms": [
+   "Calculate",
+   "Explain",
+   "Show",
+   "Solve",
+   "State"
+  ],
+  "criterion": "A",
+  "criteria": {
+   "A": 9,
+   "C": 1
+  },
+  "calculator": false,
+  "format": "A-SET",
+  "tags": [
+   "pp",
+   "A-SET"
+  ]
+ },
+ {
+  "id": "EXT-PP-034",
+  "subject": "Extended Mathematics",
+  "topic": "Functions and graphs",
+  "subtopic": "A-SET",
+  "difficulty": "HARD",
+  "qType": "STRUCTURED",
+  "maxMarks": 9,
+  "title": "Functions and graphs: Ecologists monitor a lichen colony on a gravestone in Highgate cemeter",
+  "text": "Ecologists monitor a lichen colony on a gravestone in Highgate cemetery. Its area A cm² after t years is modelled by A = a × b^t. They measure A = 36 when t = 2 and A = 81 when t = 4.\n\n(a) Show that b = 1.5. [3]\n(b) Find the value of a. [1]\n(c) Find the smallest whole number of years for the area to exceed 1000 cm². [3]\n(d) Comment on one limitation of using this model for large values of t. [2]",
+  "answer": "(a) b = 1.5\n(b) 16\n(c) 11 years\n(d) Finite surface",
+  "markScheme": "(a) BP1 (1): a b² = 36 and a b⁴ = 81\nBP2 (1): Dividing: b² = 2.25\nBP3 (1): b = 1.5 as b > 0\n(b) BP1 (1): a = 36/2.25 = 16\n(c) BP1 (1): t = 10: 16 × 1.5^10 = 923 cm² < 1000\nBP2 (1): t = 11: 16 × 1.5^11 = 1384 cm² > 1000\nBP3 (1): 11 years\n(d) BP1 (1): The model grows without limit\nBP2 (1): The gravestone has a finite surface so the lichen cannot keep growing exponentially",
+  "commandTerms": [
+   "Comment",
+   "Determine",
+   "Show"
+  ],
+  "criterion": "A",
+  "criteria": {
+   "A": 7,
+   "C": 2
+  },
+  "calculator": false,
+  "format": "A-SET",
+  "tags": [
+   "pp",
+   "A-SET"
+  ]
+ },
+ {
+  "id": "EXT-PP-035",
+  "subject": "Extended Mathematics",
+  "topic": "Sequences and series",
+  "subtopic": "A-SET",
+  "difficulty": "HARD",
+  "qType": "STRUCTURED",
+  "maxMarks": 9,
+  "title": "Sequences and series: A rubber ball is dropped from the top of a lift shaft 8 m above the fl",
+  "text": "A rubber ball is dropped from the top of a lift shaft 8 m above the floor. After each bounce it rises to 75% of the height of the previous fall. The heights reached after each bounce form a geometric sequence.\n\n(a) Show that the first two rebound heights are 6 m and 4.5 m and state the common ratio. [2]\n(b) Find the height of the 3rd rebound. [1]\n(c) Find the number of the first rebound that is lower than 0.5 m. [3]\n(d) Find the total distance the ball travels before it comes to rest, assuming it keeps bouncing. [3]",
+  "answer": "(a) r = 0.75\n(b) 3.375 m\n(c) 10th rebound\n(d) 56 m",
+  "markScheme": "(a) BP1 (1): 8 × 0.75 = 6 and 6 × 0.75 = 4.5\nBP2 (1): r = 0.75\n(b) BP1 (1): 6 × 0.75² = 3.375 m\n(c) BP1 (1): 6 × 0.75^(n − 1) < 0.5\nBP2 (1): n = 9: 6 × 0.75^8 = 0.60 m; n = 10: 6 × 0.75^9 = 0.45 m\nBP3 (1): 10th rebound\n(d) BP1 (1): Each rebound counts up and down: 8 + 2 × (6 + 4.5 + ...)\nBP2 (1): S∞ = 6/(1 − 0.75) = 24\nBP3 (1): 8 + 48 = 56 m",
+  "commandTerms": [
+   "Calculate",
+   "Determine",
+   "Show"
+  ],
+  "criterion": "A",
+  "criteria": {
+   "A": 9
+  },
+  "calculator": false,
+  "format": "A-SET",
+  "tags": [
+   "pp",
+   "A-SET"
+  ]
+ },
+ {
+  "id": "EXT-PP-036",
+  "subject": "Extended Mathematics",
+  "topic": "Sequences and series",
+  "subtopic": "A-SET",
+  "difficulty": "HARD",
+  "qType": "STRUCTURED",
+  "maxMarks": 8,
+  "title": "Sequences and series: Zara takes on a reading challenge for a 1455-page fantasy series. She ",
+  "text": "Zara takes on a reading challenge for a 1455-page fantasy series. She reads 5 pages on day 1 and then reads 3 more pages each day than the day before.\n\n(a) Show that the total number of pages read after n days is S_n = n(3n + 7)/2. [3]\n(b) Show that she finishes the series on the day when 3n² + 7n − 2910 = 0. [1]\n(c) Solve the equation, giving the value of n that is possible. [3]\n(d) Find the number of pages she reads on the last day. [1]",
+  "answer": "(a) S_n = n(3n + 7)/2\n(b) 3n² + 7n − 2910 = 0\n(c) 30 days\n(d) 92 pages",
+  "markScheme": "(a) BP1 (1): u_n = 5 + 3(n − 1)\nBP2 (1): S_n = n/2 (2 × 5 + 3(n − 1))\nBP3 (1): = n(3n + 7)/2\n(b) BP1 (1): n(3n + 7)/2 = 1455 gives 3n² + 7n = 2910\n(c) BP1 (1): (n − 30)(3n + 97) = 0\nBP2 (1): n = 30 or n = −97/3\nBP3 (1): Reject the negative: n = 30 days\n(d) BP1 (1): 5 + 3 × 29 = 92 pages",
+  "commandTerms": [
+   "Calculate",
+   "Show",
+   "Solve"
+  ],
+  "criterion": "A",
+  "criteria": {
+   "A": 8
+  },
+  "calculator": false,
+  "format": "A-SET",
+  "tags": [
+   "pp",
+   "A-SET"
+  ]
+ },
+ {
+  "id": "EXT-PP-037",
+  "subject": "Extended Mathematics",
+  "topic": "Calculus",
+  "subtopic": "A-SET",
+  "difficulty": "HARD",
+  "qType": "STRUCTURED",
+  "maxMarks": 10,
+  "title": "Calculus: A hot-air balloon flight over Cappadocia is modelled by h = −t³ + 12t²",
+  "text": "A hot-air balloon flight over Cappadocia is modelled by h = −t³ + 12t², where h is the height in metres above the launch site and t is the time in minutes, 0 ≤ t ≤ 12.\n\n(a) Find dh/dt. [2]\n(b) Find the maximum height reached. [3]\n(c) Show that the balloon climbs fastest at t = 4 and state its greatest rate of climb. [3]\n(d) Calculate the rate of change of height at t = 12 and comment on whether this is a realistic landing. [2]",
+  "answer": "(a) −3t² + 24t\n(b) 256 m at t = 8\n(c) 48 m/min\n(d) −144 m/min; unrealistic",
+  "markScheme": "(a) BP1 (1): −3t²\nBP2 (1): + 24t\n(b) BP1 (1): dh/dt = 0 so −3t(t − 8) = 0\nBP2 (1): t = 8\nBP3 (1): h = 256 m\n(c) BP1 (2): dh/dt = −3(t − 4)² + 48\nBP2 (1): Maximum 48 m/min at t = 4\n(d) BP1 (1): dh/dt = −432 + 288 = −144 m/min\nBP2 (1): A descent of 144 m/min at touchdown is too fast for a safe landing, so the model is unrealistic near t = 12",
+  "commandTerms": [
+   "Determine",
+   "Differentiate",
+   "Evaluate",
+   "Show"
+  ],
+  "criterion": "A",
+  "criteria": {
+   "A": 8,
+   "C": 2
+  },
+  "calculator": false,
+  "format": "A-SET",
+  "tags": [
+   "pp",
+   "A-SET"
+  ]
+ },
+ {
+  "id": "EXT-PP-038",
+  "subject": "Extended Mathematics",
+  "topic": "Functions and graphs",
+  "subtopic": "A-SET",
+  "difficulty": "HARD",
+  "qType": "STRUCTURED",
+  "maxMarks": 8,
+  "title": "Functions and graphs: The roof of a glasshouse in a botanical garden has a parabolic cross-s",
+  "text": "The roof of a glasshouse in a botanical garden has a parabolic cross-section with its highest point at (6, 9). Its equation is y = a(x − 6)² + 9, where x and y are in metres. The roof meets the ground at the origin O.\n\n(a) Show that a = −0.25. [2]\n(b) Show that the equation can be written y = −0.25x² + 3x. [2]\n(c) Find the values of x at which the roof is 5 m high and hence the width of the glasshouse at that height. [3]\n(d) Write down where the roof meets the ground on the right. [1]",
+  "answer": "(a) a = −0.25\n(b) y = −0.25x² + 3x\n(c) x = 2, 10; width 8 m\n(d) (12, 0)",
+  "markScheme": "(a) BP1 (1): 0 = a(0 − 6)² + 9\nBP2 (1): 36a = −9 so a = −0.25\n(b) BP1 (1): −0.25(x² − 12x + 36) + 9\nBP2 (1): −0.25x² + 3x\n(c) BP1 (1): −0.25(x − 6)² + 9 = 5 gives (x − 6)² = 16\nBP2 (1): x = 2 or x = 10\nBP3 (1): 8 m\n(d) BP1 (1): (12, 0)",
+  "commandTerms": [
+   "Determine",
+   "Show",
+   "State"
+  ],
+  "criterion": "A",
+  "criteria": {
+   "A": 8
+  },
+  "calculator": false,
+  "format": "A-SET",
+  "tags": [
+   "pp",
+   "A-SET"
+  ]
+ },
+ {
+  "id": "EXT-PP-039",
+  "subject": "Extended Mathematics",
+  "topic": "Sequences and series",
+  "subtopic": "A-SET",
+  "difficulty": "HARD",
+  "qType": "STRUCTURED",
+  "maxMarks": 10,
+  "title": "Sequences and series: Two sponsors support a 7-day sponsored reading event at a school in We",
+  "text": "Two sponsors support a 7-day sponsored reading event at a school in Wellington. Sponsor X gives $4 on day 1 and $2.50 more each day than the day before. Sponsor Y gives $1 on day 1 and doubles the amount each day.\n\n(a) Write down formulae for the amount given on day n by sponsor X and by sponsor Y. [3]\n(b) Find the first day on which sponsor Y gives more than sponsor X on that day. [2]\n(c) Find each sponsor's total after 7 days. [3]\n(d) Find the first day on which sponsor Y's running total exceeds sponsor X's running total. [2]",
+  "answer": "(a) X: 2.5n + 1.5; Y: 2^(n − 1)\n(b) Day 5\n(c) X $80.5; Y $127\n(d) Day 6",
+  "markScheme": "(a) BP1 (1): X: 4 + 2.5(n − 1)\nBP2 (1): = 2.5n + 1.5\nBP3 (1): Y: 1 × 2^(n − 1)\n(b) BP1 (1): Day 4: X = 11.5, Y = 8\nBP2 (1): Day 5: X = 14, Y = 16, so day 5\n(c) BP1 (1): X: S_7 = 7/2 (8 + 15)\nBP2 (1): X = $80.5\nBP3 (1): Y: 2^7 − 1 = $127\n(d) BP1 (1): Day 5: X total 45, Y total 31\nBP2 (1): Day 6: X total 61.5, Y total 63, so day 6",
+  "commandTerms": [
+   "Calculate",
+   "Determine"
+  ],
+  "criterion": "A",
+  "criteria": {
+   "A": 10
+  },
+  "calculator": false,
+  "format": "A-SET",
+  "tags": [
+   "pp",
+   "A-SET"
+  ]
+ },
+ {
+  "id": "EXT-PP-040",
+  "subject": "Extended Mathematics",
+  "topic": "Functions and graphs",
+  "subtopic": "A-SET",
+  "difficulty": "HARD",
+  "qType": "STRUCTURED",
+  "maxMarks": 9,
+  "title": "Functions and graphs: An online shop in Ljubljana applies a 20% discount, f(x) = 0.8x, and a",
+  "text": "An online shop in Ljubljana applies a 20% discount, f(x) = 0.8x, and adds $5 delivery, g(x) = x + 5, to an item priced $x. The shop is deciding whether to apply the discount first or add delivery first.\n\n(a) Find gf(x) and fg(x). [2]\n(b) Show that the two orders always differ by $1, whatever the price. [2]\n(c) Select the order that is cheaper for the customer.  A: discount first (gf)   B: delivery first (fg).  Justify your choice. [2]\n(d) Find (gf)⁻¹(x). [2]\n(e) A customer pays $53 when discount is applied first. Find the original price of the item. [1]",
+  "answer": "(a) gf = 0.8x + 5; fg = 0.8x + 4\n(b) Difference $1\n(c) B\n(d) (x − 5)/0.8\n(e) $60",
+  "markScheme": "(a) BP1 (1): gf(x) = 0.8x + 5\nBP2 (1): fg(x) = 0.8(x + 5) = 0.8x + 4\n(b) BP1 (1): (0.8x + 5) − (0.8x + 4)\nBP2 (1): = 1, independent of x\n(c) BP1 (1): Selects B\nBP2 (1): In fg the discount also applies to the delivery charge, so the customer pays $1 less\n(d) BP1 (1): y = 0.8x + 5 so x = (y − 5)/0.8\nBP2 (1): (gf)⁻¹(x) = (x − 5)/0.8\n(e) BP1 (1): (53 − 5)/0.8 = $60",
+  "commandTerms": [
+   "Calculate",
+   "Determine",
+   "Select",
+   "Show"
+  ],
+  "criterion": "A",
+  "criteria": {
+   "A": 5,
+   "C": 4
+  },
+  "calculator": false,
+  "format": "A-SET",
+  "tags": [
+   "pp",
+   "A-SET"
+  ]
+ },
+ {
+  "id": "EXT-PP-041",
+  "subject": "Extended Mathematics",
+  "topic": "Functions and graphs",
+  "subtopic": "A-SET",
+  "difficulty": "HARD",
+  "qType": "STRUCTURED",
+  "maxMarks": 8,
+  "title": "Functions and graphs: A gift-box maker in Kyoto produces boxes whose volume in cm³ is V = x³",
+  "text": "A gift-box maker in Kyoto produces boxes whose volume in cm³ is V = x³ − 3x² − 4x + 12, where x is a positive length in centimetres.\n\n(a) Show that V = (x − 3)(x² − 4). [2]\n(b) Hence write V as the product of three linear factors, which are the dimensions of the box. [1]\n(c) Find the dimensions and the volume of the box when x = 5. [2]\n(d) Show that a box with x = 6 has volume 96 cm³. [1]\n(e) Explain why x must be greater than 3 for a real box to exist. [2]",
+  "answer": "(a) (x − 3)(x² − 4)\n(b) (x − 3)(x − 2)(x + 2)\n(c) 2, 3, 7; 42 cm³\n(d) 96\n(e) x − 3 > 0",
+  "markScheme": "(a) BP1 (1): Group: x²(x − 3) − 4(x − 3)\nBP2 (1): (x − 3)(x² − 4)\n(b) BP1 (1): (x − 3)(x − 2)(x + 2)\n(c) BP1 (1): 2 cm by 3 cm by 7 cm\nBP2 (1): 42 cm³\n(d) BP1 (1): 3 × 4 × 8 = 96\n(e) BP1 (1): The factor (x − 3) is a length\nBP2 (1): If x ≤ 3 it is zero or negative, so the volume would be zero or a dimension negative",
+  "commandTerms": [
+   "Calculate",
+   "Determine",
+   "Explain",
+   "Show"
+  ],
+  "criterion": "A",
+  "criteria": {
+   "A": 6,
+   "C": 2
+  },
+  "calculator": false,
+  "format": "A-SET",
+  "tags": [
+   "pp",
+   "A-SET"
+  ]
+ },
+ {
+  "id": "EXT-PP-042",
+  "subject": "Extended Mathematics",
+  "topic": "Calculus",
+  "subtopic": "A-SET",
+  "difficulty": "HARD",
+  "qType": "STRUCTURED",
+  "maxMarks": 10,
+  "title": "Calculus: A trail over a pass in the Dolomites has elevation e hundred metres ab",
+  "text": "A trail over a pass in the Dolomites has elevation e hundred metres above its start at a horizontal distance x km along the trail. The elevation is modelled by e = 2x³ − 9x² + 12x for 0 ≤ x ≤ 3.\n\n(a) Find de/dx. [2]\n(b) Find the values of x at which the gradient of the trail is zero. [3]\n(c) Find the elevation at each of these points. [2]\n(d) Justify which stationary point is the top of the pass (local maximum). [3]",
+  "answer": "(a) 6x² − 18x + 12\n(b) x = 1, 2\n(c) 500 m and 400 m\n(d) x = 1",
+  "markScheme": "(a) BP1 (1): 6x²\nBP2 (1): −18x + 12\n(b) BP1 (1): 6(x² − 3x + 2) = 0\nBP2 (1): 6(x − 1)(x − 2) = 0\nBP3 (1): x = 1 and x = 2\n(c) BP1 (1): e(1) = 5 so 500 m\nBP2 (1): e(2) = 4 so 400 m\n(d) BP1 (1): Gradient at x = 0 is 12 > 0, at x = 1.5 is −1.5 < 0\nBP2 (1): So gradient changes + to − at x = 1\nBP3 (1): Hence x = 1, e = 500 m is the local maximum",
+  "commandTerms": [
+   "Calculate",
+   "Determine",
+   "Differentiate",
+   "Justify"
+  ],
+  "criterion": "A",
+  "criteria": {
+   "A": 7,
+   "C": 3
+  },
+  "calculator": false,
+  "format": "A-SET",
+  "tags": [
+   "pp",
+   "A-SET"
+  ]
+ },
+ {
+  "id": "EXT-PP-043",
+  "subject": "Extended Mathematics",
+  "topic": "Functions and graphs",
+  "subtopic": "A-SET",
+  "difficulty": "HARD",
+  "qType": "STRUCTURED",
+  "maxMarks": 8,
+  "title": "Functions and graphs: Two survey drones fly over a lake in Finland. On a map with x > 0 (in ",
+  "text": "Two survey drones fly over a lake in Finland. On a map with x > 0 (in km), drone A follows the curve y = 12/x and drone B follows the straight line y = x + 4. The pilots want to know if the paths cross.\n\n(a) Show that the paths cross where x² + 4x − 12 = 0. [2]\n(b) Solve the equation. [2]\n(c) Write down the coordinates of the crossing point on the map. [1]\n(d) Explain why the solution x = −6 is rejected. [1]\n(e) Write down the equations of the asymptotes of drone A's curve. [2]",
+  "answer": "(a) x² + 4x − 12 = 0\n(b) x = 2, −6\n(c) (2, 6)\n(d) x > 0\n(e) x = 0, y = 0",
+  "markScheme": "(a) BP1 (1): 12/x = x + 4\nBP2 (1): 12 = x² + 4x so x² + 4x − 12 = 0\n(b) BP1 (1): (x + 6)(x − 2) = 0\nBP2 (1): x = −6 or x = 2\n(c) BP1 (1): (2, 6)\n(d) BP1 (1): The map is only defined for x > 0\n(e) BP1 (1): x = 0\nBP2 (1): y = 0",
+  "commandTerms": [
+   "Determine",
+   "Explain",
+   "Show",
+   "Solve",
+   "State"
+  ],
+  "criterion": "A",
+  "criteria": {
+   "A": 7,
+   "C": 1
+  },
+  "calculator": false,
+  "format": "A-SET",
+  "tags": [
+   "pp",
+   "A-SET"
+  ]
+ },
+ {
+  "id": "EXT-PP-044",
+  "subject": "Extended Mathematics",
+  "topic": "Sequences and series",
+  "subtopic": "A-SET",
+  "difficulty": "HARD",
+  "qType": "STRUCTURED",
+  "maxMarks": 9,
+  "title": "Sequences and series: A copy shop in Wellington reduces a square poster of side 40 cm. Each ",
+  "text": "A copy shop in Wellington reduces a square poster of side 40 cm. Each copy of a copy is made at 80% of the side length of the previous version, so the side lengths 40, 32, 25.6, ... form a geometric sequence.\n\n(a) Find the side length of the 3rd reduced copy. [2]\n(b) Find the smallest number of reductions after which the side is less than 10 cm. [3]\n(c) Show that the areas of the successive copies form a geometric sequence with common ratio 0.64. [2]\n(d) Find the area of the 4th reduced copy, to 1 decimal place. [2]",
+  "answer": "(a) 20.48 cm\n(b) 7\n(c) 0.64\n(d) 268.4 cm²",
+  "markScheme": "(a) BP1 (1): 40 × 0.8³\nBP2 (1): 20.48 cm\n(b) BP1 (1): 40 × 0.8^n < 10 so 0.8^n < 0.25\nBP2 (1): n = 6: 10.49 cm; n = 7: 8.39 cm\nBP3 (1): 7 reductions\n(c) BP1 (1): Area = (side)² so ratio is 0.8²\nBP2 (1): = 0.64\n(d) BP1 (1): 1600 × 0.64⁴\nBP2 (1): 268.4 cm²",
+  "commandTerms": [
+   "Calculate",
+   "Determine",
+   "Show"
+  ],
+  "criterion": "A",
+  "criteria": {
+   "A": 9
+  },
+  "calculator": false,
+  "format": "A-SET",
+  "tags": [
+   "pp",
+   "A-SET"
+  ]
+ },
+ {
+  "id": "EXT-PP-045",
+  "subject": "Extended Mathematics",
+  "topic": "Functions and graphs",
+  "subtopic": "A-SET",
+  "difficulty": "HARD",
+  "qType": "STRUCTURED",
+  "maxMarks": 9,
+  "title": "Functions and graphs: A graphing-app tutorial explores f(x) = 2^x. The tutorial then draws g",
+  "text": "A graphing-app tutorial explores f(x) = 2^x. The tutorial then draws g(x) = 2^(x + 2) and h(x) = 2^(x + 2) − 5.\n\n(a) Show that 2^(x + 2) = 4 × 2^x. [2]\n(b) Hence explain how a translation of the graph of f can have the same effect as a stretch. [2]\n(c) For y = h(x), write down the equation of the horizontal asymptote and find the y-intercept. [3]\n(d) Find the x-intercept of y = h(x), correct to 2 decimal places. [2]",
+  "answer": "(a) 4 × 2^x\n(b) Left 2 = vertical stretch × 4\n(c) y = −5; −1\n(d) 0.32",
+  "markScheme": "(a) BP1 (1): 2^(x + 2) = 2^x × 2²\nBP2 (1): = 4 × 2^x\n(b) BP1 (1): Translating 2 units left gives g(x)\nBP2 (1): This equals a vertical stretch of scale factor 4 of f\n(c) BP1 (1): Asymptote y = −5\nBP2 (1): h(0) = 4 − 5\nBP3 (1): y-intercept −1\n(d) BP1 (1): 2^(x + 2) = 5 so x + 2 = log₂5 = 2.3219\nBP2 (1): x = 0.32",
+  "commandTerms": [
+   "Determine",
+   "Explain",
+   "Show",
+   "Solve"
+  ],
+  "criterion": "A",
+  "criteria": {
+   "A": 7,
+   "C": 2
+  },
+  "calculator": false,
+  "format": "A-SET",
+  "tags": [
+   "pp",
+   "A-SET"
+  ]
+ }
+]

@@ -1,0 +1,2593 @@
+[
+ {
+  "id": "PHY-001",
+  "subject": "Physics",
+  "topic": "Forces and motion",
+  "subtopic": "Speed",
+  "difficulty": "EASY",
+  "qType": "SHORT",
+  "maxMarks": 2,
+  "title": "Speed: A cyclist travels 4.5 km in 15 minutes. Calculate her average speed in",
+  "text": "A cyclist travels 4.5 km in 15 minutes. Calculate her average speed in m/s. [2]",
+  "answer": "5 m/s",
+  "markScheme": "BP1 (1): 4500 m ÷ 900 s\nBP2 (1): 5 m/s",
+  "commandTerms": [
+   "Calculate"
+  ],
+  "criterion": "A",
+  "calculator": false,
+  "criteria": {
+   "A": 2
+  }
+ },
+ {
+  "id": "PHY-002",
+  "subject": "Physics",
+  "topic": "Forces and motion",
+  "subtopic": "Speed",
+  "difficulty": "MEDIUM",
+  "qType": "STRUCTURED",
+  "maxMarks": 4,
+  "title": "Speed: A car accelerates uniformly from 8 m/s to 26 m/s in 6.0 s.",
+  "text": "A car accelerates uniformly from 8 m/s to 26 m/s in 6.0 s.\n(a) Calculate the acceleration. [2]\n(b) Calculate the distance travelled in this time. [2]",
+  "answer": "(a) 3.0 m/s²  (b) 102 m",
+  "markScheme": "(a) BP1 (1): a = (26 − 8)/6\nBP2 (1): 3.0 m/s²\n(b) BP1 (1): s = ½(8 + 26) × 6\nBP2 (1): 102 m",
+  "commandTerms": [
+   "Calculate"
+  ],
+  "criterion": "A",
+  "calculator": false,
+  "criteria": {
+   "A": 4
+  }
+ },
+ {
+  "id": "PHY-003",
+  "subject": "Physics",
+  "topic": "Forces and motion",
+  "subtopic": "Newton's laws",
+  "difficulty": "EASY",
+  "qType": "STRUCTURED",
+  "maxMarks": 3,
+  "title": "Newton's laws: A 1200 kg car experiences a resultant force of 3000 N.",
+  "text": "A 1200 kg car experiences a resultant force of 3000 N.\n(a) Calculate its acceleration. [2]\n(b) State the direction of the acceleration. [1]",
+  "answer": "(a) 2.5 m/s²  (b) same as force",
+  "markScheme": "(a) BP1 (1): a = F/m = 3000/1200\nBP2 (1): 2.5 m/s²\n(b) BP1 (1): same direction as the resultant force",
+  "commandTerms": [
+   "Calculate",
+   "State"
+  ],
+  "criterion": "A",
+  "calculator": false,
+  "criteria": {
+   "A": 3
+  }
+ },
+ {
+  "id": "PHY-004",
+  "subject": "Physics",
+  "topic": "Forces and motion",
+  "subtopic": "Newton's laws",
+  "difficulty": "MEDIUM",
+  "qType": "STRUCTURED",
+  "maxMarks": 4,
+  "title": "Newton's laws: A parachutist of mass 70 kg falls at a constant speed.",
+  "text": "A parachutist of mass 70 kg falls at a constant speed.\n(a) State the size of the air resistance. Assume g = 10 N/kg. [2]\n(b) The parachute opens and the air resistance becomes 1100 N. Calculate the initial acceleration and state its direction. [2]",
+  "answer": "(a) 700 N  (b) 5.7 m/s² upward",
+  "markScheme": "(a) BP1 (1): balanced forces (constant speed)\nBP2 (1): equals weight = 700 N\n(b) BP1 (1): resultant = 1100 − 700 = 400 N, a = 400/70 = 5.7 m/s²\nBP2 (1): upward",
+  "commandTerms": [
+   "State",
+   "Calculate"
+  ],
+  "criterion": "A",
+  "calculator": false,
+  "criteria": {
+   "A": 4
+  }
+ },
+ {
+  "id": "PHY-005",
+  "subject": "Physics",
+  "topic": "Forces and motion",
+  "subtopic": "Motion graphs",
+  "difficulty": "MEDIUM",
+  "qType": "STRUCTURED",
+  "maxMarks": 5,
+  "title": "Motion graphs: A speed–time graph for a lift is: 0–4 s straight line from 0 to 2.0 m/",
+  "text": "A speed–time graph for a lift is: 0–4 s straight line from 0 to 2.0 m/s, 4–12 s constant 2.0 m/s, 12–15 s straight line down to 0.\n(a) Calculate the acceleration during the first 4 s. [2]\n(b) Calculate the total distance travelled. [3]",
+  "answer": "(a) 0.5 m/s²  (b) 23 m",
+  "markScheme": "(a) BP1 (1): a = 2.0/4\nBP2 (1): 0.5 m/s²\n(b) BP1 (1): area of trapezium: ½(8 + 15) × 2.0\nBP2 (1): 23 m\nBP3 (1): trapezium: parallel sides 8 s and 15 s identified",
+  "commandTerms": [
+   "Calculate"
+  ],
+  "criterion": "A",
+  "calculator": false,
+  "criteria": {
+   "A": 5
+  }
+ },
+ {
+  "id": "PHY-006",
+  "subject": "Physics",
+  "topic": "Forces and motion",
+  "subtopic": "Moments",
+  "difficulty": "MEDIUM",
+  "qType": "STRUCTURED",
+  "maxMarks": 4,
+  "title": "Moments: A uniform 2.0 m plank is pivoted at its centre. A 300 N child sits 0.8",
+  "text": "A uniform 2.0 m plank is pivoted at its centre. A 300 N child sits 0.8 m left of the pivot. Where must a 240 N child sit on the right for it to balance? [4]",
+  "answer": "1.0 m right of pivot",
+  "markScheme": "BP1 (1): clockwise moment = anticlockwise moment\nBP2 (1): 300 × 0.8 = 240 × d\nBP3 (1): d = 1.0 m\nBP4 (1): on the opposite side",
+  "commandTerms": [
+   "Calculate"
+  ],
+  "criterion": "A",
+  "calculator": false,
+  "criteria": {
+   "A": 4
+  }
+ },
+ {
+  "id": "PHY-007",
+  "subject": "Physics",
+  "topic": "Forces and motion",
+  "subtopic": "Pressure",
+  "difficulty": "MEDIUM",
+  "qType": "STRUCTURED",
+  "maxMarks": 3,
+  "title": "Pressure: A box weighing 600 N rests on a floor. Its base is 0.5 m by 0.4 m. Cal",
+  "text": "A box weighing 600 N rests on a floor. Its base is 0.5 m by 0.4 m. Calculate the pressure it exerts. [3]",
+  "answer": "3000 Pa",
+  "markScheme": "BP1 (1): area 0.2 m²\nBP2 (1): p = F/A = 600/0.2\nBP3 (1): 3000 Pa",
+  "commandTerms": [
+   "Calculate"
+  ],
+  "criterion": "A",
+  "calculator": false,
+  "criteria": {
+   "A": 3
+  }
+ },
+ {
+  "id": "PHY-008",
+  "subject": "Physics",
+  "topic": "Forces and motion",
+  "subtopic": "Investigating motion",
+  "difficulty": "HARD",
+  "qType": "STRUCTURED",
+  "maxMarks": 8,
+  "title": "Investigating motion: A student investigates how the mass of a trolley affects its accelerat",
+  "text": "A student investigates how the mass of a trolley affects its acceleration down a ramp, using light gates and a timer.\n(a) State the independent, dependent and one control variable. [3]\n(b) Describe a method that would give reliable data. [3]\n(c) The results show acceleration is roughly the same for all masses. Explain this using forces. [2]",
+  "answer": "see mark scheme",
+  "markScheme": "(a) BP1 (1): IV = mass of trolley\nBP2 (1): DV = acceleration (or time between gates)\nBP3 (1): CV = ramp angle / surface / distance between gates (any one)\n(b) BP1 (1): at least five masses added in equal steps\nBP2 (1): repeat each and average\nBP3 (1): release from the same point with the same method\n(c) BP1 (1): the force down the slope is proportional to mass\nBP2 (1): so acceleration = F/m stays the same when both scale equally",
+  "commandTerms": [
+   "State",
+   "Describe",
+   "Explain"
+  ],
+  "criterion": "C",
+  "calculator": false,
+  "criteria": {
+   "B": 3,
+   "C": 5
+  }
+ },
+ {
+  "id": "PHY-009",
+  "subject": "Physics",
+  "topic": "Energy and work",
+  "subtopic": "Kinetic and gravitational energy",
+  "difficulty": "EASY",
+  "qType": "SHORT",
+  "maxMarks": 2,
+  "title": "Kinetic and gravitational energy: A 2.0 kg ball is moving at 6.0 m/s. Calculate its kinetic energy.",
+  "text": "A 2.0 kg ball is moving at 6.0 m/s. Calculate its kinetic energy. [2]",
+  "answer": "36 J",
+  "markScheme": "BP1 (1): ½ × 2.0 × 6.0²\nBP2 (1): 36 J",
+  "commandTerms": [
+   "Calculate"
+  ],
+  "criterion": "A",
+  "calculator": false,
+  "criteria": {
+   "A": 2
+  }
+ },
+ {
+  "id": "PHY-010",
+  "subject": "Physics",
+  "topic": "Energy and work",
+  "subtopic": "Kinetic and gravitational energy",
+  "difficulty": "MEDIUM",
+  "qType": "STRUCTURED",
+  "maxMarks": 4,
+  "title": "Kinetic and gravitational energy: A 0.5 kg ball is dropped from 20 m. Ignore air resistance (g = 10 N/kg",
+  "text": "A 0.5 kg ball is dropped from 20 m. Ignore air resistance (g = 10 N/kg).\n(a) Calculate its gravitational potential energy at the start. [2]\n(b) Calculate its speed just before it hits the ground. [2]",
+  "answer": "(a) 100 J  (b) 20 m/s",
+  "markScheme": "(a) BP1 (1): mgh = 0.5 × 10 × 20\nBP2 (1): 100 J\n(b) BP1 (1): ½mv² = 100\nBP2 (1): v = √400 = 20 m/s",
+  "commandTerms": [
+   "Calculate"
+  ],
+  "criterion": "A",
+  "calculator": false,
+  "criteria": {
+   "A": 4
+  }
+ },
+ {
+  "id": "PHY-011",
+  "subject": "Physics",
+  "topic": "Energy and work",
+  "subtopic": "Work and power",
+  "difficulty": "MEDIUM",
+  "qType": "STRUCTURED",
+  "maxMarks": 4,
+  "title": "Work and power: A motor lifts a 40 kg load through 12 m in 8.0 s (g = 10 N/kg).",
+  "text": "A motor lifts a 40 kg load through 12 m in 8.0 s (g = 10 N/kg).\n(a) Calculate the work done. [2]\n(b) Calculate the power output. [2]",
+  "answer": "(a) 4800 J  (b) 600 W",
+  "markScheme": "(a) BP1 (1): 40 × 10 × 12\nBP2 (1): 4800 J\n(b) BP1 (1): 4800/8.0\nBP2 (1): 600 W",
+  "commandTerms": [
+   "Calculate"
+  ],
+  "criterion": "A",
+  "calculator": false,
+  "criteria": {
+   "A": 4
+  }
+ },
+ {
+  "id": "PHY-012",
+  "subject": "Physics",
+  "topic": "Energy and work",
+  "subtopic": "Efficiency",
+  "difficulty": "MEDIUM",
+  "qType": "STRUCTURED",
+  "maxMarks": 3,
+  "title": "Efficiency: A kettle takes 240 kJ of electrical energy and transfers 204 kJ to the",
+  "text": "A kettle takes 240 kJ of electrical energy and transfers 204 kJ to the water. Calculate its efficiency and state where the remainder goes. [3]",
+  "answer": "85%",
+  "markScheme": "BP1 (1): 204/240 × 100\nBP2 (1): 85%\nBP3 (1): wasted as heat to surroundings/kettle",
+  "commandTerms": [
+   "Calculate",
+   "State"
+  ],
+  "criterion": "A",
+  "calculator": false,
+  "criteria": {
+   "A": 3
+  }
+ },
+ {
+  "id": "PHY-013",
+  "subject": "Physics",
+  "topic": "Energy and work",
+  "subtopic": "Energy resources",
+  "difficulty": "MEDIUM",
+  "qType": "STRUCTURED",
+  "maxMarks": 4,
+  "title": "Energy resources: Evaluate the use of solar panels compared with a coal power station to",
+  "text": "Evaluate the use of solar panels compared with a coal power station to generate electricity for a town. [4]",
+  "answer": "balanced evaluation",
+  "markScheme": "BP1 (1): solar - renewable, no CO₂ during operation\nBP2 (1): solar - depends on weather/daylight, needs storage\nBP3 (1): coal - reliable, high output on demand\nBP4 (1): coal - non-renewable, pollution and CO₂ - reasoned conclusion",
+  "commandTerms": [
+   "Evaluate"
+  ],
+  "criterion": "D",
+  "calculator": false,
+  "criteria": {
+   "D": 4
+  }
+ },
+ {
+  "id": "PHY-014",
+  "subject": "Physics",
+  "topic": "Thermal physics",
+  "subtopic": "Specific heat capacity",
+  "difficulty": "MEDIUM",
+  "qType": "STRUCTURED",
+  "maxMarks": 3,
+  "title": "Specific heat capacity: How much energy is needed to heat 2.0 kg of water from 15°C to 50°C? (",
+  "text": "How much energy is needed to heat 2.0 kg of water from 15°C to 50°C? (c = 4200 J/kg°C) [3]",
+  "answer": "294000 J",
+  "markScheme": "BP1 (1): temperature change = 50 − 15 = 35°C\nBP2 (1): Q = mcΔθ = 2.0 × 4200 × 35\nBP3 (1): 294 000 J",
+  "commandTerms": [
+   "Calculate"
+  ],
+  "criterion": "A",
+  "calculator": false,
+  "criteria": {
+   "A": 3
+  }
+ },
+ {
+  "id": "PHY-015",
+  "subject": "Physics",
+  "topic": "Thermal physics",
+  "subtopic": "Specific heat capacity",
+  "difficulty": "HARD",
+  "qType": "STRUCTURED",
+  "maxMarks": 6,
+  "title": "Specific heat capacity: A student heats a 0.80 kg aluminium block with a 60 W heater. The temp",
+  "text": "A student heats a 0.80 kg aluminium block with a 60 W heater. The temperature rises from 20°C to 45°C in 5.0 minutes.\n(a) Calculate the energy supplied. [2]\n(b) Calculate the specific heat capacity of aluminium from the data. [2]\n(c) The accepted value is 900 J/kg°C. Suggest two reasons for any difference. [2]",
+  "answer": "(a) 18 000 J  (b) 900 J/kg°C",
+  "markScheme": "(a) BP1 (1): E = Pt = 60 × 300\nBP2 (1): 18 000 J\n(b) BP1 (1): c = E/(mΔθ) = 18000/(0.80 × 25)\nBP2 (1): 900 J/kg°C\n(c) BP1 (1): energy lost to surroundings\nBP2 (1): block not insulated / thermometer not in good contact",
+  "commandTerms": [
+   "Calculate",
+   "Suggest"
+  ],
+  "criterion": "C",
+  "calculator": false,
+  "criteria": {
+   "A": 2,
+   "C": 4
+  }
+ },
+ {
+  "id": "PHY-016",
+  "subject": "Physics",
+  "topic": "Thermal physics",
+  "subtopic": "States of matter",
+  "difficulty": "EASY",
+  "qType": "SHORT",
+  "maxMarks": 3,
+  "title": "States of matter: Describe the arrangement and movement of particles in a gas.",
+  "text": "Describe the arrangement and movement of particles in a gas. [3]",
+  "answer": "far apart, random, fast",
+  "markScheme": "BP1 (1): far apart\nBP2 (1): random motion\nBP3 (1): move fast / high energy / collide with walls",
+  "commandTerms": [
+   "Describe"
+  ],
+  "criterion": "A",
+  "calculator": false,
+  "criteria": {
+   "A": 3
+  }
+ },
+ {
+  "id": "PHY-017",
+  "subject": "Physics",
+  "topic": "Thermal physics",
+  "subtopic": "Heat transfer",
+  "difficulty": "MEDIUM",
+  "qType": "STRUCTURED",
+  "maxMarks": 4,
+  "title": "Heat transfer: Explain why a metal spoon in hot soup feels hotter than a plastic spoo",
+  "text": "Explain why a metal spoon in hot soup feels hotter than a plastic spoon, and why the soup cools faster in a wide shallow bowl than a deep narrow one. [4]",
+  "answer": "see mark scheme",
+  "markScheme": "BP1 (1): metal is a good conductor\nBP2 (1): vibrating particles/free electrons transfer energy quickly\nBP3 (1): wider surface area exposed\nBP4 (1): more evaporation/convection loss",
+  "commandTerms": [
+   "Explain"
+  ],
+  "criterion": "A",
+  "calculator": false,
+  "criteria": {
+   "A": 4
+  }
+ },
+ {
+  "id": "PHY-018",
+  "subject": "Physics",
+  "topic": "Waves, light and sound",
+  "subtopic": "Wave equation",
+  "difficulty": "EASY",
+  "qType": "SHORT",
+  "maxMarks": 3,
+  "title": "Wave equation: A wave has frequency 50 Hz and wavelength 6.0 m. Calculate its speed.",
+  "text": "A wave has frequency 50 Hz and wavelength 6.0 m. Calculate its speed. [3]",
+  "answer": "300 m/s",
+  "markScheme": "BP1 (1): v = fλ\nBP2 (1): 50 × 6.0\nBP3 (1): 300 m/s",
+  "commandTerms": [
+   "Calculate"
+  ],
+  "criterion": "A",
+  "calculator": false,
+  "criteria": {
+   "A": 3
+  }
+ },
+ {
+  "id": "PHY-019",
+  "subject": "Physics",
+  "topic": "Waves, light and sound",
+  "subtopic": "Wave equation",
+  "difficulty": "MEDIUM",
+  "qType": "STRUCTURED",
+  "maxMarks": 4,
+  "title": "Wave equation: Sound travels at 340 m/s in air. A student hears an echo 1.5 s after c",
+  "text": "Sound travels at 340 m/s in air. A student hears an echo 1.5 s after clapping in front of a wall. How far away is the wall? [4]",
+  "answer": "255 m",
+  "markScheme": "BP1 (1): total distance = 340 × 1.5\nBP2 (1): 510 m\nBP3 (1): divide by 2\nBP4 (1): 255 m",
+  "commandTerms": [
+   "Calculate"
+  ],
+  "criterion": "A",
+  "calculator": false,
+  "criteria": {
+   "A": 4
+  }
+ },
+ {
+  "id": "PHY-020",
+  "subject": "Physics",
+  "topic": "Waves, light and sound",
+  "subtopic": "Reflection and refraction",
+  "difficulty": "MEDIUM",
+  "qType": "STRUCTURED",
+  "maxMarks": 4,
+  "title": "Reflection and refraction: A ray of light enters a glass block at 40° to the normal and refracts ",
+  "text": "A ray of light enters a glass block at 40° to the normal and refracts to 25°.\n(a) Calculate the refractive index of the glass. [2]\n(b) State what happens to the speed of light inside the glass. [1]\n(c) State the angle of reflection if the ray had instead reflected at the surface. [1]",
+  "answer": "(a) 1.52",
+  "markScheme": "(a) BP1 (1): n = sin 40°/sin 25°\nBP2 (1): 1.52\n(b) BP1 (1): it decreases\n(c) BP1 (1): 40°",
+  "commandTerms": [
+   "Calculate",
+   "State"
+  ],
+  "criterion": "A",
+  "calculator": true,
+  "criteria": {
+   "A": 4
+  }
+ },
+ {
+  "id": "PHY-021",
+  "subject": "Physics",
+  "topic": "Waves, light and sound",
+  "subtopic": "Electromagnetic spectrum",
+  "difficulty": "EASY",
+  "qType": "SHORT",
+  "maxMarks": 3,
+  "title": "Electromagnetic spectrum: List the following in order of increasing wavelength: radio, X-ray, vi",
+  "text": "List the following in order of increasing wavelength: radio, X-ray, visible light, microwave. [3]",
+  "answer": "X-ray, visible, microwave, radio",
+  "markScheme": "BP1 (1): X-ray\nBP2 (1): visible light, microwave\nBP3 (1): radio last",
+  "commandTerms": [
+   "List"
+  ],
+  "criterion": "A",
+  "calculator": false,
+  "criteria": {
+   "A": 3
+  }
+ },
+ {
+  "id": "PHY-022",
+  "subject": "Physics",
+  "topic": "Waves, light and sound",
+  "subtopic": "Waves investigation",
+  "difficulty": "HARD",
+  "qType": "STRUCTURED",
+  "maxMarks": 8,
+  "title": "Waves investigation: A student wants to find how the length of a stretched string affects t",
+  "text": "A student wants to find how the length of a stretched string affects the frequency of the note it produces.\n(a) Identify the IV, DV and two controlled variables. [4]\n(b) Describe how the frequency can be measured. [2]\n(c) The student plots frequency against 1/length and obtains a straight line through the origin. State the relationship between frequency and length. [2]",
+  "answer": "f ∝ 1/L",
+  "markScheme": "(a) BP1 (1): IV = string length\nBP2 (1): DV = frequency\nBP3 (1): CV = tension\nBP4 (1): CV = type/thickness of string\n(b) BP1 (1): use a signal generator / microphone and oscilloscope or phone app\nBP2 (1): read the frequency from the screen/period of trace\n(c) BP1 (1): frequency is inversely proportional to length\nBP2 (1): f ∝ 1/L",
+  "commandTerms": [
+   "Identify",
+   "Describe",
+   "State"
+  ],
+  "criterion": "A",
+  "calculator": false,
+  "criteria": {
+   "A": 4,
+   "B": 4
+  }
+ },
+ {
+  "id": "PHY-023",
+  "subject": "Physics",
+  "topic": "Electricity and magnetism",
+  "subtopic": "Ohm's law",
+  "difficulty": "EASY",
+  "qType": "SHORT",
+  "maxMarks": 2,
+  "title": "Ohm's law: A resistor has a voltage of 12 V and a current of 0.40 A. Calculate it",
+  "text": "A resistor has a voltage of 12 V and a current of 0.40 A. Calculate its resistance. [2]",
+  "answer": "30 Ω",
+  "markScheme": "BP1 (1): R = V/I = 12/0.40\nBP2 (1): 30 Ω",
+  "commandTerms": [
+   "Calculate"
+  ],
+  "criterion": "A",
+  "calculator": false,
+  "criteria": {
+   "A": 2
+  }
+ },
+ {
+  "id": "PHY-024",
+  "subject": "Physics",
+  "topic": "Electricity and magnetism",
+  "subtopic": "Series and parallel",
+  "difficulty": "MEDIUM",
+  "qType": "STRUCTURED",
+  "maxMarks": 5,
+  "title": "Series and parallel: Two resistors of 6 Ω and 12 Ω are connected in parallel across a 12 V ",
+  "text": "Two resistors of 6 Ω and 12 Ω are connected in parallel across a 12 V supply.\n(a) Calculate the combined resistance. [2]\n(b) Calculate the total current. [2]\n(c) State the voltage across the 6 Ω resistor. [1]",
+  "answer": "(a) 4 Ω  (b) 3 A  (c) 12 V",
+  "markScheme": "(a) BP1 (1): 1/R = 1/6 + 1/12 = 3/12\nBP2 (1): 4 Ω\n(b) BP1 (1): I = 12/4\nBP2 (1): 3 A\n(c) BP1 (1): 12 V",
+  "commandTerms": [
+   "Calculate",
+   "State"
+  ],
+  "criterion": "A",
+  "calculator": false,
+  "criteria": {
+   "A": 5
+  }
+ },
+ {
+  "id": "PHY-025",
+  "subject": "Physics",
+  "topic": "Electricity and magnetism",
+  "subtopic": "Electrical power",
+  "difficulty": "MEDIUM",
+  "qType": "STRUCTURED",
+  "maxMarks": 4,
+  "title": "Electrical power: A 2.0 kW heater runs for 3 hours on a 230 V supply.",
+  "text": "A 2.0 kW heater runs for 3 hours on a 230 V supply.\n(a) Calculate the current. [2]\n(b) Calculate the energy used in kWh and the cost at $0.18 per kWh. [2]",
+  "answer": "(a) 8.7 A  (b) 6 kWh, $1.08",
+  "markScheme": "(a) BP1 (1): I = P/V = 2000/230\nBP2 (1): 8.7 A\n(b) BP1 (1): 2.0 × 3 = 6 kWh\nBP2 (1): $1.08",
+  "commandTerms": [
+   "Calculate"
+  ],
+  "criterion": "A",
+  "calculator": false,
+  "criteria": {
+   "A": 4
+  }
+ },
+ {
+  "id": "PHY-026",
+  "subject": "Physics",
+  "topic": "Electricity and magnetism",
+  "subtopic": "Circuits",
+  "difficulty": "MEDIUM",
+  "qType": "STRUCTURED",
+  "maxMarks": 3,
+  "title": "Circuits: Explain why a household circuit has a fuse and why it is fitted in the",
+  "text": "Explain why a household circuit has a fuse and why it is fitted in the live wire. [3]",
+  "answer": "see mark scheme",
+  "markScheme": "BP1 (1): fuse melts if current is too high\nBP2 (1): breaks the circuit and prevents overheating/fire\nBP3 (1): live wire carries the dangerous voltage so appliance is isolated",
+  "commandTerms": [
+   "Explain"
+  ],
+  "criterion": "A",
+  "calculator": false,
+  "criteria": {
+   "A": 3
+  }
+ },
+ {
+  "id": "PHY-027",
+  "subject": "Physics",
+  "topic": "Electricity and magnetism",
+  "subtopic": "Magnetism",
+  "difficulty": "EASY",
+  "qType": "SHORT",
+  "maxMarks": 3,
+  "title": "Magnetism: State two differences between a permanent magnet and an electromagnet.",
+  "text": "State two differences between a permanent magnet and an electromagnet. [3]",
+  "answer": "see mark scheme",
+  "markScheme": "BP1 (1): electromagnet can be switched on/off\nBP2 (1): strength can be changed with current/turns/core\nBP3 (1): permanent magnet has constant strength (max 2 marks)",
+  "commandTerms": [
+   "State"
+  ],
+  "criterion": "A",
+  "calculator": false,
+  "criteria": {
+   "A": 3
+  }
+ },
+ {
+  "id": "PHY-028",
+  "subject": "Physics",
+  "topic": "Electricity and magnetism",
+  "subtopic": "Electromagnetic induction",
+  "difficulty": "HARD",
+  "qType": "STRUCTURED",
+  "maxMarks": 4,
+  "title": "Electromagnetic induction: A bar magnet is pushed into a coil connected to a galvanometer. State ",
+  "text": "A bar magnet is pushed into a coil connected to a galvanometer. State and explain what happens (a) when the magnet is moved in quickly [2] (b) when the magnet is held still inside the coil. [2]",
+  "answer": "see mark scheme",
+  "markScheme": "(a) BP1 (1): the needle deflects\nBP2 (1): changing magnetic field induces a voltage\n(b) BP1 (1): no deflection\nBP2 (1): no change in field so no induced voltage",
+  "commandTerms": [
+   "State",
+   "Explain"
+  ],
+  "criterion": "A",
+  "calculator": false,
+  "criteria": {
+   "A": 4
+  }
+ },
+ {
+  "id": "PHY-029",
+  "subject": "Physics",
+  "topic": "Electricity and magnetism",
+  "subtopic": "Investigating resistance",
+  "difficulty": "HARD",
+  "qType": "STRUCTURED",
+  "maxMarks": 8,
+  "title": "Investigating resistance: A student investigates how the length of a wire affects its resistance",
+  "text": "A student investigates how the length of a wire affects its resistance.\n(a) State the IV, DV and two CVs. [4]\n(b) Describe how resistance is calculated from measurements. [2]\n(c) State and justify the expected shape of the graph of resistance against length. [2]",
+  "answer": "R ∝ L",
+  "markScheme": "(a) BP1 (1): IV = length\nBP2 (1): DV = resistance (or current/voltage)\nBP3 (1): CV = wire material\nBP4 (1): CV = cross-sectional area / temperature\n(b) BP1 (1): measure V and I with voltmeter and ammeter\nBP2 (1): R = V/I\n(c) BP1 (1): straight line through the origin\nBP2 (1): resistance is directly proportional to length",
+  "commandTerms": [
+   "State",
+   "Describe",
+   "Justify"
+  ],
+  "criterion": "A",
+  "calculator": false,
+  "criteria": {
+   "A": 4,
+   "B": 4
+  }
+ },
+ {
+  "id": "PHY-030",
+  "subject": "Physics",
+  "topic": "Atomic physics and space",
+  "subtopic": "Atomic structure",
+  "difficulty": "EASY",
+  "qType": "SHORT",
+  "maxMarks": 3,
+  "title": "Atomic structure: An atom of carbon-14 has 6 protons. State the number of neutrons and e",
+  "text": "An atom of carbon-14 has 6 protons. State the number of neutrons and electrons in a neutral atom. [3]",
+  "answer": "8 neutrons, 6 electrons",
+  "markScheme": "BP1 (1): neutrons 14 − 6 = 8\nBP2 (1): electrons 6\nBP3 (1): neutral so equal to protons",
+  "commandTerms": [
+   "State"
+  ],
+  "criterion": "A",
+  "calculator": false,
+  "criteria": {
+   "A": 3
+  }
+ },
+ {
+  "id": "PHY-031",
+  "subject": "Physics",
+  "topic": "Atomic physics and space",
+  "subtopic": "Radioactive decay",
+  "difficulty": "MEDIUM",
+  "qType": "STRUCTURED",
+  "maxMarks": 4,
+  "title": "Radioactive decay: A sample has a half-life of 6 hours and an initial activity of 640 cou",
+  "text": "A sample has a half-life of 6 hours and an initial activity of 640 counts/min. Calculate the activity after 24 hours. [4]",
+  "answer": "40 counts/min",
+  "markScheme": "BP1 (1): 24/6 = 4 half-lives\nBP2 (1): 640 ÷ 2⁴\nBP3 (1): 40 counts/min\nBP4 (1): method of halving shown",
+  "commandTerms": [
+   "Calculate"
+  ],
+  "criterion": "A",
+  "calculator": false,
+  "criteria": {
+   "A": 4
+  }
+ },
+ {
+  "id": "PHY-032",
+  "subject": "Physics",
+  "topic": "Atomic physics and space",
+  "subtopic": "Radioactive decay",
+  "difficulty": "MEDIUM",
+  "qType": "STRUCTURED",
+  "maxMarks": 3,
+  "title": "Radioactive decay: Compare alpha, beta and gamma radiation in terms of penetration.",
+  "text": "Compare alpha, beta and gamma radiation in terms of penetration. [3]",
+  "answer": "see mark scheme",
+  "markScheme": "BP1 (1): alpha stopped by paper/skin\nBP2 (1): beta stopped by thin aluminium\nBP3 (1): gamma reduced by thick lead/concrete",
+  "commandTerms": [
+   "Compare"
+  ],
+  "criterion": "A",
+  "calculator": false,
+  "criteria": {
+   "A": 3
+  }
+ },
+ {
+  "id": "PHY-033",
+  "subject": "Physics",
+  "topic": "Atomic physics and space",
+  "subtopic": "Nuclear energy",
+  "difficulty": "HARD",
+  "qType": "STRUCTURED",
+  "maxMarks": 5,
+  "title": "Nuclear energy: Evaluate the use of nuclear fission to generate electricity.",
+  "text": "Evaluate the use of nuclear fission to generate electricity. [5]",
+  "answer": "balanced evaluation",
+  "markScheme": "BP1 (1): advantage - no CO₂ during operation\nBP2 (1): advantage - large energy from small fuel\nBP3 (1): disadvantage - radioactive waste\nBP4 (1): disadvantage - accident risk\nBP5 (1): reasoned judgement",
+  "commandTerms": [
+   "Evaluate"
+  ],
+  "criterion": "D",
+  "calculator": false,
+  "criteria": {
+   "D": 5
+  }
+ },
+ {
+  "id": "PHY-034",
+  "subject": "Physics",
+  "topic": "Atomic physics and space",
+  "subtopic": "The solar system",
+  "difficulty": "EASY",
+  "qType": "SHORT",
+  "maxMarks": 3,
+  "title": "The solar system: State two reasons why a year on Mercury is shorter than a year on Eart",
+  "text": "State two reasons why a year on Mercury is shorter than a year on Earth. [3]",
+  "answer": "closer, shorter orbit",
+  "markScheme": "BP1 (1): Mercury is closer to the Sun\nBP2 (1): shorter orbit distance\nBP3 (1): higher orbital speed (max 2 marks)",
+  "commandTerms": [
+   "State"
+  ],
+  "criterion": "A",
+  "calculator": false,
+  "criteria": {
+   "A": 3
+  }
+ },
+ {
+  "id": "PHY-035",
+  "subject": "Physics",
+  "topic": "Atomic physics and space",
+  "subtopic": "The universe",
+  "difficulty": "MEDIUM",
+  "qType": "STRUCTURED",
+  "maxMarks": 4,
+  "title": "The universe: Describe the evidence from red-shift that the universe is expanding.",
+  "text": "Describe the evidence from red-shift that the universe is expanding. [4]",
+  "answer": "see mark scheme",
+  "markScheme": "BP1 (1): light from distant galaxies shifted to longer wavelengths\nBP2 (1): galaxies moving away\nBP3 (1): further galaxies have larger red-shift\nBP4 (1): so faster recession - universe expanding",
+  "commandTerms": [
+   "Describe"
+  ],
+  "criterion": "A",
+  "calculator": false,
+  "criteria": {
+   "A": 4
+  }
+ },
+ {
+  "id": "PHY-036",
+  "subject": "Physics",
+  "topic": "Forces and motion",
+  "subtopic": "Newton's laws",
+  "difficulty": "EASY",
+  "qType": "MCQ",
+  "maxMarks": 1,
+  "title": "Newton's laws: Which unit is used to measure force?",
+  "text": "Which unit is used to measure force?",
+  "options": [
+   "A. kg",
+   "B. N",
+   "C. J",
+   "D. W"
+  ],
+  "answer": "B",
+  "markScheme": "BP1 (1): B",
+  "explanation": "The newton (N) is the unit of force.",
+  "commandTerms": [
+   "Select"
+  ],
+  "criterion": "A",
+  "calculator": false,
+  "criteria": {
+   "A": 1
+  }
+ },
+ {
+  "id": "PHY-037",
+  "subject": "Physics",
+  "topic": "Energy and work",
+  "subtopic": "Power",
+  "difficulty": "EASY",
+  "qType": "MCQ",
+  "maxMarks": 1,
+  "title": "Power: Power is defined as",
+  "text": "Power is defined as",
+  "options": [
+   "A. force × distance",
+   "B. work done ÷ time",
+   "C. energy × time",
+   "D. mass × acceleration"
+  ],
+  "answer": "B",
+  "markScheme": "BP1 (1): B",
+  "explanation": "P = W/t.",
+  "commandTerms": [
+   "Select"
+  ],
+  "criterion": "A",
+  "calculator": false,
+  "criteria": {
+   "A": 1
+  }
+ },
+ {
+  "id": "PHY-038",
+  "subject": "Physics",
+  "topic": "Waves, light and sound",
+  "subtopic": "Sound",
+  "difficulty": "EASY",
+  "qType": "MCQ",
+  "maxMarks": 1,
+  "title": "Sound: Sound cannot travel through",
+  "text": "Sound cannot travel through",
+  "options": [
+   "A. water",
+   "B. steel",
+   "C. a vacuum",
+   "D. air"
+  ],
+  "answer": "C",
+  "markScheme": "BP1 (1): C",
+  "explanation": "Sound needs particles.",
+  "commandTerms": [
+   "Select"
+  ],
+  "criterion": "A",
+  "calculator": false,
+  "criteria": {
+   "A": 1
+  }
+ },
+ {
+  "id": "PHY-039",
+  "subject": "Physics",
+  "topic": "Electricity and magnetism",
+  "subtopic": "Circuits",
+  "difficulty": "MEDIUM",
+  "qType": "MCQ",
+  "maxMarks": 1,
+  "title": "Circuits: Three identical bulbs are in series. One bulb is removed. What happens",
+  "text": "Three identical bulbs are in series. One bulb is removed. What happens to the other two?",
+  "options": [
+   "A. brighter",
+   "B. same",
+   "C. go out",
+   "D. dimmer"
+  ],
+  "answer": "C",
+  "markScheme": "BP1 (1): C",
+  "explanation": "The circuit is broken.",
+  "commandTerms": [
+   "Select"
+  ],
+  "criterion": "A",
+  "calculator": false,
+  "criteria": {
+   "A": 1
+  }
+ },
+ {
+  "id": "PHY-040",
+  "subject": "Physics",
+  "topic": "Thermal physics",
+  "subtopic": "Heat transfer",
+  "difficulty": "MEDIUM",
+  "qType": "MCQ",
+  "maxMarks": 1,
+  "title": "Heat transfer: Which method of heat transfer cannot occur in a vacuum?",
+  "text": "Which method of heat transfer cannot occur in a vacuum?",
+  "options": [
+   "A. radiation",
+   "B. conduction",
+   "C. infrared",
+   "D. none of these"
+  ],
+  "answer": "B",
+  "markScheme": "BP1 (1): B",
+  "explanation": "Conduction needs particles.",
+  "commandTerms": [
+   "Select"
+  ],
+  "criterion": "A",
+  "calculator": false,
+  "criteria": {
+   "A": 1
+  }
+ },
+ {
+  "id": "PHY-041",
+  "subject": "Physics",
+  "topic": "Atomic physics and space",
+  "subtopic": "Radioactive decay",
+  "difficulty": "MEDIUM",
+  "qType": "MCQ",
+  "maxMarks": 1,
+  "title": "Radioactive decay: A radioactive source has a half-life of 3 days. What fraction remains ",
+  "text": "A radioactive source has a half-life of 3 days. What fraction remains after 9 days?",
+  "options": [
+   "A. 1/2",
+   "B. 1/4",
+   "C. 1/6",
+   "D. 1/8"
+  ],
+  "answer": "D",
+  "markScheme": "BP1 (1): D",
+  "explanation": "3 half-lives → 1/2³ = 1/8.",
+  "commandTerms": [
+   "Select"
+  ],
+  "criterion": "A",
+  "calculator": false,
+  "criteria": {
+   "A": 1
+  }
+ },
+ {
+  "id": "PHY-042",
+  "subject": "Physics",
+  "topic": "Forces and motion",
+  "subtopic": "Moments",
+  "difficulty": "MEDIUM",
+  "qType": "MCQ",
+  "maxMarks": 1,
+  "title": "Moments: Increasing the distance from the pivot at which a force is applied wil",
+  "text": "Increasing the distance from the pivot at which a force is applied will",
+  "options": [
+   "A. decrease the moment",
+   "B. increase the moment",
+   "C. not change the moment",
+   "D. make the force zero"
+  ],
+  "answer": "B",
+  "markScheme": "BP1 (1): B",
+  "explanation": "Moment = force × distance.",
+  "commandTerms": [
+   "Select"
+  ],
+  "criterion": "A",
+  "calculator": false,
+  "criteria": {
+   "A": 1
+  }
+ },
+ {
+  "id": "PHY-043",
+  "subject": "Physics",
+  "topic": "Energy and work",
+  "subtopic": "Efficiency",
+  "difficulty": "HARD",
+  "qType": "MCQ",
+  "maxMarks": 1,
+  "title": "Efficiency: A machine takes in 500 J and has an efficiency of 0.60. How much usefu",
+  "text": "A machine takes in 500 J and has an efficiency of 0.60. How much useful energy does it give out?",
+  "options": [
+   "A. 200 J",
+   "B. 300 J",
+   "C. 500 J",
+   "D. 833 J"
+  ],
+  "answer": "B",
+  "markScheme": "BP1 (1): B",
+  "explanation": "0.60 × 500 = 300 J.",
+  "commandTerms": [
+   "Select"
+  ],
+  "criterion": "A",
+  "calculator": false,
+  "criteria": {
+   "A": 1
+  }
+ },
+ {
+  "id": "PHY-044",
+  "subject": "Physics",
+  "topic": "Forces and motion",
+  "subtopic": "Density",
+  "difficulty": "EASY",
+  "qType": "STRUCTURED",
+  "maxMarks": 3,
+  "title": "Density: A block has mass 480 g and dimensions 8.0 cm × 5.0 cm × 3.0 cm. Calcul",
+  "text": "A block has mass 480 g and dimensions 8.0 cm × 5.0 cm × 3.0 cm. Calculate its density in g/cm³. [3]",
+  "answer": "4.0 g/cm³",
+  "markScheme": "BP1 (1): V = 120 cm³\nBP2 (1): ρ = m/V = 480/120\nBP3 (1): 4.0 g/cm³",
+  "commandTerms": [
+   "Calculate"
+  ],
+  "criterion": "A",
+  "calculator": false,
+  "criteria": {
+   "A": 3
+  }
+ },
+ {
+  "id": "PHY-045",
+  "subject": "Physics",
+  "topic": "Forces and motion",
+  "subtopic": "Density",
+  "difficulty": "HARD",
+  "qType": "STRUCTURED",
+  "maxMarks": 5,
+  "title": "Density: A student finds the density of an irregular stone using a balance and ",
+  "text": "A student finds the density of an irregular stone using a balance and a measuring cylinder containing 50 cm³ of water. The stone has mass 132 g and the water level rises to 100 cm³.\n(a) Calculate the density. [3]\n(b) Describe one way to improve the accuracy of the volume measurement. [2]",
+  "answer": "2.64 g/cm³",
+  "markScheme": "(a) BP1 (1): V = 50 cm³\nBP2 (1): 132/50\nBP3 (1): 2.64 g/cm³\n(b) BP1 (1): use a displacement (eureka) can / smaller measuring cylinder\nBP2 (1): read at eye level at the bottom of the meniscus",
+  "commandTerms": [
+   "Calculate",
+   "Describe"
+  ],
+  "criterion": "A",
+  "calculator": false,
+  "criteria": {
+   "A": 3,
+   "C": 2
+  }
+ },
+ {
+  "id": "PHY-046",
+  "subject": "Physics",
+  "topic": "Forces and motion",
+  "subtopic": "Hooke's law",
+  "difficulty": "MEDIUM",
+  "qType": "STRUCTURED",
+  "maxMarks": 4,
+  "title": "Hooke's law: A spring has original length 12 cm. A force of 6.0 N extends it to 15 ",
+  "text": "A spring has original length 12 cm. A force of 6.0 N extends it to 15 cm (within its limit of proportionality).\n(a) Calculate the spring constant in N/cm. [2]\n(b) Calculate the length when the force is 10 N. [2]",
+  "answer": "(a) 2.0 N/cm  (b) 17 cm",
+  "markScheme": "(a) BP1 (1): extension 3 cm\nBP2 (1): k = 6/3 = 2.0 N/cm\n(b) BP1 (1): extension = 10/2 = 5 cm\nBP2 (1): length 17 cm",
+  "commandTerms": [
+   "Calculate"
+  ],
+  "criterion": "A",
+  "calculator": false,
+  "criteria": {
+   "A": 4
+  }
+ },
+ {
+  "id": "PHY-047",
+  "subject": "Physics",
+  "topic": "Forces and motion",
+  "subtopic": "Momentum",
+  "difficulty": "MEDIUM",
+  "qType": "STRUCTURED",
+  "maxMarks": 4,
+  "title": "Momentum: A 1500 kg car moving at 12 m/s collides with and sticks to a stationar",
+  "text": "A 1500 kg car moving at 12 m/s collides with and sticks to a stationary 900 kg car. Calculate their common velocity. [4]",
+  "answer": "7.5 m/s",
+  "markScheme": "BP1 (1): momentum before = 1500 × 12 = 18 000\nBP2 (1): total mass 2400 kg\nBP3 (1): v = 18 000/2400\nBP4 (1): 7.5 m/s",
+  "commandTerms": [
+   "Calculate"
+  ],
+  "criterion": "A",
+  "calculator": false,
+  "criteria": {
+   "A": 4
+  }
+ },
+ {
+  "id": "PHY-048",
+  "subject": "Physics",
+  "topic": "Forces and motion",
+  "subtopic": "Scalar and vector",
+  "difficulty": "EASY",
+  "qType": "SHORT",
+  "maxMarks": 3,
+  "title": "Scalar and vector: State whether each is a scalar or vector: (a) speed (b) velocity (c) m",
+  "text": "State whether each is a scalar or vector: (a) speed (b) velocity (c) mass (d) force. [3]",
+  "answer": "scalar, vector, scalar, vector",
+  "markScheme": "BP1 (1): speed scalar\nBP2 (1): velocity vector\nBP3 (1): mass scalar, force vector (all four for 3 marks; two correct for 1)",
+  "commandTerms": [
+   "State"
+  ],
+  "criterion": "A",
+  "calculator": false,
+  "criteria": {
+   "A": 3
+  }
+ },
+ {
+  "id": "PHY-049",
+  "subject": "Physics",
+  "topic": "Forces and motion",
+  "subtopic": "Terminal velocity",
+  "difficulty": "HARD",
+  "qType": "STRUCTURED",
+  "maxMarks": 5,
+  "title": "Terminal velocity: Describe and explain the motion of a skydiver from jumping out of a pl",
+  "text": "Describe and explain the motion of a skydiver from jumping out of a plane until reaching terminal velocity. [5]",
+  "answer": "see mark scheme",
+  "markScheme": "BP1 (1): initially weight is greater than air resistance\nBP2 (1): resultant force downward so accelerates\nBP3 (1): as speed increases air resistance increases\nBP4 (1): resultant force decreases\nBP5 (1): when forces are balanced there is no acceleration - constant (terminal) velocity",
+  "commandTerms": [
+   "Describe",
+   "Explain"
+  ],
+  "criterion": "A",
+  "calculator": false,
+  "criteria": {
+   "A": 5
+  }
+ },
+ {
+  "id": "PHY-050",
+  "subject": "Physics",
+  "topic": "Forces and motion",
+  "subtopic": "Stopping distance",
+  "difficulty": "MEDIUM",
+  "qType": "STRUCTURED",
+  "maxMarks": 4,
+  "title": "Stopping distance: A driver's thinking distance is 9 m at 15 m/s. Calculate the reaction ",
+  "text": "A driver's thinking distance is 9 m at 15 m/s. Calculate the reaction time and explain how alcohol affects the stopping distance. [4]",
+  "answer": "0.6 s",
+  "markScheme": "BP1 (1): t = d/v = 9/15\nBP2 (1): 0.6 s\nBP3 (1): alcohol increases reaction time\nBP4 (1): thinking distance, hence stopping distance, increases",
+  "commandTerms": [
+   "Calculate",
+   "Explain"
+  ],
+  "criterion": "A",
+  "calculator": false,
+  "criteria": {
+   "A": 4
+  }
+ },
+ {
+  "id": "PHY-051",
+  "subject": "Physics",
+  "topic": "Forces and motion",
+  "subtopic": "Centre of mass and stability",
+  "difficulty": "MEDIUM",
+  "qType": "STRUCTURED",
+  "maxMarks": 3,
+  "title": "Centre of mass and stability: Explain why a double-decker bus with a low centre of mass is less like",
+  "text": "Explain why a double-decker bus with a low centre of mass is less likely to topple than one with a high centre of mass. [3]",
+  "answer": "see mark scheme",
+  "markScheme": "BP1 (1): bus topples when line of action of weight falls outside the base\nBP2 (1): low centre of mass requires larger tilt\nBP3 (1): wider tilt angle before toppling",
+  "commandTerms": [
+   "Explain"
+  ],
+  "criterion": "A",
+  "calculator": false,
+  "criteria": {
+   "A": 3
+  }
+ },
+ {
+  "id": "PHY-052",
+  "subject": "Physics",
+  "topic": "Forces and motion",
+  "subtopic": "Circular motion",
+  "difficulty": "HARD",
+  "qType": "STRUCTURED",
+  "maxMarks": 4,
+  "title": "Circular motion: A 0.50 kg ball on a string moves in a horizontal circle of radius 0.80",
+  "text": "A 0.50 kg ball on a string moves in a horizontal circle of radius 0.80 m at 4.0 m/s. Calculate the centripetal force and state its direction. [4]",
+  "answer": "10 N towards centre",
+  "markScheme": "BP1 (1): F = mv²/r\nBP2 (1): 0.50 × 16 / 0.80\nBP3 (1): 10 N\nBP4 (1): towards the centre",
+  "commandTerms": [
+   "Calculate",
+   "State"
+  ],
+  "criterion": "A",
+  "calculator": false,
+  "criteria": {
+   "A": 4
+  }
+ },
+ {
+  "id": "PHY-053",
+  "subject": "Physics",
+  "topic": "Energy and work",
+  "subtopic": "Conservation of energy",
+  "difficulty": "MEDIUM",
+  "qType": "STRUCTURED",
+  "maxMarks": 4,
+  "title": "Conservation of energy: A roller coaster car of mass 400 kg starts from rest at a height of 25",
+  "text": "A roller coaster car of mass 400 kg starts from rest at a height of 25 m. Ignoring friction, calculate its speed at a point 5 m high (g = 10 N/kg). [4]",
+  "answer": "20 m/s",
+  "markScheme": "BP1 (1): loss in GPE = 400 × 10 × 20 = 80 000 J\nBP2 (1): ½mv² = 80 000\nBP3 (1): v² = 400\nBP4 (1): 20 m/s",
+  "commandTerms": [
+   "Calculate"
+  ],
+  "criterion": "A",
+  "calculator": false,
+  "criteria": {
+   "A": 4
+  }
+ },
+ {
+  "id": "PHY-054",
+  "subject": "Physics",
+  "topic": "Energy and work",
+  "subtopic": "Energy transfers",
+  "difficulty": "EASY",
+  "qType": "SHORT",
+  "maxMarks": 3,
+  "title": "Energy transfers: Name the main energy transfers when a battery-powered toy car moves.",
+  "text": "Name the main energy transfers when a battery-powered toy car moves. [3]",
+  "answer": "chemical→electrical→kinetic",
+  "markScheme": "BP1 (1): chemical → electrical\nBP2 (1): electrical → kinetic\nBP3 (1): some thermal and sound (wasted)",
+  "commandTerms": [
+   "Name"
+  ],
+  "criterion": "A",
+  "calculator": false,
+  "criteria": {
+   "A": 3
+  }
+ },
+ {
+  "id": "PHY-055",
+  "subject": "Physics",
+  "topic": "Energy and work",
+  "subtopic": "Renewable resources",
+  "difficulty": "MEDIUM",
+  "qType": "STRUCTURED",
+  "maxMarks": 4,
+  "title": "Renewable resources: Describe how a hydroelectric power station produces electricity and st",
+  "text": "Describe how a hydroelectric power station produces electricity and state one environmental drawback. [4]",
+  "answer": "see mark scheme",
+  "markScheme": "BP1 (1): water stored at height has GPE\nBP2 (1): released water turns a turbine\nBP3 (1): generator produces electricity\nBP4 (1): drawback - flooding habitats/ecosystems",
+  "commandTerms": [
+   "Describe",
+   "State"
+  ],
+  "criterion": "A",
+  "calculator": false,
+  "criteria": {
+   "A": 4
+  }
+ },
+ {
+  "id": "PHY-056",
+  "subject": "Physics",
+  "topic": "Energy and work",
+  "subtopic": "Power",
+  "difficulty": "HARD",
+  "qType": "STRUCTURED",
+  "maxMarks": 5,
+  "title": "Power: A 75 kg student runs up stairs of vertical height 6.0 m in 8.0 s (g = ",
+  "text": "A 75 kg student runs up stairs of vertical height 6.0 m in 8.0 s (g = 10 N/kg).\n(a) Calculate the power developed. [3]\n(b) The student's body used 18 000 J of chemical energy. Calculate the efficiency. [2]",
+  "answer": "(a) 562.5 W (≈ 560 W)  (b) 25%",
+  "markScheme": "(a) BP1 (1): work = 75 × 10 × 6.0 = 4500 J\nBP2 (1): P = 4500/8.0\nBP3 (1): 562.5 W (≈ 560 W)\n(b) BP1 (1): efficiency = 4500/18 000\nBP2 (1): 25%",
+  "commandTerms": [
+   "Calculate"
+  ],
+  "criterion": "A",
+  "calculator": false,
+  "criteria": {
+   "A": 5
+  }
+ },
+ {
+  "id": "PHY-057",
+  "subject": "Physics",
+  "topic": "Thermal physics",
+  "subtopic": "Gas laws",
+  "difficulty": "HARD",
+  "qType": "STRUCTURED",
+  "maxMarks": 4,
+  "title": "Gas laws: A gas in a sealed syringe has volume 60 cm³ at pressure 100 kPa. The v",
+  "text": "A gas in a sealed syringe has volume 60 cm³ at pressure 100 kPa. The volume is compressed to 24 cm³ at constant temperature. Calculate the new pressure. [4]",
+  "answer": "250 kPa",
+  "markScheme": "BP1 (1): p₁V₁ = p₂V₂\nBP2 (1): 100 × 60 = p₂ × 24\nBP3 (1): p₂ = 250\nBP4 (1): kPa",
+  "commandTerms": [
+   "Calculate"
+  ],
+  "criterion": "A",
+  "calculator": false,
+  "criteria": {
+   "A": 4
+  }
+ },
+ {
+  "id": "PHY-058",
+  "subject": "Physics",
+  "topic": "Thermal physics",
+  "subtopic": "Latent heat",
+  "difficulty": "HARD",
+  "qType": "STRUCTURED",
+  "maxMarks": 4,
+  "title": "Latent heat: Calculate the energy needed to melt 0.50 kg of ice at 0°C (specific la",
+  "text": "Calculate the energy needed to melt 0.50 kg of ice at 0°C (specific latent heat of fusion = 3.3 × 10⁵ J/kg). [4]",
+  "answer": "1.65 × 10⁵ J",
+  "markScheme": "BP1 (1): Q = mL\nBP2 (1): 0.50 × 3.3×10⁵\nBP3 (1): 1.65 × 10⁵ J\nBP4 (1): units",
+  "commandTerms": [
+   "Calculate"
+  ],
+  "criterion": "A",
+  "calculator": false,
+  "criteria": {
+   "A": 4
+  }
+ },
+ {
+  "id": "PHY-059",
+  "subject": "Physics",
+  "topic": "Thermal physics",
+  "subtopic": "Thermal expansion",
+  "difficulty": "EASY",
+  "qType": "SHORT",
+  "maxMarks": 3,
+  "title": "Thermal expansion: Explain why railway tracks have small gaps between sections.",
+  "text": "Explain why railway tracks have small gaps between sections. [3]",
+  "answer": "see mark scheme",
+  "markScheme": "BP1 (1): metal expands when heated\nBP2 (1): particles vibrate more and move further apart\nBP3 (1): gaps prevent buckling",
+  "commandTerms": [
+   "Explain"
+  ],
+  "criterion": "A",
+  "calculator": false,
+  "criteria": {
+   "A": 3
+  }
+ },
+ {
+  "id": "PHY-060",
+  "subject": "Physics",
+  "topic": "Thermal physics",
+  "subtopic": "Cooling curves",
+  "difficulty": "MEDIUM",
+  "qType": "STRUCTURED",
+  "maxMarks": 4,
+  "title": "Cooling curves: A liquid cools from 80°C to 20°C. Its temperature stays constant at 54",
+  "text": "A liquid cools from 80°C to 20°C. Its temperature stays constant at 54°C for several minutes. Explain this. [4]",
+  "answer": "see mark scheme",
+  "markScheme": "BP1 (1): the liquid is freezing/changing state\nBP2 (1): energy is released as particles form bonds\nBP3 (1): energy released balances energy lost to surroundings\nBP4 (1): temperature constant until fully solid",
+  "commandTerms": [
+   "Explain"
+  ],
+  "criterion": "A",
+  "calculator": false,
+  "criteria": {
+   "A": 4
+  }
+ },
+ {
+  "id": "PHY-061",
+  "subject": "Physics",
+  "topic": "Waves, light and sound",
+  "subtopic": "Lenses",
+  "difficulty": "MEDIUM",
+  "qType": "STRUCTURED",
+  "maxMarks": 4,
+  "title": "Lenses: An object is placed 30 cm from a converging lens of focal length 10 cm",
+  "text": "An object is placed 30 cm from a converging lens of focal length 10 cm. State two properties of the image and use ray tracing to describe how its position is found. [4]",
+  "answer": "real, inverted, diminished",
+  "markScheme": "BP1 (1): real\nBP2 (1): inverted and diminished\nBP3 (1): ray parallel to axis refracts through focal point\nBP4 (1): ray through the centre is undeviated; intersection gives the image",
+  "commandTerms": [
+   "State",
+   "Describe"
+  ],
+  "criterion": "A",
+  "calculator": false,
+  "criteria": {
+   "A": 4
+  }
+ },
+ {
+  "id": "PHY-062",
+  "subject": "Physics",
+  "topic": "Waves, light and sound",
+  "subtopic": "Total internal reflection",
+  "difficulty": "HARD",
+  "qType": "STRUCTURED",
+  "maxMarks": 5,
+  "title": "Total internal reflection: The critical angle of glass is 42°.",
+  "text": "The critical angle of glass is 42°.\n(a) State two conditions for total internal reflection. [2]\n(b) A ray inside the glass hits the glass–air boundary at 50°. State what happens. [1]\n(c) Give one use of total internal reflection. [2]",
+  "answer": "see mark scheme",
+  "markScheme": "(a) BP1 (1): ray travels from denser to less dense medium\nBP2 (1): angle of incidence greater than critical angle\n(b) BP1 (1): total internal reflection\n(c) BP1 (1): optical fibres\nBP2 (1): endoscopes/prisms/reflectors",
+  "commandTerms": [
+   "State",
+   "Give"
+  ],
+  "criterion": "A",
+  "calculator": false,
+  "criteria": {
+   "A": 5
+  }
+ },
+ {
+  "id": "PHY-063",
+  "subject": "Physics",
+  "topic": "Waves, light and sound",
+  "subtopic": "Diffraction",
+  "difficulty": "MEDIUM",
+  "qType": "STRUCTURED",
+  "maxMarks": 3,
+  "title": "Diffraction: Describe what happens to water waves passing through a gap when the ga",
+  "text": "Describe what happens to water waves passing through a gap when the gap is (a) much wider than the wavelength [1] (b) about the same size as the wavelength. [2]",
+  "answer": "see mark scheme",
+  "markScheme": "(a) BP1 (1): little diffraction - waves continue straight\n(b) BP1 (1): waves spread out in semicircles\nBP2 (1): maximum diffraction",
+  "commandTerms": [
+   "Describe"
+  ],
+  "criterion": "A",
+  "calculator": false,
+  "criteria": {
+   "A": 3
+  }
+ },
+ {
+  "id": "PHY-064",
+  "subject": "Physics",
+  "topic": "Waves, light and sound",
+  "subtopic": "Sound",
+  "difficulty": "MEDIUM",
+  "qType": "STRUCTURED",
+  "maxMarks": 4,
+  "title": "Sound: State how the pitch and loudness of a sound relate to the frequency an",
+  "text": "State how the pitch and loudness of a sound relate to the frequency and amplitude of the wave, and calculate the period of a 250 Hz note. [4]",
+  "answer": "0.004 s",
+  "markScheme": "BP1 (1): higher frequency = higher pitch\nBP2 (1): greater amplitude = louder\nBP3 (1): T = 1/f\nBP4 (1): 0.004 s",
+  "commandTerms": [
+   "State",
+   "Calculate"
+  ],
+  "criterion": "A",
+  "calculator": false,
+  "criteria": {
+   "A": 4
+  }
+ },
+ {
+  "id": "PHY-065",
+  "subject": "Physics",
+  "topic": "Waves, light and sound",
+  "subtopic": "Seismic waves",
+  "difficulty": "HARD",
+  "qType": "STRUCTURED",
+  "maxMarks": 3,
+  "title": "Seismic waves: P-waves travel through the Earth's core but S-waves do not. State what",
+  "text": "P-waves travel through the Earth's core but S-waves do not. State what this shows about the outer core. [3]",
+  "answer": "outer core is liquid",
+  "markScheme": "BP1 (1): S-waves cannot travel through liquids\nBP2 (1): so the outer core is liquid\nBP3 (1): P-waves refract / slow in the liquid",
+  "commandTerms": [
+   "State"
+  ],
+  "criterion": "A",
+  "calculator": false,
+  "criteria": {
+   "A": 3
+  }
+ },
+ {
+  "id": "PHY-066",
+  "subject": "Physics",
+  "topic": "Electricity and magnetism",
+  "subtopic": "Charge and current",
+  "difficulty": "EASY",
+  "qType": "STRUCTURED",
+  "maxMarks": 3,
+  "title": "Charge and current: A current of 0.50 A flows for 2 minutes. Calculate the charge that flo",
+  "text": "A current of 0.50 A flows for 2 minutes. Calculate the charge that flows. [3]",
+  "answer": "60 C",
+  "markScheme": "BP1 (1): Q = It\nBP2 (1): 0.50 × 120\nBP3 (1): 60 C",
+  "commandTerms": [
+   "Calculate"
+  ],
+  "criterion": "A",
+  "calculator": false,
+  "criteria": {
+   "A": 3
+  }
+ },
+ {
+  "id": "PHY-067",
+  "subject": "Physics",
+  "topic": "Electricity and magnetism",
+  "subtopic": "Static electricity",
+  "difficulty": "MEDIUM",
+  "qType": "STRUCTURED",
+  "maxMarks": 4,
+  "title": "Static electricity: A plastic rod is rubbed with a cloth and becomes negatively charged. E",
+  "text": "A plastic rod is rubbed with a cloth and becomes negatively charged. Explain how, and why it attracts small pieces of paper. [4]",
+  "answer": "see mark scheme",
+  "markScheme": "BP1 (1): electrons are transferred from the cloth to the rod\nBP2 (1): rod gains extra electrons\nBP3 (1): charges in the paper are induced - near side positive\nBP4 (1): opposite charges attract",
+  "commandTerms": [
+   "Explain"
+  ],
+  "criterion": "A",
+  "calculator": false,
+  "criteria": {
+   "A": 4
+  }
+ },
+ {
+  "id": "PHY-068",
+  "subject": "Physics",
+  "topic": "Electricity and magnetism",
+  "subtopic": "Transformers",
+  "difficulty": "HARD",
+  "qType": "STRUCTURED",
+  "maxMarks": 5,
+  "title": "Transformers: A step-down transformer has 1000 turns on the primary coil and 50 on t",
+  "text": "A step-down transformer has 1000 turns on the primary coil and 50 on the secondary. The primary voltage is 230 V.\n(a) Calculate the secondary voltage. [2]\n(b) Assuming 100% efficiency, the secondary current is 4.0 A. Calculate the primary current. [3]",
+  "answer": "(a) 11.5 V  (b) 0.20 A",
+  "markScheme": "(a) BP1 (1): Vs/Vp = Ns/Np\nBP2 (1): 230 × 50/1000 = 11.5 V\n(b) BP1 (1): Vp Ip = Vs Is\nBP2 (1): 230 × Ip = 11.5 × 4.0\nBP3 (1): 0.20 A",
+  "commandTerms": [
+   "Calculate"
+  ],
+  "criterion": "A",
+  "calculator": false,
+  "criteria": {
+   "A": 5
+  }
+ },
+ {
+  "id": "PHY-069",
+  "subject": "Physics",
+  "topic": "Electricity and magnetism",
+  "subtopic": "Motor effect",
+  "difficulty": "MEDIUM",
+  "qType": "SHORT",
+  "maxMarks": 3,
+  "title": "Motor effect: State three ways to increase the speed of a simple DC motor.",
+  "text": "State three ways to increase the speed of a simple DC motor. [3]",
+  "answer": "see mark scheme",
+  "markScheme": "BP1 (1): increase the current\nBP2 (1): stronger magnets\nBP3 (1): more turns on coil (any three, max 3)",
+  "commandTerms": [
+   "State"
+  ],
+  "criterion": "A",
+  "calculator": false,
+  "criteria": {
+   "A": 3
+  }
+ },
+ {
+  "id": "PHY-070",
+  "subject": "Physics",
+  "topic": "Electricity and magnetism",
+  "subtopic": "I-V characteristics",
+  "difficulty": "HARD",
+  "qType": "STRUCTURED",
+  "maxMarks": 4,
+  "title": "I-V characteristics: Sketch and explain the I–V graph of a filament lamp.",
+  "text": "Sketch and explain the I–V graph of a filament lamp. [4]",
+  "answer": "see mark scheme",
+  "markScheme": "BP1 (1): curve through the origin\nBP2 (1): gradient decreases as voltage increases\nBP3 (1): filament heats up\nBP4 (1): resistance increases with temperature",
+  "commandTerms": [
+   "Sketch",
+   "Explain"
+  ],
+  "criterion": "C",
+  "calculator": false,
+  "criteria": {
+   "C": 4
+  }
+ },
+ {
+  "id": "PHY-071",
+  "subject": "Physics",
+  "topic": "Electricity and magnetism",
+  "subtopic": "Electrical safety",
+  "difficulty": "EASY",
+  "qType": "SHORT",
+  "maxMarks": 3,
+  "title": "Electrical safety: State the colours of the live, neutral and earth wires and the purpose",
+  "text": "State the colours of the live, neutral and earth wires and the purpose of the earth wire. [3]",
+  "answer": "see mark scheme",
+  "markScheme": "BP1 (1): live - brown\nBP2 (1): neutral - blue, earth - green/yellow\nBP3 (1): earth wire carries fault current away",
+  "commandTerms": [
+   "State"
+  ],
+  "criterion": "A",
+  "calculator": false,
+  "criteria": {
+   "A": 3
+  }
+ },
+ {
+  "id": "PHY-072",
+  "subject": "Physics",
+  "topic": "Atomic physics and space",
+  "subtopic": "Nuclear equations",
+  "difficulty": "HARD",
+  "qType": "STRUCTURED",
+  "maxMarks": 4,
+  "title": "Nuclear equations: Complete the equation: ²³⁸₉₂U → ?₉₀Th + ⁴₂He. Then state what type of ",
+  "text": "Complete the equation: ²³⁸₉₂U → ?₉₀Th + ⁴₂He. Then state what type of decay it shows. [4]",
+  "answer": "²³⁴₉₀Th; alpha decay",
+  "markScheme": "BP1 (1): mass number of Th is 234\nBP2 (1): ²³⁴₉₀Th\nBP3 (1): alpha decay\nBP4 (1): alpha particle = ⁴₂He",
+  "commandTerms": [
+   "Complete",
+   "State"
+  ],
+  "criterion": "A",
+  "calculator": false,
+  "criteria": {
+   "A": 4
+  }
+ },
+ {
+  "id": "PHY-073",
+  "subject": "Physics",
+  "topic": "Atomic physics and space",
+  "subtopic": "Half-life experiment",
+  "difficulty": "HARD",
+  "qType": "STRUCTURED",
+  "maxMarks": 7,
+  "title": "Half-life experiment: Describe an experiment to find the half-life of a radioactive source w",
+  "text": "Describe an experiment to find the half-life of a radioactive source with a short half-life, including safety. [7]",
+  "answer": "see mark scheme",
+  "markScheme": "BP1 (1): measure background count first\nBP2 (1): record count rate at regular intervals\nBP3 (1): subtract background\nBP4 (1): plot count rate against time\nBP5 (1): time for count rate to halve; repeat for several halvings and average\nBP6 (1): handle with tongs/keep distance\nBP7 (1): store in lead container",
+  "commandTerms": [
+   "Describe"
+  ],
+  "criterion": "B",
+  "calculator": false,
+  "criteria": {
+   "B": 7
+  }
+ },
+ {
+  "id": "PHY-074",
+  "subject": "Physics",
+  "topic": "Atomic physics and space",
+  "subtopic": "Life cycle of stars",
+  "difficulty": "MEDIUM",
+  "qType": "STRUCTURED",
+  "maxMarks": 4,
+  "title": "Life cycle of stars: Describe the life cycle of a star much more massive than the Sun.",
+  "text": "Describe the life cycle of a star much more massive than the Sun. [4]",
+  "answer": "see mark scheme",
+  "markScheme": "BP1 (1): nebula collapses to a protostar\nBP2 (1): main sequence star\nBP3 (1): red supergiant\nBP4 (1): supernova, leaving neutron star or black hole",
+  "commandTerms": [
+   "Describe"
+  ],
+  "criterion": "A",
+  "calculator": false,
+  "criteria": {
+   "A": 4
+  }
+ },
+ {
+  "id": "PHY-075",
+  "subject": "Physics",
+  "topic": "Atomic physics and space",
+  "subtopic": "Orbits",
+  "difficulty": "MEDIUM",
+  "qType": "STRUCTURED",
+  "maxMarks": 3,
+  "title": "Orbits: Explain why satellites in geostationary orbit always appear above the ",
+  "text": "Explain why satellites in geostationary orbit always appear above the same point on Earth. [3]",
+  "answer": "see mark scheme",
+  "markScheme": "BP1 (1): orbit above equator\nBP2 (1): period equals 24 hours\nBP3 (1): moves in same direction as Earth's rotation",
+  "commandTerms": [
+   "Explain"
+  ],
+  "criterion": "A",
+  "calculator": false,
+  "criteria": {
+   "A": 3
+  }
+ },
+ {
+  "id": "PHY-076",
+  "subject": "Physics",
+  "topic": "Atomic physics and space",
+  "subtopic": "Background radiation",
+  "difficulty": "EASY",
+  "qType": "SHORT",
+  "maxMarks": 3,
+  "title": "Background radiation: State three sources of background radiation.",
+  "text": "State three sources of background radiation. [3]",
+  "answer": "see mark scheme",
+  "markScheme": "BP1 (1): radon gas/rocks\nBP2 (1): cosmic rays\nBP3 (1): food/medical/nuclear power (any three)",
+  "commandTerms": [
+   "State"
+  ],
+  "criterion": "A",
+  "calculator": false,
+  "criteria": {
+   "A": 3
+  }
+ },
+ {
+  "id": "PHY-077",
+  "subject": "Physics",
+  "topic": "Forces and motion",
+  "subtopic": "Acceleration",
+  "difficulty": "EASY",
+  "qType": "SHORT",
+  "maxMarks": 2,
+  "title": "Acceleration: A bicycle speeds up from 2 m/s to 8 m/s in 3 s. Calculate its accelera",
+  "text": "A bicycle speeds up from 2 m/s to 8 m/s in 3 s. Calculate its acceleration. [2]",
+  "answer": "2 m/s²",
+  "markScheme": "BP1 (1): (8 − 2)/3\nBP2 (1): 2 m/s²",
+  "commandTerms": [
+   "Calculate"
+  ],
+  "criterion": "A",
+  "calculator": false,
+  "criteria": {
+   "A": 2
+  }
+ },
+ {
+  "id": "PHY-078",
+  "subject": "Physics",
+  "topic": "Forces and motion",
+  "subtopic": "Free fall",
+  "difficulty": "MEDIUM",
+  "qType": "STRUCTURED",
+  "maxMarks": 4,
+  "title": "Free fall: A stone is dropped from rest from a bridge and takes 2.5 s to hit the ",
+  "text": "A stone is dropped from rest from a bridge and takes 2.5 s to hit the water (g = 10 m/s²).\n(a) Calculate its speed on impact. [2]\n(b) Calculate the height of the bridge. [2]",
+  "answer": "(a) 25 m/s  (b) 31.25 m",
+  "markScheme": "(a) BP1 (1): v = gt = 10 × 2.5\nBP2 (1): 25 m/s\n(b) BP1 (1): s = ½ × 10 × 2.5²\nBP2 (1): 31.25 m",
+  "commandTerms": [
+   "Calculate"
+  ],
+  "criterion": "A",
+  "calculator": false,
+  "criteria": {
+   "A": 4
+  }
+ },
+ {
+  "id": "PHY-079",
+  "subject": "Physics",
+  "topic": "Forces and motion",
+  "subtopic": "Projectiles",
+  "difficulty": "HARD",
+  "qType": "STRUCTURED",
+  "maxMarks": 5,
+  "title": "Projectiles: A ball is thrown horizontally at 12 m/s from a cliff 20 m high (g = 10",
+  "text": "A ball is thrown horizontally at 12 m/s from a cliff 20 m high (g = 10 m/s²).\n(a) Calculate the time to reach the ground. [2]\n(b) Calculate the horizontal distance travelled. [2]\n(c) State the horizontal acceleration. [1]",
+  "answer": "(a) 2 s (b) 24 m (c) 0",
+  "markScheme": "(a) BP1 (1): 20 = ½ × 10 × t²\nBP2 (1): t = 2 s\n(b) BP1 (1): 12 × 2\nBP2 (1): 24 m\n(c) BP1 (1): 0 m/s² (ignoring air resistance)",
+  "commandTerms": [
+   "Calculate",
+   "State"
+  ],
+  "criterion": "A",
+  "calculator": false,
+  "criteria": {
+   "A": 5
+  }
+ },
+ {
+  "id": "PHY-080",
+  "subject": "Physics",
+  "topic": "Forces and motion",
+  "subtopic": "Friction",
+  "difficulty": "MEDIUM",
+  "qType": "STRUCTURED",
+  "maxMarks": 3,
+  "title": "Friction: A 40 kg box is pushed across a floor at constant speed with a force of",
+  "text": "A 40 kg box is pushed across a floor at constant speed with a force of 120 N. State the frictional force and calculate the work done pushing it 5.0 m. [3]",
+  "answer": "120 N; 600 J",
+  "markScheme": "BP1 (1): friction = 120 N (balanced)\nBP2 (1): W = F × d = 120 × 5.0\nBP3 (1): 600 J",
+  "commandTerms": [
+   "State",
+   "Calculate"
+  ],
+  "criterion": "A",
+  "calculator": false,
+  "criteria": {
+   "A": 3
+  }
+ },
+ {
+  "id": "PHY-081",
+  "subject": "Physics",
+  "topic": "Forces and motion",
+  "subtopic": "Weight and mass",
+  "difficulty": "EASY",
+  "qType": "STRUCTURED",
+  "maxMarks": 3,
+  "title": "Weight and mass: State the difference between mass and weight and calculate the weight ",
+  "text": "State the difference between mass and weight and calculate the weight of a 55 kg student on the Moon (g = 1.6 N/kg). [3]",
+  "answer": "88 N",
+  "markScheme": "BP1 (1): mass is amount of matter (kg), constant\nBP2 (1): weight is force due to gravity (N), varies\nBP3 (1): 55 × 1.6 = 88 N",
+  "commandTerms": [
+   "State",
+   "Calculate"
+  ],
+  "criterion": "A",
+  "calculator": false,
+  "criteria": {
+   "A": 3
+  }
+ },
+ {
+  "id": "PHY-082",
+  "subject": "Physics",
+  "topic": "Forces and motion",
+  "subtopic": "Newton's third law",
+  "difficulty": "MEDIUM",
+  "qType": "STRUCTURED",
+  "maxMarks": 3,
+  "title": "Newton's third law: A rocket accelerates upwards. Use Newton's third law to explain how.",
+  "text": "A rocket accelerates upwards. Use Newton's third law to explain how. [3]",
+  "answer": "see mark scheme",
+  "markScheme": "BP1 (1): rocket pushes hot gases downward\nBP2 (1): gases push rocket up with an equal and opposite force\nBP3 (1): force acts on a different object",
+  "commandTerms": [
+   "Explain"
+  ],
+  "criterion": "A",
+  "calculator": false,
+  "criteria": {
+   "A": 3
+  }
+ },
+ {
+  "id": "PHY-083",
+  "subject": "Physics",
+  "topic": "Forces and motion",
+  "subtopic": "Momentum",
+  "difficulty": "HARD",
+  "qType": "STRUCTURED",
+  "maxMarks": 4,
+  "title": "Momentum: A 0.15 kg ball hits a wall at 20 m/s and rebounds at 15 m/s. The conta",
+  "text": "A 0.15 kg ball hits a wall at 20 m/s and rebounds at 15 m/s. The contact lasts 0.02 s. Calculate the average force. [4]",
+  "answer": "262.5 N",
+  "markScheme": "BP1 (1): change in momentum = 0.15 × (20 + 15)\nBP2 (1): = 5.25 kg m/s\nBP3 (1): F = Δp/t = 5.25/0.02\nBP4 (1): 262.5 N",
+  "commandTerms": [
+   "Calculate"
+  ],
+  "criterion": "A",
+  "calculator": false,
+  "criteria": {
+   "A": 4
+  }
+ },
+ {
+  "id": "PHY-084",
+  "subject": "Physics",
+  "topic": "Energy and work",
+  "subtopic": "Work and energy",
+  "difficulty": "MEDIUM",
+  "qType": "STRUCTURED",
+  "maxMarks": 4,
+  "title": "Work and energy: A 1200 kg car brakes from 20 m/s to rest in 40 m. Calculate the brakin",
+  "text": "A 1200 kg car brakes from 20 m/s to rest in 40 m. Calculate the braking force. [4]",
+  "answer": "6000 N",
+  "markScheme": "BP1 (1): KE = ½ × 1200 × 20² = 240 000 J\nBP2 (1): work done = F × d\nBP3 (1): F = 240 000/40\nBP4 (1): 6000 N",
+  "commandTerms": [
+   "Calculate"
+  ],
+  "criterion": "A",
+  "calculator": false,
+  "criteria": {
+   "A": 4
+  }
+ },
+ {
+  "id": "PHY-085",
+  "subject": "Physics",
+  "topic": "Energy and work",
+  "subtopic": "Efficiency",
+  "difficulty": "MEDIUM",
+  "qType": "STRUCTURED",
+  "maxMarks": 4,
+  "title": "Efficiency: A crane lifts a 500 kg load 12 m using an electric motor that takes 90",
+  "text": "A crane lifts a 500 kg load 12 m using an electric motor that takes 90 kJ. Calculate the efficiency (g = 10 N/kg). [4]",
+  "answer": "66.7%",
+  "markScheme": "BP1 (1): useful work = 500 × 10 × 12 = 60 000 J\nBP2 (1): 60/90\nBP3 (1): 66.7%\nBP4 (1): units/percentage form",
+  "commandTerms": [
+   "Calculate"
+  ],
+  "criterion": "A",
+  "calculator": false,
+  "criteria": {
+   "A": 4
+  }
+ },
+ {
+  "id": "PHY-086",
+  "subject": "Physics",
+  "topic": "Energy and work",
+  "subtopic": "Energy resources",
+  "difficulty": "HARD",
+  "qType": "STRUCTURED",
+  "maxMarks": 5,
+  "title": "Energy resources: Compare wind and nuclear power as sources of electricity for a country",
+  "text": "Compare wind and nuclear power as sources of electricity for a country. [5]",
+  "answer": "balanced",
+  "markScheme": "BP1 (1): wind is renewable, no fuel cost\nBP2 (1): wind is variable/needs backup\nBP3 (1): nuclear gives constant large output\nBP4 (1): nuclear produces radioactive waste\nBP5 (1): reasoned comparison",
+  "commandTerms": [
+   "Compare"
+  ],
+  "criterion": "A",
+  "calculator": false,
+  "criteria": {
+   "A": 5
+  }
+ },
+ {
+  "id": "PHY-087",
+  "subject": "Physics",
+  "topic": "Thermal physics",
+  "subtopic": "Heat transfer",
+  "difficulty": "EASY",
+  "qType": "SHORT",
+  "maxMarks": 3,
+  "title": "Heat transfer: State which method of heat transfer (conduction, convection or radiati",
+  "text": "State which method of heat transfer (conduction, convection or radiation) is mainly responsible for (a) heat from the Sun reaching Earth [1] (b) warming a pan handle [1] (c) a radiator warming a room. [1]",
+  "answer": "radiation; conduction; convection",
+  "markScheme": "(a) BP1 (1): radiation\n(b) BP1 (1): conduction\n(c) BP1 (1): convection",
+  "commandTerms": [
+   "State"
+  ],
+  "criterion": "A",
+  "calculator": false,
+  "criteria": {
+   "A": 3
+  }
+ },
+ {
+  "id": "PHY-088",
+  "subject": "Physics",
+  "topic": "Thermal physics",
+  "subtopic": "Specific heat capacity",
+  "difficulty": "MEDIUM",
+  "qType": "STRUCTURED",
+  "maxMarks": 4,
+  "title": "Specific heat capacity: A 1.5 kW kettle heats 1.0 kg of water from 20°C to 100°C (c = 4200 J/k",
+  "text": "A 1.5 kW kettle heats 1.0 kg of water from 20°C to 100°C (c = 4200 J/kg°C). Calculate the minimum time it takes. [4]",
+  "answer": "224 s",
+  "markScheme": "BP1 (1): Q = 1.0 × 4200 × 80 = 336 000 J\nBP2 (1): t = E/P = 336 000/1500\nBP3 (1): 224 s\nBP4 (1): note that real time is longer due to heat loss",
+  "commandTerms": [
+   "Calculate"
+  ],
+  "criterion": "A",
+  "calculator": false,
+  "criteria": {
+   "A": 4
+  }
+ },
+ {
+  "id": "PHY-089",
+  "subject": "Physics",
+  "topic": "Thermal physics",
+  "subtopic": "Kinetic theory",
+  "difficulty": "MEDIUM",
+  "qType": "STRUCTURED",
+  "maxMarks": 4,
+  "title": "Kinetic theory: Explain, using kinetic theory, why the pressure of a gas in a sealed c",
+  "text": "Explain, using kinetic theory, why the pressure of a gas in a sealed container increases when it is heated. [4]",
+  "answer": "see mark scheme",
+  "markScheme": "BP1 (1): particles gain kinetic energy\nBP2 (1): move faster\nBP3 (1): collide with walls more often and harder\nBP4 (1): greater force per unit area",
+  "commandTerms": [
+   "Explain"
+  ],
+  "criterion": "A",
+  "calculator": false,
+  "criteria": {
+   "A": 4
+  }
+ },
+ {
+  "id": "PHY-090",
+  "subject": "Physics",
+  "topic": "Waves, light and sound",
+  "subtopic": "Wave properties",
+  "difficulty": "MEDIUM",
+  "qType": "STRUCTURED",
+  "maxMarks": 4,
+  "title": "Wave properties: A water wave has 12 crests passing a point in 6.0 s, with a wavelength",
+  "text": "A water wave has 12 crests passing a point in 6.0 s, with a wavelength of 0.50 m. Calculate its frequency and speed. [4]",
+  "answer": "2.0 Hz; 1.0 m/s",
+  "markScheme": "BP1 (1): f = 12/6.0 = 2.0 Hz\nBP2 (1): v = fλ\nBP3 (1): 2.0 × 0.50\nBP4 (1): 1.0 m/s",
+  "commandTerms": [
+   "Calculate"
+  ],
+  "criterion": "A",
+  "calculator": false,
+  "criteria": {
+   "A": 4
+  }
+ },
+ {
+  "id": "PHY-091",
+  "subject": "Physics",
+  "topic": "Waves, light and sound",
+  "subtopic": "Reflection",
+  "difficulty": "EASY",
+  "qType": "SHORT",
+  "maxMarks": 3,
+  "title": "Reflection: State the law of reflection and describe the image formed in a plane m",
+  "text": "State the law of reflection and describe the image formed in a plane mirror. [3]",
+  "answer": "see mark scheme",
+  "markScheme": "BP1 (1): angle of incidence = angle of reflection\nBP2 (1): image is virtual and upright\nBP3 (1): same size, same distance behind the mirror",
+  "commandTerms": [
+   "State",
+   "Describe"
+  ],
+  "criterion": "A",
+  "calculator": false,
+  "criteria": {
+   "A": 3
+  }
+ },
+ {
+  "id": "PHY-092",
+  "subject": "Physics",
+  "topic": "Waves, light and sound",
+  "subtopic": "Ultrasound",
+  "difficulty": "HARD",
+  "qType": "STRUCTURED",
+  "maxMarks": 4,
+  "title": "Ultrasound: An ultrasound pulse takes 0.12 ms to return from a flaw in a steel blo",
+  "text": "An ultrasound pulse takes 0.12 ms to return from a flaw in a steel block (speed of sound 5000 m/s). Calculate the depth of the flaw. [4]",
+  "answer": "0.30 m",
+  "markScheme": "BP1 (1): total distance = 5000 × 0.00012 = 0.60 m\nBP2 (1): halve\nBP3 (1): 0.30 m\nBP4 (1): 0.12 ms converted to seconds",
+  "commandTerms": [
+   "Calculate"
+  ],
+  "criterion": "A",
+  "calculator": false,
+  "criteria": {
+   "A": 4
+  }
+ },
+ {
+  "id": "PHY-093",
+  "subject": "Physics",
+  "topic": "Electricity and magnetism",
+  "subtopic": "Resistance",
+  "difficulty": "MEDIUM",
+  "qType": "STRUCTURED",
+  "maxMarks": 4,
+  "title": "Resistance: A 12 V battery is connected to a 4 Ω and a 8 Ω resistor in series. Cal",
+  "text": "A 12 V battery is connected to a 4 Ω and a 8 Ω resistor in series. Calculate the current and the voltage across the 4 Ω resistor. [4]",
+  "answer": "1.0 A; 4 V",
+  "markScheme": "BP1 (1): R = 12 Ω\nBP2 (1): I = 12/12 = 1.0 A\nBP3 (1): V = IR = 1.0 × 4\nBP4 (1): 4 V",
+  "commandTerms": [
+   "Calculate"
+  ],
+  "criterion": "A",
+  "calculator": false,
+  "criteria": {
+   "A": 4
+  }
+ },
+ {
+  "id": "PHY-094",
+  "subject": "Physics",
+  "topic": "Electricity and magnetism",
+  "subtopic": "Power and energy",
+  "difficulty": "MEDIUM",
+  "qType": "STRUCTURED",
+  "maxMarks": 4,
+  "title": "Power and energy: A 60 W bulb is on for 5 hours. Calculate the energy used in (a) kWh (b",
+  "text": "A 60 W bulb is on for 5 hours. Calculate the energy used in (a) kWh [1] (b) joules. [3]",
+  "answer": "(a) 0.30 kWh  (b) 1.08 × 10⁶ J",
+  "markScheme": "(a) BP1 (1): 0.060 × 5 = 0.30 kWh\n(b) BP1 (1): 60 × 18 000\nBP2 (1): 1.08 × 10⁶ J\nBP3 (1): 5 h = 18 000 s",
+  "commandTerms": [
+   "Calculate"
+  ],
+  "criterion": "A",
+  "calculator": false,
+  "criteria": {
+   "A": 4
+  }
+ },
+ {
+  "id": "PHY-095",
+  "subject": "Physics",
+  "topic": "Electricity and magnetism",
+  "subtopic": "Magnetic fields",
+  "difficulty": "EASY",
+  "qType": "SHORT",
+  "maxMarks": 3,
+  "title": "Magnetic fields: Describe the shape and direction of the magnetic field around a bar ma",
+  "text": "Describe the shape and direction of the magnetic field around a bar magnet. [3]",
+  "answer": "see mark scheme",
+  "markScheme": "BP1 (1): lines from N pole to S pole\nBP2 (1): lines closest at the poles (strongest)\nBP3 (1): never cross",
+  "commandTerms": [
+   "Describe"
+  ],
+  "criterion": "A",
+  "calculator": false,
+  "criteria": {
+   "A": 3
+  }
+ },
+ {
+  "id": "PHY-096",
+  "subject": "Physics",
+  "topic": "Electricity and magnetism",
+  "subtopic": "Generators",
+  "difficulty": "HARD",
+  "qType": "STRUCTURED",
+  "maxMarks": 4,
+  "title": "Generators: Explain how an AC generator produces a voltage and how to increase it.",
+  "text": "Explain how an AC generator produces a voltage and how to increase it. [4]",
+  "answer": "see mark scheme",
+  "markScheme": "BP1 (1): coil rotates in a magnetic field\nBP2 (1): cuts field lines inducing a voltage\nBP3 (1): increase with faster rotation / stronger magnet\nBP4 (1): more turns on the coil",
+  "commandTerms": [
+   "Explain"
+  ],
+  "criterion": "A",
+  "calculator": false,
+  "criteria": {
+   "A": 4
+  }
+ },
+ {
+  "id": "PHY-097",
+  "subject": "Physics",
+  "topic": "Atomic physics and space",
+  "subtopic": "Half-life",
+  "difficulty": "HARD",
+  "qType": "STRUCTURED",
+  "maxMarks": 5,
+  "title": "Half-life: A radioactive isotope has a half-life of 8 days. A sample initially co",
+  "text": "A radioactive isotope has a half-life of 8 days. A sample initially contains 6.4 × 10¹² atoms.\n(a) Calculate the number remaining after 32 days. [2]\n(b) Calculate after how many days 8.0 × 10¹¹ remain. [3]",
+  "answer": "(a) 4.0 × 10¹¹ (b) 24 days",
+  "markScheme": "(a) BP1 (1): 4 half-lives\nBP2 (1): 6.4×10¹²/16 = 4.0 × 10¹¹\n(b) BP1 (1): 6.4×10¹² / 8.0×10¹¹ = 8\nBP2 (1): 3 half-lives\nBP3 (1): 24 days",
+  "commandTerms": [
+   "Calculate"
+  ],
+  "criterion": "A",
+  "calculator": false,
+  "criteria": {
+   "A": 5
+  }
+ },
+ {
+  "id": "PHY-098",
+  "subject": "Physics",
+  "topic": "Atomic physics and space",
+  "subtopic": "Uses of radiation",
+  "difficulty": "MEDIUM",
+  "qType": "STRUCTURED",
+  "maxMarks": 4,
+  "title": "Uses of radiation: Explain why a gamma source with a short half-life is used as a medical",
+  "text": "Explain why a gamma source with a short half-life is used as a medical tracer and an alpha source is not. [4]",
+  "answer": "see mark scheme",
+  "markScheme": "BP1 (1): gamma penetrates the body to be detected outside\nBP2 (1): alpha is absorbed in the body/stopped by skin\nBP3 (1): short half-life means it decays quickly\nBP4 (1): reduces patient dose",
+  "commandTerms": [
+   "Explain"
+  ],
+  "criterion": "A",
+  "calculator": false,
+  "criteria": {
+   "A": 4
+  }
+ },
+ {
+  "id": "PHY-099",
+  "subject": "Physics",
+  "topic": "Atomic physics and space",
+  "subtopic": "The Sun and stars",
+  "difficulty": "EASY",
+  "qType": "SHORT",
+  "maxMarks": 3,
+  "title": "The Sun and stars: State the process by which the Sun releases energy and the two element",
+  "text": "State the process by which the Sun releases energy and the two elements involved. [3]",
+  "answer": "nuclear fusion",
+  "markScheme": "BP1 (1): nuclear fusion\nBP2 (1): hydrogen\nBP3 (1): fuses to form helium",
+  "commandTerms": [
+   "State"
+  ],
+  "criterion": "A",
+  "calculator": false,
+  "criteria": {
+   "A": 3
+  }
+ },
+ {
+  "id": "PHY-100",
+  "subject": "Physics",
+  "topic": "Forces and motion",
+  "subtopic": "Speed and velocity",
+  "difficulty": "EASY",
+  "qType": "MCQ",
+  "maxMarks": 1,
+  "title": "Speed and velocity: Which is a vector quantity?",
+  "text": "Which is a vector quantity?",
+  "options": [
+   "A. speed",
+   "B. distance",
+   "C. velocity",
+   "D. time"
+  ],
+  "answer": "C",
+  "markScheme": "BP1 (1): C",
+  "explanation": "Velocity has direction.",
+  "commandTerms": [
+   "Select"
+  ],
+  "criterion": "A",
+  "calculator": false,
+  "criteria": {
+   "A": 1
+  }
+ },
+ {
+  "id": "PHY-101",
+  "subject": "Physics",
+  "topic": "Electricity and magnetism",
+  "subtopic": "Circuits",
+  "difficulty": "MEDIUM",
+  "qType": "MCQ",
+  "maxMarks": 1,
+  "title": "Circuits: What happens to the total resistance when a resistor is added in paral",
+  "text": "What happens to the total resistance when a resistor is added in parallel?",
+  "options": [
+   "A. increases",
+   "B. decreases",
+   "C. stays the same",
+   "D. doubles"
+  ],
+  "answer": "B",
+  "markScheme": "BP1 (1): B",
+  "explanation": "More paths decrease resistance.",
+  "commandTerms": [
+   "Select"
+  ],
+  "criterion": "A",
+  "calculator": false,
+  "criteria": {
+   "A": 1
+  }
+ },
+ {
+  "id": "PHY-102",
+  "subject": "Physics",
+  "topic": "Waves, light and sound",
+  "subtopic": "Waves",
+  "difficulty": "MEDIUM",
+  "qType": "MCQ",
+  "maxMarks": 1,
+  "title": "Waves: Which type of wave is sound?",
+  "text": "Which type of wave is sound?",
+  "options": [
+   "A. transverse",
+   "B. longitudinal",
+   "C. electromagnetic",
+   "D. standing"
+  ],
+  "answer": "B",
+  "markScheme": "BP1 (1): B",
+  "explanation": "Sound is a longitudinal wave.",
+  "commandTerms": [
+   "Select"
+  ],
+  "criterion": "A",
+  "calculator": false,
+  "criteria": {
+   "A": 1
+  }
+ },
+ {
+  "id": "PHY-103",
+  "subject": "Physics",
+  "topic": "Forces and motion",
+  "subtopic": "Hooke's law data",
+  "difficulty": "MEDIUM",
+  "qType": "STRUCTURED",
+  "maxMarks": 11,
+  "title": "Analysing spring extension data",
+  "text": "A student hangs different loads from a spring and measures its length. The original length is 10.0 cm.\n\n(a) Calculate the extension for each load and complete the table. [2]\n\n| Load (N) | Length (cm) | Extension (cm) |\n|---|---|---|\n| 0 | 10.0 |  |\n| 2 | 12.1 |  |\n| 4 | 14.0 |  |\n| 6 | 16.1 |  |\n| 8 | 18.0 |  |\n| 10 | 22.5 |  |\n(b) State the trend shown by the results for loads up to 8 N and calculate the gradient (extension ÷ load) from the data. [2]\n(c) Identify the result that does not follow the trend and suggest a reason for it, using the data. [2]\n(d) Write a conclusion that is supported by the results. [2]\n(e) Evaluate the method and suggest two improvements to improve reliability. [3]",
+  "answer": "see mark scheme",
+  "markScheme": "(a) BP1 (1): extensions 0, 2.1, 4.0, 6.1, 8.0, 12.5\n(a) BP2 (1): all six values correct\n(b) BP1 (1): extension increases in proportion to load\n(b) BP2 (1): gradient = 8.0/8 ≈ 1.0 cm/N\n(c) BP1 (1): 10 N result (extension 12.5 cm, expected about 10 cm)\n(c) BP2 (1): spring went past its limit of proportionality\n(d) BP1 (1): extension is directly proportional to load up to the limit of proportionality (Hooke's law)\n(d) BP2 (1): refers to data (e.g. 2 N → 2.1 cm, 8 N → 8.0 cm)\n(e) BP1 (1): reading a ruler by eye has uncertainty\n(e) BP2 (1): repeat each load and calculate a mean\n(e) BP3 (1): use a pointer/fixed scale at eye level; more loads between 8 and 10 N",
+  "commandTerms": [
+   "Analyse",
+   "Evaluate",
+   "Calculate"
+  ],
+  "criterion": "C",
+  "calculator": false,
+  "tags": [
+   "data-analysis",
+   "criterion-C"
+  ],
+  "criteria": {
+   "C": 11
+  }
+ },
+ {
+  "id": "PHY-104",
+  "subject": "Physics",
+  "topic": "Thermal physics",
+  "subtopic": "Cooling data",
+  "difficulty": "MEDIUM",
+  "qType": "STRUCTURED",
+  "maxMarks": 8,
+  "title": "Analysing a cooling curve",
+  "text": "A beaker of hot water cools in a room at 20°C. The temperature is recorded every 2 minutes.\n\n(a) Use the data to complete the table of temperature fall in each 2-minute interval. [2]\n\n| Time (min) | Temperature (°C) | Fall (°C) |\n|---|---|---|\n| 0 | 90 |  |\n| 2 | 78 | 12 |\n| 4 | 69 | 9 |\n| 6 | 62 | 7 |\n| 8 | 56 | 6 |\n| 10 | 52 | 4 |\n| 12 | 48 | 4 |\n(b) Describe the trend in the results and explain it using heat transfer. [2]\n(c) Calculate the average cooling rate over the whole 12 minutes. [2]\n(d) Evaluate the reliability of the experiment and suggest one improvement. [2]",
+  "answer": "see mark scheme",
+  "markScheme": "(a) BP1 (1): falls 12, 9, 7, 6, 4, 4\n(a) BP2 (1): all correct\n(b) BP1 (1): temperature falls but more slowly each interval\n(b) BP2 (1): rate of loss depends on the temperature difference with the surroundings\n(c) BP1 (1): (90 − 48)/12\n(c) BP2 (1): 3.5 °C/min\n(d) BP1 (1): only one run, so cannot check repeatability\n(d) BP2 (1): repeat and average; insulate/lid; use a data logger",
+  "commandTerms": [
+   "Analyse",
+   "Evaluate",
+   "Calculate"
+  ],
+  "criterion": "C",
+  "calculator": false,
+  "tags": [
+   "data-analysis",
+   "criterion-C"
+  ],
+  "criteria": {
+   "C": 8
+  }
+ },
+ {
+  "id": "PHY-105",
+  "subject": "Physics",
+  "topic": "Electricity and magnetism",
+  "subtopic": "Ohm's law data",
+  "difficulty": "MEDIUM",
+  "qType": "STRUCTURED",
+  "maxMarks": 8,
+  "title": "Analysing a resistor investigation",
+  "text": "A student investigates how current through a resistor changes with voltage.\n\n(a) Calculate the resistance (V ÷ I) for each reading in the table. [2]\n\n| V (V) | I (A) | R (Ω) |\n|---|---|---|\n| 0.5 | 0.1 |  |\n| 1.0 | 0.21 |  |\n| 1.5 | 0.29 |  |\n| 2.0 | 0.41 |  |\n| 2.5 | 0.5 |  |\n| 3.0 | 0.61 |  |\n(b) Calculate the mean resistance and state a conclusion about the relationship between V and I. [2]\n(c) Identify the reading that is the least reliable and justify your choice using the data. [2]\n(d) Suggest two ways to improve the accuracy of the investigation. [2]",
+  "answer": "see mark scheme",
+  "markScheme": "(a) BP1 (2): R values: 5.0, 4.8, 5.2, 4.9, 5.0, 4.9\n(b) BP1 (1): mean ≈ 5.0 Ω\n(b) BP2 (1): V is directly proportional to I (ohmic); R is constant\n(c) BP1 (1): e.g. 1.5 V (R = 5.2 Ω) differs most from the mean\n(c) BP2 (1): justification with numbers\n(d) BP1 (1): repeat readings and average\n(d) BP2 (1): use a variable resistor for more evenly spaced values / check the meters for zero error",
+  "commandTerms": [
+   "Analyse",
+   "Evaluate",
+   "Calculate"
+  ],
+  "criterion": "C",
+  "calculator": false,
+  "tags": [
+   "data-analysis",
+   "criterion-C"
+  ],
+  "criteria": {
+   "C": 8
+  }
+ },
+ {
+  "id": "PHY-106",
+  "subject": "Physics",
+  "topic": "Waves, light and sound",
+  "subtopic": "Pendulum data",
+  "difficulty": "HARD",
+  "qType": "STRUCTURED",
+  "maxMarks": 9,
+  "title": "Analysing a pendulum investigation",
+  "text": "A pendulum's time for one swing (period T) is measured for different lengths L.\n\n(a) Calculate T² for each length and complete the table. [2]\n\n| L (m) | T (s) | T² (s²) |\n|---|---|---|\n| 0.2 | 0.9 |  |\n| 0.4 | 1.27 |  |\n| 0.6 | 1.55 |  |\n| 0.8 | 1.79 |  |\n| 1.0 | 2.0 |  |\n(b) Plot a graph of T² against L (describe it) and state what the shape of the graph shows. [2]\n(c) Calculate the gradient of the line using the first and last data points. [2]\n(d) Write a conclusion and evaluate one source of error in the method. [3]",
+  "answer": "see mark scheme",
+  "markScheme": "(a) BP1 (2): T²: 0.81, 1.61, 2.40, 3.20, 4.00\n(b) BP1 (1): points lie close to a straight line through the origin\n(b) BP2 (1): T² is directly proportional to L\n(c) BP1 (1): (4.00 − 0.81) / (1.00 − 0.20)\n(c) BP2 (1): ≈ 4.0 s²/m\n(d) BP1 (1): T² ∝ L (so T ∝ √L)\n(d) BP2 (1): timing one swing by hand has large reaction-time error\n(d) BP3 (1): improve: time 20 swings and divide",
+  "commandTerms": [
+   "Analyse",
+   "Evaluate",
+   "Calculate"
+  ],
+  "criterion": "C",
+  "calculator": false,
+  "tags": [
+   "data-analysis",
+   "criterion-C"
+  ],
+  "criteria": {
+   "C": 9
+  }
+ },
+ {
+  "id": "PHY-107",
+  "subject": "Physics",
+  "topic": "Forces and motion",
+  "subtopic": "Speed",
+  "difficulty": "EASY",
+  "qType": "SHORT",
+  "maxMarks": 2,
+  "title": "Speed: A cyclist travels 208 m in 30 s. Calculate her average speed in m/s, t",
+  "text": "A cyclist travels 208 m in 30 s. Calculate her average speed in m/s, to 3 s.f. [2]",
+  "answer": "6.93 m/s",
+  "markScheme": "BP1 (1): speed = distance ÷ time = 208 ÷ 30\nBP2 (1): 6.93 m/s",
+  "commandTerms": [
+   "Calculate"
+  ],
+  "calculator": true,
+  "criteria": {
+   "A": 2
+  },
+  "criterion": "A"
+ },
+ {
+  "id": "PHY-108",
+  "subject": "Physics",
+  "topic": "Forces and motion",
+  "subtopic": "Newton's second law",
+  "difficulty": "EASY",
+  "qType": "SHORT",
+  "maxMarks": 2,
+  "title": "Newton's second law: A force acts on a 90 kg trolley and gives it an acceleration of 7 m/s²",
+  "text": "A force acts on a 90 kg trolley and gives it an acceleration of 7 m/s². Calculate the resultant force. [2]",
+  "answer": "630 N",
+  "markScheme": "BP1 (1): F = ma = 90 × 7\nBP2 (1): 630 N",
+  "commandTerms": [
+   "Calculate"
+  ],
+  "calculator": false,
+  "criteria": {
+   "A": 2
+  },
+  "criterion": "A"
+ },
+ {
+  "id": "PHY-109",
+  "subject": "Physics",
+  "topic": "Forces and motion",
+  "subtopic": "Acceleration",
+  "difficulty": "EASY",
+  "qType": "STRUCTURED",
+  "maxMarks": 3,
+  "title": "Acceleration: A car starts at 10 m/s and accelerates uniformly at 3 m/s² for 9 s.",
+  "text": "A car starts at 10 m/s and accelerates uniformly at 3 m/s² for 9 s.\n(a) Calculate its final speed. [2]\n(b) Calculate the distance it travels in this time. [1]",
+  "answer": "(a) 37 m/s (b) 211.5 m",
+  "markScheme": "(a) BP1 (1): v = u + at = 10 + 3×9\nBP2 (1): 37 m/s\n(b) BP1 (1): s = ut + ½at² = 211.5 m",
+  "commandTerms": [
+   "Calculate"
+  ],
+  "calculator": false,
+  "criteria": {
+   "A": 3
+  },
+  "criterion": "A"
+ },
+ {
+  "id": "PHY-110",
+  "subject": "Physics",
+  "topic": "Energy and work",
+  "subtopic": "Kinetic energy",
+  "difficulty": "EASY",
+  "qType": "SHORT",
+  "maxMarks": 3,
+  "title": "Kinetic energy: A 29 kg object moves at 17 m/s. Calculate its kinetic energy.",
+  "text": "A 29 kg object moves at 17 m/s. Calculate its kinetic energy. [3]",
+  "answer": "4190.5 J",
+  "markScheme": "BP1 (1): KE = ½mv²\nBP2 (1): ½ × 29 × 17²\nBP3 (1): 4190.5 J",
+  "commandTerms": [
+   "Calculate"
+  ],
+  "calculator": false,
+  "criteria": {
+   "A": 3
+  },
+  "criterion": "A"
+ },
+ {
+  "id": "PHY-111",
+  "subject": "Physics",
+  "topic": "Energy and work",
+  "subtopic": "Gravitational potential energy",
+  "difficulty": "EASY",
+  "qType": "SHORT",
+  "maxMarks": 3,
+  "title": "Gravitational potential energy: Calculate the gain in gravitational potential energy when a 29 kg mass",
+  "text": "Calculate the gain in gravitational potential energy when a 29 kg mass is lifted 53 m. (g = 10 N/kg) [3]",
+  "answer": "15370 J",
+  "markScheme": "BP1 (1): GPE = mgh\nBP2 (1): 29 × 10 × 53\nBP3 (1): 15370 J",
+  "commandTerms": [
+   "Calculate"
+  ],
+  "calculator": false,
+  "criteria": {
+   "A": 3
+  },
+  "criterion": "A"
+ },
+ {
+  "id": "PHY-112",
+  "subject": "Physics",
+  "topic": "Energy and work",
+  "subtopic": "Power",
+  "difficulty": "EASY",
+  "qType": "SHORT",
+  "maxMarks": 2,
+  "title": "Power: A motor transfers 6700 J of energy in 13 s. Calculate its power.",
+  "text": "A motor transfers 6700 J of energy in 13 s. Calculate its power. [2]",
+  "answer": "515 W",
+  "markScheme": "BP1 (1): P = E ÷ t\nBP2 (1): 515 W",
+  "commandTerms": [
+   "Calculate"
+  ],
+  "calculator": true,
+  "criteria": {
+   "A": 2
+  },
+  "criterion": "A"
+ },
+ {
+  "id": "PHY-113",
+  "subject": "Physics",
+  "topic": "Electricity and magnetism",
+  "subtopic": "Ohm's law",
+  "difficulty": "EASY",
+  "qType": "STRUCTURED",
+  "maxMarks": 3,
+  "title": "Ohm's law: A 19 V supply is connected across a 35 Ω resistor. Calculate (a) the c",
+  "text": "A 19 V supply is connected across a 35 Ω resistor. Calculate (a) the current [2] and (b) the power dissipated [1], both to 3 s.f.",
+  "answer": "(a) 0.543 A (b) 10.3 W",
+  "markScheme": "(a) BP1 (1): I = V ÷ R = 19 ÷ 35\nBP2 (1): 0.543 A\n(b) BP1 (1): P = VI = 10.3 W",
+  "commandTerms": [
+   "Calculate"
+  ],
+  "calculator": true,
+  "criteria": {
+   "A": 3
+  },
+  "criterion": "A"
+ },
+ {
+  "id": "PHY-115",
+  "subject": "Physics",
+  "topic": "Thermal physics",
+  "subtopic": "Specific heat capacity",
+  "difficulty": "EASY",
+  "qType": "SHORT",
+  "maxMarks": 3,
+  "title": "Specific heat capacity: How much energy is needed to raise the temperature of 1 kg of water by",
+  "text": "How much energy is needed to raise the temperature of 1 kg of water by 57°C? (specific heat capacity of water = 4200 J/kg°C) [3]",
+  "answer": "239400 J",
+  "markScheme": "BP1 (1): Q = mcΔθ\nBP2 (1): 1 × 4200 × 57\nBP3 (1): 239400 J",
+  "commandTerms": [
+   "Calculate"
+  ],
+  "calculator": false,
+  "criteria": {
+   "A": 3
+  },
+  "criterion": "A"
+ },
+ {
+  "id": "PHY-116",
+  "subject": "Physics",
+  "topic": "Forces and motion",
+  "subtopic": "Density",
+  "difficulty": "EASY",
+  "qType": "SHORT",
+  "maxMarks": 2,
+  "title": "Density: A block has mass 649 g and volume 50 cm³. Calculate its density in g/c",
+  "text": "A block has mass 649 g and volume 50 cm³. Calculate its density in g/cm³. [2]",
+  "answer": "13.0 g/cm³",
+  "markScheme": "BP1 (1): density = mass ÷ volume\nBP2 (1): 13.0 g/cm³",
+  "commandTerms": [
+   "Calculate"
+  ],
+  "calculator": true,
+  "criteria": {
+   "A": 2
+  },
+  "criterion": "A"
+ },
+ {
+  "id": "PHY-117",
+  "subject": "Physics",
+  "topic": "Forces and motion",
+  "subtopic": "Pressure",
+  "difficulty": "EASY",
+  "qType": "SHORT",
+  "maxMarks": 2,
+  "title": "Pressure: A force of 90 N acts on an area of 0.5 m². Calculate the pressure.",
+  "text": "A force of 90 N acts on an area of 0.5 m². Calculate the pressure. [2]",
+  "answer": "180 Pa",
+  "markScheme": "BP1 (1): p = F ÷ A\nBP2 (1): 180 Pa",
+  "commandTerms": [
+   "Calculate"
+  ],
+  "calculator": true,
+  "criteria": {
+   "A": 2
+  },
+  "criterion": "A"
+ },
+ {
+  "id": "PHY-118",
+  "subject": "Physics",
+  "topic": "Energy and work",
+  "subtopic": "Efficiency",
+  "difficulty": "EASY",
+  "qType": "STRUCTURED",
+  "maxMarks": 3,
+  "title": "Efficiency: A machine receives 388 J and transfers 190 J usefully. Calculate its e",
+  "text": "A machine receives 388 J and transfers 190 J usefully. Calculate its efficiency as a percentage and state the wasted energy. [3]",
+  "answer": "49.0%; 198 J wasted",
+  "markScheme": "BP1 (1): efficiency = useful ÷ total × 100\nBP2 (1): 49.0%\nBP3 (1): wasted = 198 J",
+  "commandTerms": [
+   "Calculate",
+   "State"
+  ],
+  "calculator": true,
+  "criteria": {
+   "A": 3
+  },
+  "criterion": "A"
+ }
+]

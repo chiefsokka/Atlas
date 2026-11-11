@@ -1,0 +1,1038 @@
+[
+ {
+  "id": "EXT-PP-001",
+  "subject": "Extended Mathematics",
+  "topic": "Investigating patterns (Criterion B)",
+  "subtopic": "B-INVESTIGATION",
+  "difficulty": "EASY",
+  "qType": "STRUCTURED",
+  "maxMarks": 28,
+  "title": "Investigating patterns (Criterion B): Lina builds toy streets from matchsticks. Stage n is a row of n identi",
+  "text": "Lina builds toy streets from matchsticks. Stage n is a row of n identical houses. Each house is a square with a triangular roof made of two matchsticks on top, and neighbouring houses share the wall between them. Stage 1 is one house (a square plus a roof). Stage 2 is two houses side by side sharing one wall.\nStage n | 1 | 2 | 3 | 4 | 5\nMatchsticks | 6 | 11 | 16 | ? | ?\n\n(a) Complete the table for stages 4 and 5 by writing down the matchsticks in each. [2]\n(b) Describe how the number of matchsticks changes from one stage to the next. [2]\n(c) Find an expression, in terms of n, for the matchsticks in stage n. [3]\n(d) A further stage, stage 6, is checked and the matchsticks there is found to be 31. Show that your rule in part (c) agrees with this count. [2]\n(e) Use your rule to predict the matchsticks in stage 40. [2]\n(f) Lina has exactly 126 matchsticks. Find the number of houses in the longest street she can build using all of them. [3]\n(g) Explain, by considering what is added when one more house is attached, why your rule in part (c) is correct. [4]\n(h) Lina now builds blocks without roofs. Stage n is a 2 by n grid of squares (two rows of n squares). Stage 1 uses 7 matchsticks, stage 2 uses 12 and stage 3 uses 17. Find an expression for the number of matchsticks in stage n of this new pattern. [5]\n(i) Compare the rules 5n + 1 and 5n + 2. Explain why the gradient is the same but the constants differ. [3]\n(j) State one limitation of the rule 5n + 1 for describing real streets of matchsticks. [2]",
+  "answer": "(a) Stage 4 = 21, stage 5 = 26\n(b) Number of matchsticks increases by 5 each stage\n(c) 5n + 1\n(d) Rule gives 31\n(e) 201\n(f) Stage 25\n(g) 6 + 5(n - 1) = 5n + 1\n(h) 5n + 2\n(i) Each extra column adds 5 in both; starting shapes differ.\n(j) n a whole number >= 1; identical houses assumed.",
+  "markScheme": "(a) BP1 (1): Stage 4: 21\nBP2 (1): Stage 5: 26\n(b) BP1 (1): Number of matchsticks increases by 5 each stage\nBP2 (1): Recognises constant (linear) growth, e.g. each new house adds five matchsticks\n(c) BP1 (1): Common difference 5 identified\nBP2 (1): Rule contains 5n (term in n)\nBP3 (1): Constant found by substitution (1); Rule: 5n + 1\n(d) BP1 (1): Substitutes n = 6 into the rule\nBP2 (1): Obtains 31, so the rule is consistent\n(e) BP1 (1): Substitutes n = 40\nBP2 (1): 201 (accept ECF from an incorrect rule in (c))\n(f) BP1 (1): Sets up equation: 5n + 1 = 126\nBP2 (1): Rearranges correctly\nBP3 (1): n = 25\n(g) BP1 (1): First house needs 6 matchsticks\nBP2 (1): Each extra house adds a floor, a ceiling and a side wall (the shared wall is already there)\nBP3 (1): ...and two roof sticks, so 5 more matchsticks\nBP4 (1): Total = 6 + 5(n - 1) = 5n + 1\n(h) BP1 (1): Common difference 5 identified\nBP2 (1): Term 5n\nBP3 (1): Constant found by substitution\nBP4 (1): Rule 5n + 2\nBP5 (1): Checks with stage 3: 17\n(i) BP1 (1): Both patterns add 5 matchsticks for each extra column\nBP2 (1): Gradient is 5 in both\nBP3 (1): Constants differ because the starting shapes differ (7 and 6 matchsticks at stage 1)\n(j) BP1 (1): n must be a positive whole number (cannot have part of a house)\nBP2 (1): Assumes identical houses sharing walls with no gaps",
+  "commandTerms": [
+   "Compare",
+   "Complete",
+   "Describe",
+   "Determine",
+   "Find",
+   "Justify",
+   "Show that",
+   "State",
+   "Use"
+  ],
+  "criterion": "B",
+  "criteria": {
+   "B": 19,
+   "C": 9
+  },
+  "calculator": false,
+  "format": "B-INVESTIGATION",
+  "tags": [
+   "pp",
+   "B-INVESTIGATION"
+  ]
+ },
+ {
+  "id": "EXT-PP-002",
+  "subject": "Extended Mathematics",
+  "topic": "Algebra",
+  "subtopic": "B-INVESTIGATION",
+  "difficulty": "EASY",
+  "qType": "STRUCTURED",
+  "maxMarks": 28,
+  "title": "Algebra: A hotel has square plunge pools. Stage n is a pool measuring n metres ",
+  "text": "A hotel has square plunge pools. Stage n is a pool measuring n metres by n metres, surrounded by a one-metre-wide border laid with 1 m by 1 m paving slabs. Stage 1 is a 1 m by 1 m pool with 8 slabs around it. The slabs touch the pool and meet at the corners.\nStage n | 1 | 2 | 3 | 4 | 5\nSlabs in the border | 8 | 12 | 16 | ? | ?\n\n(a) Complete the table for stages 4 and 5 by writing down the slabs in the border in each. [2]\n(b) Describe how the number of border slabs changes as the side of the pool increases by 1 metre. [2]\n(c) Find an expression, in terms of n, for the slabs in the border in stage n. [3]\n(d) A further stage, stage 7, is checked and the slabs in the border there is found to be 32. Show that your rule in part (c) agrees with this count. [2]\n(e) Use your rule to predict the slabs in the border in stage 50. [2]\n(f) A pool needs 84 slabs in its border. Find the side length of this pool. [3]\n(g) Show that the number of slabs in the border of stage n can be written as (n + 2)² - n². Hence show that this simplifies to your rule in part (c). [4]\n(h) Another hotel uses a border two metres wide, made of 1 m by 1 m slabs, around the same n by n pool. Stage 1 now needs 24 slabs, stage 2 needs 32 and stage 3 needs 40. Find an expression for the number of slabs in stage n of this pattern. [4]\n(i) A manager claims that a two-metre border always needs exactly double the slabs of a one-metre border. Is this correct? Use both rules to justify your answer. [3]\n(j) State one assumption made when using the rule 4n + 4 to order slabs for a pool. [3]",
+  "answer": "(a) Stage 4 = 20, stage 5 = 24\n(b) The number of border slabs goes up by 4 each time\n(c) 4n + 4\n(d) Rule gives 32\n(e) 204\n(f) Stage 20\n(g) (n+2)² - n² = 4n + 4\n(h) 8n + 16\n(i) Not correct: 2(4n + 4) = 8n + 8 differs from 8n + 16 by 8.\n(j) n whole; exact square slabs; no wastage.",
+  "markScheme": "(a) BP1 (1): Stage 4: 20\nBP2 (1): Stage 5: 24\n(b) BP1 (1): The number of border slabs goes up by 4 each time\nBP2 (1): Linear pattern with constant difference 4 (one extra slab along each side)\n(c) BP1 (1): Common difference 4 identified\nBP2 (1): Rule contains 4n (term in n)\nBP3 (1): Constant found by substitution (4); Rule: 4n + 4\n(d) BP1 (1): Substitutes n = 7 into the rule\nBP2 (1): Obtains 32, so the rule is consistent\n(e) BP1 (1): Substitutes n = 50\nBP2 (1): 204 (accept ECF from an incorrect rule in (c))\n(f) BP1 (1): Sets up equation: 4n + 4 = 84\nBP2 (1): Rearranges correctly\nBP3 (1): n = 20\n(g) BP1 (1): Outer square has side n + 2 slabs, so (n + 2)² slabs altogether\nBP2 (1): Inner pool is n² slab-sized squares\nBP3 (1): Border = (n + 2)² - n²\nBP4 (1): Expands: n² + 4n + 4 - n² = 4n + 4\n(h) BP1 (1): Common difference 8\nBP2 (1): Term 8n\nBP3 (1): Constant 16\nBP4 (1): Rule 8n + 16\n(i) BP1 (1): Double of 4n + 4 is 8n + 8\nBP2 (1): The two-metre rule is 8n + 16, which is 8 more\nBP3 (1): Claim is incorrect (the extra slabs are in the corners)\n(j) BP1 (1): n is a whole number of metres\nBP2 (1): Slabs are exactly 1 m by 1 m\nBP3 (1): No cutting or wastage is allowed for",
+  "commandTerms": [
+   "Complete",
+   "Describe",
+   "Determine",
+   "Find",
+   "Justify",
+   "Show that",
+   "State",
+   "Use"
+  ],
+  "criterion": "B",
+  "criteria": {
+   "B": 18,
+   "C": 10
+  },
+  "calculator": false,
+  "format": "B-INVESTIGATION",
+  "tags": [
+   "pp",
+   "B-INVESTIGATION"
+  ]
+ },
+ {
+  "id": "EXT-PP-003",
+  "subject": "Extended Mathematics",
+  "topic": "Investigating patterns (Criterion B)",
+  "subtopic": "B-INVESTIGATION",
+  "difficulty": "EASY",
+  "qType": "STRUCTURED",
+  "maxMarks": 28,
+  "title": "Investigating patterns (Criterion B): A designer makes bee-themed brooches. Stage n is a straight chain of n",
+  "text": "A designer makes bee-themed brooches. Stage n is a straight chain of n regular hexagons, each with side length 2 cm. Neighbouring hexagons are joined along one whole edge, so the brooch is a single row. The designer wants to know the length of the outline (the perimeter) of each brooch.\nStage n | 1 | 2 | 3 | 4 | 5\nPerimeter (cm) | 12 | 20 | 28 | ? | ?\n\n(a) Complete the table for stages 4 and 5 by writing down the perimeter (cm) in each. [2]\n(b) Describe the pattern in the perimeters of the chains. [2]\n(c) Find an expression, in terms of n, for the perimeter (cm) in stage n. [3]\n(d) A further stage, stage 8, is checked and the perimeter (cm) there is found to be 68. Show that your rule in part (c) agrees with this count. [2]\n(e) Use your rule to predict the perimeter (cm) in stage 60. [2]\n(f) A brooch has a perimeter of 204 cm. How many hexagons does it contain? [3]\n(g) Explain why each extra hexagon adds 8 cm to the perimeter, by considering the sides of the new hexagon on the outside and the sides that become hidden. [4]\n(h) The designer also makes chains of regular pentagons with side length 2 cm, joined edge to edge in a row. Stage 1 has perimeter 10 cm, stage 2 has 16 cm and stage 3 has 22 cm. Find an expression for the perimeter of stage n of the pentagon chain. [5]\n(i) Compare the two rules. For which stages does the pentagon chain have the shorter perimeter? Give a reason for your answer. [3]\n(j) State one limitation of using the rule 8n + 4 for a chain that is bent into a curve instead of a straight row. [2]",
+  "answer": "(a) Stage 4 = 36, stage 5 = 44\n(b) Perimeter increases by 8 cm for each extra hexagon\n(c) 8n + 4\n(d) Rule gives 68\n(e) 484\n(f) Stage 25\n(g) Adds 6 sides, hides 2: net 4 sides = 8 cm.\n(h) 6n + 4\n(i) Shorter for every n; difference is 2n cm.\n(j) Rule only works for a straight chain joined along whole edges.",
+  "markScheme": "(a) BP1 (1): Stage 4: 36\nBP2 (1): Stage 5: 44\n(b) BP1 (1): Perimeter increases by 8 cm for each extra hexagon\nBP2 (1): Linear growth: constant difference 8, starting from 12 cm for one hexagon\n(c) BP1 (1): Common difference 8 identified\nBP2 (1): Rule contains 8n (term in n)\nBP3 (1): Constant found by substitution (4); Rule: 8n + 4\n(d) BP1 (1): Substitutes n = 8 into the rule\nBP2 (1): Obtains 68, so the rule is consistent\n(e) BP1 (1): Substitutes n = 60\nBP2 (1): 484 (accept ECF from an incorrect rule in (c))\n(f) BP1 (1): Sets up equation: 8n + 4 = 204\nBP2 (1): Rearranges correctly\nBP3 (1): n = 25\n(g) BP1 (1): A new hexagon has 6 sides of 2 cm\nBP2 (1): One of its sides is joined to the chain and hidden\nBP3 (1): One side of the old chain end is also hidden\nBP4 (1): Net gain 6 - 2 = 4 sides of 2 cm, which is 8 cm\n(h) BP1 (1): Common difference 6\nBP2 (1): Term 6n\nBP3 (1): Constant 4\nBP4 (1): Rule 6n + 4\nBP5 (1): Checks with stage 3: 22\n(i) BP1 (1): Hexagon gradient 8 is greater than pentagon gradient 6\nBP2 (1): 8n + 4 is greater than 6n + 4 for all n > 0\nBP3 (1): Pentagon chain is shorter at every stage; the gap 2n grows\n(j) BP1 (1): Hexagons would no longer meet along full edges in a straight line\nBP2 (1): The perimeter would change, so the rule no longer holds",
+  "commandTerms": [
+   "Comment",
+   "Complete",
+   "Describe",
+   "Determine",
+   "Find",
+   "Justify",
+   "Show that",
+   "State",
+   "Use"
+  ],
+  "criterion": "B",
+  "criteria": {
+   "B": 19,
+   "C": 9
+  },
+  "calculator": false,
+  "format": "B-INVESTIGATION",
+  "tags": [
+   "pp",
+   "B-INVESTIGATION"
+  ]
+ },
+ {
+  "id": "EXT-PP-004",
+  "subject": "Extended Mathematics",
+  "topic": "Sequences and series",
+  "subtopic": "B-INVESTIGATION",
+  "difficulty": "MEDIUM",
+  "qType": "STRUCTURED",
+  "maxMarks": 29,
+  "title": "Sequences and series: At a chess club, stage n is a meeting of n + 1 members. Before play be",
+  "text": "At a chess club, stage n is a meeting of n + 1 members. Before play begins, every pair of members shakes hands exactly once. Stage 1 is two members, stage 2 is three members and stage 3 is four members.\nStage n | 1 | 2 | 3 | 4 | 5\nHandshakes | 1 | 3 | 6 | ? | ?\n\n(a) Complete the table for stages 4 and 5 by writing down the handshakes in each. [2]\n(b) Describe the pattern in the numbers of handshakes using the differences between consecutive stages. [2]\n(c) Find an expression, in terms of n, for the handshakes in stage n. [4]\n(d) A further stage, stage 6, is checked and the handshakes there is found to be 21. Show that your rule in part (c) agrees with this count. [2]\n(e) Use your rule to predict the handshakes in stage 40. [2]\n(f) Form and solve an equation to find the stage in which there are 105 handshakes. [4]\n(g) Explain why the number of handshakes at stage n is n(n + 1)/2, referring to the number of members and the number of people each member greets. [3]\n(h) At a rival club every pair of members plays two games, one with each colour. For stages 1, 2 and 3 the numbers of games are 2, 6 and 12. Find a rule for the number of games in stage n. [4]\n(i) Compare the two rules, and hence find the number of games played at the rival club in the stage where the chess club has 105 handshakes. [3]\n(j) State one limitation of the handshake rule when applied to a real meeting. [3]",
+  "answer": "(a) Stage 4 = 10, stage 5 = 15\n(b) Differences are 2, 3, 4, 5, ... (increase by 1 each time)\n(c) n(n + 1)/2\n(d) Rule gives 21\n(e) 820\n(f) Stage 14\n(g) (n + 1) × n ÷ 2\n(h) n(n + 1)\n(i) 210 games\n(j) All pairs shake once; n whole.",
+  "markScheme": "(a) BP1 (1): Stage 4: 10\nBP2 (1): Stage 5: 15\n(b) BP1 (1): Differences are 2, 3, 4, 5, ... (increase by 1 each time)\nBP2 (1): Second difference constant (1), so growth is quadratic, not linear\n(c) BP1 (1): Second differences constant (first differences not constant)\nBP2 (1): Coefficient of n² is half the second difference\nBP3 (1): Finds remaining coefficients using the stages\nBP4 (1): Rule: n(n + 1)/2\n(d) BP1 (1): Substitutes n = 6 into the rule\nBP2 (1): Obtains 21, so the rule is consistent\n(e) BP1 (1): Substitutes n = 40\nBP2 (1): 820 (accept ECF from an incorrect rule in (c))\n(f) BP1 (1): Equation: rule = 105\nBP2 (1): Rearranges to a quadratic equal to zero\nBP3 (1): Factorises or uses the formula correctly\nBP4 (1): n = 14 (negative root rejected)\n(g) BP1 (1): There are n + 1 members\nBP2 (1): Each shakes hands with n others, giving n(n + 1) counts\nBP3 (1): Each handshake is counted twice, so divide by 2\n(h) BP1 (1): Games are double the number of pairs\nBP2 (1): Rule 2 × n(n + 1)/2\nBP3 (1): Simplifies to n(n + 1) (accept n² + n)\nBP4 (1): Checks with stage 3: 12\n(i) BP1 (1): Games are always double the handshakes\nBP2 (1): 105 handshakes corresponds to stage 14\nBP3 (1): Games = 14 × 15 = 210\n(j) BP1 (1): Assumes everyone shakes hands with every other member\nBP2 (1): Assumes each pair shakes hands exactly once\nBP3 (1): Assumes n is a positive whole number",
+  "commandTerms": [
+   "Comment",
+   "Complete",
+   "Describe",
+   "Determine",
+   "Find",
+   "Justify",
+   "Show that",
+   "State",
+   "Use"
+  ],
+  "criterion": "B",
+  "criteria": {
+   "B": 20,
+   "C": 9
+  },
+  "calculator": false,
+  "format": "B-INVESTIGATION",
+  "tags": [
+   "pp",
+   "B-INVESTIGATION"
+  ]
+ },
+ {
+  "id": "EXT-PP-005",
+  "subject": "Extended Mathematics",
+  "topic": "Sequences and series",
+  "subtopic": "B-INVESTIGATION",
+  "difficulty": "MEDIUM",
+  "qType": "STRUCTURED",
+  "maxMarks": 30,
+  "title": "Sequences and series: A surveyor studies straight lines joining corners of regular polygon p",
+  "text": "A surveyor studies straight lines joining corners of regular polygon plots. A diagonal joins two corners that are not next to each other. Stage n is a regular polygon with n + 2 sides: stage 1 is a triangle, stage 2 a square and stage 3 a pentagon.\nStage n | 1 | 2 | 3 | 4 | 5\nDiagonals | 0 | 2 | 5 | ? | ?\n\n(a) Complete the table for stages 4 and 5 by writing down the diagonals in each. [2]\n(b) State the pattern in the differences between the numbers of diagonals in consecutive stages. [2]\n(c) Find an expression, in terms of n, for the diagonals in stage n. [4]\n(d) A further stage, stage 6, is checked and the diagonals there is found to be 20. Show that your rule in part (c) agrees with this count. [2]\n(e) Use your rule to predict the diagonals in stage 48. [2]\n(f) Form and solve an equation to find the stage whose polygon has 77 diagonals. [4]\n(g) Show how the rule (n + 2)(n - 1)/2 comes from the fact that each corner joins to n - 1 other corners by a diagonal. [4]\n(h) The surveyor now counts every straight segment joining two corners, including the sides. Stages 1, 2 and 3 have 3, 6 and 10 segments. Find a rule for the total number of segments in stage n. [4]\n(i) Explain why the difference between the total number of segments and the number of diagonals is always n + 2. [3]\n(j) State a limitation of the rule for diagonals. [3]",
+  "answer": "(a) Stage 4 = 9, stage 5 = 14\n(b) Differences are 2, 3, 4, ... (increase by 1 each stage)\n(c) (n + 2)(n - 1)/2\n(d) Rule gives 20\n(e) 1175\n(f) Stage 12\n(g) (n + 2)(n - 1)/2\n(h) (n + 2)(n + 1)/2\n(i) The difference is the number of sides, n + 2.\n(j) n whole >= 1; convex polygon assumed.",
+  "markScheme": "(a) BP1 (1): Stage 4: 9\nBP2 (1): Stage 5: 14\n(b) BP1 (1): Differences are 2, 3, 4, ... (increase by 1 each stage)\nBP2 (1): Second difference constant at 1, so the rule is quadratic\n(c) BP1 (1): Second differences constant (first differences not constant)\nBP2 (1): Coefficient of n² is half the second difference\nBP3 (1): Finds remaining coefficients using the stages\nBP4 (1): Rule: (n + 2)(n - 1)/2\n(d) BP1 (1): Substitutes n = 6 into the rule\nBP2 (1): Obtains 20, so the rule is consistent\n(e) BP1 (1): Substitutes n = 48\nBP2 (1): 1175 (accept ECF from an incorrect rule in (c))\n(f) BP1 (1): Equation: rule = 77\nBP2 (1): Rearranges to a quadratic equal to zero\nBP3 (1): Factorises or uses the formula correctly\nBP4 (1): n = 12 (negative root rejected)\n(g) BP1 (1): Polygon has n + 2 corners\nBP2 (1): From each corner there are n + 2 - 3 = n - 1 diagonals (not to itself or its two neighbours)\nBP3 (1): Total (n + 2)(n - 1) counts each diagonal twice\nBP4 (1): Divide by 2\n(h) BP1 (1): Number of sides is n + 2\nBP2 (1): Total = diagonals + sides = (n + 2)(n - 1)/2 + (n + 2)\nBP3 (1): Simplifies to (n + 2)(n + 1)/2\nBP4 (1): Verifies with stage 3: 10\n(i) BP1 (1): Total segments minus diagonals leaves the sides\nBP2 (1): The polygon at stage n has n + 2 sides\nBP3 (1): So the difference is n + 2 at every stage\n(j) BP1 (1): Valid only for whole n >= 1 (polygons with at least 3 sides)\nBP2 (1): Assumes a convex polygon so every diagonal lies inside\nBP3 (1): Counts straight diagonals only",
+  "commandTerms": [
+   "Complete",
+   "Describe",
+   "Determine",
+   "Explain",
+   "Find",
+   "Justify",
+   "Show that",
+   "State",
+   "Use"
+  ],
+  "criterion": "B",
+  "criteria": {
+   "B": 20,
+   "C": 10
+  },
+  "calculator": false,
+  "format": "B-INVESTIGATION",
+  "tags": [
+   "pp",
+   "B-INVESTIGATION"
+  ]
+ },
+ {
+  "id": "EXT-PP-006",
+  "subject": "Extended Mathematics",
+  "topic": "Investigating patterns (Criterion B)",
+  "subtopic": "B-INVESTIGATION",
+  "difficulty": "EASY",
+  "qType": "STRUCTURED",
+  "maxMarks": 28,
+  "title": "Investigating patterns (Criterion B): A garden designer builds staircase-shaped patios from square slabs of ",
+  "text": "A garden designer builds staircase-shaped patios from square slabs of side 2 cm in a scale model. Stage n has n rows: the top row has 1 slab, the next row 2 slabs, and so on down to n slabs in the bottom row. Rows are left-aligned with no gaps. The designer first measures the perimeter of each patio.\nStage n | 1 | 2 | 3 | 4 | 5\nPerimeter (cm) | 8 | 16 | 24 | ? | ?\n\n(a) Complete the table for stages 4 and 5 by writing down the perimeter (cm) in each. [2]\n(b) State what happens to the perimeter when a new bottom row is added. [2]\n(c) Find an expression, in terms of n, for the perimeter (cm) in stage n. [3]\n(d) A further stage, stage 5, is checked and the perimeter (cm) there is found to be 40. Show that your rule in part (c) agrees with this count. [2]\n(e) Use your rule to predict the perimeter (cm) in stage 60. [2]\n(f) A model patio has perimeter 152 cm. Which stage is it? [3]\n(g) Explain why the staircase has the same perimeter as an n by n square of 2 cm slabs. Hence show that your rule is correct. [4]\n(h) The designer also records the area of each patio in cm². Stage 1 has area 4 cm², stage 2 has 12 cm² and stage 3 has 24 cm². Find a rule for the area of stage n. [5]\n(i) Compare the perimeter rule and the area rule. For which stages is the numerical value of the area greater than the numerical value of the perimeter? [3]\n(j) State one reason the model rules may not match a real patio. [2]",
+  "answer": "(a) Stage 4 = 32, stage 5 = 40\n(b) Perimeter increases by 8 cm each stage\n(c) 8n\n(d) Rule gives 40\n(e) 480\n(f) Stage 19\n(g) 4n sides of 2 cm = 8n cm\n(h) 2n² + 2n\n(i) From stage 4 onwards (equal at stage 3).\n(j) Gaps and non-identical slabs; n whole.",
+  "markScheme": "(a) BP1 (1): Stage 4: 32\nBP2 (1): Stage 5: 40\n(b) BP1 (1): Perimeter increases by 8 cm each stage\nBP2 (1): Perimeter is proportional to the stage number (constant increase)\n(c) BP1 (1): Common difference 8 identified\nBP2 (1): Rule contains 8n (term in n)\nBP3 (1): Constant found by substitution (0); Rule: 8n\n(d) BP1 (1): Substitutes n = 5 into the rule\nBP2 (1): Obtains 40, so the rule is consistent\n(e) BP1 (1): Substitutes n = 60\nBP2 (1): 480 (accept ECF from an incorrect rule in (c))\n(f) BP1 (1): Sets up equation: 8n = 152\nBP2 (1): Rearranges correctly\nBP3 (1): n = 19\n(g) BP1 (1): Horizontal edges of the staircase add up to the top and bottom of an n by n square (n slab-lengths each)\nBP2 (1): Vertical edges add up to n slab-lengths on each side\nBP3 (1): So 4n slab sides altogether\nBP4 (1): Each side is 2 cm, so perimeter = 8n cm\n(h) BP1 (1): Numbers of slabs 1, 3, 6 are triangular numbers (second difference constant)\nBP2 (1): Slabs = n(n + 1)/2\nBP3 (1): Area = 4 × n(n + 1)/2\nBP4 (1): Simplifies to 2n(n + 1) (accept 2n² + 2n)\nBP5 (1): Checks with stage 3 gives 24\n(i) BP1 (1): Sets up 2n(n + 1) > 8n\nBP2 (1): Solves n + 1 > 4, so n > 3\nBP3 (1): Equal at stage 3 (24 and 24); area greater from stage 4 onwards\n(j) BP1 (1): Real slabs may have gaps or different sizes\nBP2 (1): Rules apply only to whole numbers of rows of identical slabs",
+  "commandTerms": [
+   "Compare",
+   "Complete",
+   "Describe",
+   "Determine",
+   "Find",
+   "Justify",
+   "Show that",
+   "State",
+   "Use"
+  ],
+  "criterion": "B",
+  "criteria": {
+   "B": 19,
+   "C": 9
+  },
+  "calculator": false,
+  "format": "B-INVESTIGATION",
+  "tags": [
+   "pp",
+   "B-INVESTIGATION"
+  ]
+ },
+ {
+  "id": "EXT-PP-007",
+  "subject": "Extended Mathematics",
+  "topic": "Functions and graphs",
+  "subtopic": "B-INVESTIGATION",
+  "difficulty": "HARD",
+  "qType": "STRUCTURED",
+  "maxMarks": 28,
+  "title": "Functions and graphs: An artist makes a triangle design. Stage 1 is a shaded equilateral tri",
+  "text": "An artist makes a triangle design. Stage 1 is a shaded equilateral triangle of area 64 cm². To make stage 2 she joins the midpoints of its sides and un-shades the central triangle, leaving three shaded triangles. To make every later stage she repeats this on each shaded triangle.\nStage n | 1 | 2 | 3 | 4 | 5\nShaded triangles | 1 | 3 | 9 | ? | ?\n\n(a) Complete the table for stages 4 and 5 by writing down the shaded triangles in each. [2]\n(b) Describe how the number of shaded triangles changes from one stage to the next. [2]\n(c) Find an expression, in terms of n, for the shaded triangles in stage n. [3]\n(d) A further stage, stage 6, is checked and the shaded triangles there is found to be 243. Show that your rule in part (c) agrees with this count. [2]\n(e) Use your rule to predict the shaded triangles in stage 12. [2]\n(f) Find the stage that has 2187 shaded triangles. [3]\n(g) Use what happens to a single shaded triangle to explain why the number of shaded triangles is multiplied by 3 at each stage, and why this gives the rule in part (c). [4]\n(h) At each new stage every shaded triangle has one quarter of the area of those in the previous stage. Find an expression for the total shaded area in cm² in stage n, and hence the first stage in which the shaded area is less than 5 cm². [5]\n(i) Explain why the number of shaded triangles keeps increasing while the shaded area keeps decreasing. Refer to both rules. [3]\n(j) State one limitation of the area model when it is applied to the real artwork. [2]",
+  "answer": "(a) Stage 4 = 27, stage 5 = 81\n(b) Number is multiplied by 3 each stage\n(c) 3^(n - 1)\n(d) Rule gives 243\n(e) 177 147\n(f) Stage 8\n(g) Each shaded triangle gives 3 shaded triangles.\n(h) 64(3/4)^(n - 1); stage 10\n(i) Ratio 3 versus ratio 3/4.\n(j) Triangles become too small to draw; idealised geometry.",
+  "markScheme": "(a) BP1 (1): Stage 4: 27\nBP2 (1): Stage 5: 81\n(b) BP1 (1): Number is multiplied by 3 each stage\nBP2 (1): Exponential growth: geometric sequence with ratio 3 starting at 1\n(c) BP1 (1): Constant ratio between consecutive terms identified\nBP2 (1): Rule of the form a × r^(n-1) or a × r^n\nBP3 (1): Correct value of a; Rule: 3^(n - 1)\n(d) BP1 (1): Substitutes n = 6 into the rule\nBP2 (1): Obtains 243, so the rule is consistent\n(e) BP1 (1): Substitutes n = 12\nBP2 (1): 177 147 (accept ECF from an incorrect rule in (c))\n(f) BP1 (1): Sets up an equation or inequality for the stated condition\nBP2 (1): Tests stage 7: value 729\nBP3 (1): Tests stage 8: value 2187, so n = 8\n(g) BP1 (1): Each shaded triangle is divided into 4 equal triangles by joining the midpoints\nBP2 (1): The central one is un-shaded so 3 remain shaded\nBP3 (1): Every shaded triangle is replaced by 3, so the total is multiplied by 3\nBP4 (1): Starting from 1 triangle, n - 1 multiplications by 3 give 3^(n - 1)\n(h) BP1 (1): Area of one shaded triangle at stage n is 64 × (1/4)^(n - 1)\nBP2 (1): Total area = 3^(n - 1) × 64 × (1/4)^(n - 1)\nBP3 (1): Simplifies to 64 × (3/4)^(n - 1)\nBP4 (1): Tests stage 9: 6.41 cm², not less than 5\nBP5 (1): Stage 10: 4.81 cm² < 5, so n = 10\n(i) BP1 (1): Number rule has ratio 3, which is greater than 1, so it grows\nBP2 (1): Area rule has ratio 3/4, which is less than 1, so it shrinks\nBP3 (1): Each triangle is 1/4 of the old area but there are 3 of them, so total area is 3/4 of the previous stage\n(j) BP1 (1): The area never reaches zero mathematically but triangles become too small to draw\nBP2 (1): Rule assumes perfectly drawn midpoints and equal triangles",
+  "commandTerms": [
+   "Complete",
+   "Describe",
+   "Determine",
+   "Explain",
+   "Find",
+   "Justify",
+   "Show that",
+   "State",
+   "Use"
+  ],
+  "criterion": "B",
+  "criteria": {
+   "B": 19,
+   "C": 9
+  },
+  "calculator": false,
+  "format": "B-INVESTIGATION",
+  "tags": [
+   "pp",
+   "B-INVESTIGATION"
+  ]
+ },
+ {
+  "id": "EXT-PP-008",
+  "subject": "Extended Mathematics",
+  "topic": "Algebra",
+  "subtopic": "B-INVESTIGATION",
+  "difficulty": "HARD",
+  "qType": "STRUCTURED",
+  "maxMarks": 30,
+  "title": "Algebra: A shop displays oranges as a square-based pyramid, represented here by",
+  "text": "A shop displays oranges as a square-based pyramid, represented here by cubes. Stage n has n layers: the top layer is 1 cube, the layer below is a 2 by 2 square of cubes, the next is 3 by 3, and so on until the bottom layer is n by n. Stages 1, 2 and 3 use 1, 5 and 14 cubes.\nStage n | 1 | 2 | 3 | 4 | 5\nCubes in the pyramid | 1 | 5 | 14 | ? | ?\n\n(a) Complete the table for stages 4 and 5 by writing down the cubes in the pyramid in each. [2]\n(b) Describe the pattern in the differences between the numbers of cubes in consecutive stages. [2]\n(c) The rule has the form f(n) = n(n + 1)(an + b)/6. Use stages 1 and 2 to find a and b, and hence write the rule for stage n. [4]\n(d) A further stage, stage 6, is checked and the cubes in the pyramid there is found to be 91. Show that your rule in part (c) agrees with this count. [2]\n(e) Use your rule to predict the cubes in the pyramid in stage 20. [2]\n(f) Use trial and improvement to find the stage which has 385 cubes. [3]\n(g) Show that the rule n(n + 1)(2n + 1)/6 satisfies f(n) - f(n - 1) = n², where f(n) is the number of cubes in stage n. Explain why this difference must equal n². [5]\n(h) A second display has rectangular layers: the top layer is 1 by 2, the next is 2 by 3, then 3 by 4, and so on, with n layers at stage n. Show that the number of cubes at stage n equals the pyramid rule plus n(n + 1)/2, and that this simplifies to n(n + 1)(n + 2)/3. [5]\n(i) Find the ratio (cubes for rectangular display) : (cubes for square-based display) at stage 20, correct to 2 decimal places. Comment on what happens to this ratio as n becomes very large. [3]\n(j) State one limitation of both rules for a real fruit display. [2]",
+  "answer": "(a) Stage 4 = 30, stage 5 = 55\n(b) Differences are 4, 9, 16, 25, ...\n(c) n(n + 1)(2n + 1)/6\n(d) Rule gives 91\n(e) 2870\n(f) Stage 10\n(g) Difference = n²\n(h) n(n + 1)(n + 2)/3\n(i) 1.07; tends to 1\n(j) n whole; spheres are not cubes.",
+  "markScheme": "(a) BP1 (1): Stage 4: 30\nBP2 (1): Stage 5: 55\n(b) BP1 (1): Differences are 4, 9, 16, 25, ...\nBP2 (1): Differences are the square numbers (the layer added), so the rule is not quadratic (second differences are not constant)\n(c) BP1 (1): Writes f(n) = n(n + 1)(an + b)/6\nBP2 (1): Uses stage 1: 2(a + b)/6 = 1, so a + b = 3\nBP3 (1): Uses stage 2: 6(2a + b)/6 = 5, so 2a + b = 5\nBP4 (1): a = 2, b = 1, so rule n(n + 1)(2n + 1)/6\n(d) BP1 (1): Substitutes n = 6 into the rule\nBP2 (1): Obtains 91, so the rule is consistent\n(e) BP1 (1): Substitutes n = 20\nBP2 (1): 2870 (accept ECF from an incorrect rule in (c))\n(f) BP1 (1): Sets up an equation or inequality for the stated condition\nBP2 (1): Tests stage 9: value 285\nBP3 (1): Tests stage 10: value 385, so n = 10\n(g) BP1 (1): Stage n adds a bottom layer of n by n cubes, so the difference is n²\nBP2 (1): f(n) - f(n - 1) = n(n + 1)(2n + 1)/6 - (n - 1)n(2n - 1)/6\nBP3 (1): Takes out the common factor n/6: n[(2n² + 3n + 1) - (2n² - 3n + 1)]/6\nBP4 (1): = n × 6n/6\nBP5 (1): = n²\n(h) BP1 (1): Layer k has k(k + 1) = k² + k cubes\nBP2 (1): Total = sum of k² + sum of k\nBP3 (1): = n(n + 1)(2n + 1)/6 + n(n + 1)/2\nBP4 (1): Common factor n(n + 1)[(2n + 1) + 3]/6\nBP5 (1): = n(n + 1)(2n + 4)/6 = n(n + 1)(n + 2)/3\n(i) BP1 (1): Stage 20: rectangular 3080, square 2870\nBP2 (1): Ratio = 1.07\nBP3 (1): For large n both rules behave like n³/3, so the ratio tends to 1 (the extra n(n + 1)/2 becomes negligible)\n(j) BP1 (1): n must be a whole number of layers\nBP2 (1): Real oranges are spheres so they do not stack as exact cubes",
+  "commandTerms": [
+   "Complete",
+   "Describe",
+   "Determine",
+   "Evaluate",
+   "Find",
+   "Show that",
+   "State",
+   "Use"
+  ],
+  "criterion": "B",
+  "criteria": {
+   "B": 20,
+   "C": 10
+  },
+  "calculator": false,
+  "format": "B-INVESTIGATION",
+  "tags": [
+   "pp",
+   "B-INVESTIGATION"
+  ]
+ },
+ {
+  "id": "EXT-PP-009",
+  "subject": "Extended Mathematics",
+  "topic": "Algebra",
+  "subtopic": "B-INVESTIGATION",
+  "difficulty": "MEDIUM",
+  "qType": "STRUCTURED",
+  "maxMarks": 28,
+  "title": "Algebra: A teacher prints the numbers 1 to 100 in a grid with 10 rows and 10 co",
+  "text": "A teacher prints the numbers 1 to 100 in a grid with 10 rows and 10 columns: row 1 is 1 to 10, row 2 is 11 to 20, and so on. Stage n is a 2 by 2 block of four numbers whose top-left corner is the number in row n and column n (the diagonal). Stage 1 is 1, 2, 11, 12.\nStage n | 1 | 2 | 3 | 4 | 5\nSum of the four numbers | 26 | 70 | 114 | ? | ?\n\n(a) Complete the table for stages 4 and 5 by writing down the sum of the four numbers in each. [2]\n(b) Describe how the sum of the four numbers changes from one stage to the next. [2]\n(c) Find an expression, in terms of n, for the sum of the four numbers in stage n. [3]\n(d) A further stage, stage 6, is checked and the sum of the four numbers there is found to be 246. Show that your rule in part (c) agrees with this count. [2]\n(e) Use your rule to predict the sum of the four numbers in stage 9. [2]\n(f) The sum of the four numbers in one block is 334. Find the stage of this block. [3]\n(g) Let the top-left number of a block be a. Show that the sum of its four numbers is 4a + 22. Hence show that a = 11n - 10 for the diagonal at stage n, and that the sum is 44n - 18. [4]\n(h) A 3 by 3 block is taken instead, with the same top-left corner at row n, column n. Stages 1, 2 and 3 have sums 108, 207 and 306. Find a rule for the sum at stage n, in terms of n. [5]\n(i) Explain why the gradient is 44 for the 2 by 2 block and 99 for the 3 by 3 block. Hence find the difference between the 3 by 3 and 2 by 2 sums at stage 7. [3]\n(j) State the largest stage for which each rule can be used on this grid. Give a reason. [2]",
+  "answer": "(a) Stage 4 = 158, stage 5 = 202\n(b) The sum increases by 44 each stage\n(c) 44n - 18\n(d) Rule gives 246\n(e) 378\n(f) Stage 8\n(g) 4a + 22 = 44n - 18\n(h) 99n + 9\n(i) 412\n(j) Stage 9 and stage 8.",
+  "markScheme": "(a) BP1 (1): Stage 4: 158\nBP2 (1): Stage 5: 202\n(b) BP1 (1): The sum increases by 44 each stage\nBP2 (1): Linear pattern, constant difference 44 (the block moves 11 places along the diagonal)\n(c) BP1 (1): Common difference 44 identified\nBP2 (1): Rule contains 44n (term in n)\nBP3 (1): Constant found by substitution (-18); Rule: 44n - 18\n(d) BP1 (1): Substitutes n = 6 into the rule\nBP2 (1): Obtains 246, so the rule is consistent\n(e) BP1 (1): Substitutes n = 9\nBP2 (1): 378 (accept ECF from an incorrect rule in (c))\n(f) BP1 (1): Sets up equation: 44n - 18 = 334\nBP2 (1): Rearranges correctly\nBP3 (1): n = 8\n(g) BP1 (1): Other numbers are a + 1, a + 10 and a + 11\nBP2 (1): Sum = 4a + 22\nBP3 (1): Diagonal numbers go 1, 12, 23, ... so a = 11n - 10\nBP4 (1): 4(11n - 10) + 22 = 44n - 18\n(h) BP1 (1): Common difference 99\nBP2 (1): Term 99n\nBP3 (1): Constant 9\nBP4 (1): Rule 99n + 9\nBP5 (1): Algebraic check: sum = 9a + 99, so 9(11n - 10) + 99 = 99n + 9\n(i) BP1 (1): Each stage moves every number up by 11\nBP2 (1): Gradient = number of cells × 11: 4 × 11 = 44 and 9 × 11 = 99\nBP3 (1): Difference = (99×7+9) - (44×7-18) = 702 - 290 = 412\n(j) BP1 (1): 2 by 2 block: stage 9 (needs row n + 1 and column n + 1 inside the 10 by 10 grid)\nBP2 (1): 3 by 3 block: stage 8 (n + 2 must be at most 10)",
+  "commandTerms": [
+   "Complete",
+   "Describe",
+   "Determine",
+   "Explain",
+   "Find",
+   "Show that",
+   "State",
+   "Use"
+  ],
+  "criterion": "B",
+  "criteria": {
+   "B": 19,
+   "C": 9
+  },
+  "calculator": false,
+  "format": "B-INVESTIGATION",
+  "tags": [
+   "pp",
+   "B-INVESTIGATION"
+  ]
+ },
+ {
+  "id": "EXT-PP-010",
+  "subject": "Extended Mathematics",
+  "topic": "Sequences and series",
+  "subtopic": "B-INVESTIGATION",
+  "difficulty": "MEDIUM",
+  "qType": "STRUCTURED",
+  "maxMarks": 29,
+  "title": "Sequences and series: A chef cuts a large circular flatbread with straight cuts from edge to",
+  "text": "A chef cuts a large circular flatbread with straight cuts from edge to edge. Stage n is the largest number of pieces that can be made using n cuts, if every cut crosses all the earlier cuts and no three cuts meet at one point. One cut makes 2 pieces, two cuts make 4 pieces, three cuts make 7 pieces.\nStage n | 1 | 2 | 3 | 4 | 5\nPieces | 2 | 4 | 7 | ? | ?\n\n(a) Complete the table for stages 4 and 5 by writing down the pieces in each. [2]\n(b) State what is added to the number of pieces each time another cut is made. [2]\n(c) Find an expression, in terms of n, for the pieces in stage n. [4]\n(d) A further stage, stage 6, is checked and the pieces there is found to be 22. Show that your rule in part (c) agrees with this count. [2]\n(e) Use your rule to predict the pieces in stage 30. [2]\n(f) Form and solve an equation to find the number of cuts that gives 79 pieces. [4]\n(g) The nth cut crosses the n - 1 earlier cuts. Explain why this means it adds n pieces, and show that this leads to 1 + n(n + 1)/2 pieces. [4]\n(h) Another chef makes all the cuts parallel to one another. One cut makes 2 pieces, two cuts make 3 pieces and three cuts make 4 pieces. Find a rule for the number of pieces with n parallel cuts, and the number of parallel cuts needed for 79 pieces. [4]\n(i) Determine the number of cuts at which the first rule gives exactly 10 more pieces than the parallel-cut rule. [3]\n(j) State two conditions that must hold for the first rule to give the maximum number of pieces. [2]",
+  "answer": "(a) Stage 4 = 11, stage 5 = 16\n(b) The increase is 2, 3, 4, 5, ... : the nth cut adds n pieces\n(c) (n² + n + 2)/2\n(d) Rule gives 22\n(e) 466\n(f) Stage 12\n(g) 1 + n(n + 1)/2\n(h) n + 1; 78 cuts\n(i) n = 5\n(j) No parallel cuts; no three cuts concurrent.",
+  "markScheme": "(a) BP1 (1): Stage 4: 11\nBP2 (1): Stage 5: 16\n(b) BP1 (1): The increase is 2, 3, 4, 5, ... : the nth cut adds n pieces\nBP2 (1): Second difference is constant at 1, which signals a quadratic rule\n(c) BP1 (1): Second differences constant (first differences not constant)\nBP2 (1): Coefficient of n² is half the second difference\nBP3 (1): Finds remaining coefficients using the stages\nBP4 (1): Rule: (n² + n + 2)/2\n(d) BP1 (1): Substitutes n = 6 into the rule\nBP2 (1): Obtains 22, so the rule is consistent\n(e) BP1 (1): Substitutes n = 30\nBP2 (1): 466 (accept ECF from an incorrect rule in (c))\n(f) BP1 (1): Equation: rule = 79\nBP2 (1): Rearranges to a quadratic equal to zero\nBP3 (1): Factorises or uses the formula correctly\nBP4 (1): n = 12 (negative root rejected)\n(g) BP1 (1): The nth cut crosses n - 1 earlier cuts, so it is split into n sections\nBP2 (1): Each section divides one existing piece into two, so n new pieces\nBP3 (1): Pieces = 1 + (1 + 2 + ... + n)\nBP4 (1): = 1 + n(n + 1)/2\n(h) BP1 (1): Common difference 1\nBP2 (1): Rule n + 1\nBP3 (1): n + 1 = 79\nBP4 (1): 78 cuts\n(i) BP1 (1): Forms equation (n² + n + 2)/2 - (n + 1) = 10\nBP2 (1): Simplifies to n² - n - 20 = 0\nBP3 (1): Solves: n = 5 (reject -4)\n(j) BP1 (1): No two cuts are parallel (each crosses all earlier cuts)\nBP2 (1): No three cuts pass through the same point",
+  "commandTerms": [
+   "Complete",
+   "Describe",
+   "Determine",
+   "Find",
+   "Justify",
+   "Show that",
+   "State",
+   "Use"
+  ],
+  "criterion": "B",
+  "criteria": {
+   "B": 20,
+   "C": 9
+  },
+  "calculator": false,
+  "format": "B-INVESTIGATION",
+  "tags": [
+   "pp",
+   "B-INVESTIGATION"
+  ]
+ },
+ {
+  "id": "EXT-PP-011",
+  "subject": "Extended Mathematics",
+  "topic": "Functions and graphs",
+  "subtopic": "B-INVESTIGATION",
+  "difficulty": "EASY",
+  "qType": "STRUCTURED",
+  "maxMarks": 28,
+  "title": "Functions and graphs: An engineer designs a control panel with n identical two-position swit",
+  "text": "An engineer designs a control panel with n identical two-position switches (on or off). Stage n is a panel with n switches, and the quantity of interest is the number of different settings of the whole panel. With one switch there are 2 settings; with two switches there are 4 settings.\nStage n | 1 | 2 | 3 | 4 | 5\nDifferent settings | 2 | 4 | 8 | ? | ?\n\n(a) Complete the table for stages 4 and 5 by writing down the different settings in each. [2]\n(b) Describe how the number of settings changes when one more switch is added to the panel. [2]\n(c) Find an expression, in terms of n, for the different settings in stage n. [3]\n(d) A further stage, stage 7, is checked and the different settings there is found to be 128. Show that your rule in part (c) agrees with this count. [2]\n(e) Use your rule to predict the different settings in stage 20. [2]\n(f) The panel has 1024 different settings. How many switches does it have? [3]\n(g) Explain why adding one more switch doubles the number of settings, and why this gives the rule 2^n. [4]\n(h) A different panel uses three-position switches (off, low, high). Stage 1 has 3 settings, stage 2 has 9 settings and stage 3 has 27 settings. Find a rule for the number of settings of stage n, and find the smallest number of switches for which the panel has more than 1 000 000 settings. [5]\n(i) Find the smallest number of two-position switches that give more than 1 000 000 settings. Hence compare the two panel types. [3]\n(j) State one limitation of the rule 2^n for a real control panel. [2]",
+  "answer": "(a) Stage 4 = 16, stage 5 = 32\n(b) The number of settings doubles each time\n(c) 2^n\n(d) Rule gives 128\n(e) 1 048 576\n(f) Stage 10\n(g) Each switch doubles the settings.\n(h) 3^n; 13 switches\n(i) 20 switches, 7 more than the three-position panel.\n(j) n whole; not all settings may be usable.",
+  "markScheme": "(a) BP1 (1): Stage 4: 16\nBP2 (1): Stage 5: 32\n(b) BP1 (1): The number of settings doubles each time\nBP2 (1): Exponential growth: geometric sequence with ratio 2\n(c) BP1 (1): Constant ratio between consecutive terms identified\nBP2 (1): Rule of the form a × r^(n-1) or a × r^n\nBP3 (1): Correct value of a; Rule: 2^n\n(d) BP1 (1): Substitutes n = 7 into the rule\nBP2 (1): Obtains 128, so the rule is consistent\n(e) BP1 (1): Substitutes n = 20\nBP2 (1): 1 048 576 (accept ECF from an incorrect rule in (c))\n(f) BP1 (1): Sets up an equation or inequality for the stated condition\nBP2 (1): Tests stage 9: value 512\nBP3 (1): Tests stage 10: value 1024, so n = 10\n(g) BP1 (1): Every existing setting can be combined with the new switch being on\nBP2 (1): ...or the new switch being off\nBP3 (1): So settings double: ×2 each stage\nBP4 (1): Starting from 2 settings at n = 1, n - 1 doublings give 2 × 2^(n-1) = 2^n\n(h) BP1 (1): Ratio 3\nBP2 (1): Rule 3^n\nBP3 (1): Tests n = 12: 531 441 (not enough)\nBP4 (1): Tests n = 13: 1 594 323 (more than 1 000 000)\nBP5 (1): 13 switches\n(i) BP1 (1): 2^19 = 524 288 (not enough)\nBP2 (1): 2^20 = 1 048 576, so 20 switches\nBP3 (1): Three-position panel needs 7 fewer switches (13 against 20)\n(j) BP1 (1): n must be a whole number of switches\nBP2 (1): Some combinations may be unsafe or linked (not all settings are allowed)",
+  "commandTerms": [
+   "Compare",
+   "Complete",
+   "Describe",
+   "Determine",
+   "Find",
+   "Justify",
+   "Show that",
+   "State",
+   "Use"
+  ],
+  "criterion": "B",
+  "criteria": {
+   "B": 19,
+   "C": 9
+  },
+  "calculator": false,
+  "format": "B-INVESTIGATION",
+  "tags": [
+   "pp",
+   "B-INVESTIGATION"
+  ]
+ },
+ {
+  "id": "EXT-PP-012",
+  "subject": "Extended Mathematics",
+  "topic": "Sequences and series",
+  "subtopic": "B-INVESTIGATION",
+  "difficulty": "MEDIUM",
+  "qType": "STRUCTURED",
+  "maxMarks": 28,
+  "title": "Sequences and series: In a puzzle, discs of different sizes sit on a peg, largest at the bot",
+  "text": "In a puzzle, discs of different sizes sit on a peg, largest at the bottom. Only one disc may be moved at a time, and a larger disc may never sit on a smaller disc. Stage n is the puzzle with n discs, and the quantity measured is the least number of moves needed to transfer the whole pile to another peg. Stage 1 needs 1 move, stage 2 needs 3 moves and stage 3 needs 7 moves.\nStage n | 1 | 2 | 3 | 4 | 5\nLeast number of moves | 1 | 3 | 7 | ? | ?\n\n(a) Complete the table for stages 4 and 5 by writing down the least number of moves in each. [2]\n(b) State the pattern in the numbers of moves, and the pattern in their differences. [2]\n(c) Find an expression, in terms of n, for the least number of moves in stage n. [3]\n(d) A further stage, stage 6, is checked and the least number of moves there is found to be 63. Show that your rule in part (c) agrees with this count. [2]\n(e) Use your rule to predict the least number of moves in stage 25. [2]\n(f) A puzzle needs 4095 moves. How many discs does it have? [3]\n(g) To move n discs, the top n - 1 discs are moved to a spare peg, then the largest disc is moved, then the n - 1 discs are moved on top of it. Show that this gives m(n) = 2m(n - 1) + 1, and show that 2^n - 1 satisfies this relationship. [4]\n(h) A game moves one disc every 2 seconds. Stages 1, 2 and 3 take 2 s, 6 s and 14 s. Find a rule for the time T seconds taken at stage n, and the greatest number of discs that can be completed within one hour. [5]\n(i) Calculate the time in days, to 1 decimal place, to complete the puzzle with 20 discs at 2 seconds per move. [3]\n(j) State one limitation of using the time rule for a person playing the puzzle. [2]",
+  "answer": "(a) Stage 4 = 15, stage 5 = 31\n(b) Differences are 2, 4, 8, ... (they double)\n(c) 2^n - 1\n(d) Rule gives 63\n(e) 33 554 431\n(f) Stage 12\n(g) 2(2^(n-1) - 1) + 1 = 2^n - 1\n(h) T = 2^(n+1) - 2; 10 discs\n(i) 24.3 days\n(j) Constant speed and no breaks assumed.",
+  "markScheme": "(a) BP1 (1): Stage 4: 15\nBP2 (1): Stage 5: 31\n(b) BP1 (1): Differences are 2, 4, 8, ... (they double)\nBP2 (1): Each number is one less than a power of 2 (or: each term is double the previous term plus 1)\n(c) BP1 (1): Differences 2, 4, 8 double each time (ratio of terms not constant)\nBP2 (1): Compares with powers of 2: 2, 4, 8, 16, 32\nBP3 (1): Each term is 1 less than a power of 2; Rule 2^n - 1\n(d) BP1 (1): Substitutes n = 6 into the rule\nBP2 (1): Obtains 63, so the rule is consistent\n(e) BP1 (1): Substitutes n = 25\nBP2 (1): 33 554 431 (accept ECF from an incorrect rule in (c))\n(f) BP1 (1): Sets up an equation or inequality for the stated condition\nBP2 (1): Tests stage 11: value 2047\nBP3 (1): Tests stage 12: value 4095, so n = 12\n(g) BP1 (1): Moving n - 1 discs takes m(n - 1) moves, twice\nBP2 (1): One extra move for the largest disc, so m(n) = 2m(n - 1) + 1\nBP3 (1): Substitutes 2(2^(n-1) - 1) + 1\nBP4 (1): = 2^n - 2 + 1 = 2^n - 1\n(h) BP1 (1): T = 2 × (2^n - 1)\nBP2 (1): = 2^(n+1) - 2\nBP3 (1): Stage 10: 2046 s, within 3600 s\nBP4 (1): Stage 11: 4094 s, more than 3600 s\nBP5 (1): 10 discs\n(i) BP1 (1): T = 2 × (2^20 - 1) = 2097150 s\nBP2 (1): Divides by 86 400 s in a day\nBP3 (1): 24.3 days\n(j) BP1 (1): Assumes a constant 2 seconds per move with no pauses or errors\nBP2 (1): A person could not carry on non-stop for that many days",
+  "commandTerms": [
+   "Calculate",
+   "Complete",
+   "Describe",
+   "Determine",
+   "Find",
+   "Show that",
+   "State",
+   "Use"
+  ],
+  "criterion": "B",
+  "criteria": {
+   "B": 19,
+   "C": 9
+  },
+  "calculator": true,
+  "format": "B-INVESTIGATION",
+  "tags": [
+   "pp",
+   "B-INVESTIGATION"
+  ]
+ },
+ {
+  "id": "EXT-PP-013",
+  "subject": "Extended Mathematics",
+  "topic": "Functions and graphs",
+  "subtopic": "B-INVESTIGATION",
+  "difficulty": "HARD",
+  "qType": "STRUCTURED",
+  "maxMarks": 28,
+  "title": "Functions and graphs: A student draws a snowflake curve. Stage 1 is an equilateral triangle ",
+  "text": "A student draws a snowflake curve. Stage 1 is an equilateral triangle with side 27 cm. To get the next stage, the middle third of every side is replaced by two segments, each the same length as that middle third, forming a point. This is repeated on every segment of every stage. The quantity measured is the total perimeter in cm.\nStage n | 1 | 2 | 3 | 4 | 5\nPerimeter (cm) | 81 | 108 | 144 | ? | ?\n\n(a) Complete the table for stages 4 and 5 by writing down the perimeter (cm) in each. [2]\n(b) Describe how the perimeter changes from one stage to the next. [2]\n(c) Find an expression, in terms of n, for the perimeter (cm) in stage n. [3]\n(d) A further stage, stage 6, is checked and the perimeter (cm) there is found to be 341.3. Show that your rule in part (c) agrees with this count. [2]\n(e) Use your rule to predict the perimeter (cm) in stage 15. [2]\n(f) Find the first stage at which the perimeter is greater than 1000 cm. [3]\n(g) Explain why the perimeter is multiplied by 4/3 at each stage. [4]\n(h) Let S(n) be the number of segments in stage n. S(1) = 3, S(2) = 12 and S(3) = 48. Find a rule for S(n) and for the length of one segment in cm at stage n, and show that their product gives the perimeter rule. [5]\n(i) Find the number of segments, the length of one segment (to 3 decimal places) and the perimeter (to 1 decimal place) at stage 6, and show that they are consistent. [3]\n(j) Comment on the long-term behaviour of the perimeter, and state one limitation of the model for a real drawing. [2]",
+  "answer": "(a) Stage 4 = 192, stage 5 = 256\n(b) Perimeter is multiplied by 4/3 each stage (increases by one third)\n(c) 81 × (4/3)^(n - 1)\n(d) Rule gives 341.3\n(e) 4546.0\n(f) Stage 10\n(g) 4 thirds replace 3 thirds.\n(h) S = 3 × 4^(n - 1); length = 27 × (1/3)^(n - 1)\n(i) 3072 segments; 0.111 cm; 341.3 cm\n(j) Unbounded perimeter in a bounded region; line thickness limits drawing.",
+  "markScheme": "(a) BP1 (1): Stage 4: 192\nBP2 (1): Stage 5: 256\n(b) BP1 (1): Perimeter is multiplied by 4/3 each stage (increases by one third)\nBP2 (1): Exponential growth: geometric sequence with ratio 4/3 starting at 81 cm\n(c) BP1 (1): Constant ratio between consecutive terms identified\nBP2 (1): Rule of the form a × r^(n-1) or a × r^n\nBP3 (1): Correct value of a; Rule: 81 × (4/3)^(n - 1)\n(d) BP1 (1): Substitutes n = 6 into the rule\nBP2 (1): Obtains 341.3, so the rule is consistent\n(e) BP1 (1): Substitutes n = 15\nBP2 (1): 4546.0 (accept ECF from an incorrect rule in (c))\n(f) BP1 (1): Sets up an equation or inequality for the stated condition\nBP2 (1): Tests stage 9: value 809.1\nBP3 (1): Tests stage 10: value 1078.8, so n = 10\n(g) BP1 (1): Each segment is divided into three equal parts\nBP2 (1): The middle part is replaced by two parts of the same length\nBP3 (1): So 4 parts of one-third the length replace each segment\nBP4 (1): Length of each segment becomes 4/3 of before, so the perimeter is multiplied by 4/3\n(h) BP1 (1): Ratio 4 for the number of segments\nBP2 (1): S(n) = 3 × 4^(n - 1)\nBP3 (1): Segment length 27 × (1/3)^(n - 1)\nBP4 (1): Product 3 × 4^(n - 1) × 27 × (1/3)^(n - 1)\nBP5 (1): = 81 × (4/3)^(n - 1)\n(i) BP1 (1): Segments = 3072\nBP2 (1): Length = 27/3^5 = 0.111 cm\nBP3 (1): Perimeter = 341.3 cm which equals the rule value 341.3\n(j) BP1 (1): Perimeter grows without limit although the shape stays within a bounded region\nBP2 (1): Pencil lines have thickness so very short segments cannot be drawn",
+  "commandTerms": [
+   "Calculate",
+   "Comment",
+   "Complete",
+   "Describe",
+   "Determine",
+   "Find",
+   "Justify",
+   "Show that",
+   "Use"
+  ],
+  "criterion": "B",
+  "criteria": {
+   "B": 19,
+   "C": 9
+  },
+  "calculator": true,
+  "format": "B-INVESTIGATION",
+  "tags": [
+   "pp",
+   "B-INVESTIGATION"
+  ]
+ },
+ {
+  "id": "EXT-PP-014",
+  "subject": "Extended Mathematics",
+  "topic": "Algebra",
+  "subtopic": "B-INVESTIGATION",
+  "difficulty": "HARD",
+  "qType": "STRUCTURED",
+  "maxMarks": 29,
+  "title": "Algebra: A pattern is built from dots arranged in hexagons around a single cent",
+  "text": "A pattern is built from dots arranged in hexagons around a single centre dot. Stage n is a hexagon with n dots along each side, including the centre dot. Stage 1 is the centre dot alone, stage 2 adds a ring of 6 dots to make 7 dots, and stage 3 adds a further ring of 12 dots to make 19 dots.\nStage n | 1 | 2 | 3 | 4 | 5\nDots | 1 | 7 | 19 | ? | ?\n\n(a) Complete the table for stages 4 and 5 by writing down the dots in each. [2]\n(b) Describe how the number of dots added in each new ring changes from stage to stage. [2]\n(c) Find an expression, in terms of n, for the dots in stage n. [4]\n(d) A further stage, stage 6, is checked and the dots there is found to be 91. Show that your rule in part (c) agrees with this count. [2]\n(e) Use your rule to predict the dots in stage 30. [2]\n(f) Form and solve an equation to find the stage that has 331 dots. [4]\n(g) Use the number of dots in each ring to show that the number of dots at stage n is 1 + 3n(n - 1). [4]\n(h) Stages 2, 3 and 4 have 6, 12 and 18 dots on their outer edge. Find a rule for the number of dots on the outer edge of stage n, and state the values of n for which the rule is valid. [4]\n(i) Calculate the percentage of dots on the outer edge at stage 5 and at stage 20, each to 1 decimal place, and comment on the trend. [3]\n(j) State one limitation of these rules. [2]",
+  "answer": "(a) Stage 4 = 37, stage 5 = 61\n(b) Rings add 6, 12, 18, ... dots (increase by 6 each time)\n(c) 3n² - 3n + 1\n(d) Rule gives 91\n(e) 2611\n(f) Stage 11\n(g) 1 + 3n(n - 1)\n(h) 6(n - 1) for n >= 2\n(i) 39.3% and 10.0%; decreasing\n(j) n whole; outer-edge rule not valid at n = 1.",
+  "markScheme": "(a) BP1 (1): Stage 4: 37\nBP2 (1): Stage 5: 61\n(b) BP1 (1): Rings add 6, 12, 18, ... dots (increase by 6 each time)\nBP2 (1): Second difference constant at 6, so the rule is quadratic\n(c) BP1 (1): Second differences constant (first differences not constant)\nBP2 (1): Coefficient of n² is half the second difference\nBP3 (1): Finds remaining coefficients using the stages\nBP4 (1): Rule: 3n² - 3n + 1\n(d) BP1 (1): Substitutes n = 6 into the rule\nBP2 (1): Obtains 91, so the rule is consistent\n(e) BP1 (1): Substitutes n = 30\nBP2 (1): 2611 (accept ECF from an incorrect rule in (c))\n(f) BP1 (1): Equation: rule = 331\nBP2 (1): Rearranges to a quadratic equal to zero\nBP3 (1): Factorises or uses the formula correctly\nBP4 (1): n = 11 (negative root rejected)\n(g) BP1 (1): Ring k (k >= 2) has 6(k - 1) dots\nBP2 (1): Dots = 1 + 6(1 + 2 + ... + (n - 1))\nBP3 (1): Uses sum of first (n - 1) integers = n(n - 1)/2\nBP4 (1): = 1 + 3n(n - 1) = 3n² - 3n + 1\n(h) BP1 (1): Common difference 6\nBP2 (1): Rule 6n - 6 = 6(n - 1)\nBP3 (1): Stage 5 check gives 24\nBP4 (1): Valid for n >= 2 (stage 1 is a single dot, where the rule gives 0)\n(i) BP1 (1): Stage 5: 24/61 = 39.3%\nBP2 (1): Stage 20: 114/1141 = 10.0%\nBP3 (1): Percentage decreases because the outer ring grows linearly while the total grows quadratically\n(j) BP1 (1): n must be a whole number >= 1\nBP2 (1): The outer-edge rule fails at stage 1",
+  "commandTerms": [
+   "Compare",
+   "Complete",
+   "Describe",
+   "Determine",
+   "Find",
+   "Justify",
+   "Show that",
+   "State",
+   "Use"
+  ],
+  "criterion": "B",
+  "criteria": {
+   "B": 20,
+   "C": 9
+  },
+  "calculator": true,
+  "format": "B-INVESTIGATION",
+  "tags": [
+   "pp",
+   "B-INVESTIGATION"
+  ]
+ },
+ {
+  "id": "EXT-PP-015",
+  "subject": "Extended Mathematics",
+  "topic": "Number",
+  "subtopic": "B-INVESTIGATION",
+  "difficulty": "MEDIUM",
+  "qType": "STRUCTURED",
+  "maxMarks": 28,
+  "title": "Number: A delivery company buys a new van for 24 000 USD. Its value falls by 1",
+  "text": "A delivery company buys a new van for 24 000 USD. Its value falls by 15% of its value at the start of each year. Stage n is the end of year n. The quantity is the value of the van in USD, rounded to the nearest dollar. After year 1 it is worth 20 400 USD, after year 2 it is worth 17 340 USD and after year 3 it is worth 14 739 USD.\nStage n | 1 | 2 | 3 | 4 | 5\nValue of the van (USD) | 20 400 | 17 340 | 14 739 | ? | ?\n\n(a) Complete the table for stages 4 and 5 by writing down the value of the van (USD) in each. [2]\n(b) Describe how the value changes from one year to the next. [2]\n(c) Find an expression, in terms of n, for the value of the van (USD) in stage n. [3]\n(d) A further stage, stage 6, is checked and the value of the van (USD) there is found to be 9052. Show that your rule in part (c) agrees with this count. [2]\n(e) Use your rule to predict the value of the van (USD) in stage 15. [2]\n(f) Find the first year in which the value of the van is below 8000 USD. [3]\n(g) A manager says: 'The van loses 15% of 24 000 USD, which is 3600 USD, every year.' Explain why this is incorrect, using values from the table in your answer. [4]\n(h) A collector's motorbike is worth 5000 USD at the start and its value rises by 6% each year. Stages 1, 2 and 3 are 5300, 5618 and 5955 USD. Find a rule for its value after n years, and the first year in which the motorbike is worth more than the van. [5]\n(i) Find the first year in which the van is worth less than half its original value, and the first year in which the motorbike is worth more than double its original value. Compare the two answers. [3]\n(j) State one limitation of using these rules to predict real values. [2]",
+  "answer": "(a) Stage 4 = 12 528, stage 5 = 10 649\n(b) The value is multiplied by 0.85 each year\n(c) 24 000 × 0.85^n\n(d) Rule gives 9052\n(e) 2097\n(f) Stage 7\n(g) Loss is a percentage of the current value; the amount falls each year.\n(h) 5000 × 1.06^n; year 8\n(i) Van year 5; motorbike year 12\n(j) Rates are not constant in real life.",
+  "markScheme": "(a) BP1 (1): Stage 4: 12 528\nBP2 (1): Stage 5: 10 649\n(b) BP1 (1): The value is multiplied by 0.85 each year\nBP2 (1): Exponential decay: constant percentage (15%) decrease, not a constant amount\n(c) BP1 (1): Constant ratio between consecutive terms identified\nBP2 (1): Rule of the form a × r^(n-1) or a × r^n\nBP3 (1): Correct value of a; Rule: 24 000 × 0.85^n\n(d) BP1 (1): Substitutes n = 6 into the rule\nBP2 (1): Obtains 9052, so the rule is consistent\n(e) BP1 (1): Substitutes n = 15\nBP2 (1): 2097 (accept ECF from an incorrect rule in (c))\n(f) BP1 (1): Sets up an equation or inequality for the stated condition\nBP2 (1): Tests stage 6: value 9052\nBP3 (1): Tests stage 7: value 7694, so n = 7\n(g) BP1 (1): Each year the loss is 15% of the current value, not of the original\nBP2 (1): Year 1 value 24 000 × 0.85 = 20 400\nBP3 (1): Year 2 value 20 400 × 0.85 = 17 340 (loss 3060, not 3600)\nBP4 (1): Repeated multiplication gives 24 000 × 0.85^n; manager's method gives 16 800 after 2 years, which is wrong\n(h) BP1 (1): Ratio 1.06\nBP2 (1): Rule 5000 × 1.06^n\nBP3 (1): Year 7: van 7694, bike 7518 (bike not greater)\nBP4 (1): Year 8: van 6540, bike 7969\nBP5 (1): Year 8\n(i) BP1 (1): Van: year 5 (10649 USD; year 4 is 12528 USD)\nBP2 (1): Motorbike: year 12\nBP3 (1): Falling at 15% takes 7 fewer years to halve than rising at 6% takes to double (a larger rate changes the value faster)\n(j) BP1 (1): Constant percentage rate unlikely in reality (mileage, condition, market change)\nBP2 (1): Rules give values only at the end of whole years",
+  "commandTerms": [
+   "Compare",
+   "Complete",
+   "Describe",
+   "Determine",
+   "Explain",
+   "Find",
+   "Show that",
+   "State",
+   "Use"
+  ],
+  "criterion": "B",
+  "criteria": {
+   "B": 19,
+   "C": 9
+  },
+  "calculator": true,
+  "format": "B-INVESTIGATION",
+  "tags": [
+   "pp",
+   "B-INVESTIGATION"
+  ]
+ },
+ {
+  "id": "EXT-PP-016",
+  "subject": "Extended Mathematics",
+  "topic": "Sequences and series",
+  "subtopic": "B-INVESTIGATION",
+  "difficulty": "MEDIUM",
+  "qType": "STRUCTURED",
+  "maxMarks": 29,
+  "title": "Sequences and series: Imran saves money every week. In week 1 he saves 50 dollars, and each ",
+  "text": "Imran saves money every week. In week 1 he saves 50 dollars, and each week he saves 10 dollars more than the week before. Stage n is the end of week n, and the quantity is his total savings in dollars. After week 1 he has 50 dollars, after week 2 he has 110 dollars and after week 3 he has 180 dollars.\nStage n | 1 | 2 | 3 | 4 | 5\nTotal savings (dollars) | 50 | 110 | 180 | ? | ?\n\n(a) Complete the table for stages 4 and 5 by writing down the total savings (dollars) in each. [2]\n(b) Describe the pattern in the amounts saved each week and in the total. [2]\n(c) Find an expression, in terms of n, for the total savings (dollars) in stage n. [4]\n(d) A further stage, stage 6, is checked and the total savings (dollars) there is found to be 450. Show that your rule in part (c) agrees with this count. [2]\n(e) Use your rule to predict the total savings (dollars) in stage 52. [2]\n(f) Form and solve an equation to find the week in which his total reaches 2900 dollars. [4]\n(g) The deposit in week k is 50 + 10(k - 1). Use the formula for the sum of an arithmetic series, S = n/2 × (2a + (n - 1)d), to show that the total after n weeks is 5n² + 45n. [4]\n(h) Imran's sister begins with 40 dollars and increases her deposit by 15 dollars each week. Her totals are 40, 95 and 165 dollars after weeks 1, 2 and 3. Find a rule for her total after n weeks. [4]\n(i) Determine the weeks in which his sister has saved more than Imran. Show your working. [3]\n(j) State one limitation of using these rules over a long period of time. [2]",
+  "answer": "(a) Stage 4 = 260, stage 5 = 350\n(b) Weekly deposits rise by 10 dollars (50, 60, 70, ...)\n(c) 5n² + 45n\n(d) Rule gives 450\n(e) 15 860\n(f) Stage 20\n(g) 5n² + 45n\n(h) 7.5n² + 32.5n\n(i) From week 6 onwards.\n(j) Weekly deposits cannot rise forever.",
+  "markScheme": "(a) BP1 (1): Stage 4: 260\nBP2 (1): Stage 5: 350\n(b) BP1 (1): Weekly deposits rise by 10 dollars (50, 60, 70, ...)\nBP2 (1): Totals have first differences 60, 70, ... and a constant second difference of 10, so the total is quadratic\n(c) BP1 (1): Second differences constant (first differences not constant)\nBP2 (1): Coefficient of n² is half the second difference\nBP3 (1): Finds remaining coefficients using the stages\nBP4 (1): Rule: 5n² + 45n\n(d) BP1 (1): Substitutes n = 6 into the rule\nBP2 (1): Obtains 450, so the rule is consistent\n(e) BP1 (1): Substitutes n = 52\nBP2 (1): 15 860 (accept ECF from an incorrect rule in (c))\n(f) BP1 (1): Equation: rule = 2900\nBP2 (1): Rearranges to a quadratic equal to zero\nBP3 (1): Factorises or uses the formula correctly\nBP4 (1): n = 20 (negative root rejected)\n(g) BP1 (1): a = 50 and d = 10\nBP2 (1): S = n/2 × (2 × 50 + (n - 1) × 10)\nBP3 (1): = n/2 × (90 + 10n)\nBP4 (1): = 45n + 5n²\n(h) BP1 (1): Second difference 15, so coefficient of n² is 7.5\nBP2 (1): Uses stage values to find the n term: 32.5n\nBP3 (1): Constant 0 (check with n = 1)\nBP4 (1): Rule 7.5n² + 32.5n (or n/2 × (80 + 15(n - 1)))\n(i) BP1 (1): Sets 7.5n² + 32.5n > 5n² + 45n\nBP2 (1): Simplifies 2.5n² > 12.5n, so n > 5\nBP3 (1): Equal at week 5 (350 dollars each), sister ahead from week 6\n(j) BP1 (1): Deposits cannot keep rising indefinitely (income is limited)\nBP2 (1): n is a whole number of weeks",
+  "commandTerms": [
+   "Complete",
+   "Describe",
+   "Determine",
+   "Find",
+   "Show that",
+   "State",
+   "Use"
+  ],
+  "criterion": "B",
+  "criteria": {
+   "B": 20,
+   "C": 9
+  },
+  "calculator": true,
+  "format": "B-INVESTIGATION",
+  "tags": [
+   "pp",
+   "B-INVESTIGATION"
+  ]
+ },
+ {
+  "id": "EXT-PP-017",
+  "subject": "Extended Mathematics",
+  "topic": "Investigating patterns (Criterion B)",
+  "subtopic": "B-INVESTIGATION",
+  "difficulty": "EASY",
+  "qType": "STRUCTURED",
+  "maxMarks": 28,
+  "title": "Investigating patterns (Criterion B): A jeweller arranges coins in hollow triangular frames. Stage n is an e",
+  "text": "A jeweller arranges coins in hollow triangular frames. Stage n is an equilateral triangle with n + 1 coins along each side, with coins only on the edges (nothing inside). Stage 1 has a coin at each of the 3 corners. Stage 2 has coins at the 3 corners and at the middle of each side.\nStage n | 1 | 2 | 3 | 4 | 5\nCoins in the frame | 3 | 6 | 9 | ? | ?\n\n(a) Complete the table for stages 4 and 5 by writing down the coins in the frame in each. [2]\n(b) Describe how the number of coins changes from one stage to the next. [2]\n(c) Find an expression, in terms of n, for the coins in the frame in stage n. [3]\n(d) A further stage, stage 8, is checked and the coins in the frame there is found to be 24. Show that your rule in part (c) agrees with this count. [2]\n(e) Use your rule to predict the coins in the frame in stage 120. [2]\n(f) A frame has 147 coins. Find the number of coins along one side of this frame. [3]\n(g) Explain why the number of coins in stage n is 3(n + 1) - 3. Hence show that this simplifies to your rule in part (c). [4]\n(h) The jeweller also makes hollow square frames with n + 1 coins along each side. Stage 1 has 4 coins, stage 2 has 8 coins and stage 3 has 12 coins. Find a rule for the number of coins in stage n of the square frame, and the number of coins in the square frame whose side has the same number of coins as the triangular frame in part (f). [5]\n(i) Explain why the square frame always has exactly n more coins than the triangular frame at the same stage. [3]\n(j) State one limitation of the rule 3n for a real coin frame. [2]",
+  "answer": "(a) Stage 4 = 12, stage 5 = 15\n(b) Number of coins increases by 3 each stage\n(c) 3n\n(d) Rule gives 24\n(e) 360\n(f) Stage 49\n(g) 3(n + 1) - 3 = 3n\n(h) 4n; 196 coins\n(i) Difference is n: one extra side adds n coins.\n(j) n whole; equal coins evenly spaced.",
+  "markScheme": "(a) BP1 (1): Stage 4: 12\nBP2 (1): Stage 5: 15\n(b) BP1 (1): Number of coins increases by 3 each stage\nBP2 (1): Describes the pattern as multiples of 3 (one extra coin on each side)\n(c) BP1 (1): Common difference 3 identified\nBP2 (1): Rule contains 3n (term in n)\nBP3 (1): Constant found by substitution (0); Rule: 3n\n(d) BP1 (1): Substitutes n = 8 into the rule\nBP2 (1): Obtains 24, so the rule is consistent\n(e) BP1 (1): Substitutes n = 120\nBP2 (1): 360 (accept ECF from an incorrect rule in (c))\n(f) BP1 (1): Sets up equation: 3n = 147\nBP2 (1): Rearranges correctly\nBP3 (1): n = 49\n(g) BP1 (1): Each side has n + 1 coins\nBP2 (1): Three sides give 3(n + 1) coins\nBP3 (1): The 3 corner coins are counted twice, so subtract 3\nBP4 (1): 3n + 3 - 3 = 3n\n(h) BP1 (1): Common difference 4\nBP2 (1): Rule 4n\nBP3 (1): Checks with stage 3: 12\nBP4 (1): Substitutes n = 49\nBP5 (1): 196 coins\n(i) BP1 (1): Difference is 4n - 3n = n\nBP2 (1): A square has one more side than a triangle\nBP3 (1): Each side contributes n new coins not shared with a corner\n(j) BP1 (1): n must be a positive whole number\nBP2 (1): Assumes coins are all the same size and exactly evenly spaced",
+  "commandTerms": [
+   "Complete",
+   "Describe",
+   "Determine",
+   "Explain",
+   "Find",
+   "Justify",
+   "Show that",
+   "State",
+   "Use"
+  ],
+  "criterion": "B",
+  "criteria": {
+   "B": 19,
+   "C": 9
+  },
+  "calculator": false,
+  "format": "B-INVESTIGATION",
+  "tags": [
+   "pp",
+   "B-INVESTIGATION"
+  ]
+ },
+ {
+  "id": "EXT-PP-018",
+  "subject": "Extended Mathematics",
+  "topic": "Investigating patterns (Criterion B)",
+  "subtopic": "B-INVESTIGATION",
+  "difficulty": "EASY",
+  "qType": "STRUCTURED",
+  "maxMarks": 28,
+  "title": "Investigating patterns (Criterion B): A florist lays square tiles in a plus-sign shape for a garden display.",
+  "text": "A florist lays square tiles in a plus-sign shape for a garden display. Stage n has one central tile and four straight arms, each arm n tiles long, pointing up, down, left and right. Stage 1 uses 5 tiles. Each tile costs 2.50 dollars.\nStage n | 1 | 2 | 3 | 4 | 5\nTiles | 5 | 9 | 13 | ? | ?\n\n(a) Complete the table for stages 4 and 5 by writing down the tiles in each. [2]\n(b) Describe how the number of tiles changes from one stage to the next. [2]\n(c) Find an expression, in terms of n, for the tiles in stage n. [3]\n(d) A further stage, stage 7, is checked and the tiles there is found to be 29. Show that your rule in part (c) agrees with this count. [2]\n(e) Use your rule to predict the tiles in stage 60. [2]\n(f) A plus-sign uses 161 tiles. How long is each arm? [3]\n(g) Explain, using the structure of the shape, why the number of tiles in stage n is 4n + 1. [4]\n(h) A thicker plus-sign has a 2 by 2 block of tiles at the centre and four arms, each arm being 2 tiles wide and n tiles long. Stage 1 uses 12 tiles, stage 2 uses 20 tiles and stage 3 uses 28 tiles. Find a rule for the number of tiles at stage n. [5]\n(i) Find the total cost of the thin plus-sign at stage 15 and how much more the thick plus-sign costs at the same stage. [3]\n(j) Nadia says: 'The thick plus-sign always uses exactly double the tiles of the thin one.' Use the two rules to justify whether she is correct. [2]",
+  "answer": "(a) Stage 4 = 17, stage 5 = 21\n(b) Number of tiles increases by 4 each stage\n(c) 4n + 1\n(d) Rule gives 29\n(e) 241\n(f) Stage 40\n(g) 1 + 4n\n(h) 8n + 4\n(i) 152.50, 310.00, difference 157.50 dollars\n(j) Not correct: always 2 more than double.",
+  "markScheme": "(a) BP1 (1): Stage 4: 17\nBP2 (1): Stage 5: 21\n(b) BP1 (1): Number of tiles increases by 4 each stage\nBP2 (1): Linear: constant difference 4, one extra tile on each arm\n(c) BP1 (1): Common difference 4 identified\nBP2 (1): Rule contains 4n (term in n)\nBP3 (1): Constant found by substitution (1); Rule: 4n + 1\n(d) BP1 (1): Substitutes n = 7 into the rule\nBP2 (1): Obtains 29, so the rule is consistent\n(e) BP1 (1): Substitutes n = 60\nBP2 (1): 241 (accept ECF from an incorrect rule in (c))\n(f) BP1 (1): Sets up equation: 4n + 1 = 161\nBP2 (1): Rearranges correctly\nBP3 (1): n = 40\n(g) BP1 (1): Shape has one central tile\nBP2 (1): Four arms\nBP3 (1): Each arm has n tiles\nBP4 (1): Total 1 + 4 × n = 4n + 1\n(h) BP1 (1): Common difference 8\nBP2 (1): Term 8n\nBP3 (1): Constant 4\nBP4 (1): Rule 8n + 4\nBP5 (1): Checks with stage 3: 28\n(i) BP1 (1): Thin: 4 × 15 + 1 = 61 tiles, cost 152.50 dollars\nBP2 (1): Thick: 8 × 15 + 4 = 124 tiles, cost 310.00 dollars\nBP3 (1): Difference = 157.50 dollars\n(j) BP1 (1): Double of 4n + 1 is 8n + 2\nBP2 (1): Thick rule is 8n + 4, which is 2 more, so she is not correct",
+  "commandTerms": [
+   "Calculate",
+   "Complete",
+   "Describe",
+   "Determine",
+   "Find",
+   "Justify",
+   "Show that",
+   "Use"
+  ],
+  "criterion": "B",
+  "criteria": {
+   "B": 19,
+   "C": 9
+  },
+  "calculator": false,
+  "format": "B-INVESTIGATION",
+  "tags": [
+   "pp",
+   "B-INVESTIGATION"
+  ]
+ },
+ {
+  "id": "EXT-PP-019",
+  "subject": "Extended Mathematics",
+  "topic": "Geometry and trigonometry",
+  "subtopic": "B-INVESTIGATION",
+  "difficulty": "EASY",
+  "qType": "STRUCTURED",
+  "maxMarks": 28,
+  "title": "Geometry and trigonometry: A teacher investigates the angles inside polygons. Stage n is a convex",
+  "text": "A teacher investigates the angles inside polygons. Stage n is a convex polygon with n + 2 sides: stage 1 is a triangle, stage 2 a quadrilateral and stage 3 a pentagon. The quantity measured is the sum of all the interior angles, in degrees.\nStage n | 1 | 2 | 3 | 4 | 5\nAngle sum (degrees) | 180 | 360 | 540 | ? | ?\n\n(a) Complete the table for stages 4 and 5 by writing down the angle sum (degrees) in each. [2]\n(b) Describe how the angle sum changes from one stage to the next. [2]\n(c) Find an expression, in terms of n, for the angle sum (degrees) in stage n. [3]\n(d) A further stage, stage 7, is checked and the angle sum (degrees) there is found to be 1260. Show that your rule in part (c) agrees with this count. [2]\n(e) Use your rule to predict the angle sum (degrees) in stage 98. [2]\n(f) A polygon has an interior angle sum of 2520 degrees. How many sides does it have? [3]\n(g) Explain, by splitting a polygon into triangles from one corner, why the angle sum is 180n degrees at stage n. [4]\n(h) A regular polygon at stage n has all interior angles equal. Show that each interior angle is 180n/(n + 2) degrees, and find the stage of the regular polygon whose interior angle is 150 degrees. [5]\n(i) Calculate each interior angle of the regular polygon at stage 98 and comment on how the angle behaves as n becomes very large, compared with the angle sum. [3]\n(j) State one condition needed for the rule 180n to be valid. [2]",
+  "answer": "(a) Stage 4 = 720, stage 5 = 900\n(b) Angle sum increases by 180 degrees each stage\n(c) 180n\n(d) Rule gives 1260\n(e) 17 640\n(f) Stage 14\n(g) n triangles of 180 degrees.\n(h) n = 10\n(i) 176.4 degrees\n(j) Simple polygon; n whole.",
+  "markScheme": "(a) BP1 (1): Stage 4: 720\nBP2 (1): Stage 5: 900\n(b) BP1 (1): Angle sum increases by 180 degrees each stage\nBP2 (1): Linear pattern: each new side adds one more triangle's worth (180 degrees)\n(c) BP1 (1): Common difference 180 identified\nBP2 (1): Rule contains 180n (term in n)\nBP3 (1): Constant found by substitution (0); Rule: 180n\n(d) BP1 (1): Substitutes n = 7 into the rule\nBP2 (1): Obtains 1260, so the rule is consistent\n(e) BP1 (1): Substitutes n = 98\nBP2 (1): 17 640 (accept ECF from an incorrect rule in (c))\n(f) BP1 (1): Sets up equation: 180n = 2520\nBP2 (1): Rearranges correctly\nBP3 (1): n = 14\n(g) BP1 (1): Draw diagonals from one corner\nBP2 (1): A polygon with n + 2 sides is split into n triangles\nBP3 (1): Each triangle has angle sum 180 degrees\nBP4 (1): Total 180n degrees\n(h) BP1 (1): There are n + 2 equal angles\nBP2 (1): Each angle = 180n/(n + 2)\nBP3 (1): Sets 180n/(n + 2) = 150\nBP4 (1): 180n = 150n + 300, so 30n = 300\nBP5 (1): n = 10 (a 12-sided polygon)\n(i) BP1 (1): 180 × 98/100 = 176.4 degrees\nBP2 (1): Each angle gets closer to 180 degrees but never reaches it\nBP3 (1): The angle sum increases without limit\n(j) BP1 (1): The polygon is simple (its sides do not cross)\nBP2 (1): n is a whole number, n >= 1 (at least 3 sides)",
+  "commandTerms": [
+   "Comment",
+   "Complete",
+   "Describe",
+   "Determine",
+   "Find",
+   "Justify",
+   "Show that",
+   "State",
+   "Use"
+  ],
+  "criterion": "B",
+  "criteria": {
+   "B": 19,
+   "C": 9
+  },
+  "calculator": true,
+  "format": "B-INVESTIGATION",
+  "tags": [
+   "pp",
+   "B-INVESTIGATION"
+  ]
+ },
+ {
+  "id": "EXT-PP-020",
+  "subject": "Extended Mathematics",
+  "topic": "Functions and graphs",
+  "subtopic": "B-INVESTIGATION",
+  "difficulty": "EASY",
+  "qType": "STRUCTURED",
+  "maxMarks": 28,
+  "title": "Functions and graphs: A sheet of paper is 0.1 mm thick. Stage n is the stack after folding t",
+  "text": "A sheet of paper is 0.1 mm thick. Stage n is the stack after folding the sheet in half n times, pressing it flat each time. After 1 fold there are 2 layers. The quantity measured is the total thickness of the folded stack in millimetres.\nStage n | 1 | 2 | 3 | 4 | 5\nThickness (mm) | 0.2 | 0.4 | 0.8 | ? | ?\n\n(a) Complete the table for stages 4 and 5 by writing down the thickness (mm) in each. [2]\n(b) Describe how the thickness of the stack changes with each fold. [2]\n(c) Find an expression, in terms of n, for the thickness (mm) in stage n. [3]\n(d) A further stage, stage 6, is checked and the thickness (mm) there is found to be 6.4. Show that your rule in part (c) agrees with this count. [2]\n(e) Use your rule to predict the thickness (mm) in stage 20. [2]\n(f) Find the least number of folds needed for the stack to be thicker than 10 centimetres. [3]\n(g) Explain why each fold doubles the thickness, and why the thickness after n folds is 0.1 × 2^n mm. [4]\n(h) A thinner sheet is folded in thirds like a leaflet, so each fold triples the number of layers. After 1, 2 and 3 folds the thickness is 0.3 mm, 0.9 mm and 2.7 mm. Find a rule for the thickness after n folds of this sheet, and the least number of folds for it to be thicker than 10 cm. [5]\n(i) After 6 folds, find how many times thicker the folded-in-thirds stack is than the folded-in-half stack. Give your answer to 1 decimal place. [3]\n(j) State one reason why the rule 0.1 × 2^n cannot be used for a very large number of folds with a real sheet of paper. [2]",
+  "answer": "(a) Stage 4 = 1.6, stage 5 = 3.2\n(b) Thickness doubles at each fold\n(c) 0.1 × 2^n\n(d) Rule gives 6.4\n(e) 104857.6\n(f) Stage 10\n(g) 2^n layers of 0.1 mm.\n(h) 0.1 × 3^n; 7 folds\n(i) 11.4 times\n(j) Real paper cannot be folded that many times.",
+  "markScheme": "(a) BP1 (1): Stage 4: 1.6\nBP2 (1): Stage 5: 3.2\n(b) BP1 (1): Thickness doubles at each fold\nBP2 (1): Exponential growth: ratio 2, starting from 0.2 mm after one fold\n(c) BP1 (1): Constant ratio between consecutive terms identified\nBP2 (1): Rule of the form a × r^(n-1) or a × r^n\nBP3 (1): Correct value of a; Rule: 0.1 × 2^n\n(d) BP1 (1): Substitutes n = 6 into the rule\nBP2 (1): Obtains 6.4, so the rule is consistent\n(e) BP1 (1): Substitutes n = 20\nBP2 (1): 104857.6 (accept ECF from an incorrect rule in (c))\n(f) BP1 (1): Sets up an equation or inequality for the stated condition\nBP2 (1): Tests stage 9: value 51.2\nBP3 (1): Tests stage 10: value 102.4, so n = 10\n(g) BP1 (1): Folding puts every layer on top of a copy of itself\nBP2 (1): So the number of layers doubles each fold\nBP3 (1): After n folds there are 2^n layers\nBP4 (1): Each layer is 0.1 mm thick, so thickness 0.1 × 2^n\n(h) BP1 (1): Ratio 3\nBP2 (1): Rule 0.1 × 3^n\nBP3 (1): Stage 6: 72.9 mm (not enough)\nBP4 (1): Stage 7: 218.7 mm (more than 100 mm)\nBP5 (1): 7 folds\n(i) BP1 (1): Thirds: 0.1 × 3^6 = 72.9 mm\nBP2 (1): Halves: 0.1 × 2^6 = 6.4 mm\nBP3 (1): Ratio = 11.4\n(j) BP1 (1): The paper cannot physically be folded many times (size shrinks while thickness grows)\nBP2 (1): Thickness of real folds is not exactly additive (curved edges)",
+  "commandTerms": [
+   "Compare",
+   "Complete",
+   "Describe",
+   "Determine",
+   "Find",
+   "Justify",
+   "Show that",
+   "State",
+   "Use"
+  ],
+  "criterion": "B",
+  "criteria": {
+   "B": 19,
+   "C": 9
+  },
+  "calculator": true,
+  "format": "B-INVESTIGATION",
+  "tags": [
+   "pp",
+   "B-INVESTIGATION"
+  ]
+ },
+ {
+  "id": "EXT-PP-021",
+  "subject": "Extended Mathematics",
+  "topic": "Number",
+  "subtopic": "B-INVESTIGATION",
+  "difficulty": "MEDIUM",
+  "qType": "STRUCTURED",
+  "maxMarks": 28,
+  "title": "Number: A water tank holds 80 litres at the start. At the end of every hour, a",
+  "text": "A water tank holds 80 litres at the start. At the end of every hour, a quarter of the water in the tank at that moment is pumped out. Stage n is the end of hour n, and the quantity is the volume of water left in litres, to 2 decimal places. After hour 1 there are 60 litres, after hour 2 there are 45 litres and after hour 3 there are 33.75 litres.\nStage n | 1 | 2 | 3 | 4 | 5\nVolume of water (litres) | 60 | 45 | 33.75 | ? | ?\n\n(a) Complete the table for stages 4 and 5 by writing down the volume of water (litres) in each. [2]\n(b) Describe how the volume changes from one hour to the next. [2]\n(c) Find an expression, in terms of n, for the volume of water (litres) in stage n. [3]\n(d) A further stage, stage 6, is checked and the volume of water (litres) there is found to be 14.24. Show that your rule in part (c) agrees with this count. [2]\n(e) Use your rule to predict the volume of water (litres) in stage 20. [2]\n(f) Find the first hour at the end of which there is less than 5 litres in the tank. [3]\n(g) Explain why the volume after n hours is 80 × 0.75^n and not 80 - 20n. [4]\n(h) A second tank starts with 80 litres and has 8 litres pumped out each hour. After hours 1, 2 and 3 it holds 72, 64 and 56 litres. Find a rule for its volume, and the first hour at the end of which the second tank holds less water than the first. [5]\n(i) Explain why the first tank never empties but the second tank does. State the hour in which the second tank empties and the volume left in the first tank then. [3]\n(j) State one limitation of the rule 80 - 8n. [2]",
+  "answer": "(a) Stage 4 = 25.31, stage 5 = 18.98\n(b) Volume is multiplied by 0.75 each hour\n(c) 80 × 0.75^n\n(d) Rule gives 14.24\n(e) 0.25\n(f) Stage 10\n(g) Multiplying by 0.75 each hour.\n(h) 80 - 8n; hour 10\n(i) Hour 10; 4.51 litres\n(j) Valid only until the tank is empty (n <= 10).",
+  "markScheme": "(a) BP1 (1): Stage 4: 25.31\nBP2 (1): Stage 5: 18.98\n(b) BP1 (1): Volume is multiplied by 0.75 each hour\nBP2 (1): Exponential decay: the amount removed falls each hour (25% of the current volume)\n(c) BP1 (1): Constant ratio between consecutive terms identified\nBP2 (1): Rule of the form a × r^(n-1) or a × r^n\nBP3 (1): Correct value of a; Rule: 80 × 0.75^n\n(d) BP1 (1): Substitutes n = 6 into the rule\nBP2 (1): Obtains 14.24, so the rule is consistent\n(e) BP1 (1): Substitutes n = 20\nBP2 (1): 0.25 (accept ECF from an incorrect rule in (c))\n(f) BP1 (1): Sets up an equation or inequality for the stated condition\nBP2 (1): Tests stage 9: value 6.01\nBP3 (1): Tests stage 10: value 4.51, so n = 10\n(g) BP1 (1): Each hour 25% is removed, leaving 75% of the current volume\nBP2 (1): So the volume is multiplied by 0.75 each hour\nBP3 (1): Amount removed gets smaller as the volume falls\nBP4 (1): 80 - 20n would remove the same 20 litres every hour\n(h) BP1 (1): Common difference -8\nBP2 (1): Rule 80 - 8n\nBP3 (1): Hour 9: 8 litres against 6.01 litres (second still holds more)\nBP4 (1): Hour 10: 0 litres against 4.51 litres\nBP5 (1): Hour 10\n(i) BP1 (1): First tank loses a fraction of what remains, so some water always remains\nBP2 (1): Second tank loses a fixed 8 litres, so empty when 80 - 8n = 0\nBP3 (1): Hour 10: first tank holds 4.51 litres\n(j) BP1 (1): It gives negative volumes for n > 10\nBP2 (1): Valid only for 0 <= n <= 10 (whole hours)",
+  "commandTerms": [
+   "Compare",
+   "Complete",
+   "Describe",
+   "Determine",
+   "Explain",
+   "Find",
+   "Show that",
+   "State",
+   "Use"
+  ],
+  "criterion": "B",
+  "criteria": {
+   "B": 19,
+   "C": 9
+  },
+  "calculator": true,
+  "format": "B-INVESTIGATION",
+  "tags": [
+   "pp",
+   "B-INVESTIGATION"
+  ]
+ },
+ {
+  "id": "EXT-PP-022",
+  "subject": "Extended Mathematics",
+  "topic": "Algebra",
+  "subtopic": "B-INVESTIGATION",
+  "difficulty": "HARD",
+  "qType": "STRUCTURED",
+  "maxMarks": 29,
+  "title": "Algebra: Whole numbers are written in rows of increasing length: row 1 is 1; ro",
+  "text": "Whole numbers are written in rows of increasing length: row 1 is 1; row 2 is 2, 3; row 3 is 4, 5, 6; row 4 is 7, 8, 9, 10; and so on, with each new row starting after the last number of the previous row and having one more number. Stage n is row n and the quantity measured is the sum of the numbers in that row.\nStage n | 1 | 2 | 3 | 4 | 5\nRow sum | 1 | 5 | 15 | ? | ?\n\n(a) Complete the table for stages 4 and 5 by writing down the row sum in each. [2]\n(b) State what you notice about the differences between consecutive row sums. [2]\n(c) The rule has the form S = n(n² + k)/2. Use stage 1 to find k, and then check your rule using stage 4, where the row is 7, 8, 9, 10. [4]\n(d) A further stage, stage 6, is checked and the row sum there is found to be 111. Show that your rule in part (c) agrees with this count. [2]\n(e) Use your rule to predict the row sum in stage 30. [2]\n(f) Find, by trial and improvement, the row whose numbers have a sum of 1105. [3]\n(g) The first number in row n is (n² - n + 2)/2 and the last is n(n + 1)/2. Use the sum of an arithmetic series (number of terms × (first + last)/2) to show that the row sum is n(n² + 1)/2. [4]\n(h) A second triangle uses consecutive odd numbers: row 1 is 1; row 2 is 3, 5; row 3 is 7, 9, 11; row 4 is 13, 15, 17, 19. Show that the sum of row n is n³. [5]\n(i) Show that the two row sums are equal at stage 1 only. [3]\n(j) State one limitation of the rule n(n² + 1)/2. [2]",
+  "answer": "(a) Stage 4 = 34, stage 5 = 65\n(b) Differences are 4, 10, 19, 31, ... (not constant)\n(c) n(n² + 1)/2\n(d) Rule gives 111\n(e) 13 515\n(f) Stage 13\n(g) n(n² + 1)/2\n(h) n³\n(i) Only at stage 1.\n(j) n whole >= 1; specific arrangement.",
+  "markScheme": "(a) BP1 (1): Stage 4: 34\nBP2 (1): Stage 5: 65\n(b) BP1 (1): Differences are 4, 10, 19, 31, ... (not constant)\nBP2 (1): Second differences 6, 9, 12 are not constant either, so the rule is more than quadratic (third difference constant: cubic)\n(c) BP1 (1): Substitutes n = 1: 1(1 + k)/2 = 1\nBP2 (1): 1 + k = 2, so k = 1\nBP3 (1): Rule S = n(n² + 1)/2\nBP4 (1): Stage 4: 4 × 17/2 = 34 = 7 + 8 + 9 + 10 (verified)\n(d) BP1 (1): Substitutes n = 6 into the rule\nBP2 (1): Obtains 111, so the rule is consistent\n(e) BP1 (1): Substitutes n = 30\nBP2 (1): 13 515 (accept ECF from an incorrect rule in (c))\n(f) BP1 (1): Sets up an equation or inequality for the stated condition\nBP2 (1): Tests stage 12: value 870\nBP3 (1): Tests stage 13: value 1105, so n = 13\n(g) BP1 (1): Row n has n numbers\nBP2 (1): Sum = n × (first + last)/2\nBP3 (1): First + last = (n² - n + 2 + n² + n)/2 = (2n² + 2)/2 = n² + 1\nBP4 (1): Sum = n(n² + 1)/2\n(h) BP1 (1): Row sums 1, 8, 27, 64 suggest cube numbers\nBP2 (1): First odd number in row n is n² - n + 1\nBP3 (1): Last odd number is n² + n - 1\nBP4 (1): Sum = n × (first + last)/2 = n × (2n²)/2\nBP5 (1): = n³\n(i) BP1 (1): Sets n(n² + 1)/2 = n³\nBP2 (1): Simplifies to n² + 1 = 2n² so n² = 1\nBP3 (1): n = 1 (n = -1 rejected); for n >= 2 the odd-number row is greater\n(j) BP1 (1): Valid only for whole n >= 1\nBP2 (1): Rule needs rows in the exact arrangement described (consecutive integers starting at 1)",
+  "commandTerms": [
+   "Complete",
+   "Describe",
+   "Determine",
+   "Find",
+   "Show that",
+   "State",
+   "Use"
+  ],
+  "criterion": "B",
+  "criteria": {
+   "B": 20,
+   "C": 9
+  },
+  "calculator": false,
+  "format": "B-INVESTIGATION",
+  "tags": [
+   "pp",
+   "B-INVESTIGATION"
+  ]
+ },
+ {
+  "id": "EXT-PP-023",
+  "subject": "Extended Mathematics",
+  "topic": "Algebra",
+  "subtopic": "B-INVESTIGATION",
+  "difficulty": "HARD",
+  "qType": "STRUCTURED",
+  "maxMarks": 30,
+  "title": "Algebra: The counting numbers are written in a square spiral: 1 is in the centr",
+  "text": "The counting numbers are written in a square spiral: 1 is in the centre square, 2 is to its right, and the numbers wind outwards anticlockwise. Ring n is the n-th square ring around the centre. Ring 1 has corner numbers 3, 5, 7, 9; ring 2 has corner numbers 13, 17, 21, 25; ring 3 has corner numbers 31, 37, 43, 49. Stage n is ring n and the quantity is the sum of the four corner numbers of the ring.\nStage n | 1 | 2 | 3 | 4 | 5\nSum of the four corners | 24 | 76 | 160 | ? | ?\n\n(a) Complete the table for stages 4 and 5 by writing down the sum of the four corners in each. [2]\n(b) State the pattern in the differences between the corner sums of consecutive rings. [2]\n(c) Find an expression, in terms of n, for the sum of the four corners in stage n. [4]\n(d) A further stage, stage 6, is checked and the sum of the four corners there is found to be 604. Show that your rule in part (c) agrees with this count. [2]\n(e) Use your rule to predict the sum of the four corners in stage 50. [2]\n(f) Form and solve an equation to find the ring whose four corner numbers add up to 2356. [4]\n(g) The largest corner of ring n is (2n + 1)², and the other three corners are 2n, 4n and 6n smaller. Use this to show that the corner sum is 16n² + 4n + 4. [4]\n(h) Consider the largest corner of ring n and the corner diagonally opposite it. These are (2n + 1)² and (2n + 1)² - 4n. Show that their sum is 8n² + 4n + 2, and that for rings 1, 2 and 3 it is 14, 42 and 86. [5]\n(i) Hence find a rule for the sum of the other two corners of ring n, and check it using ring 2. [3]\n(j) State one limitation of the rules. Refer to the direction in which the spiral is written. [2]",
+  "answer": "(a) Stage 4 = 276, stage 5 = 424\n(b) Differences are 52, 84, 116, ... (increase by 32 each time)\n(c) 16n² + 4n + 4\n(d) Rule gives 604\n(e) 40 204\n(f) Stage 12\n(g) 4(2n+1)² - 12n = 16n² + 4n + 4\n(h) 8n² + 4n + 2\n(i) 8n² + 2\n(j) Rules apply to this spiral only; n whole.",
+  "markScheme": "(a) BP1 (1): Stage 4: 276\nBP2 (1): Stage 5: 424\n(b) BP1 (1): Differences are 52, 84, 116, ... (increase by 32 each time)\nBP2 (1): Second difference is constant at 32, so the rule is quadratic\n(c) BP1 (1): Second differences constant (first differences not constant)\nBP2 (1): Coefficient of n² is half the second difference\nBP3 (1): Finds remaining coefficients using the stages\nBP4 (1): Rule: 16n² + 4n + 4\n(d) BP1 (1): Substitutes n = 6 into the rule\nBP2 (1): Obtains 604, so the rule is consistent\n(e) BP1 (1): Substitutes n = 50\nBP2 (1): 40 204 (accept ECF from an incorrect rule in (c))\n(f) BP1 (1): Equation: rule = 2356\nBP2 (1): Rearranges to a quadratic equal to zero\nBP3 (1): Factorises or uses the formula correctly\nBP4 (1): n = 12 (negative root rejected)\n(g) BP1 (1): Corners are (2n + 1)², (2n + 1)² - 2n, (2n + 1)² - 4n, (2n + 1)² - 6n\nBP2 (1): Sum = 4(2n + 1)² - 12n\nBP3 (1): 4(4n² + 4n + 1) - 12n\nBP4 (1): = 16n² + 4n + 4\n(h) BP1 (1): Sum = 2(2n + 1)² - 4n\nBP2 (1): = 2(4n² + 4n + 1) - 4n\nBP3 (1): = 8n² + 8n + 2 - 4n = 8n² + 4n + 2\nBP4 (1): Ring 1: 9 + 5 = 14\nBP5 (1): Rings 2 and 3: 25 + 17 = 42 and 49 + 37 = 86\n(i) BP1 (1): Other pair = total - first pair\nBP2 (1): (16n² + 4n + 4) - (8n² + 4n + 2) = 8n² + 2\nBP3 (1): Ring 2: 13 + 21 = 34 = 8 × 4 + 2\n(j) BP1 (1): n must be a whole number >= 1\nBP2 (1): A spiral written clockwise or starting elsewhere would place different numbers on the corners, so the rules are only for this spiral",
+  "commandTerms": [
+   "Complete",
+   "Describe",
+   "Determine",
+   "Find",
+   "Hence",
+   "Justify",
+   "Show that",
+   "State",
+   "Use"
+  ],
+  "criterion": "B",
+  "criteria": {
+   "B": 21,
+   "C": 9
+  },
+  "calculator": false,
+  "format": "B-INVESTIGATION",
+  "tags": [
+   "pp",
+   "B-INVESTIGATION"
+  ]
+ },
+ {
+  "id": "EXT-PP-024",
+  "subject": "Extended Mathematics",
+  "topic": "Investigating patterns (Criterion B)",
+  "subtopic": "B-INVESTIGATION",
+  "difficulty": "HARD",
+  "qType": "STRUCTURED",
+  "maxMarks": 28,
+  "title": "Investigating patterns (Criterion B): A child climbs a staircase and may go up either 1 step or 2 steps at a",
+  "text": "A child climbs a staircase and may go up either 1 step or 2 steps at a time. Stage n is a staircase with n steps, and the quantity is the number of different ways of climbing to the top. One step: 1 way. Two steps: 2 ways (1 then 1, or 2). Three steps: 3 ways (1,1,1 or 1,2 or 2,1).\nStage n | 1 | 2 | 3 | 4 | 5\nWays of climbing | 1 | 2 | 3 | ? | ?\n\n(a) Complete the table for stages 4 and 5 by writing down the ways of climbing in each. [2]\n(b) Describe the pattern in the numbers of ways. [2]\n(c) Write down a rule that links the number of ways at stage n to the numbers of ways at earlier stages. [3]\n(d) A further stage, stage 6, is checked and the ways of climbing there is found to be 13. Show that your rule in part (c) agrees with this count. [2]\n(e) Use your rule to predict the ways of climbing in stage 10. [2]\n(f) Find the smallest number of steps for which there are more than 1000 ways of climbing. [3]\n(g) Explain why the number of ways to climb n steps is the sum of the numbers of ways to climb n - 1 steps and n - 2 steps. [4]\n(h) Another child moves up either 1 step or 3 steps at a time. For 1, 2 and 3 steps there are 1, 1 and 2 ways. Explain why the rule for n >= 4 is v(n) = v(n - 1) + v(n - 3), and use it to find the number of ways for stages 4, 5, 6 and 7. [5]\n(i) Find the number of ways for a staircase of 10 steps for each child, and comment on the difference. [3]\n(j) State one limitation of using the rule w(n) = w(n - 1) + w(n - 2). [2]",
+  "answer": "(a) Stage 4 = 5, stage 5 = 8\n(b) Each number is the sum of the previous two (1, 2, 3, 5, 8, ...)\n(c) w(n) = w(n - 1) + w(n - 2)\n(d) Rule gives 13\n(e) 89\n(f) Stage 16\n(g) Last move is 1 or 2 steps.\n(h) 3, 4, 6, 9\n(i) 89 and 28\n(j) Needs earlier terms; not a direct formula.",
+  "markScheme": "(a) BP1 (1): Stage 4: 5\nBP2 (1): Stage 5: 8\n(b) BP1 (1): Each number is the sum of the previous two (1, 2, 3, 5, 8, ...)\nBP2 (1): Growth is faster than linear; the differences are the earlier terms of the same sequence\n(c) BP1 (1): Identifies that each term depends on previous two\nBP2 (1): w(n) = w(n - 1) + w(n - 2)\nBP3 (1): Valid for n >= 3 (using stages 1 and 2 as starting values)\n(d) BP1 (1): Substitutes n = 6 into the rule\nBP2 (1): Obtains 13, so the rule is consistent\n(e) BP1 (1): Substitutes n = 10\nBP2 (1): 89 (accept ECF from an incorrect rule in (c))\n(f) BP1 (1): Sets up an equation or inequality for the stated condition\nBP2 (1): Tests stage 15: value 987\nBP3 (1): Tests stage 16: value 1597, so n = 16\n(g) BP1 (1): The last move is either 1 step or 2 steps\nBP2 (1): If the last move is 1 step, the earlier part is a climb of n - 1 steps: w(n - 1) ways\nBP3 (1): If the last move is 2 steps, the earlier part is a climb of n - 2 steps: w(n - 2) ways\nBP4 (1): These cases do not overlap, so add: w(n) = w(n - 1) + w(n - 2)\n(h) BP1 (1): Last move is 1 step (leaves n - 1 steps) or 3 steps (leaves n - 3 steps)\nBP2 (1): v(4) = v(3) + v(1) = 3\nBP3 (1): v(5) = v(4) + v(2) = 4\nBP4 (1): v(6) = v(5) + v(3) = 6\nBP5 (1): v(7) = v(6) + v(4) = 9\n(i) BP1 (1): First child: 89 ways\nBP2 (1): Second child: 28 ways (continuing 13, 19, 28)\nBP3 (1): First child has about three times as many ways because 2-step moves allow more combinations than 3-step moves\n(j) BP1 (1): It needs all the earlier terms, so it is slow for large n\nBP2 (1): Gives no direct value for a given n (not a formula in n)",
+  "commandTerms": [
+   "Compare",
+   "Complete",
+   "Describe",
+   "Determine",
+   "Find",
+   "Justify",
+   "Show that",
+   "State",
+   "Use"
+  ],
+  "criterion": "B",
+  "criteria": {
+   "B": 19,
+   "C": 9
+  },
+  "calculator": false,
+  "format": "B-INVESTIGATION",
+  "tags": [
+   "pp",
+   "B-INVESTIGATION"
+  ]
+ },
+ {
+  "id": "EXT-PP-025",
+  "subject": "Extended Mathematics",
+  "topic": "Algebra",
+  "subtopic": "B-INVESTIGATION",
+  "difficulty": "HARD",
+  "qType": "STRUCTURED",
+  "maxMarks": 29,
+  "title": "Algebra: A framer makes wooden borders around a rectangular photograph that mea",
+  "text": "A framer makes wooden borders around a rectangular photograph that measures 6 cm by 4 cm. Stage n is a border that is n cm wide all the way round the photograph. The quantity measured is the area of the border in cm². Stage 1 has a border area of 24 cm².\nStage n | 1 | 2 | 3 | 4 | 5\nBorder area (cm²) | 24 | 56 | 96 | ? | ?\n\n(a) Complete the table for stages 4 and 5 by writing down the border area (cm²) in each. [2]\n(b) State what you notice about the differences between consecutive border areas. [2]\n(c) Find an expression, in terms of n, for the border area (cm²) in stage n. [4]\n(d) A further stage, stage 6, is checked and the border area (cm²) there is found to be 264. Show that your rule in part (c) agrees with this count. [2]\n(e) Use your rule to predict the border area (cm²) in stage 15. [2]\n(f) A border has an area of 336 cm². Form and solve an equation to find its width. [4]\n(g) The outer rectangle has dimensions (6 + 2n) cm by (4 + 2n) cm. Use this to show that the border area is 4n² + 20n. [4]\n(h) The framer also frames a square photograph of side 10 cm. The border areas for stages 1, 2 and 3 are 44, 96 and 156 cm². Find a rule for the border area at stage n. [4]\n(i) Find the difference between the two border area rules. Explain why this difference depends on the perimeter of the photograph. [3]\n(j) State one limitation of the border area rules. [2]",
+  "answer": "(a) Stage 4 = 144, stage 5 = 200\n(b) Differences are 32, 40, 48, ... (increase by 8)\n(c) 4n² + 20n\n(d) Rule gives 264\n(e) 1200\n(f) Stage 7\n(g) (6 + 2n)(4 + 2n) - 24 = 4n² + 20n\n(h) 4n² + 40n\n(i) 20n\n(j) Square corners assumed; n > 0.",
+  "markScheme": "(a) BP1 (1): Stage 4: 144\nBP2 (1): Stage 5: 200\n(b) BP1 (1): Differences are 32, 40, 48, ... (increase by 8)\nBP2 (1): Second difference constant at 8, so the pattern is quadratic\n(c) BP1 (1): Second differences constant (first differences not constant)\nBP2 (1): Coefficient of n² is half the second difference\nBP3 (1): Finds remaining coefficients using the stages\nBP4 (1): Rule: 4n² + 20n\n(d) BP1 (1): Substitutes n = 6 into the rule\nBP2 (1): Obtains 264, so the rule is consistent\n(e) BP1 (1): Substitutes n = 15\nBP2 (1): 1200 (accept ECF from an incorrect rule in (c))\n(f) BP1 (1): Equation: rule = 336\nBP2 (1): Rearranges to a quadratic equal to zero\nBP3 (1): Factorises or uses the formula correctly\nBP4 (1): n = 7 (negative root rejected)\n(g) BP1 (1): Outer area = (6 + 2n)(4 + 2n)\nBP2 (1): Expands to 24 + 20n + 4n²\nBP3 (1): Photograph area is 24 cm²\nBP4 (1): Border = 4n² + 20n\n(h) BP1 (1): Second difference 8, so the coefficient of n² is 4\nBP2 (1): Finds the coefficient of n: 40\nBP3 (1): Constant 0 (check with stage 1)\nBP4 (1): Rule 4n² + 40n\n(i) BP1 (1): (4n² + 40n) - (4n² + 20n) = 20n\nBP2 (1): Border area = 4n² + n × perimeter of the photograph\nBP3 (1): Perimeters are 40 cm and 20 cm, so the difference is n × 20\n(j) BP1 (1): n must be positive (not necessarily whole, but measured in cm)\nBP2 (1): Assumes square corners on the frame (no mitres or curved corners)",
+  "commandTerms": [
+   "Complete",
+   "Describe",
+   "Determine",
+   "Explain",
+   "Find",
+   "Show that",
+   "State",
+   "Use"
+  ],
+  "criterion": "B",
+  "criteria": {
+   "B": 20,
+   "C": 9
+  },
+  "calculator": false,
+  "format": "B-INVESTIGATION",
+  "tags": [
+   "pp",
+   "B-INVESTIGATION"
+  ]
+ },
+ {
+  "id": "EXT-PP-026",
+  "subject": "Extended Mathematics",
+  "topic": "Geometry and trigonometry",
+  "subtopic": "B-INVESTIGATION",
+  "difficulty": "HARD",
+  "qType": "STRUCTURED",
+  "maxMarks": 30,
+  "title": "Geometry and trigonometry: A large wooden cube is made from small unit cubes glued together, then",
+  "text": "A large wooden cube is made from small unit cubes glued together, then painted on its outside faces and taken apart again. Stage n is a large cube with edge n + 2 unit cubes. The quantity measured is the number of small cubes with exactly one painted face. Stage 1 is a 3 by 3 by 3 cube with 6 such cubes.\nStage n | 1 | 2 | 3 | 4 | 5\nSmall cubes with exactly one painted face | 6 | 24 | 54 | ? | ?\n\n(a) Complete the table for stages 4 and 5 by writing down the small cubes with exactly one painted face in each. [2]\n(b) Describe the pattern in the differences between the numbers of cubes with exactly one painted face. [2]\n(c) Find an expression, in terms of n, for the small cubes with exactly one painted face in stage n. [4]\n(d) A further stage, stage 6, is checked and the small cubes with exactly one painted face there is found to be 216. Show that your rule in part (c) agrees with this count. [2]\n(e) Use your rule to predict the small cubes with exactly one painted face in stage 48. [2]\n(f) Form and solve an equation to find the stage with 1350 cubes that have exactly one painted face. [4]\n(g) Explain, by considering one face of the large cube, why the number of cubes with exactly one painted face is 6n². [4]\n(h) Cuboids are also painted. Stage n is a cuboid measuring 3 by 3 by (n + 2) unit cubes. Stages 1, 2 and 3 have 6, 10 and 14 cubes with exactly one painted face. Find a rule, and explain it using the two square ends and the four long faces. [5]\n(i) Show that the cube and the cuboid have the same number of cubes with exactly one painted face only at stage 1, and state which is greater for n > 1. [3]\n(j) State one limitation of the rule 6n² for real painted cubes. [2]",
+  "answer": "(a) Stage 4 = 96, stage 5 = 150\n(b) Differences are 18, 30, 42, ... (increase by 12)\n(c) 6n²\n(d) Rule gives 216\n(e) 13 824\n(f) Stage 15\n(g) 6 faces of n by n cubes.\n(h) 4n + 2\n(i) Equal only at n = 1; cube greater after that.\n(j) n whole; ideal painting.",
+  "markScheme": "(a) BP1 (1): Stage 4: 96\nBP2 (1): Stage 5: 150\n(b) BP1 (1): Differences are 18, 30, 42, ... (increase by 12)\nBP2 (1): Second difference constant at 12, so rule is quadratic\n(c) BP1 (1): Second differences constant (first differences not constant)\nBP2 (1): Coefficient of n² is half the second difference\nBP3 (1): Finds remaining coefficients using the stages\nBP4 (1): Rule: 6n²\n(d) BP1 (1): Substitutes n = 6 into the rule\nBP2 (1): Obtains 216, so the rule is consistent\n(e) BP1 (1): Substitutes n = 48\nBP2 (1): 13 824 (accept ECF from an incorrect rule in (c))\n(f) BP1 (1): Equation: rule = 1350\nBP2 (1): Rearranges to a quadratic equal to zero\nBP3 (1): Factorises or uses the formula correctly\nBP4 (1): n = 15 (negative root rejected)\n(g) BP1 (1): Each face is an (n + 2) by (n + 2) square of small faces\nBP2 (1): The outer ring of cubes (edges and corners) has more than one painted face\nBP3 (1): The middle part of each face is n by n cubes with one painted face\nBP4 (1): Six faces give 6 × n² = 6n²\n(h) BP1 (1): Common difference 4\nBP2 (1): Rule 4n + 2\nBP3 (1): Two square ends have 1 such cube each: 2\nBP4 (1): Four long faces have n such cubes each: 4n\nBP5 (1): Total 4n + 2 confirms the rule\n(i) BP1 (1): Sets 6n² = 4n + 2\nBP2 (1): 3n² - 2n - 1 = 0, so (3n + 1)(n - 1) = 0\nBP3 (1): n = 1 only (n = -1/3 rejected); cube is greater for n > 1\n(j) BP1 (1): n must be a whole number\nBP2 (1): Assumes each small cube is painted on all outer faces and glue/gaps have no effect",
+  "commandTerms": [
+   "Complete",
+   "Describe",
+   "Determine",
+   "Find",
+   "Justify",
+   "Show that",
+   "State",
+   "Use"
+  ],
+  "criterion": "B",
+  "criteria": {
+   "B": 21,
+   "C": 9
+  },
+  "calculator": false,
+  "format": "B-INVESTIGATION",
+  "tags": [
+   "pp",
+   "B-INVESTIGATION"
+  ]
+ },
+ {
+  "id": "EXT-PP-027",
+  "subject": "Extended Mathematics",
+  "topic": "Algebra",
+  "subtopic": "B-INVESTIGATION",
+  "difficulty": "MEDIUM",
+  "qType": "STRUCTURED",
+  "maxMarks": 29,
+  "title": "Algebra: A glazier makes windows with equal square panes in 2 rows. Stage n is ",
+  "text": "A glazier makes windows with equal square panes in 2 rows. Stage n is a window with n columns of panes (2 by n panes). The quantity is the total number of rectangles of any size whose sides lie along the frame lines, for example a single pane, two panes side by side, or the whole window. Stage 1 has 3 rectangles.\nStage n | 1 | 2 | 3 | 4 | 5\nRectangles | 3 | 9 | 18 | ? | ?\n\n(a) Complete the table for stages 4 and 5 by writing down the rectangles in each. [2]\n(b) Describe how the number of rectangles changes from one stage to the next. [2]\n(c) Find an expression, in terms of n, for the rectangles in stage n. [4]\n(d) A further stage, stage 6, is checked and the rectangles there is found to be 63. Show that your rule in part (c) agrees with this count. [2]\n(e) Use your rule to predict the rectangles in stage 40. [2]\n(f) Form and solve an equation to find the stage with 135 rectangles. [4]\n(g) A rectangle is fixed by choosing two horizontal lines and two vertical lines. Use this to explain why the number of rectangles is 3n(n + 1)/2. [4]\n(h) A second window has 3 rows of panes. Stages 1, 2 and 3 have 6, 18 and 36 rectangles. Find a rule for the number of rectangles at stage n and explain how it arises. [4]\n(i) Show that the 3-row window always has exactly twice as many rectangles as the 2-row window, and explain why. [3]\n(j) State one limitation of the rules for real windows. [2]",
+  "answer": "(a) Stage 4 = 30, stage 5 = 45\n(b) Differences are 6, 9, 12, ... (increase by 3 each time)\n(c) 3n(n + 1)/2\n(d) Rule gives 63\n(e) 2460\n(f) Stage 9\n(g) 3 × n(n + 1)/2\n(h) 3n(n + 1)\n(i) Always double.\n(j) n whole; equal panes.",
+  "markScheme": "(a) BP1 (1): Stage 4: 30\nBP2 (1): Stage 5: 45\n(b) BP1 (1): Differences are 6, 9, 12, ... (increase by 3 each time)\nBP2 (1): Second difference constant at 3, so the rule is quadratic\n(c) BP1 (1): Second differences constant (first differences not constant)\nBP2 (1): Coefficient of n² is half the second difference\nBP3 (1): Finds remaining coefficients using the stages\nBP4 (1): Rule: 3n(n + 1)/2\n(d) BP1 (1): Substitutes n = 6 into the rule\nBP2 (1): Obtains 63, so the rule is consistent\n(e) BP1 (1): Substitutes n = 40\nBP2 (1): 2460 (accept ECF from an incorrect rule in (c))\n(f) BP1 (1): Equation: rule = 135\nBP2 (1): Rearranges to a quadratic equal to zero\nBP3 (1): Factorises or uses the formula correctly\nBP4 (1): n = 9 (negative root rejected)\n(g) BP1 (1): There are 3 horizontal lines, giving 3 ways to choose 2\nBP2 (1): There are n + 1 vertical lines, giving (n + 1)n/2 ways to choose 2\nBP3 (1): Multiply the choices: 3 × n(n + 1)/2\nBP4 (1): = 3n(n + 1)/2\n(h) BP1 (1): Rule 3n(n + 1) (accept 3n² + 3n)\nBP2 (1): 4 horizontal lines give 6 ways to choose 2\nBP3 (1): 6 × n(n + 1)/2 = 3n(n + 1)\nBP4 (1): Checks with stage 3: 36\n(i) BP1 (1): 3n(n + 1) ÷ [3n(n + 1)/2] = 2\nBP2 (1): Both share the same n(n + 1)/2 vertical choices\nBP3 (1): Horizontal choices are 6 against 3, which is double\n(j) BP1 (1): n must be a positive whole number of columns\nBP2 (1): Assumes all panes are the same size and every frame line is counted",
+  "commandTerms": [
+   "Complete",
+   "Describe",
+   "Determine",
+   "Explain",
+   "Find",
+   "Justify",
+   "Show that",
+   "State",
+   "Use"
+  ],
+  "criterion": "B",
+  "criteria": {
+   "B": 20,
+   "C": 9
+  },
+  "calculator": false,
+  "format": "B-INVESTIGATION",
+  "tags": [
+   "pp",
+   "B-INVESTIGATION"
+  ]
+ },
+ {
+  "id": "EXT-PP-028",
+  "subject": "Extended Mathematics",
+  "topic": "Algebra",
+  "subtopic": "B-INVESTIGATION",
+  "difficulty": "MEDIUM",
+  "qType": "STRUCTURED",
+  "maxMarks": 29,
+  "title": "Algebra: A tiler makes a square mosaic. Stage n has one central tile surrounded",
+  "text": "A tiler makes a square mosaic. Stage n has one central tile surrounded by n square rings of tiles; ring k is the layer of tiles that touches ring k - 1, so ring 1 has 8 tiles. Stage 1 has 9 tiles in total, stage 2 has 25 tiles and stage 3 has 49 tiles.\nStage n | 1 | 2 | 3 | 4 | 5\nTiles in total | 9 | 25 | 49 | ? | ?\n\n(a) Complete the table for stages 4 and 5 by writing down the tiles in total in each. [2]\n(b) Describe how the number of tiles in each new ring changes, and how this affects the totals. [2]\n(c) Find an expression, in terms of n, for the tiles in total in stage n. [4]\n(d) A further stage, stage 6, is checked and the tiles in total there is found to be 169. Show that your rule in part (c) agrees with this count. [2]\n(e) Use your rule to predict the tiles in total in stage 60. [2]\n(f) A mosaic has 441 tiles in total. Form and solve an equation to find its stage. [4]\n(g) Explain why ring k has 8k tiles and use this to show that the total number of tiles at stage n is (2n + 1)². [4]\n(h) A second mosaic starts with a central 2 by 2 block (4 tiles) instead of a single tile, with rings added around it. Stages 1, 2 and 3 have 16, 36 and 64 tiles. Find a rule for the total at stage n. [4]\n(i) Show that, at the same stage, the second mosaic has 4n + 3 more tiles than the first. [3]\n(j) State one limitation of the rule (2n + 1)². [2]",
+  "answer": "(a) Stage 4 = 81, stage 5 = 121\n(b) New rings have 8, 16, 24, ... tiles (increase by 8)\n(c) (2n + 1)²\n(d) Rule gives 169\n(e) 14 641\n(f) Stage 10\n(g) 1 + 4n(n + 1) = (2n + 1)²\n(h) (2n + 2)²\n(i) 4n + 3\n(j) n whole; no cut tiles.",
+  "markScheme": "(a) BP1 (1): Stage 4: 81\nBP2 (1): Stage 5: 121\n(b) BP1 (1): New rings have 8, 16, 24, ... tiles (increase by 8)\nBP2 (1): Second difference of the totals is 8, so the total is quadratic (a square number)\n(c) BP1 (1): Second differences constant (first differences not constant)\nBP2 (1): Coefficient of n² is half the second difference\nBP3 (1): Finds remaining coefficients using the stages\nBP4 (1): Rule: (2n + 1)²\n(d) BP1 (1): Substitutes n = 6 into the rule\nBP2 (1): Obtains 169, so the rule is consistent\n(e) BP1 (1): Substitutes n = 60\nBP2 (1): 14 641 (accept ECF from an incorrect rule in (c))\n(f) BP1 (1): Equation: rule = 441\nBP2 (1): Rearranges to a quadratic equal to zero\nBP3 (1): Factorises or uses the formula correctly\nBP4 (1): n = 10 (negative root rejected)\n(g) BP1 (1): Ring k completes a square of side 2k + 1, so (2k + 1)² - (2k - 1)² = 8k tiles\nBP2 (1): Total = 1 + 8(1 + 2 + ... + n)\nBP3 (1): = 1 + 4n(n + 1)\nBP4 (1): = 4n² + 4n + 1 = (2n + 1)²\n(h) BP1 (1): Second difference 8, so 4n²\nBP2 (1): Finds the n term 8n and constant 4\nBP3 (1): Rule 4n² + 8n + 4 = (2n + 2)²\nBP4 (1): Checks with stage 3: 64\n(i) BP1 (1): (2n + 2)² - (2n + 1)²\nBP2 (1): = (2n + 2 - 2n - 1)(2n + 2 + 2n + 1)\nBP3 (1): = 1 × (4n + 3) = 4n + 3\n(j) BP1 (1): n must be a whole number >= 1\nBP2 (1): Assumes tiles are identical squares with no gaps or cut tiles",
+  "commandTerms": [
+   "Complete",
+   "Describe",
+   "Determine",
+   "Find",
+   "Justify",
+   "Show that",
+   "State",
+   "Use"
+  ],
+  "criterion": "B",
+  "criteria": {
+   "B": 20,
+   "C": 9
+  },
+  "calculator": false,
+  "format": "B-INVESTIGATION",
+  "tags": [
+   "pp",
+   "B-INVESTIGATION"
+  ]
+ },
+ {
+  "id": "EXT-PP-029",
+  "subject": "Extended Mathematics",
+  "topic": "Investigating patterns (Criterion B)",
+  "subtopic": "B-INVESTIGATION",
+  "difficulty": "EASY",
+  "qType": "STRUCTURED",
+  "maxMarks": 29,
+  "title": "Investigating patterns (Criterion B): A cafe stacks identical paper cups inside one another. One cup is 12 c",
+  "text": "A cafe stacks identical paper cups inside one another. One cup is 12 cm tall. Each extra cup sits inside the stack and raises its height by only 1.5 cm (the height of the rim). Stage n is a stack of n cups and the quantity is the height of the stack in centimetres. A single cup is 12 cm tall, two cups are 13.5 cm tall and three cups are 15 cm tall.\nStage n | 1 | 2 | 3 | 4 | 5\nHeight of the stack (cm) | 12 | 13.5 | 15 | ? | ?\n\n(a) Complete the table for stages 4 and 5 by writing down the height of the stack (cm) in each. [2]\n(b) Describe how the height of the stack changes as cups are added. [2]\n(c) Find an expression, in terms of n, for the height of the stack (cm) in stage n. [3]\n(d) A further stage, stage 8, is checked and the height of the stack (cm) there is found to be 22.5. Show that your rule in part (c) agrees with this count. [2]\n(e) Use your rule to predict the height of the stack (cm) in stage 30. [2]\n(f) A shelf has 40 cm of space. Find the greatest number of cups in a stack that fits under the shelf. [4]\n(g) Explain why the height of a stack of n cups is 12 + 1.5(n - 1), and show that this equals your rule in part (c). [4]\n(h) A taller mug is 9 cm high and each extra mug adds 2 cm. Stacks of 1, 2 and 3 mugs are 9 cm, 11 cm and 13 cm high. Find a rule for the height of a stack of n mugs, and the number of cups and mugs at which the stacks are the same height. [5]\n(i) State which stack is taller for n > 7, and explain why using the rules. [3]\n(j) State one limitation of the rule 1.5n + 10.5 for a real stack of cups. [2]",
+  "answer": "(a) Stage 4 = 16.5, stage 5 = 18\n(b) Height increases by 1.5 cm for each extra cup\n(c) 1.5n + 10.5\n(d) Rule gives 22.5\n(e) 55.5\n(f) Stage 19\n(g) 12 + 1.5(n - 1) = 1.5n + 10.5\n(h) 2n + 7; n = 7 (21 cm)\n(i) Mugs, because gradient 2 > 1.5.\n(j) n whole; real stacks not perfectly uniform.",
+  "markScheme": "(a) BP1 (1): Stage 4: 16.5\nBP2 (1): Stage 5: 18\n(b) BP1 (1): Height increases by 1.5 cm for each extra cup\nBP2 (1): Linear pattern with a constant difference of 1.5 cm\n(c) BP1 (1): Common difference 1.5 identified\nBP2 (1): Rule contains 1.5n (term in n)\nBP3 (1): Constant found by substitution (10.5); Rule: 1.5n + 10.5\n(d) BP1 (1): Substitutes n = 8 into the rule\nBP2 (1): Obtains 22.5, so the rule is consistent\n(e) BP1 (1): Substitutes n = 30\nBP2 (1): 55.5 (accept ECF from an incorrect rule in (c))\n(f) BP1 (1): Sets up the inequality 1.5n + 10.5 <= 40\nBP2 (1): Solves n <= 19.67\nBP3 (1): Greatest whole number is n = 19\nBP4 (1): Checks: 19 cups are 39 cm; 20 cups are 40.5 cm, too tall\n(g) BP1 (1): The first cup is 12 cm tall\nBP2 (1): Each of the other n - 1 cups adds 1.5 cm\nBP3 (1): Height = 12 + 1.5(n - 1)\nBP4 (1): = 12 + 1.5n - 1.5 = 1.5n + 10.5\n(h) BP1 (1): Common difference 2\nBP2 (1): Rule 2n + 7\nBP3 (1): Sets 1.5n + 10.5 = 2n + 7\nBP4 (1): n = 7\nBP5 (1): Both 21 cm\n(i) BP1 (1): Mug stack is taller for n > 7\nBP2 (1): Gradient 2 is greater than gradient 1.5\nBP3 (1): The mug stack gains more height with each added item\n(j) BP1 (1): n must be a whole number >= 1\nBP2 (1): Very tall stacks may get stuck or lean, and cups may not nest exactly the same each time",
+  "commandTerms": [
+   "Comment",
+   "Complete",
+   "Describe",
+   "Find",
+   "Justify",
+   "Show that",
+   "State",
+   "Use"
+  ],
+  "criterion": "B",
+  "criteria": {
+   "B": 20,
+   "C": 9
+  },
+  "calculator": false,
+  "format": "B-INVESTIGATION",
+  "tags": [
+   "pp",
+   "B-INVESTIGATION"
+  ]
+ },
+ {
+  "id": "EXT-PP-030",
+  "subject": "Extended Mathematics",
+  "topic": "Functions and graphs",
+  "subtopic": "B-INVESTIGATION",
+  "difficulty": "HARD",
+  "qType": "STRUCTURED",
+  "maxMarks": 28,
+  "title": "Functions and graphs: A mathematician draws a line 243 cm long. Stage 1 removes the middle t",
+  "text": "A mathematician draws a line 243 cm long. Stage 1 removes the middle third of the line, leaving two segments. Each later stage removes the middle third of every segment left by the previous stage. The quantity measured is the total length in cm of all the segments that remain. Stage 1 has two segments with total length 162 cm.\nStage n | 1 | 2 | 3 | 4 | 5\nTotal length remaining (cm) | 162 | 108 | 72 | ? | ?\n\n(a) Complete the table for stages 4 and 5 by writing down the total length remaining (cm) in each. [2]\n(b) Describe how the total length changes from one stage to the next. [2]\n(c) Find an expression, in terms of n, for the total length remaining (cm) in stage n. [3]\n(d) A further stage, stage 6, is checked and the total length remaining (cm) there is found to be 21.33. Show that your rule in part (c) agrees with this count. [2]\n(e) Use your rule to predict the total length remaining (cm) in stage 12. [2]\n(f) Find the first stage at which the total length remaining is less than 10 cm. [3]\n(g) Explain why the total length is multiplied by 2/3 at each stage. [4]\n(h) Let N(n) be the number of segments and L(n) the length of each segment in cm. N(1) = 2, N(2) = 4 and N(3) = 8; L(1) = 81, L(2) = 27 and L(3) = 9. Find rules for N(n) and L(n), and show that N(n) × L(n) equals the total-length rule. [5]\n(i) Find the stage at which every segment is exactly 1 cm long, and verify that the total length agrees with the rule from part (c). [3]\n(j) Comment on what happens to the number of segments and the total length as n becomes very large, and state one limitation for a drawn line. [2]",
+  "answer": "(a) Stage 4 = 48, stage 5 = 32\n(b) Total length is multiplied by 2/3 each stage\n(c) 243 × (2/3)^n\n(d) Rule gives 21.33\n(e) 1.87\n(f) Stage 8\n(g) Two thirds of each segment remain.\n(h) N = 2^n; L = 243/3^n\n(i) Stage 5; 32 cm\n(j) Segments increase, length tends to 0.",
+  "markScheme": "(a) BP1 (1): Stage 4: 48\nBP2 (1): Stage 5: 32\n(b) BP1 (1): Total length is multiplied by 2/3 each stage\nBP2 (1): Exponential decay: geometric sequence with ratio 2/3 (one third is lost each time)\n(c) BP1 (1): Constant ratio between consecutive terms identified\nBP2 (1): Rule of the form a × r^(n-1) or a × r^n\nBP3 (1): Correct value of a; Rule: 243 × (2/3)^n\n(d) BP1 (1): Substitutes n = 6 into the rule\nBP2 (1): Obtains 21.33, so the rule is consistent\n(e) BP1 (1): Substitutes n = 12\nBP2 (1): 1.87 (accept ECF from an incorrect rule in (c))\n(f) BP1 (1): Sets up an equation or inequality for the stated condition\nBP2 (1): Tests stage 7: value 14.22\nBP3 (1): Tests stage 8: value 9.48, so n = 8\n(g) BP1 (1): Each segment is divided into three equal parts\nBP2 (1): The middle third is removed\nBP3 (1): Two thirds of each segment remain\nBP4 (1): So the total of all segments is 2/3 of the previous total\n(h) BP1 (1): N(n) = 2^n (doubling)\nBP2 (1): L(n) = 243/3^n\nBP3 (1): Product = 2^n × 243/3^n\nBP4 (1): = 243 × (2/3)^n\nBP5 (1): Matches the total-length rule\n(i) BP1 (1): 243/3^n = 1, so 3^n = 243 and n = 5\nBP2 (1): Segments: 2^5 = 32, so the total is 32 cm\nBP3 (1): Rule gives 243 × (2/3)^5 = 32 cm, which agrees\n(j) BP1 (1): Number of segments grows without limit while total length tends to zero (never reaching 0)\nBP2 (1): Segments become too small to draw with a real pencil",
+  "commandTerms": [
+   "Calculate",
+   "Comment",
+   "Complete",
+   "Describe",
+   "Determine",
+   "Find",
+   "Justify",
+   "Show that",
+   "Use"
+  ],
+  "criterion": "B",
+  "criteria": {
+   "B": 19,
+   "C": 9
+  },
+  "calculator": true,
+  "format": "B-INVESTIGATION",
+  "tags": [
+   "pp",
+   "B-INVESTIGATION"
+  ]
+ }
+]

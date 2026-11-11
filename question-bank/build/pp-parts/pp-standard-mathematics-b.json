@@ -1,0 +1,1040 @@
+[
+ {
+  "id": "STD-PP-001",
+  "subject": "Standard Mathematics",
+  "topic": "Investigating patterns (Criterion B)",
+  "subtopic": "Investigating patterns",
+  "difficulty": "EASY",
+  "qType": "STRUCTURED",
+  "maxMarks": 29,
+  "title": "Investigating patterns (Criterion B): Dimitri builds a row of squares from matchsticks. Stage 1 is one squar",
+  "text": "Dimitri builds a row of squares from matchsticks. Stage 1 is one square made from 4 matchsticks. For stage 2 he adds a second square beside the first, sharing one matchstick side, and so on. Stage n is a row of n squares in a line. Let M be the number of matchsticks in stage n.\n\n(a) Complete the table for stages 3, 4 and 5.\n\n| Stage n | M |\n|---|---|\n| 1 | 4 |\n| 2 | 7 |\n| 3 |  |\n| 4 |  |\n| 5 |  | [3]\n(b) Describe the pattern in the values of M as n increases. [2]\n(c) Find a general rule for M in terms of n. [3]\n(d) Mia draws stage 6 and counts 19 matchsticks. Show that your rule gives this value. [2]\n(e) Use your rule to predict the value of M at stage 40. [2]\n(f) Amina has a display that contains 100 matchsticks. Find the stage n that matches. [3]\n(g) Kenji says that there is a stage in which M is exactly 91. Justify whether Kenji is correct. [3]\n(h) Explain, by thinking about how each new square is added, why the rule contains the number 3 multiplying n. [3]\n(i) Dimitri now joins regular pentagons side to side in a row in the same way. Stage 1 is one pentagon (5 matchsticks), stage 2 has 9 matchsticks and stage 3 has 13. Let P be the number of matchsticks in stage n. Find a rule for P in terms of n. [3]\n(j) Find an expression for P − M in terms of n. Hence compare the two designs. [3]\n(k) State one limitation of using the rule for M to model the real situation. [2]",
+  "answer": "(a) 10, 13, 16\n(b) increases by 3 each stage\n(c) M = 3n + 1\n(d) M = 19\n(e) 121\n(f) n = 33\n(g) Correct: n = 30 gives M = 91\n(h) Each new square shares one side with the previous square, so it needs only 3 new matchsticks (top, bottom and one side); the extra 1 is the matchstick on the left side of the first square.\n(i) P = 4n + 1\n(j) P − M = n; P is greater than M at every stage\n(k) The rule works only for whole numbers of squares (n a positive integer); a very long row of matchsticks would also be physically unstable, so the rule cannot be trusted for huge n.",
+  "markScheme": "(a) BP1 (1): Stage 3: 10\nBP2 (1): Stage 4: 13\nBP3 (1): Stage 5: 16\n(b) BP1 (1): Compares consecutive values / finds differences\nBP2 (1): States the pattern: increases by 3 each stage\n(c) BP1 (1): Identifies constant difference 3\nBP2 (1): Rule has form 3n + c\nBP3 (1): Correct rule M = 3n + 1 (1) (accept equivalent forms)\n(d) BP1 (1): Substitutes n = 6 into the rule\nBP2 (1): Evaluates correctly to 19\n(e) BP1 (1): Substitutes n = 40\nBP2 (1): M = 121\n(f) BP1 (1): Forms the equation 3n + 1 = 100\nBP2 (1): Rearranges correctly\nBP3 (1): n = 33\n(g) BP1 (1): Sets 3n + 1 = 91 or tests values of n\nBP2 (1): Finds n = 30, a whole number\nBP3 (1): Concludes that Kenji is correct because the stage exists\n(h) BP1 (1): Identifies the repeated/growing part of the structure\nBP2 (1): Links this to the correct term of the rule with reference to the diagram\nBP3 (1): Explains any remaining term (constant or adjustment) or the halving/second-difference correctly\n(i) BP1 (1): Identifies constant difference 4\nBP2 (1): Rule has form 4n + c\nBP3 (1): Correct rule P = 4n + 1\n(j) BP1 (1): Subtracts the two rules correctly\nBP2 (1): Simplifies to n\nBP3 (1): Concludes P is greater than M at every stage, with a reason\n(k) BP1 (1): Identifies a valid limitation linked to the context\nBP2 (1): Explains why it affects the rule or the predictions",
+  "commandTerms": [
+   "Calculate",
+   "Complete",
+   "Describe",
+   "Explain",
+   "Find",
+   "Justify",
+   "Show that",
+   "State"
+  ],
+  "criterion": "B",
+  "criteria": {
+   "B": 18,
+   "C": 11
+  },
+  "calculator": true,
+  "format": "B-INVESTIGATION",
+  "tags": [
+   "pp",
+   "B-INVESTIGATION"
+  ]
+ },
+ {
+  "id": "STD-PP-002",
+  "subject": "Standard Mathematics",
+  "topic": "Investigating patterns (Criterion B)",
+  "subtopic": "Investigating patterns",
+  "difficulty": "EASY",
+  "qType": "STRUCTURED",
+  "maxMarks": 29,
+  "title": "Investigating patterns (Criterion B): Ngozi builds a boundary fence from identical panels. Each panel has 4 ",
+  "text": "Ngozi builds a boundary fence from identical panels. Each panel has 4 horizontal rails, and a post stands at each end of a panel, so neighbouring panels share a post. Stage 1 is a single panel with 2 posts and 4 rails. Stage n is a fence of n panels. Let T be the total number of posts and rails needed for stage n.\n\n(a) Complete the table for stages 3, 4 and 5.\n\n| Stage n | T |\n|---|---|\n| 1 | 6 |\n| 2 | 11 |\n| 3 |  |\n| 4 |  |\n| 5 |  | [3]\n(b) Describe how T changes from one stage to the next. [2]\n(c) Explain why the rule for T has a constant term of +1. [3]\n(d) Find a general rule for T in terms of n. [3]\n(e) Mia draws stage 8 and counts 41 items (posts and rails). Show that your rule gives this value. [2]\n(f) Find T for stage 60. [2]\n(g) Kenji has a display that contains 226 items (posts and rails). Find the stage n that matches. [3]\n(h) Priya says that there is a stage in which T is exactly 212. Justify whether Priya is correct. [3]\n(i) Her neighbour adds a third post at the middle of every panel (also keeping 4 rails per panel). Stage 1 needs 7 items, stage 2 needs 13 and stage 3 needs 19. Let S be the total number of posts and rails for stage n. Find a rule for S in terms of n. [3]\n(j) Find an expression for S − T in terms of n. Hence compare the two designs. [3]\n(k) Comment on one limitation of your rule for T when n becomes very large. [2]",
+  "answer": "(a) 16, 21, 26\n(b) increases by 5 each stage\n(c) Each panel adds 1 new post and 4 rails (5 items), but the very first panel needs a post at both ends, so there is one extra starting post: n panels need n + 1 posts.\n(d) T = 5n + 1\n(e) T = 41\n(f) 301\n(g) n = 45\n(h) Incorrect: 211 at n = 42, 216 at n = 43, so 212 never occurs\n(i) S = 6n + 1\n(j) S − T = n; S is greater than T at every stage\n(k) The rule assumes a straight fence with identical panels; a corner or a gate, or a last panel cut to a shorter length, would break the pattern.",
+  "markScheme": "(a) BP1 (1): Stage 3: 16\nBP2 (1): Stage 4: 21\nBP3 (1): Stage 5: 26\n(b) BP1 (1): Compares consecutive values / finds differences\nBP2 (1): States the pattern: increases by 5 each stage\n(c) BP1 (1): Identifies the repeated/growing part of the structure\nBP2 (1): Links this to the correct term of the rule with reference to the diagram\nBP3 (1): Explains any remaining term (constant or adjustment) or the halving/second-difference correctly\n(d) BP1 (1): Identifies constant difference 5\nBP2 (1): Rule has form 5n + c\nBP3 (1): Correct rule T = 5n + 1 (1) (accept equivalent forms)\n(e) BP1 (1): Substitutes n = 8 into the rule\nBP2 (1): Evaluates correctly to 41\n(f) BP1 (1): Substitutes n = 60\nBP2 (1): T = 301\n(g) BP1 (1): Forms the equation 5n + 1 = 226\nBP2 (1): Rearranges correctly\nBP3 (1): n = 45\n(h) BP1 (1): Tests / solves 5n + 1 = 212\nBP2 (1): Shows n is not a whole number (or that 212 lies between 211 at n = 42 and 216 at n = 43)\nBP3 (1): Concludes that Priya is not correct because no stage has 212\n(i) BP1 (1): Identifies constant difference 6\nBP2 (1): Rule has form 6n + c\nBP3 (1): Correct rule S = 6n + 1\n(j) BP1 (1): Subtracts the two rules correctly\nBP2 (1): Simplifies to n\nBP3 (1): Concludes S is greater than T at every stage, with a reason\n(k) BP1 (1): Identifies a valid limitation linked to the context\nBP2 (1): Explains why it affects the rule or the predictions",
+  "commandTerms": [
+   "Calculate",
+   "Comment",
+   "Complete",
+   "Describe",
+   "Explain",
+   "Find",
+   "Justify",
+   "Show that"
+  ],
+  "criterion": "B",
+  "criteria": {
+   "B": 18,
+   "C": 11
+  },
+  "calculator": true,
+  "format": "B-INVESTIGATION",
+  "tags": [
+   "pp",
+   "B-INVESTIGATION"
+  ]
+ },
+ {
+  "id": "STD-PP-003",
+  "subject": "Standard Mathematics",
+  "topic": "Investigating patterns (Criterion B)",
+  "subtopic": "Investigating patterns",
+  "difficulty": "EASY",
+  "qType": "STRUCTURED",
+  "maxMarks": 29,
+  "title": "Investigating patterns (Criterion B): A café pushes rectangular tables together end to end to make one long ",
+  "text": "A café pushes rectangular tables together end to end to make one long table. A single table seats 2 people along each long side and 1 person at each end. When tables are joined, the end seats at the joins are lost. Stage 1 seats 6 people, stage 2 seats 10 and stage 3 seats 14. Let S be the number of people seated at stage n (n tables).\n\n(a) Complete the table for stages 3, 4 and 5.\n\n| Stage n | S |\n|---|---|\n| 1 | 6 |\n| 2 | 10 |\n| 3 |  |\n| 4 |  |\n| 5 |  | [3]\n(b) Describe, in words, a pattern that you notice in the values of S in your table. [2]\n(c) Find a general rule for S in terms of n. [3]\n(d) A student works out by hand that stage 7 has 30 people seated. Show that your rule agrees. [2]\n(e) Use your rule to predict the value of S at stage 25. [2]\n(f) Priya has a display that contains 98 people seated. Find the stage n that matches. [3]\n(g) Tomas says that there is a stage in which S is exactly 86. Justify whether Tomas is correct. [3]\n(h) Use the layout of the tables to explain the meaning of the 4 and the 2 in the rule for S. [3]\n(i) The café buys wider tables that seat 3 people along each long side and still 1 at each end. Stage 1 seats 8 people, stage 2 seats 14 and stage 3 seats 20. Let W be the number seated at stage n. Find a rule for W in terms of n. [3]\n(j) Find an expression for W − S in terms of n. Hence compare the two designs. [3]\n(k) Suggest one reason why the rule for S might not give a correct value in practice. [2]",
+  "answer": "(a) 14, 18, 22\n(b) increases by 4 each stage\n(c) S = 4n + 2\n(d) S = 30\n(e) 102\n(f) n = 24\n(g) Correct: n = 21 gives S = 86\n(h) Each table adds 2 + 2 = 4 seats along its long sides (the 4); the 2 is the two end seats at the far ends of the whole long table, which are never lost.\n(i) W = 6n + 2\n(j) W − S = 2n; W is greater than S at every stage\n(k) A real room has limited length, so there is a largest n that fits; also very long tables may not be practical for serving.",
+  "markScheme": "(a) BP1 (1): Stage 3: 14\nBP2 (1): Stage 4: 18\nBP3 (1): Stage 5: 22\n(b) BP1 (1): Compares consecutive values / finds differences\nBP2 (1): States the pattern: increases by 4 each stage\n(c) BP1 (1): Identifies constant difference 4\nBP2 (1): Rule has form 4n + c\nBP3 (1): Correct rule S = 4n + 2 (1) (accept equivalent forms)\n(d) BP1 (1): Substitutes n = 7 into the rule\nBP2 (1): Evaluates correctly to 30\n(e) BP1 (1): Substitutes n = 25\nBP2 (1): S = 102\n(f) BP1 (1): Forms the equation 4n + 2 = 98\nBP2 (1): Rearranges correctly\nBP3 (1): n = 24\n(g) BP1 (1): Sets 4n + 2 = 86 or tests values of n\nBP2 (1): Finds n = 21, a whole number\nBP3 (1): Concludes that Tomas is correct because the stage exists\n(h) BP1 (1): Identifies the repeated/growing part of the structure\nBP2 (1): Links this to the correct term of the rule with reference to the diagram\nBP3 (1): Explains any remaining term (constant or adjustment) or the halving/second-difference correctly\n(i) BP1 (1): Identifies constant difference 6\nBP2 (1): Rule has form 6n + c\nBP3 (1): Correct rule W = 6n + 2\n(j) BP1 (1): Subtracts the two rules correctly\nBP2 (1): Simplifies to 2n\nBP3 (1): Concludes W is greater than S at every stage, with a reason\n(k) BP1 (1): Identifies a valid limitation linked to the context\nBP2 (1): Explains why it affects the rule or the predictions",
+  "commandTerms": [
+   "Calculate",
+   "Complete",
+   "Describe",
+   "Explain",
+   "Find",
+   "Justify",
+   "Show that",
+   "Suggest"
+  ],
+  "criterion": "B",
+  "criteria": {
+   "B": 18,
+   "C": 11
+  },
+  "calculator": true,
+  "format": "B-INVESTIGATION",
+  "tags": [
+   "pp",
+   "B-INVESTIGATION"
+  ]
+ },
+ {
+  "id": "STD-PP-004",
+  "subject": "Standard Mathematics",
+  "topic": "Investigating patterns (Criterion B)",
+  "subtopic": "Investigating patterns",
+  "difficulty": "EASY",
+  "qType": "STRUCTURED",
+  "maxMarks": 29,
+  "title": "Investigating patterns (Criterion B): A rectangular lawn is 2 m wide and n m long. It is surrounded by a pat",
+  "text": "A rectangular lawn is 2 m wide and n m long. It is surrounded by a path one slab wide made of square 1 m by 1 m slabs, including the four corners. Stage 1 has a lawn 2 m by 1 m and the path uses 10 slabs. Stage 2 uses 12 slabs and stage 3 uses 14. Let B be the number of slabs in the path at stage n.\n\n(a) Complete the table for stages 3, 4 and 5.\n\n| Stage n | B |\n|---|---|\n| 1 | 10 |\n| 2 | 12 |\n| 3 |  |\n| 4 |  |\n| 5 |  | [3]\n(b) Describe the pattern in the values of B as n increases. [2]\n(c) Explain why the path needs 2 slabs for every extra metre of lawn length. [3]\n(d) Write down a general rule for B in terms of n. [3]\n(e) A student works out by hand that stage 9 has 26 slabs. Show that your rule agrees. [2]\n(f) Find B for stage 80. [2]\n(g) Find the stage n at which B = 108. [3]\n(h) Leila says that there is a stage in which B is exactly 103. Justify whether Leila is correct. [3]\n(i) A second lawn is 3 m wide and n m long, with the same kind of path. Stage 1 uses 12 slabs, stage 2 uses 14 slabs and stage 3 uses 16 slabs. Let C be the number of slabs for this lawn at stage n. Find a rule for C in terms of n. [3]\n(j) Find an expression for C − B in terms of n. Hence compare the two designs. [3]\n(k) State one limitation of using the rule for B to model the real situation. [2]",
+  "answer": "(a) 14, 16, 18\n(b) increases by 2 each stage\n(c) Each extra metre of length adds one slab to the path along the top side and one slab along the bottom side, so 2 more slabs; the 8 comes from the two ends of the path (2 × 4 slabs).\n(d) B = 2n + 8\n(e) B = 26\n(f) 168\n(g) n = 50\n(h) Incorrect: 102 at n = 47, 104 at n = 48, so 103 never occurs\n(i) C = 2n + 10\n(j) C − B = 2; C is greater than B at every stage\n(k) The rule only applies to a rectangular lawn exactly 2 m wide with a path one slab wide; if slabs must be cut or the lawn has a corner feature the count changes.",
+  "markScheme": "(a) BP1 (1): Stage 3: 14\nBP2 (1): Stage 4: 16\nBP3 (1): Stage 5: 18\n(b) BP1 (1): Compares consecutive values / finds differences\nBP2 (1): States the pattern: increases by 2 each stage\n(c) BP1 (1): Identifies the repeated/growing part of the structure\nBP2 (1): Links this to the correct term of the rule with reference to the diagram\nBP3 (1): Explains any remaining term (constant or adjustment) or the halving/second-difference correctly\n(d) BP1 (1): Identifies constant difference 2\nBP2 (1): Rule has form 2n + c\nBP3 (1): Correct rule B = 2n + 8 (1) (accept equivalent forms)\n(e) BP1 (1): Substitutes n = 9 into the rule\nBP2 (1): Evaluates correctly to 26\n(f) BP1 (1): Substitutes n = 80\nBP2 (1): B = 168\n(g) BP1 (1): Forms the equation 2n + 8 = 108\nBP2 (1): Rearranges correctly\nBP3 (1): n = 50\n(h) BP1 (1): Tests / solves 2n + 8 = 103\nBP2 (1): Shows n is not a whole number (or that 103 lies between 102 at n = 47 and 104 at n = 48)\nBP3 (1): Concludes that Leila is not correct because no stage has 103\n(i) BP1 (1): Identifies constant difference 2\nBP2 (1): Rule has form 2n + c\nBP3 (1): Correct rule C = 2n + 10\n(j) BP1 (1): Subtracts the two rules correctly\nBP2 (1): Simplifies to 2\nBP3 (1): Concludes C is greater than B at every stage, with a reason\n(k) BP1 (1): Identifies a valid limitation linked to the context\nBP2 (1): Explains why it affects the rule or the predictions",
+  "commandTerms": [
+   "Calculate",
+   "Complete",
+   "Describe",
+   "Explain",
+   "Find",
+   "Justify",
+   "Show that",
+   "State",
+   "Write down"
+  ],
+  "criterion": "B",
+  "criteria": {
+   "B": 18,
+   "C": 11
+  },
+  "calculator": true,
+  "format": "B-INVESTIGATION",
+  "tags": [
+   "pp",
+   "B-INVESTIGATION"
+  ]
+ },
+ {
+  "id": "STD-PP-005",
+  "subject": "Standard Mathematics",
+  "topic": "Investigating patterns (Criterion B)",
+  "subtopic": "Investigating patterns",
+  "difficulty": "EASY",
+  "qType": "STRUCTURED",
+  "maxMarks": 29,
+  "title": "Investigating patterns (Criterion B): Amaru stacks identical wooden cubes in a tower on a table. He paints e",
+  "text": "Amaru stacks identical wooden cubes in a tower on a table. He paints every face that can be seen or touched, so the top and the sides are painted but not the face on the table or the faces where cubes touch. Stage 1 is one cube with 5 painted faces. Stage 2 is a tower of 2 cubes with 9 painted faces. Stage n is a tower of n cubes. Let F be the number of painted faces.\n\n(a) Complete the table for stages 3, 4 and 5.\n\n| Stage n | F |\n|---|---|\n| 1 | 5 |\n| 2 | 9 |\n| 3 |  |\n| 4 |  |\n| 5 |  | [3]\n(b) Describe how F changes from one stage to the next. [2]\n(c) Write down a general rule for F in terms of n. [3]\n(d) Verify your rule by showing that it gives the correct value of F at stage 10, which is 41. [2]\n(e) Use your rule to predict the value of F at stage 100. [2]\n(f) Find the stage n at which F = 121. [3]\n(g) Chidi says that there is a stage in which F is exactly 109. Justify whether Chidi is correct. [3]\n(h) Explain why the number of painted faces increases by 4 each time a cube is added to the tower. [3]\n(i) Amaru now lays n cubes in a straight row on the table, side by side and touching, and paints the same kinds of faces (not the faces on the table or touching). Stage 1 has 5 painted faces, stage 2 has 8 and stage 3 has 11. Let R be the number of painted faces. Find a rule for R in terms of n. [3]\n(j) Find the stage number(s) n at which F = R, giving a reason for your answer. [3]\n(k) Comment on one limitation of your rule for F when n becomes very large. [2]",
+  "answer": "(a) 13, 17, 21\n(b) increases by 4 each stage\n(c) F = 4n + 1\n(d) F = 41\n(e) 401\n(f) n = 30\n(g) Correct: n = 27 gives F = 109\n(h) Each new cube adds 4 new painted side faces. Its bottom face covers the old top face, but its own top face is painted instead, so the number of painted top faces stays at 1; hence +4 per cube and the +1 is the single painted top face.\n(i) R = 3n + 2\n(j) n = 1\n(k) The rule counts faces for a perfect stack; a real tower of cubes would fall over once very tall, and the rule says nothing about paint thickness or hidden faces.",
+  "markScheme": "(a) BP1 (1): Stage 3: 13\nBP2 (1): Stage 4: 17\nBP3 (1): Stage 5: 21\n(b) BP1 (1): Compares consecutive values / finds differences\nBP2 (1): States the pattern: increases by 4 each stage\n(c) BP1 (1): Identifies constant difference 4\nBP2 (1): Rule has form 4n + c\nBP3 (1): Correct rule F = 4n + 1 (1) (accept equivalent forms)\n(d) BP1 (1): Substitutes n = 10 into the rule\nBP2 (1): Evaluates correctly to 41\n(e) BP1 (1): Substitutes n = 100\nBP2 (1): F = 401\n(f) BP1 (1): Forms the equation 4n + 1 = 121\nBP2 (1): Rearranges correctly\nBP3 (1): n = 30\n(g) BP1 (1): Sets 4n + 1 = 109 or tests values of n\nBP2 (1): Finds n = 27, a whole number\nBP3 (1): Concludes that Chidi is correct because the stage exists\n(h) BP1 (1): Identifies the repeated/growing part of the structure\nBP2 (1): Links this to the correct term of the rule with reference to the diagram\nBP3 (1): Explains any remaining term (constant or adjustment) or the halving/second-difference correctly\n(i) BP1 (1): Identifies constant difference 3\nBP2 (1): Rule has form 3n + c\nBP3 (1): Correct rule R = 3n + 2\n(j) BP1 (1): Sets 4n + 1 = 3n + 2\nBP2 (1): Rearranges and solves, or tests values systematically\nBP3 (1): States n = 1 and checks both values agree\n(k) BP1 (1): Identifies a valid limitation linked to the context\nBP2 (1): Explains why it affects the rule or the predictions",
+  "commandTerms": [
+   "Calculate",
+   "Comment",
+   "Complete",
+   "Describe",
+   "Explain",
+   "Find",
+   "Justify",
+   "Show that",
+   "Write down"
+  ],
+  "criterion": "B",
+  "criteria": {
+   "B": 18,
+   "C": 11
+  },
+  "calculator": true,
+  "format": "B-INVESTIGATION",
+  "tags": [
+   "pp",
+   "B-INVESTIGATION"
+  ]
+ },
+ {
+  "id": "STD-PP-006",
+  "subject": "Standard Mathematics",
+  "topic": "Investigating patterns (Criterion B)",
+  "subtopic": "Investigating patterns",
+  "difficulty": "EASY",
+  "qType": "STRUCTURED",
+  "maxMarks": 29,
+  "title": "Investigating patterns (Criterion B): A small concert hall has seats arranged in rows. The front row (row 1)",
+  "text": "A small concert hall has seats arranged in rows. The front row (row 1) has 12 seats and, because the hall widens towards the back, each row has 2 more seats than the row in front of it. Row 2 has 14 seats and row 3 has 16 seats. Let S be the number of seats in row n.\n\n(a) Complete the table for stages 3, 4 and 5.\n\n| Stage n | S |\n|---|---|\n| 1 | 12 |\n| 2 | 14 |\n| 3 |  |\n| 4 |  |\n| 5 |  | [3]\n(b) Describe, in words, a pattern that you notice in the values of S in your table. [2]\n(c) Explain what the 2 and the 10 in the rule represent in the seating plan. [3]\n(d) Write down a general rule for S in terms of n. [3]\n(e) Verify your rule by showing that it gives the correct value of S at stage 8, which is 26. [2]\n(f) Find S for stage 30. [2]\n(g) Find the stage n at which S = 44. [3]\n(h) Sofia says that there is a stage in which S is exactly 39. Justify whether Sofia is correct. [3]\n(i) The balcony is designed differently: its row 1 has 8 seats, row 2 has 11 seats and row 3 has 14 seats. Let B be the number of seats in row n of the balcony. Find a rule for B in terms of n. [3]\n(j) Find the stage number(s) n at which S = B, giving a reason for your answer. [3]\n(k) Suggest one reason why the rule for S might not give a correct value in practice. [2]",
+  "answer": "(a) 16, 18, 20\n(b) increases by 2 each stage\n(c) The 2 is the number of extra seats added in each successive row; the 10 is the number of seats a notional row 0 would have (12 − 2), the starting value before the rows widen.\n(d) S = 2n + 10\n(e) S = 26\n(f) 70\n(g) n = 17\n(h) Incorrect: 38 at n = 14, 40 at n = 15, so 39 never occurs\n(i) B = 3n + 5\n(j) n = 5\n(k) The rule would give impossible values for rows beyond the back wall of the hall, since the number of rows is limited and the hall cannot widen forever.",
+  "markScheme": "(a) BP1 (1): Stage 3: 16\nBP2 (1): Stage 4: 18\nBP3 (1): Stage 5: 20\n(b) BP1 (1): Compares consecutive values / finds differences\nBP2 (1): States the pattern: increases by 2 each stage\n(c) BP1 (1): Identifies the repeated/growing part of the structure\nBP2 (1): Links this to the correct term of the rule with reference to the diagram\nBP3 (1): Explains any remaining term (constant or adjustment) or the halving/second-difference correctly\n(d) BP1 (1): Identifies constant difference 2\nBP2 (1): Rule has form 2n + c\nBP3 (1): Correct rule S = 2n + 10 (1) (accept equivalent forms)\n(e) BP1 (1): Substitutes n = 8 into the rule\nBP2 (1): Evaluates correctly to 26\n(f) BP1 (1): Substitutes n = 30\nBP2 (1): S = 70\n(g) BP1 (1): Forms the equation 2n + 10 = 44\nBP2 (1): Rearranges correctly\nBP3 (1): n = 17\n(h) BP1 (1): Tests / solves 2n + 10 = 39\nBP2 (1): Shows n is not a whole number (or that 39 lies between 38 at n = 14 and 40 at n = 15)\nBP3 (1): Concludes that Sofia is not correct because no stage has 39\n(i) BP1 (1): Identifies constant difference 3\nBP2 (1): Rule has form 3n + c\nBP3 (1): Correct rule B = 3n + 5\n(j) BP1 (1): Sets 2n + 10 = 3n + 5\nBP2 (1): Rearranges and solves, or tests values systematically\nBP3 (1): States n = 5 and checks both values agree\n(k) BP1 (1): Identifies a valid limitation linked to the context\nBP2 (1): Explains why it affects the rule or the predictions",
+  "commandTerms": [
+   "Calculate",
+   "Complete",
+   "Describe",
+   "Explain",
+   "Find",
+   "Justify",
+   "Show that",
+   "Suggest",
+   "Write down"
+  ],
+  "criterion": "B",
+  "criteria": {
+   "B": 18,
+   "C": 11
+  },
+  "calculator": true,
+  "format": "B-INVESTIGATION",
+  "tags": [
+   "pp",
+   "B-INVESTIGATION"
+  ]
+ },
+ {
+  "id": "STD-PP-007",
+  "subject": "Standard Mathematics",
+  "topic": "Investigating patterns (Criterion B)",
+  "subtopic": "Investigating patterns",
+  "difficulty": "EASY",
+  "qType": "STRUCTURED",
+  "maxMarks": 29,
+  "title": "Investigating patterns (Criterion B): A craft chain is made of n metal links joined in a line. Each link is ",
+  "text": "A craft chain is made of n metal links joined in a line. Each link is 30 mm long and each link overlaps the next by 5 mm. Stage 1 is a single link, length 30 mm. Stage 2 has two links, total length 55 mm, and stage 3 has three links, total length 80 mm. Let L be the total length of the chain in millimetres at stage n.\n\n(a) Complete the table for stages 3, 4 and 5.\n\n| Stage n | L |\n|---|---|\n| 1 | 30 |\n| 2 | 55 |\n| 3 |  |\n| 4 |  |\n| 5 |  | [3]\n(b) Describe the pattern in the values of L as n increases. [2]\n(c) Formulate an expression for L in terms of n. [3]\n(d) Mia draws stage 12 and counts 305 mm. Show that your rule gives this value. [2]\n(e) Use your rule to predict the value of L at stage 200. [2]\n(f) A design needs exactly 1105 mm. Calculate the value of n for this design. [3]\n(g) Wei says that there is a stage in which L is exactly 1030. Justify whether Wei is correct. [3]\n(h) Explain, using the length of each link and the overlap, why the length increases by 25 mm each stage. [3]\n(i) A second chain uses links 35 mm long that overlap by 10 mm. Stage 1 has length 35 mm, stage 2 has length 60 mm and stage 3 has length 85 mm. Let K be the total length of this chain in millimetres at stage n. Find a rule for K in terms of n. [3]\n(j) Find an expression for K − L in terms of n. Hence compare the two designs. [3]\n(k) State one limitation of using the rule for L to model the real situation. [2]",
+  "answer": "(a) 80, 105, 130\n(b) increases by 25 each stage\n(c) L = 25n + 5\n(d) L = 305\n(e) 5005\n(f) n = 44\n(g) Correct: n = 41 gives L = 1030\n(h) Each new link adds its length of 30 mm but 5 mm of it overlaps the previous link, so it adds 30 − 5 = 25 mm; the +5 is the overlap counted twice for the first link (30 = 25 + 5).\n(i) K = 25n + 10\n(j) K − L = 5; K is greater than L at every stage\n(k) The rule assumes links lie exactly in a straight line and overlap by exactly 5 mm; a real chain bends and stretches, and a very long chain would sag.",
+  "markScheme": "(a) BP1 (1): Stage 3: 80\nBP2 (1): Stage 4: 105\nBP3 (1): Stage 5: 130\n(b) BP1 (1): Compares consecutive values / finds differences\nBP2 (1): States the pattern: increases by 25 each stage\n(c) BP1 (1): Identifies constant difference 25\nBP2 (1): Rule has form 25n + c\nBP3 (1): Correct rule L = 25n + 5 (1) (accept equivalent forms)\n(d) BP1 (1): Substitutes n = 12 into the rule\nBP2 (1): Evaluates correctly to 305\n(e) BP1 (1): Substitutes n = 200\nBP2 (1): L = 5005\n(f) BP1 (1): Forms the equation 25n + 5 = 1105\nBP2 (1): Rearranges correctly\nBP3 (1): n = 44\n(g) BP1 (1): Sets 25n + 5 = 1030 or tests values of n\nBP2 (1): Finds n = 41, a whole number\nBP3 (1): Concludes that Wei is correct because the stage exists\n(h) BP1 (1): Identifies the repeated/growing part of the structure\nBP2 (1): Links this to the correct term of the rule with reference to the diagram\nBP3 (1): Explains any remaining term (constant or adjustment) or the halving/second-difference correctly\n(i) BP1 (1): Identifies constant difference 25\nBP2 (1): Rule has form 25n + c\nBP3 (1): Correct rule K = 25n + 10\n(j) BP1 (1): Subtracts the two rules correctly\nBP2 (1): Simplifies to 5\nBP3 (1): Concludes K is greater than L at every stage, with a reason\n(k) BP1 (1): Identifies a valid limitation linked to the context\nBP2 (1): Explains why it affects the rule or the predictions",
+  "commandTerms": [
+   "Calculate",
+   "Complete",
+   "Describe",
+   "Explain",
+   "Find",
+   "Formulate",
+   "Justify",
+   "Show that",
+   "State"
+  ],
+  "criterion": "B",
+  "criteria": {
+   "B": 18,
+   "C": 11
+  },
+  "calculator": true,
+  "format": "B-INVESTIGATION",
+  "tags": [
+   "pp",
+   "B-INVESTIGATION"
+  ]
+ },
+ {
+  "id": "STD-PP-008",
+  "subject": "Standard Mathematics",
+  "topic": "Investigating patterns (Criterion B)",
+  "subtopic": "Investigating patterns",
+  "difficulty": "EASY",
+  "qType": "STRUCTURED",
+  "maxMarks": 29,
+  "title": "Investigating patterns (Criterion B): Kai cuts a circular pizza with straight cuts that all pass through the",
+  "text": "Kai cuts a circular pizza with straight cuts that all pass through the centre, never cutting along the same line twice. One cut gives 2 slices (stage 1). Two cuts give 4 slices (stage 2). Three cuts give 6 slices (stage 3). Let P be the number of slices at stage n (n cuts).\n\n(a) Complete the table for stages 3, 4 and 5.\n\n| Stage n | P |\n|---|---|\n| 1 | 2 |\n| 2 | 4 |\n| 3 |  |\n| 4 |  |\n| 5 |  | [3]\n(b) Describe how P changes from one stage to the next. [2]\n(c) Explain why each extra cut through the centre of the pizza adds exactly 2 slices. [3]\n(d) Formulate an expression for P in terms of n. [3]\n(e) Mia draws stage 9 and counts 18 slices. Show that your rule gives this value. [2]\n(f) Find P for stage 75. [2]\n(g) A design needs exactly 72 slices. Calculate the value of n for this design. [3]\n(h) Hana says that there is a stage in which P is exactly 67. Justify whether Hana is correct. [3]\n(i) Kai then cuts a rectangular flatbread using n straight parallel cuts from one edge to the opposite edge. One cut gives 2 pieces, two cuts give 3 pieces and three cuts give 4 pieces. Let Q be the number of pieces at stage n. Find a rule for Q in terms of n. [3]\n(j) Find the stage number(s) n at which P = Q, giving a reason for your answer. [3]\n(k) Comment on one limitation of your rule for P when n becomes very large. [2]",
+  "answer": "(a) 6, 8, 10\n(b) increases by 2 each stage\n(c) A new cut through the centre is a diameter, so it splits two opposite existing slices in two, giving 2 extra slices each time.\n(d) P = 2n\n(e) P = 18\n(f) 150\n(g) n = 36\n(h) Incorrect: 66 at n = 33, 68 at n = 34, so 67 never occurs\n(i) Q = n + 1\n(j) n = 1\n(k) Slices of a pizza cannot be thinner than the pizza topping or knife allows, so for large n the slices would be unrealistic; the rule also needs every cut to go through the centre.",
+  "markScheme": "(a) BP1 (1): Stage 3: 6\nBP2 (1): Stage 4: 8\nBP3 (1): Stage 5: 10\n(b) BP1 (1): Compares consecutive values / finds differences\nBP2 (1): States the pattern: increases by 2 each stage\n(c) BP1 (1): Identifies the repeated/growing part of the structure\nBP2 (1): Links this to the correct term of the rule with reference to the diagram\nBP3 (1): Explains any remaining term (constant or adjustment) or the halving/second-difference correctly\n(d) BP1 (1): Identifies constant difference 2\nBP2 (1): Rule has form 2n + c\nBP3 (1): Correct rule P = 2n (1) (accept equivalent forms)\n(e) BP1 (1): Substitutes n = 9 into the rule\nBP2 (1): Evaluates correctly to 18\n(f) BP1 (1): Substitutes n = 75\nBP2 (1): P = 150\n(g) BP1 (1): Forms the equation 2n = 72\nBP2 (1): Rearranges correctly\nBP3 (1): n = 36\n(h) BP1 (1): Tests / solves 2n = 67\nBP2 (1): Shows n is not a whole number (or that 67 lies between 66 at n = 33 and 68 at n = 34)\nBP3 (1): Concludes that Hana is not correct because no stage has 67\n(i) BP1 (1): Identifies constant difference 1\nBP2 (1): Rule has form 1n + c\nBP3 (1): Correct rule Q = n + 1\n(j) BP1 (1): Sets 2n = n + 1\nBP2 (1): Rearranges and solves, or tests values systematically\nBP3 (1): States n = 1 and checks both values agree\n(k) BP1 (1): Identifies a valid limitation linked to the context\nBP2 (1): Explains why it affects the rule or the predictions",
+  "commandTerms": [
+   "Calculate",
+   "Comment",
+   "Complete",
+   "Describe",
+   "Explain",
+   "Find",
+   "Formulate",
+   "Justify",
+   "Show that"
+  ],
+  "criterion": "B",
+  "criteria": {
+   "B": 18,
+   "C": 11
+  },
+  "calculator": true,
+  "format": "B-INVESTIGATION",
+  "tags": [
+   "pp",
+   "B-INVESTIGATION"
+  ]
+ },
+ {
+  "id": "STD-PP-009",
+  "subject": "Standard Mathematics",
+  "topic": "Investigating patterns (Criterion B)",
+  "subtopic": "Investigating patterns",
+  "difficulty": "EASY",
+  "qType": "STRUCTURED",
+  "maxMarks": 29,
+  "title": "Investigating patterns (Criterion B): A caretaker stacks identical plastic chairs. One chair is 80 cm tall. ",
+  "text": "A caretaker stacks identical plastic chairs. One chair is 80 cm tall. Each extra chair placed on the stack raises the total height by only 5 cm. Stage 1 (one chair) has a height of 80 cm, stage 2 has a height of 85 cm and stage 3 has a height of 90 cm. Let H be the height of a stack of n chairs, in centimetres.\n\n(a) Complete the table for stages 3, 4 and 5.\n\n| Stage n | H |\n|---|---|\n| 1 | 80 |\n| 2 | 85 |\n| 3 |  |\n| 4 |  |\n| 5 |  | [3]\n(b) Describe, in words, a pattern that you notice in the values of H in your table. [2]\n(c) Formulate an expression for H in terms of n. [3]\n(d) A student works out by hand that stage 11 has 130 cm. Show that your rule agrees. [2]\n(e) Use your rule to predict the value of H at stage 18. [2]\n(f) A design needs exactly 185 cm. Calculate the value of n for this design. [3]\n(g) Marcus says that there is a stage in which H is exactly 170. Justify whether Marcus is correct. [3]\n(h) Explain what the 5 and the 75 in the rule represent for the stack of chairs. [3]\n(i) She also stacks stools. One stool is 50 cm tall and each extra stool raises the stack by 7 cm. Stage 1 is 50 cm, stage 2 is 57 cm and stage 3 is 64 cm. Let G be the height of a stack of n stools, in centimetres. Find a rule for G in terms of n. [3]\n(j) Find the stage number(s) n at which H = G, giving a reason for your answer. [3]\n(k) Suggest one reason why the rule for H might not give a correct value in practice. [2]",
+  "answer": "(a) 90, 95, 100\n(b) increases by 5 each stage\n(c) H = 5n + 75\n(d) H = 130\n(e) 165\n(f) n = 22\n(g) Correct: n = 19 gives H = 170\n(h) The 5 is the extra height added by each chair; the first chair is 80 cm = 5 + 75, so 75 cm is the part of the stack height not accounted for by the 5 cm per chair.\n(i) G = 7n + 43\n(j) n = 16\n(k) A stack of chairs cannot be taller than the ceiling or stable; the rule also fails if the chairs are not identical.",
+  "markScheme": "(a) BP1 (1): Stage 3: 90\nBP2 (1): Stage 4: 95\nBP3 (1): Stage 5: 100\n(b) BP1 (1): Compares consecutive values / finds differences\nBP2 (1): States the pattern: increases by 5 each stage\n(c) BP1 (1): Identifies constant difference 5\nBP2 (1): Rule has form 5n + c\nBP3 (1): Correct rule H = 5n + 75 (1) (accept equivalent forms)\n(d) BP1 (1): Substitutes n = 11 into the rule\nBP2 (1): Evaluates correctly to 130\n(e) BP1 (1): Substitutes n = 18\nBP2 (1): H = 165\n(f) BP1 (1): Forms the equation 5n + 75 = 185\nBP2 (1): Rearranges correctly\nBP3 (1): n = 22\n(g) BP1 (1): Sets 5n + 75 = 170 or tests values of n\nBP2 (1): Finds n = 19, a whole number\nBP3 (1): Concludes that Marcus is correct because the stage exists\n(h) BP1 (1): Identifies the repeated/growing part of the structure\nBP2 (1): Links this to the correct term of the rule with reference to the diagram\nBP3 (1): Explains any remaining term (constant or adjustment) or the halving/second-difference correctly\n(i) BP1 (1): Identifies constant difference 7\nBP2 (1): Rule has form 7n + c\nBP3 (1): Correct rule G = 7n + 43\n(j) BP1 (1): Sets 5n + 75 = 7n + 43\nBP2 (1): Rearranges and solves, or tests values systematically\nBP3 (1): States n = 16 and checks both values agree\n(k) BP1 (1): Identifies a valid limitation linked to the context\nBP2 (1): Explains why it affects the rule or the predictions",
+  "commandTerms": [
+   "Calculate",
+   "Complete",
+   "Describe",
+   "Explain",
+   "Find",
+   "Formulate",
+   "Justify",
+   "Show that",
+   "Suggest"
+  ],
+  "criterion": "B",
+  "criteria": {
+   "B": 18,
+   "C": 11
+  },
+  "calculator": true,
+  "format": "B-INVESTIGATION",
+  "tags": [
+   "pp",
+   "B-INVESTIGATION"
+  ]
+ },
+ {
+  "id": "STD-PP-010",
+  "subject": "Standard Mathematics",
+  "topic": "Investigating patterns (Criterion B)",
+  "subtopic": "Investigating patterns",
+  "difficulty": "EASY",
+  "qType": "STRUCTURED",
+  "maxMarks": 29,
+  "title": "Investigating patterns (Criterion B): For a festival, Lucia hangs a line of bunting. The line has 4 loop fix",
+  "text": "For a festival, Lucia hangs a line of bunting. The line has 4 loop fixings in total, 2 at each end, and each triangular flag needs 3 clips. Stage 1 is a line with 1 flag, needing 7 pieces (clips and loops), stage 2 needs 10 pieces and stage 3 needs 13 pieces. Let C be the total number of pieces (clips and loops) needed for n flags.\n\n(a) Complete the table for stages 3, 4 and 5.\n\n| Stage n | C |\n|---|---|\n| 1 | 7 |\n| 2 | 10 |\n| 3 |  |\n| 4 |  |\n| 5 |  | [3]\n(b) Describe the pattern in the values of C as n increases. [2]\n(c) Explain why the rule for C contains both a multiple of n and a constant. [3]\n(d) Find a general rule for C in terms of n. [3]\n(e) A student works out by hand that stage 9 has 31 pieces. Show that your rule agrees. [2]\n(f) Find C for stage 45. [2]\n(g) Marcus has a display that contains 88 pieces. Find the stage n that matches. [3]\n(h) Zara says that there is a stage in which C is exactly 80. Justify whether Zara is correct. [3]\n(i) A second design uses only 2 clips per flag but needs a fixing kit of 10 pieces for the line. Stage 1 needs 12 pieces, stage 2 needs 14 pieces and stage 3 needs 16 pieces. Let D be the total number of pieces for n flags in this design. Find a rule for D in terms of n. [3]\n(j) Find the stage number(s) n at which C = D, giving a reason for your answer. [3]\n(k) State one limitation of using the rule for C to model the real situation. [2]",
+  "answer": "(a) 13, 16, 19\n(b) increases by 3 each stage\n(c) Each flag needs its own 3 clips, so the amount grows by 3 per flag (3n); the 4 loop fixings are needed once however many flags there are, giving the constant 4.\n(d) C = 3n + 4\n(e) C = 31\n(f) 139\n(g) n = 28\n(h) Incorrect: 79 at n = 25, 82 at n = 26, so 80 never occurs\n(i) D = 2n + 10\n(j) n = 6\n(k) The rule needs a whole number of flags and a line of limited length; a very long line would need extra posts to hold it up, adding fixings not in the rule.",
+  "markScheme": "(a) BP1 (1): Stage 3: 13\nBP2 (1): Stage 4: 16\nBP3 (1): Stage 5: 19\n(b) BP1 (1): Compares consecutive values / finds differences\nBP2 (1): States the pattern: increases by 3 each stage\n(c) BP1 (1): Identifies the repeated/growing part of the structure\nBP2 (1): Links this to the correct term of the rule with reference to the diagram\nBP3 (1): Explains any remaining term (constant or adjustment) or the halving/second-difference correctly\n(d) BP1 (1): Identifies constant difference 3\nBP2 (1): Rule has form 3n + c\nBP3 (1): Correct rule C = 3n + 4 (1) (accept equivalent forms)\n(e) BP1 (1): Substitutes n = 9 into the rule\nBP2 (1): Evaluates correctly to 31\n(f) BP1 (1): Substitutes n = 45\nBP2 (1): C = 139\n(g) BP1 (1): Forms the equation 3n + 4 = 88\nBP2 (1): Rearranges correctly\nBP3 (1): n = 28\n(h) BP1 (1): Tests / solves 3n + 4 = 80\nBP2 (1): Shows n is not a whole number (or that 80 lies between 79 at n = 25 and 82 at n = 26)\nBP3 (1): Concludes that Zara is not correct because no stage has 80\n(i) BP1 (1): Identifies constant difference 2\nBP2 (1): Rule has form 2n + c\nBP3 (1): Correct rule D = 2n + 10\n(j) BP1 (1): Sets 3n + 4 = 2n + 10\nBP2 (1): Rearranges and solves, or tests values systematically\nBP3 (1): States n = 6 and checks both values agree\n(k) BP1 (1): Identifies a valid limitation linked to the context\nBP2 (1): Explains why it affects the rule or the predictions",
+  "commandTerms": [
+   "Calculate",
+   "Complete",
+   "Describe",
+   "Explain",
+   "Find",
+   "Justify",
+   "Show that",
+   "State"
+  ],
+  "criterion": "B",
+  "criteria": {
+   "B": 18,
+   "C": 11
+  },
+  "calculator": true,
+  "format": "B-INVESTIGATION",
+  "tags": [
+   "pp",
+   "B-INVESTIGATION"
+  ]
+ },
+ {
+  "id": "STD-PP-011",
+  "subject": "Standard Mathematics",
+  "topic": "Investigating patterns (Criterion B)",
+  "subtopic": "Investigating patterns",
+  "difficulty": "MEDIUM",
+  "qType": "STRUCTURED",
+  "maxMarks": 32,
+  "title": "Investigating patterns (Criterion B): A landscaper designs a square patio of n by n white slabs, each 1 m by",
+  "text": "A landscaper designs a square patio of n by n white slabs, each 1 m by 1 m, and puts one planter at each of the four corners of the patio. Stage 1 is a 1 by 1 patio with 4 planters, so 5 items. Stage 2 uses 8 items, and stage 3 uses 13 items. Let S be the total number of slabs and planters at stage n.\n\n(a) Complete the table for stages 3, 4 and 5.\n\n| Stage n | S |\n|---|---|\n| 1 | 5 |\n| 2 | 8 |\n| 3 |  |\n| 4 |  |\n| 5 |  | [3]\n(b) Describe how S changes from one stage to the next. [2]\n(c) Find a general rule for S in terms of n. [4]\n(d) Verify your rule by showing that it gives the correct value of S at stage 7, which is 53. [2]\n(e) Use your rule to predict the value of S at stage 30. [3]\n(f) Zara has a display that contains 85 slabs and planters. Find the stage n that matches. [3]\n(g) Ivan says that there is a stage in which S is exactly 40. Justify whether Ivan is correct. [3]\n(h) Explain why the rule for S contains the term n². [3]\n(i) The landscaper then designs a rectangular patio that is n slabs wide and (n + 2) slabs long, again with 4 corner planters. Stage 1 uses 7 items, stage 2 uses 12 items and stage 3 uses 19 items. Let R be the total number of items at stage n. Find a rule for R in terms of n. [4]\n(j) Find an expression for R − S in terms of n. Hence compare the two designs. [3]\n(k) Comment on one limitation of your rule for S when n becomes very large. [2]",
+  "answer": "(a) 13, 20, 29\n(b) differences 3, 5, 7, ... increase by 2 each time\n(c) S = n² + 4\n(d) S = 53\n(e) 904\n(f) n = 9\n(g) Correct: n = 6 gives S = 40\n(h) A square patio n slabs by n slabs uses n × n = n² slabs; the 4 planters are fixed whatever the size of the patio.\n(i) R = n² + 2n + 4\n(j) R − S = 2n; R is greater than S at every stage\n(k) A real patio cannot be larger than the garden; also the planters would take up space, so the slab count no longer equals n² near the corners.",
+  "markScheme": "(a) BP1 (1): Stage 3: 13\nBP2 (1): Stage 4: 20\nBP3 (1): Stage 5: 29\n(b) BP1 (1): Compares consecutive values / finds differences\nBP2 (1): States the pattern: differences 3, 5, 7, ... increase by 2 each time\n(c) BP1 (1): Identifies a quadratic pattern (constant second difference, n² term)\nBP2 (1): Correct coefficient of n²\nBP3 (1): Correct coefficient of n and constant\nBP4 (1): Correct rule S = n² + 4 (1) (accept equivalent forms)\n(d) BP1 (1): Substitutes n = 7 into the rule\nBP2 (1): Evaluates correctly to 53\n(e) BP1 (1): Substitutes n = 30\nBP2 (1): Correct evaluation of the n² / product term\nBP3 (1): S = 904\n(f) BP1 (1): Forms the equation n² + 4 = 85\nBP2 (1): Valid method: trial and improvement, factorising or formula\nBP3 (1): n = 9 (reject any negative or non-integer solution)\n(g) BP1 (1): Sets n² + 4 = 40 or tests values of n\nBP2 (1): Finds n = 6, a whole number\nBP3 (1): Concludes that Ivan is correct because the stage exists\n(h) BP1 (1): Identifies the repeated/growing part of the structure\nBP2 (1): Links this to the correct term of the rule with reference to the diagram\nBP3 (1): Explains any remaining term (constant or adjustment) or the halving/second-difference correctly\n(i) BP1 (1): Identifies structure / differences in the new values\nBP2 (1): Correct n² coefficient\nBP3 (1): Correct remaining terms\nBP4 (1): Correct rule R = n² + 2n + 4 (1) (accept equivalent forms)\n(j) BP1 (1): Subtracts the two rules correctly\nBP2 (1): Simplifies to 2n\nBP3 (1): Concludes R is greater than S at every stage, with a reason\n(k) BP1 (1): Identifies a valid limitation linked to the context\nBP2 (1): Explains why it affects the rule or the predictions",
+  "commandTerms": [
+   "Calculate",
+   "Comment",
+   "Complete",
+   "Describe",
+   "Explain",
+   "Find",
+   "Justify",
+   "Show that"
+  ],
+  "criterion": "B",
+  "criteria": {
+   "B": 21,
+   "C": 11
+  },
+  "calculator": true,
+  "format": "B-INVESTIGATION",
+  "tags": [
+   "pp",
+   "B-INVESTIGATION"
+  ]
+ },
+ {
+  "id": "STD-PP-012",
+  "subject": "Standard Mathematics",
+  "topic": "Investigating patterns (Criterion B)",
+  "subtopic": "Investigating patterns",
+  "difficulty": "MEDIUM",
+  "qType": "STRUCTURED",
+  "maxMarks": 29,
+  "title": "Investigating patterns (Criterion B): A floor is tiled in L-shaped strips. Stage n is an L made of one colum",
+  "text": "A floor is tiled in L-shaped strips. Stage n is an L made of one column of n tiles and one row of n tiles which share the corner tile. Stage 1 is a single tile, stage 2 has 3 tiles and stage 3 has 5 tiles. Let T be the number of tiles in stage n.\n\n(a) Complete the table for stages 3, 4 and 5.\n\n| Stage n | T |\n|---|---|\n| 1 | 1 |\n| 2 | 3 |\n| 3 |  |\n| 4 |  |\n| 5 |  | [3]\n(b) Describe, in words, a pattern that you notice in the values of T in your table. [2]\n(c) Explain, using the shape of the L, why the rule is 2n − 1 and not 2n. [3]\n(d) Find a general rule for T in terms of n. [3]\n(e) Verify your rule by showing that it gives the correct value of T at stage 11, which is 21. [2]\n(f) Find T for stage 60. [2]\n(g) Ivan has a display that contains 79 tiles. Find the stage n that matches. [3]\n(h) Noor says that there is a stage in which T is exactly 74. Justify whether Noor is correct. [3]\n(i) A different design is a plus-shaped cross. Stage n has a centre tile and four arms, each arm made of n tiles. Stage 1 has 5 tiles, stage 2 has 9 tiles and stage 3 has 13 tiles. Let X be the number of tiles in the cross at stage n. Find a rule for X in terms of n. [3]\n(j) Find an expression for X − T in terms of n. Hence compare the two designs. [3]\n(k) Suggest one reason why the rule for T might not give a correct value in practice. [2]",
+  "answer": "(a) 5, 7, 9\n(b) increases by 2 each stage\n(c) The column has n tiles and the row has n tiles, but the corner tile belongs to both, so it would be counted twice; subtract 1 to give 2n − 1.\n(d) T = 2n − 1\n(e) T = 21\n(f) 119\n(g) n = 40\n(h) Incorrect: 73 at n = 37, 75 at n = 38, so 74 never occurs\n(i) X = 4n + 1\n(j) X − T = 2n + 2; X is greater than T at every stage\n(k) The rule counts whole tiles only; if the tiles were cut to fit a wall, or if n were not an integer, the rule would not apply.",
+  "markScheme": "(a) BP1 (1): Stage 3: 5\nBP2 (1): Stage 4: 7\nBP3 (1): Stage 5: 9\n(b) BP1 (1): Compares consecutive values / finds differences\nBP2 (1): States the pattern: increases by 2 each stage\n(c) BP1 (1): Identifies the repeated/growing part of the structure\nBP2 (1): Links this to the correct term of the rule with reference to the diagram\nBP3 (1): Explains any remaining term (constant or adjustment) or the halving/second-difference correctly\n(d) BP1 (1): Identifies constant difference 2\nBP2 (1): Rule has form 2n + c\nBP3 (1): Correct rule T = 2n − 1 (1) (accept equivalent forms)\n(e) BP1 (1): Substitutes n = 11 into the rule\nBP2 (1): Evaluates correctly to 21\n(f) BP1 (1): Substitutes n = 60\nBP2 (1): T = 119\n(g) BP1 (1): Forms the equation 2n − 1 = 79\nBP2 (1): Rearranges correctly\nBP3 (1): n = 40\n(h) BP1 (1): Tests / solves 2n − 1 = 74\nBP2 (1): Shows n is not a whole number (or that 74 lies between 73 at n = 37 and 75 at n = 38)\nBP3 (1): Concludes that Noor is not correct because no stage has 74\n(i) BP1 (1): Identifies constant difference 4\nBP2 (1): Rule has form 4n + c\nBP3 (1): Correct rule X = 4n + 1\n(j) BP1 (1): Subtracts the two rules correctly\nBP2 (1): Simplifies to 2n + 2\nBP3 (1): Concludes X is greater than T at every stage, with a reason\n(k) BP1 (1): Identifies a valid limitation linked to the context\nBP2 (1): Explains why it affects the rule or the predictions",
+  "commandTerms": [
+   "Calculate",
+   "Complete",
+   "Describe",
+   "Explain",
+   "Find",
+   "Justify",
+   "Show that",
+   "Suggest"
+  ],
+  "criterion": "B",
+  "criteria": {
+   "B": 18,
+   "C": 11
+  },
+  "calculator": true,
+  "format": "B-INVESTIGATION",
+  "tags": [
+   "pp",
+   "B-INVESTIGATION"
+  ]
+ },
+ {
+  "id": "STD-PP-013",
+  "subject": "Standard Mathematics",
+  "topic": "Investigating patterns (Criterion B)",
+  "subtopic": "Investigating patterns",
+  "difficulty": "MEDIUM",
+  "qType": "STRUCTURED",
+  "maxMarks": 31,
+  "title": "Investigating patterns (Criterion B): A solar farm is built in stages. Stage n has n rows of panels with (n ",
+  "text": "A solar farm is built in stages. Stage n has n rows of panels with (n + 3) panels in each row. Stage 1 has 1 row of 4 panels, stage 2 has 2 rows of 5 panels and stage 3 has 3 rows of 6 panels. Let P be the total number of panels at stage n.\n\n(a) Complete the table for stages 3, 4 and 5.\n\n| Stage n | P |\n|---|---|\n| 1 | 4 |\n| 2 | 10 |\n| 3 |  |\n| 4 |  |\n| 5 |  | [3]\n(b) Describe the pattern in the values of P as n increases. [2]\n(c) Write down a general rule for P in terms of n. [4]\n(d) Mia draws stage 8 and counts 88 panels. Show that your rule gives this value. [2]\n(e) Use your rule to predict the value of P at stage 25. [3]\n(f) Find the stage n at which P = 180. [3]\n(g) Elena says that there is a stage in which P is exactly 108. Justify whether Elena is correct. [3]\n(h) Explain how the structure of the rows leads to a rule of the form n(n + 3). [3]\n(i) Design B places panels in a single line with a fixed block of 8 spare panels. Stage 1 uses 13 panels, stage 2 uses 18 panels and stage 3 uses 23 panels. Let Q be the total number of panels in Design B at stage n. Find a rule for Q in terms of n. [3]\n(j) Find the stage number(s) n at which P = Q, giving a reason for your answer. [3]\n(k) State one limitation of using the rule for P to model the real situation. [2]",
+  "answer": "(a) 18, 28, 40\n(b) differences 6, 8, 10, ... increase by 2 each time\n(c) P = n² + 3n\n(d) P = 88\n(e) 700\n(f) n = 12\n(g) Correct: n = 9 gives P = 108\n(h) There are n rows and each row has n + 3 panels, so the total is the product n × (n + 3), which expands to n² + 3n.\n(i) Q = 5n + 8\n(j) n = 4\n(k) Land area is limited, so there is a maximum number of rows; the rule also ignores gaps between rows or access paths.",
+  "markScheme": "(a) BP1 (1): Stage 3: 18\nBP2 (1): Stage 4: 28\nBP3 (1): Stage 5: 40\n(b) BP1 (1): Compares consecutive values / finds differences\nBP2 (1): States the pattern: differences 6, 8, 10, ... increase by 2 each time\n(c) BP1 (1): Identifies a quadratic pattern (constant second difference, n² term)\nBP2 (1): Correct coefficient of n²\nBP3 (1): Correct coefficient of n and constant\nBP4 (1): Correct rule P = n² + 3n (1) (accept equivalent forms)\n(d) BP1 (1): Substitutes n = 8 into the rule\nBP2 (1): Evaluates correctly to 88\n(e) BP1 (1): Substitutes n = 25\nBP2 (1): Correct evaluation of the n² / product term\nBP3 (1): P = 700\n(f) BP1 (1): Forms the equation n² + 3n = 180\nBP2 (1): Valid method: trial and improvement, factorising or formula\nBP3 (1): n = 12 (reject any negative or non-integer solution)\n(g) BP1 (1): Sets n² + 3n = 108 or tests values of n\nBP2 (1): Finds n = 9, a whole number\nBP3 (1): Concludes that Elena is correct because the stage exists\n(h) BP1 (1): Identifies the repeated/growing part of the structure\nBP2 (1): Links this to the correct term of the rule with reference to the diagram\nBP3 (1): Explains any remaining term (constant or adjustment) or the halving/second-difference correctly\n(i) BP1 (1): Identifies constant difference 5\nBP2 (1): Rule has form 5n + c\nBP3 (1): Correct rule Q = 5n + 8\n(j) BP1 (1): Sets n² + 3n = 5n + 8\nBP2 (1): Rearranges and solves, or tests values systematically\nBP3 (1): States n = 4 and checks both values agree\n(k) BP1 (1): Identifies a valid limitation linked to the context\nBP2 (1): Explains why it affects the rule or the predictions",
+  "commandTerms": [
+   "Calculate",
+   "Complete",
+   "Describe",
+   "Explain",
+   "Find",
+   "Justify",
+   "Show that",
+   "State",
+   "Write down"
+  ],
+  "criterion": "B",
+  "criteria": {
+   "B": 20,
+   "C": 11
+  },
+  "calculator": true,
+  "format": "B-INVESTIGATION",
+  "tags": [
+   "pp",
+   "B-INVESTIGATION"
+  ]
+ },
+ {
+  "id": "STD-PP-014",
+  "subject": "Standard Mathematics",
+  "topic": "Investigating patterns (Criterion B)",
+  "subtopic": "Investigating patterns",
+  "difficulty": "MEDIUM",
+  "qType": "STRUCTURED",
+  "maxMarks": 32,
+  "title": "Investigating patterns (Criterion B): A grocer builds a pyramid display of oranges in layers. In the layer n",
+  "text": "A grocer builds a pyramid display of oranges in layers. In the layer numbered n (counting from the top) the oranges form a square block n oranges wide and n oranges long. Layer 1 has 1 orange, layer 2 has 4 oranges and layer 3 has 9 oranges. Let O be the number of oranges in layer n.\n\n(a) Complete the table for stages 3, 4 and 5.\n\n| Stage n | O |\n|---|---|\n| 1 | 1 |\n| 2 | 4 |\n| 3 |  |\n| 4 |  |\n| 5 |  | [3]\n(b) Describe how O changes from one stage to the next. [2]\n(c) Explain why the number of oranges in a square layer is n². [3]\n(d) Write down a general rule for O in terms of n. [4]\n(e) Mia draws stage 9 and counts 81 oranges. Show that your rule gives this value. [2]\n(f) Find O for stage 25. [3]\n(g) Find the stage n at which O = 196. [3]\n(h) Arjun says that there is a stage in which O is exactly 122. Justify whether Arjun is correct. [3]\n(i) A second display uses triangular layers. The layer numbered n has rows of 1, 2, 3, ... up to n oranges. Layer 1 has 1 orange, layer 2 has 3 oranges and layer 3 has 6 oranges. Let T be the number of oranges in a triangular layer n. Find a rule for T in terms of n. [4]\n(j) Find the stage number(s) n at which O = T, giving a reason for your answer. [3]\n(k) Comment on one limitation of your rule for O when n becomes very large. [2]",
+  "answer": "(a) 9, 16, 25\n(b) differences 3, 5, 7, ... increase by 2 each time\n(c) The layer is a square array with n rows and n oranges in each row, so n × n = n².\n(d) O = n²\n(e) O = 81\n(f) 625\n(g) n = 14\n(h) Incorrect: 121 at n = 11, 144 at n = 12, so 122 never occurs\n(i) T = n(n + 1)/2\n(j) n = 1\n(k) The rule counts one layer only, it does not give the total in the whole pyramid, and real oranges would roll or compress, so very large layers are not practical.",
+  "markScheme": "(a) BP1 (1): Stage 3: 9\nBP2 (1): Stage 4: 16\nBP3 (1): Stage 5: 25\n(b) BP1 (1): Compares consecutive values / finds differences\nBP2 (1): States the pattern: differences 3, 5, 7, ... increase by 2 each time\n(c) BP1 (1): Identifies the repeated/growing part of the structure\nBP2 (1): Links this to the correct term of the rule with reference to the diagram\nBP3 (1): Explains any remaining term (constant or adjustment) or the halving/second-difference correctly\n(d) BP1 (1): Identifies a quadratic pattern (constant second difference, n² term)\nBP2 (1): Correct coefficient of n²\nBP3 (1): Correct coefficient of n and constant\nBP4 (1): Correct rule O = n² (1) (accept equivalent forms)\n(e) BP1 (1): Substitutes n = 9 into the rule\nBP2 (1): Evaluates correctly to 81\n(f) BP1 (1): Substitutes n = 25\nBP2 (1): Correct evaluation of the n² / product term\nBP3 (1): O = 625\n(g) BP1 (1): Forms the equation n² = 196\nBP2 (1): Valid method: trial and improvement, factorising or formula\nBP3 (1): n = 14 (reject any negative or non-integer solution)\n(h) BP1 (1): Tests / solves n² = 122\nBP2 (1): Shows n is not a whole number (or that 122 lies between 121 at n = 11 and 144 at n = 12)\nBP3 (1): Concludes that Arjun is not correct because no stage has 122\n(i) BP1 (1): Identifies structure / differences in the new values\nBP2 (1): Correct n² coefficient\nBP3 (1): Correct remaining terms\nBP4 (1): Correct rule T = n(n + 1)/2 (1) (accept equivalent forms)\n(j) BP1 (1): Sets n² = n(n + 1)/2\nBP2 (1): Rearranges and solves, or tests values systematically\nBP3 (1): States n = 1 and checks both values agree\n(k) BP1 (1): Identifies a valid limitation linked to the context\nBP2 (1): Explains why it affects the rule or the predictions",
+  "commandTerms": [
+   "Calculate",
+   "Comment",
+   "Complete",
+   "Describe",
+   "Explain",
+   "Find",
+   "Justify",
+   "Show that",
+   "Write down"
+  ],
+  "criterion": "B",
+  "criteria": {
+   "B": 21,
+   "C": 11
+  },
+  "calculator": true,
+  "format": "B-INVESTIGATION",
+  "tags": [
+   "pp",
+   "B-INVESTIGATION"
+  ]
+ },
+ {
+  "id": "STD-PP-015",
+  "subject": "Standard Mathematics",
+  "topic": "Investigating patterns (Criterion B)",
+  "subtopic": "Investigating patterns",
+  "difficulty": "MEDIUM",
+  "qType": "STRUCTURED",
+  "maxMarks": 30,
+  "title": "Investigating patterns (Criterion B): A teacher folds a long paper strip concertina-style n times, giving n ",
+  "text": "A teacher folds a long paper strip concertina-style n times, giving n + 1 equal panels. She draws 3 stars on each panel and 2 extra stars on a cover tab, then punches out every star. Stage 1 has 8 holes, stage 2 has 11 holes and stage 3 has 14 holes. Let H be the total number of holes at stage n.\n\n(a) Complete the table for stages 3, 4 and 5.\n\n| Stage n | H |\n|---|---|\n| 1 | 8 |\n| 2 | 11 |\n| 3 |  |\n| 4 |  |\n| 5 |  | [3]\n(b) Describe, in words, a pattern that you notice in the values of H in your table. [2]\n(c) Write down a general rule for H in terms of n. [3]\n(d) A student works out by hand that stage 10 has 35 holes. Show that your rule agrees. [2]\n(e) Use your rule to predict the value of H at stage 48. [2]\n(f) Find the stage n at which H = 95. [3]\n(g) Mei says that there is a stage in which H is exactly 86. Justify whether Mei is correct. [3]\n(h) Explain why n folds produce n + 1 panels, and how this leads to the term 3n in the rule for H. [3]\n(i) She then folds a square sheet both ways, n folds in each direction, giving (n + 1) by (n + 1) panels with 1 star on each panel plus 4 stars on the corners. Stage 1 has 8 holes, stage 2 has 13 holes and stage 3 has 20 holes. Let K be the number of holes at stage n. Find a rule for K in terms of n. [4]\n(j) Find the stage number(s) n at which H = K, giving a reason for your answer. [3]\n(k) Suggest one reason why the rule for H might not give a correct value in practice. [2]",
+  "answer": "(a) 14, 17, 20\n(b) increases by 3 each stage\n(c) H = 3n + 5\n(d) H = 35\n(e) 149\n(f) n = 30\n(g) Correct: n = 27 gives H = 86\n(h) Each fold creates one more panel than the number of folds, so n folds give n + 1 panels; with 3 stars on each panel, that is 3(n + 1) = 3n + 3, and with the 2 tab stars the rule is 3n + 5.\n(i) K = (n + 1)² + 4\n(j) n = 1\n(k) A paper strip can only be folded a limited number of times before it becomes too thick, so the rule cannot hold for large n.",
+  "markScheme": "(a) BP1 (1): Stage 3: 14\nBP2 (1): Stage 4: 17\nBP3 (1): Stage 5: 20\n(b) BP1 (1): Compares consecutive values / finds differences\nBP2 (1): States the pattern: increases by 3 each stage\n(c) BP1 (1): Identifies constant difference 3\nBP2 (1): Rule has form 3n + c\nBP3 (1): Correct rule H = 3n + 5 (1) (accept equivalent forms)\n(d) BP1 (1): Substitutes n = 10 into the rule\nBP2 (1): Evaluates correctly to 35\n(e) BP1 (1): Substitutes n = 48\nBP2 (1): H = 149\n(f) BP1 (1): Forms the equation 3n + 5 = 95\nBP2 (1): Rearranges correctly\nBP3 (1): n = 30\n(g) BP1 (1): Sets 3n + 5 = 86 or tests values of n\nBP2 (1): Finds n = 27, a whole number\nBP3 (1): Concludes that Mei is correct because the stage exists\n(h) BP1 (1): Identifies the repeated/growing part of the structure\nBP2 (1): Links this to the correct term of the rule with reference to the diagram\nBP3 (1): Explains any remaining term (constant or adjustment) or the halving/second-difference correctly\n(i) BP1 (1): Identifies structure / differences in the new values\nBP2 (1): Correct n² coefficient\nBP3 (1): Correct remaining terms\nBP4 (1): Correct rule K = (n + 1)² + 4 (1) (accept equivalent forms)\n(j) BP1 (1): Sets 3n + 5 = (n + 1)² + 4\nBP2 (1): Rearranges and solves, or tests values systematically\nBP3 (1): States n = 1 and checks both values agree\n(k) BP1 (1): Identifies a valid limitation linked to the context\nBP2 (1): Explains why it affects the rule or the predictions",
+  "commandTerms": [
+   "Calculate",
+   "Complete",
+   "Describe",
+   "Explain",
+   "Find",
+   "Justify",
+   "Show that",
+   "Suggest",
+   "Write down"
+  ],
+  "criterion": "B",
+  "criteria": {
+   "B": 19,
+   "C": 11
+  },
+  "calculator": true,
+  "format": "B-INVESTIGATION",
+  "tags": [
+   "pp",
+   "B-INVESTIGATION"
+  ]
+ },
+ {
+  "id": "STD-PP-016",
+  "subject": "Standard Mathematics",
+  "topic": "Investigating patterns (Criterion B)",
+  "subtopic": "Investigating patterns",
+  "difficulty": "MEDIUM",
+  "qType": "STRUCTURED",
+  "maxMarks": 31,
+  "title": "Investigating patterns (Criterion B): A square floor has side (n + 2) tiles. The 4 corner tiles are gold. Th",
+  "text": "A square floor has side (n + 2) tiles. The 4 corner tiles are gold. The non-corner tiles around the outside are blue and the remaining tiles in the middle are white. Stage 1 is a 3 by 3 floor with 1 white tile in the middle, stage 2 is 4 by 4 with 4 white tiles and stage 3 is 5 by 5 with 9 white tiles. Let I be the number of white tiles at stage n.\n\n(a) Complete the table for stages 3, 4 and 5.\n\n| Stage n | I |\n|---|---|\n| 1 | 1 |\n| 2 | 4 |\n| 3 |  |\n| 4 |  |\n| 5 |  | [3]\n(b) Describe the pattern in the values of I as n increases. [2]\n(c) Explain why the white tiles form a square of side n. [3]\n(d) Formulate an expression for I in terms of n. [4]\n(e) A student works out by hand that stage 8 has 64 tiles. Show that your rule agrees. [2]\n(f) Find I for stage 40. [3]\n(g) A design needs exactly 225 tiles. Calculate the value of n for this design. [3]\n(h) Callum says that there is a stage in which I is exactly 145. Justify whether Callum is correct. [3]\n(i) At each stage, let E be the number of blue (non-corner edge) tiles. Stage 1 has 4 blue tiles, stage 2 has 8 blue tiles and stage 3 has 12 blue tiles. Find a rule for E in terms of n. [3]\n(j) Find the stage number(s) n at which I = E, giving a reason for your answer. [3]\n(k) State one limitation of using the rule for I to model the real situation. [2]",
+  "answer": "(a) 9, 16, 25\n(b) differences 3, 5, 7, ... increase by 2 each time\n(c) Removing the outer border of tiles from an (n + 2) by (n + 2) floor leaves an n by n block, so there are n × n = n² white tiles.\n(d) I = n²\n(e) I = 64\n(f) 1600\n(g) n = 15\n(h) Incorrect: 144 at n = 12, 169 at n = 13, so 145 never occurs\n(i) E = 4n\n(j) n = 4\n(k) The rule relies on a perfectly square floor with a single tile border; an alcove or a pillar in the floor would change the number of white tiles.",
+  "markScheme": "(a) BP1 (1): Stage 3: 9\nBP2 (1): Stage 4: 16\nBP3 (1): Stage 5: 25\n(b) BP1 (1): Compares consecutive values / finds differences\nBP2 (1): States the pattern: differences 3, 5, 7, ... increase by 2 each time\n(c) BP1 (1): Identifies the repeated/growing part of the structure\nBP2 (1): Links this to the correct term of the rule with reference to the diagram\nBP3 (1): Explains any remaining term (constant or adjustment) or the halving/second-difference correctly\n(d) BP1 (1): Identifies a quadratic pattern (constant second difference, n² term)\nBP2 (1): Correct coefficient of n²\nBP3 (1): Correct coefficient of n and constant\nBP4 (1): Correct rule I = n² (1) (accept equivalent forms)\n(e) BP1 (1): Substitutes n = 8 into the rule\nBP2 (1): Evaluates correctly to 64\n(f) BP1 (1): Substitutes n = 40\nBP2 (1): Correct evaluation of the n² / product term\nBP3 (1): I = 1600\n(g) BP1 (1): Forms the equation n² = 225\nBP2 (1): Valid method: trial and improvement, factorising or formula\nBP3 (1): n = 15 (reject any negative or non-integer solution)\n(h) BP1 (1): Tests / solves n² = 145\nBP2 (1): Shows n is not a whole number (or that 145 lies between 144 at n = 12 and 169 at n = 13)\nBP3 (1): Concludes that Callum is not correct because no stage has 145\n(i) BP1 (1): Identifies constant difference 4\nBP2 (1): Rule has form 4n + c\nBP3 (1): Correct rule E = 4n\n(j) BP1 (1): Sets n² = 4n\nBP2 (1): Rearranges and solves, or tests values systematically\nBP3 (1): States n = 4 and checks both values agree\n(k) BP1 (1): Identifies a valid limitation linked to the context\nBP2 (1): Explains why it affects the rule or the predictions",
+  "commandTerms": [
+   "Calculate",
+   "Complete",
+   "Describe",
+   "Explain",
+   "Find",
+   "Formulate",
+   "Justify",
+   "Show that",
+   "State"
+  ],
+  "criterion": "B",
+  "criteria": {
+   "B": 20,
+   "C": 11
+  },
+  "calculator": true,
+  "format": "B-INVESTIGATION",
+  "tags": [
+   "pp",
+   "B-INVESTIGATION"
+  ]
+ },
+ {
+  "id": "STD-PP-017",
+  "subject": "Standard Mathematics",
+  "topic": "Investigating patterns (Criterion B)",
+  "subtopic": "Investigating patterns",
+  "difficulty": "MEDIUM",
+  "qType": "STRUCTURED",
+  "maxMarks": 29,
+  "title": "Investigating patterns (Criterion B): A farmer builds a row of n pens in a straight line. Each pen is 6 m wi",
+  "text": "A farmer builds a row of n pens in a straight line. Each pen is 6 m wide. Along the top fence and the bottom fence, posts are placed every 2 m, including at the ends of each pen, and neighbouring pens share the posts on the dividing fence. Stage 1 (one pen) needs 8 posts. Stage 2 needs 14 posts and stage 3 needs 20 posts. Let P be the total number of posts for n pens.\n\n(a) Complete the table for stages 3, 4 and 5.\n\n| Stage n | P |\n|---|---|\n| 1 | 8 |\n| 2 | 14 |\n| 3 |  |\n| 4 |  |\n| 5 |  | [3]\n(b) Describe how P changes from one stage to the next. [2]\n(c) Formulate an expression for P in terms of n. [3]\n(d) Verify your rule by showing that it gives the correct value of P at stage 9, which is 56. [2]\n(e) Use your rule to predict the value of P at stage 35. [2]\n(f) A design needs exactly 158 posts. Calculate the value of n for this design. [3]\n(g) Fatima says that there is a stage in which P is exactly 140. Justify whether Fatima is correct. [3]\n(h) Explain why each extra pen adds 6 posts to the row. [3]\n(i) She then builds two rows of n pens, one behind the other, sharing the middle fence line, with posts placed every 2 m along all three horizontal fence lines. Stage 1 needs 12 posts, stage 2 needs 21 posts and stage 3 needs 30 posts. Let Q be the total number of posts for this layout. Find a rule for Q in terms of n. [3]\n(j) Find an expression for Q − P in terms of n. Hence compare the two designs. [3]\n(k) Comment on one limitation of your rule for P when n becomes very large. [2]",
+  "answer": "(a) 20, 26, 32\n(b) increases by 6 each stage\n(c) P = 6n + 2\n(d) P = 56\n(e) 212\n(f) n = 26\n(g) Correct: n = 23 gives P = 140\n(h) A new 6 m pen adds 3 new posts along its top fence and 3 along its bottom fence (posts every 2 m, one end shared), which is 6 posts.\n(i) Q = 9n + 3\n(j) Q − P = 3n + 1; Q is greater than P at every stage\n(k) The farmer's field has a fixed length, so n has a maximum; and where the ground is uneven or has a gate, posts will not be exactly 2 m apart.",
+  "markScheme": "(a) BP1 (1): Stage 3: 20\nBP2 (1): Stage 4: 26\nBP3 (1): Stage 5: 32\n(b) BP1 (1): Compares consecutive values / finds differences\nBP2 (1): States the pattern: increases by 6 each stage\n(c) BP1 (1): Identifies constant difference 6\nBP2 (1): Rule has form 6n + c\nBP3 (1): Correct rule P = 6n + 2 (1) (accept equivalent forms)\n(d) BP1 (1): Substitutes n = 9 into the rule\nBP2 (1): Evaluates correctly to 56\n(e) BP1 (1): Substitutes n = 35\nBP2 (1): P = 212\n(f) BP1 (1): Forms the equation 6n + 2 = 158\nBP2 (1): Rearranges correctly\nBP3 (1): n = 26\n(g) BP1 (1): Sets 6n + 2 = 140 or tests values of n\nBP2 (1): Finds n = 23, a whole number\nBP3 (1): Concludes that Fatima is correct because the stage exists\n(h) BP1 (1): Identifies the repeated/growing part of the structure\nBP2 (1): Links this to the correct term of the rule with reference to the diagram\nBP3 (1): Explains any remaining term (constant or adjustment) or the halving/second-difference correctly\n(i) BP1 (1): Identifies constant difference 9\nBP2 (1): Rule has form 9n + c\nBP3 (1): Correct rule Q = 9n + 3\n(j) BP1 (1): Subtracts the two rules correctly\nBP2 (1): Simplifies to 3n + 1\nBP3 (1): Concludes Q is greater than P at every stage, with a reason\n(k) BP1 (1): Identifies a valid limitation linked to the context\nBP2 (1): Explains why it affects the rule or the predictions",
+  "commandTerms": [
+   "Calculate",
+   "Comment",
+   "Complete",
+   "Describe",
+   "Explain",
+   "Find",
+   "Formulate",
+   "Justify",
+   "Show that"
+  ],
+  "criterion": "B",
+  "criteria": {
+   "B": 18,
+   "C": 11
+  },
+  "calculator": true,
+  "format": "B-INVESTIGATION",
+  "tags": [
+   "pp",
+   "B-INVESTIGATION"
+  ]
+ },
+ {
+  "id": "STD-PP-018",
+  "subject": "Standard Mathematics",
+  "topic": "Investigating patterns (Criterion B)",
+  "subtopic": "Investigating patterns",
+  "difficulty": "MEDIUM",
+  "qType": "STRUCTURED",
+  "maxMarks": 29,
+  "title": "Investigating patterns (Criterion B): A model railway designer builds step-shaped staircases from unit squar",
+  "text": "A model railway designer builds step-shaped staircases from unit squares. Stage n has n steps, each step 2 m wide and 1 m high, forming a staircase whose outline runs along every step edge. Stage 1 is one step with an outline (perimeter) of 6 m, stage 2 has a perimeter of 12 m and stage 3 has a perimeter of 18 m. Let R be the perimeter in metres at stage n.\n\n(a) Complete the table for stages 3, 4 and 5.\n\n| Stage n | R |\n|---|---|\n| 1 | 6 |\n| 2 | 12 |\n| 3 |  |\n| 4 |  |\n| 5 |  | [3]\n(b) Describe, in words, a pattern that you notice in the values of R in your table. [2]\n(c) Explain why the perimeter of a step staircase equals the perimeter of the rectangle that surrounds it. [3]\n(d) Formulate an expression for R in terms of n. [3]\n(e) Verify your rule by showing that it gives the correct value of R at stage 10, which is 60. [2]\n(f) Find R for stage 150. [2]\n(g) A design needs exactly 222 m. Calculate the value of n for this design. [3]\n(h) Diego says that there is a stage in which R is exactly 205. Justify whether Diego is correct. [3]\n(i) A second staircase has steps 3 m wide and 2 m high. Stage 1 has a perimeter of 10 m, stage 2 has 20 m and stage 3 has 30 m. Let W be the perimeter in metres at stage n. Find a rule for W in terms of n. [3]\n(j) Find an expression for W − R in terms of n. Hence compare the two designs. [3]\n(k) Suggest one reason why the rule for R might not give a correct value in practice. [2]",
+  "answer": "(a) 18, 24, 30\n(b) increases by 6 each stage\n(c) The horizontal parts of the staircase outline add up to the width of the surrounding rectangle and the vertical parts add up to its height, so the stepped outline has the same length as the rectangle (2n + n) × 2 = 6n.\n(d) R = 6n\n(e) R = 60\n(f) 900\n(g) n = 37\n(h) Incorrect: 204 at n = 34, 210 at n = 35, so 205 never occurs\n(i) W = 10n\n(j) W − R = 4n; W is greater than R at every stage\n(k) The rule only applies when all steps are identical in size and the staircase is drawn on a flat plane; a real staircase with a landing would not follow it.",
+  "markScheme": "(a) BP1 (1): Stage 3: 18\nBP2 (1): Stage 4: 24\nBP3 (1): Stage 5: 30\n(b) BP1 (1): Compares consecutive values / finds differences\nBP2 (1): States the pattern: increases by 6 each stage\n(c) BP1 (1): Identifies the repeated/growing part of the structure\nBP2 (1): Links this to the correct term of the rule with reference to the diagram\nBP3 (1): Explains any remaining term (constant or adjustment) or the halving/second-difference correctly\n(d) BP1 (1): Identifies constant difference 6\nBP2 (1): Rule has form 6n + c\nBP3 (1): Correct rule R = 6n (1) (accept equivalent forms)\n(e) BP1 (1): Substitutes n = 10 into the rule\nBP2 (1): Evaluates correctly to 60\n(f) BP1 (1): Substitutes n = 150\nBP2 (1): R = 900\n(g) BP1 (1): Forms the equation 6n = 222\nBP2 (1): Rearranges correctly\nBP3 (1): n = 37\n(h) BP1 (1): Tests / solves 6n = 205\nBP2 (1): Shows n is not a whole number (or that 205 lies between 204 at n = 34 and 210 at n = 35)\nBP3 (1): Concludes that Diego is not correct because no stage has 205\n(i) BP1 (1): Identifies constant difference 10\nBP2 (1): Rule has form 10n + c\nBP3 (1): Correct rule W = 10n\n(j) BP1 (1): Subtracts the two rules correctly\nBP2 (1): Simplifies to 4n\nBP3 (1): Concludes W is greater than R at every stage, with a reason\n(k) BP1 (1): Identifies a valid limitation linked to the context\nBP2 (1): Explains why it affects the rule or the predictions",
+  "commandTerms": [
+   "Calculate",
+   "Complete",
+   "Describe",
+   "Explain",
+   "Find",
+   "Formulate",
+   "Justify",
+   "Show that",
+   "Suggest"
+  ],
+  "criterion": "B",
+  "criteria": {
+   "B": 18,
+   "C": 11
+  },
+  "calculator": true,
+  "format": "B-INVESTIGATION",
+  "tags": [
+   "pp",
+   "B-INVESTIGATION"
+  ]
+ },
+ {
+  "id": "STD-PP-019",
+  "subject": "Standard Mathematics",
+  "topic": "Investigating patterns (Criterion B)",
+  "subtopic": "Investigating patterns",
+  "difficulty": "MEDIUM",
+  "qType": "STRUCTURED",
+  "maxMarks": 29,
+  "title": "Investigating patterns (Criterion B): Sana joins regular hexagons made of matchsticks in a straight row, eac",
+  "text": "Sana joins regular hexagons made of matchsticks in a straight row, each hexagon sharing one side with the next. Stage 1 is a single hexagon with 6 matchsticks, stage 2 has 2 hexagons sharing a side with 11 matchsticks, and stage 3 has 16 matchsticks. Let M be the number of matchsticks at stage n (n hexagons).\n\n(a) Complete the table for stages 3, 4 and 5.\n\n| Stage n | M |\n|---|---|\n| 1 | 6 |\n| 2 | 11 |\n| 3 |  |\n| 4 |  |\n| 5 |  | [3]\n(b) Describe the pattern in the values of M as n increases. [2]\n(c) Find a general rule for M in terms of n. [3]\n(d) Mia draws stage 7 and counts 36 matchsticks. Show that your rule gives this value. [2]\n(e) Use your rule to predict the value of M at stage 120. [2]\n(f) Diego has a display that contains 241 matchsticks. Find the stage n that matches. [3]\n(g) Anika says that there is a stage in which M is exactly 226. Justify whether Anika is correct. [3]\n(h) Explain why the rule for M has coefficient 5 for n. [3]\n(i) Design B uses a fixed frame of 11 matchsticks plus 3 matchsticks for each hexagon. Stage 1 has 14 matchsticks, stage 2 has 17 and stage 3 has 20. Let B be the number of matchsticks in Design B at stage n. Find a rule for B in terms of n. [3]\n(j) Find the stage number(s) n at which M = B, giving a reason for your answer. [3]\n(k) State one limitation of using the rule for M to model the real situation. [2]",
+  "answer": "(a) 16, 21, 26\n(b) increases by 5 each stage\n(c) M = 5n + 1\n(d) M = 36\n(e) 601\n(f) n = 48\n(g) Correct: n = 45 gives M = 226\n(h) Every new hexagon shares one side with the previous hexagon so it needs 6 − 1 = 5 new matchsticks; the +1 comes from the first hexagon having all 6 sides (5 + 1).\n(i) B = 3n + 11\n(j) n = 5\n(k) Matchsticks are of fixed length, so a long row would be fragile; also it assumes a perfectly regular row with each hexagon sharing exactly one side.",
+  "markScheme": "(a) BP1 (1): Stage 3: 16\nBP2 (1): Stage 4: 21\nBP3 (1): Stage 5: 26\n(b) BP1 (1): Compares consecutive values / finds differences\nBP2 (1): States the pattern: increases by 5 each stage\n(c) BP1 (1): Identifies constant difference 5\nBP2 (1): Rule has form 5n + c\nBP3 (1): Correct rule M = 5n + 1 (1) (accept equivalent forms)\n(d) BP1 (1): Substitutes n = 7 into the rule\nBP2 (1): Evaluates correctly to 36\n(e) BP1 (1): Substitutes n = 120\nBP2 (1): M = 601\n(f) BP1 (1): Forms the equation 5n + 1 = 241\nBP2 (1): Rearranges correctly\nBP3 (1): n = 48\n(g) BP1 (1): Sets 5n + 1 = 226 or tests values of n\nBP2 (1): Finds n = 45, a whole number\nBP3 (1): Concludes that Anika is correct because the stage exists\n(h) BP1 (1): Identifies the repeated/growing part of the structure\nBP2 (1): Links this to the correct term of the rule with reference to the diagram\nBP3 (1): Explains any remaining term (constant or adjustment) or the halving/second-difference correctly\n(i) BP1 (1): Identifies constant difference 3\nBP2 (1): Rule has form 3n + c\nBP3 (1): Correct rule B = 3n + 11\n(j) BP1 (1): Sets 5n + 1 = 3n + 11\nBP2 (1): Rearranges and solves, or tests values systematically\nBP3 (1): States n = 5 and checks both values agree\n(k) BP1 (1): Identifies a valid limitation linked to the context\nBP2 (1): Explains why it affects the rule or the predictions",
+  "commandTerms": [
+   "Calculate",
+   "Complete",
+   "Describe",
+   "Explain",
+   "Find",
+   "Justify",
+   "Show that",
+   "State"
+  ],
+  "criterion": "B",
+  "criteria": {
+   "B": 18,
+   "C": 11
+  },
+  "calculator": true,
+  "format": "B-INVESTIGATION",
+  "tags": [
+   "pp",
+   "B-INVESTIGATION"
+  ]
+ },
+ {
+  "id": "STD-PP-020",
+  "subject": "Standard Mathematics",
+  "topic": "Investigating patterns (Criterion B)",
+  "subtopic": "Investigating patterns",
+  "difficulty": "MEDIUM",
+  "qType": "STRUCTURED",
+  "maxMarks": 31,
+  "title": "Investigating patterns (Criterion B): A gardener lays rectangular flower beds. The bed at stage n measures n",
+  "text": "A gardener lays rectangular flower beds. The bed at stage n measures n m by (n + 1) m and is covered with n(n + 1) square 1 m tiles. Stage 1 uses 2 tiles, stage 2 uses 6 tiles and stage 3 uses 12 tiles. Let G be the number of tiles needed for the bed at stage n.\n\n(a) Complete the table for stages 3, 4 and 5.\n\n| Stage n | G |\n|---|---|\n| 1 | 2 |\n| 2 | 6 |\n| 3 |  |\n| 4 |  |\n| 5 |  | [3]\n(b) Describe how G changes from one stage to the next. [2]\n(c) Explain why the number of tiles in the bed can be written as n(n + 1). [3]\n(d) Find a general rule for G in terms of n. [4]\n(e) Mia draws stage 8 and counts 72 tiles. Show that your rule gives this value. [2]\n(f) Find G for stage 30. [3]\n(g) Anika has a display that contains 306 tiles. Find the stage n that matches. [3]\n(h) Joon says that there is a stage in which G is exactly 211. Justify whether Joon is correct. [3]\n(i) Around each bed she also lays a border one tile wide (including corners). Stage 1 needs 10 border tiles, stage 2 needs 14 and stage 3 needs 18. Let E be the number of border tiles at stage n. Find a rule for E in terms of n. [3]\n(j) Find the first stage at which G is greater than E. Show your working. [3]\n(k) Comment on one limitation of your rule for G when n becomes very large. [2]",
+  "answer": "(a) 12, 20, 30\n(b) differences 4, 6, 8, ... increase by 2 each time\n(c) The bed is n tiles wide and n + 1 tiles long, so the total number of tiles is the product of its width and length, n × (n + 1).\n(d) G = n(n + 1)\n(e) G = 72\n(f) 930\n(g) n = 17\n(h) Incorrect: 210 at n = 14, 240 at n = 15, so 211 never occurs\n(i) E = 4n + 6\n(j) n = 5\n(k) Tiles are cut at awkward corners in practice and the garden has a fixed size, so the rule is not valid for large n.",
+  "markScheme": "(a) BP1 (1): Stage 3: 12\nBP2 (1): Stage 4: 20\nBP3 (1): Stage 5: 30\n(b) BP1 (1): Compares consecutive values / finds differences\nBP2 (1): States the pattern: differences 4, 6, 8, ... increase by 2 each time\n(c) BP1 (1): Identifies the repeated/growing part of the structure\nBP2 (1): Links this to the correct term of the rule with reference to the diagram\nBP3 (1): Explains any remaining term (constant or adjustment) or the halving/second-difference correctly\n(d) BP1 (1): Identifies a quadratic pattern (constant second difference, n² term)\nBP2 (1): Correct coefficient of n²\nBP3 (1): Correct coefficient of n and constant\nBP4 (1): Correct rule G = n(n + 1) (1) (accept equivalent forms)\n(e) BP1 (1): Substitutes n = 8 into the rule\nBP2 (1): Evaluates correctly to 72\n(f) BP1 (1): Substitutes n = 30\nBP2 (1): Correct evaluation of the n² / product term\nBP3 (1): G = 930\n(g) BP1 (1): Forms the equation n(n + 1) = 306\nBP2 (1): Valid method: trial and improvement, factorising or formula\nBP3 (1): n = 17 (reject any negative or non-integer solution)\n(h) BP1 (1): Tests / solves n(n + 1) = 211\nBP2 (1): Shows n is not a whole number (or that 211 lies between 210 at n = 14 and 240 at n = 15)\nBP3 (1): Concludes that Joon is not correct because no stage has 211\n(i) BP1 (1): Identifies constant difference 4\nBP2 (1): Rule has form 4n + c\nBP3 (1): Correct rule E = 4n + 6\n(j) BP1 (1): Compares n(n + 1) with 4n + 6 for different n\nBP2 (1): Shows that at n = 4 G ≤ E and at n = 5 G > E\nBP3 (1): States n = 5\n(k) BP1 (1): Identifies a valid limitation linked to the context\nBP2 (1): Explains why it affects the rule or the predictions",
+  "commandTerms": [
+   "Calculate",
+   "Comment",
+   "Complete",
+   "Describe",
+   "Explain",
+   "Find",
+   "Justify",
+   "Show that"
+  ],
+  "criterion": "B",
+  "criteria": {
+   "B": 20,
+   "C": 11
+  },
+  "calculator": true,
+  "format": "B-INVESTIGATION",
+  "tags": [
+   "pp",
+   "B-INVESTIGATION"
+  ]
+ },
+ {
+  "id": "STD-PP-021",
+  "subject": "Standard Mathematics",
+  "topic": "Investigating patterns (Criterion B)",
+  "subtopic": "Investigating patterns",
+  "difficulty": "HARD",
+  "qType": "STRUCTURED",
+  "maxMarks": 31,
+  "title": "Investigating patterns (Criterion B): At a school science fair, n judges meet. Every judge shakes hands exac",
+  "text": "At a school science fair, n judges meet. Every judge shakes hands exactly once with every other judge. Stage 1 is one judge, who shakes no hands (0 handshakes). Stage 2 has 2 judges and 1 handshake, stage 3 has 3 judges and 3 handshakes, and stage 4 has 6 handshakes. Let H be the total number of handshakes at stage n.\n\n(a) Complete the table for stages 3, 4 and 5.\n\n| Stage n | H |\n|---|---|\n| 1 | 0 |\n| 2 | 1 |\n| 3 |  |\n| 4 |  |\n| 5 |  | [3]\n(b) Describe, in words, a pattern that you notice in the values of H in your table. [2]\n(c) Find a general rule for H in terms of n. [4]\n(d) A student works out by hand that stage 9 has 36 handshakes. Show that your rule agrees. [2]\n(e) Use your rule to predict the value of H at stage 40. [3]\n(f) Joon has a display that contains 210 handshakes. Find the stage n that matches. [3]\n(g) Bruno says that there is a stage in which H is exactly 153. Justify whether Bruno is correct. [3]\n(h) Explain why the product n(n − 1) must be divided by 2 to find the number of handshakes. [3]\n(i) At a second meeting, one chair greets each of the other n − 1 judges, and no other handshakes happen. Stage 1 has 0 handshakes, stage 2 has 1 and stage 3 has 2. Let C be the number of handshakes at stage n. Find a rule for C in terms of n. [3]\n(j) Find the stage number(s) n at which H = C, giving a reason for your answer. [3]\n(k) Suggest one reason why the rule for H might not give a correct value in practice. [2]",
+  "answer": "(a) 3, 6, 10\n(b) differences 1, 2, 3, ... increase by 1 each time\n(c) H = n(n − 1)/2\n(d) H = 36\n(e) 780\n(f) n = 21\n(g) Correct: n = 18 gives H = 153\n(h) Each of the n judges shakes hands with n − 1 others, giving n(n − 1), but this counts every handshake twice (once for each person), so divide by 2.\n(i) C = n − 1\n(j) n = 1 and 2\n(k) The rule counts only pairs; it would not be correct if people shook hands more than once, and a real meeting with a very large n is not possible in one room.",
+  "markScheme": "(a) BP1 (1): Stage 3: 3\nBP2 (1): Stage 4: 6\nBP3 (1): Stage 5: 10\n(b) BP1 (1): Compares consecutive values / finds differences\nBP2 (1): States the pattern: differences 1, 2, 3, ... increase by 1 each time\n(c) BP1 (1): Identifies a quadratic pattern (constant second difference, n² term)\nBP2 (1): Correct coefficient of n²\nBP3 (1): Correct coefficient of n and constant\nBP4 (1): Correct rule H = n(n − 1)/2 (1) (accept equivalent forms)\n(d) BP1 (1): Substitutes n = 9 into the rule\nBP2 (1): Evaluates correctly to 36\n(e) BP1 (1): Substitutes n = 40\nBP2 (1): Correct evaluation of the n² / product term\nBP3 (1): H = 780\n(f) BP1 (1): Forms the equation n(n − 1)/2 = 210\nBP2 (1): Valid method: trial and improvement, factorising or formula\nBP3 (1): n = 21 (reject any negative or non-integer solution)\n(g) BP1 (1): Sets n(n − 1)/2 = 153 or tests values of n\nBP2 (1): Finds n = 18, a whole number\nBP3 (1): Concludes that Bruno is correct because the stage exists\n(h) BP1 (1): Identifies the repeated/growing part of the structure\nBP2 (1): Links this to the correct term of the rule with reference to the diagram\nBP3 (1): Explains any remaining term (constant or adjustment) or the halving/second-difference correctly\n(i) BP1 (1): Identifies constant difference 1\nBP2 (1): Rule has form 1n + c\nBP3 (1): Correct rule C = n − 1\n(j) BP1 (1): Sets n(n − 1)/2 = n − 1\nBP2 (1): Rearranges and solves, or tests values systematically\nBP3 (1): States n = 1 and 2 and checks both values agree\n(k) BP1 (1): Identifies a valid limitation linked to the context\nBP2 (1): Explains why it affects the rule or the predictions",
+  "commandTerms": [
+   "Calculate",
+   "Complete",
+   "Describe",
+   "Explain",
+   "Find",
+   "Justify",
+   "Show that",
+   "Suggest"
+  ],
+  "criterion": "B",
+  "criteria": {
+   "B": 20,
+   "C": 11
+  },
+  "calculator": true,
+  "format": "B-INVESTIGATION",
+  "tags": [
+   "pp",
+   "B-INVESTIGATION"
+  ]
+ },
+ {
+  "id": "STD-PP-022",
+  "subject": "Standard Mathematics",
+  "topic": "Investigating patterns (Criterion B)",
+  "subtopic": "Investigating patterns",
+  "difficulty": "HARD",
+  "qType": "STRUCTURED",
+  "maxMarks": 31,
+  "title": "Investigating patterns (Criterion B): A designer builds hexagonal dot patterns. Stage 1 is one centre dot su",
+  "text": "A designer builds hexagonal dot patterns. Stage 1 is one centre dot surrounded by a ring of 6 dots (7 dots in all). Stage 2 adds a second hexagonal ring around stage 1 with 12 dots (19 dots in all). Stage 3 adds a third ring of 18 dots (37 dots in all). Stage n has n rings. Let D be the total number of dots at stage n.\n\n(a) Complete the table for stages 3, 4 and 5.\n\n| Stage n | D |\n|---|---|\n| 1 | 7 |\n| 2 | 19 |\n| 3 |  |\n| 4 |  |\n| 5 |  | [3]\n(b) Describe the pattern in the values of D as n increases. [2]\n(c) Explain why the outermost ring at stage n has 6n dots, and how adding rings gives a total of 1 + 6(1 + 2 + ... + n). [3]\n(d) Write down a general rule for D in terms of n. [4]\n(e) A student works out by hand that stage 6 has 127 dots. Show that your rule agrees. [2]\n(f) Find D for stage 50. [3]\n(g) Find the stage n at which D = 397. [3]\n(h) Salma says that there is a stage in which D is exactly 218. Justify whether Salma is correct. [3]\n(i) Let R be the number of dots in the outermost ring only, at stage n. Stage 1 has 6 dots, stage 2 has 12 dots and stage 3 has 18 dots. Find a rule for R in terms of n. [3]\n(j) Find an expression for R − D in terms of n. Hence compare the two designs. [3]\n(k) State one limitation of using the rule for D to model the real situation. [2]",
+  "answer": "(a) 37, 61, 91\n(b) differences 12, 18, 24, ... increase by 6 each time\n(c) Each side of the hexagon ring n has n dots along it (corner shared), so the ring has 6n dots; the total is the centre dot plus rings of 6, 12, ..., 6n, i.e. 1 + 6 × n(n + 1)/2 = 3n² + 3n + 1.\n(d) D = 3n² + 3n + 1\n(e) D = 127\n(f) 7651\n(g) n = 11\n(h) Incorrect: 217 at n = 8, 271 at n = 9, so 218 never occurs\n(i) R = 6n\n(j) R − D = −3n² + 3n − 1; D is greater than R at every stage\n(k) The rule assumes perfectly regular rings of dots; for large n the dots would no longer fit on a page or screen, and the rule says nothing about gaps.",
+  "markScheme": "(a) BP1 (1): Stage 3: 37\nBP2 (1): Stage 4: 61\nBP3 (1): Stage 5: 91\n(b) BP1 (1): Compares consecutive values / finds differences\nBP2 (1): States the pattern: differences 12, 18, 24, ... increase by 6 each time\n(c) BP1 (1): Identifies the repeated/growing part of the structure\nBP2 (1): Links this to the correct term of the rule with reference to the diagram\nBP3 (1): Explains any remaining term (constant or adjustment) or the halving/second-difference correctly\n(d) BP1 (1): Identifies a quadratic pattern (constant second difference, n² term)\nBP2 (1): Correct coefficient of n²\nBP3 (1): Correct coefficient of n and constant\nBP4 (1): Correct rule D = 3n² + 3n + 1 (1) (accept equivalent forms)\n(e) BP1 (1): Substitutes n = 6 into the rule\nBP2 (1): Evaluates correctly to 127\n(f) BP1 (1): Substitutes n = 50\nBP2 (1): Correct evaluation of the n² / product term\nBP3 (1): D = 7651\n(g) BP1 (1): Forms the equation 3n² + 3n + 1 = 397\nBP2 (1): Valid method: trial and improvement, factorising or formula\nBP3 (1): n = 11 (reject any negative or non-integer solution)\n(h) BP1 (1): Tests / solves 3n² + 3n + 1 = 218\nBP2 (1): Shows n is not a whole number (or that 218 lies between 217 at n = 8 and 271 at n = 9)\nBP3 (1): Concludes that Salma is not correct because no stage has 218\n(i) BP1 (1): Identifies constant difference 6\nBP2 (1): Rule has form 6n + c\nBP3 (1): Correct rule R = 6n\n(j) BP1 (1): Subtracts the two rules correctly\nBP2 (1): Simplifies to −3n² + 3n − 1\nBP3 (1): Concludes D is greater than R at every stage, with a reason\n(k) BP1 (1): Identifies a valid limitation linked to the context\nBP2 (1): Explains why it affects the rule or the predictions",
+  "commandTerms": [
+   "Calculate",
+   "Complete",
+   "Describe",
+   "Explain",
+   "Find",
+   "Justify",
+   "Show that",
+   "State",
+   "Write down"
+  ],
+  "criterion": "B",
+  "criteria": {
+   "B": 20,
+   "C": 11
+  },
+  "calculator": true,
+  "format": "B-INVESTIGATION",
+  "tags": [
+   "pp",
+   "B-INVESTIGATION"
+  ]
+ },
+ {
+  "id": "STD-PP-023",
+  "subject": "Standard Mathematics",
+  "topic": "Investigating patterns (Criterion B)",
+  "subtopic": "Investigating patterns",
+  "difficulty": "HARD",
+  "qType": "STRUCTURED",
+  "maxMarks": 31,
+  "title": "Investigating patterns (Criterion B): Bashir builds staircases from matchsticks. Stage n is a staircase with",
+  "text": "Bashir builds staircases from matchsticks. Stage n is a staircase with n columns of unit squares, with column heights 1, 2, ..., n from left to right, and every unit square edge is one matchstick (shared edges are one matchstick). Stage 1 is one square with 4 matchsticks, stage 2 uses 10 matchsticks and stage 3 uses 18 matchsticks. Let M be the number of matchsticks at stage n.\n\n(a) Complete the table for stages 3, 4 and 5.\n\n| Stage n | M |\n|---|---|\n| 1 | 4 |\n| 2 | 10 |\n| 3 |  |\n| 4 |  |\n| 5 |  | [3]\n(b) Describe how M changes from one stage to the next. [2]\n(c) Write down a general rule for M in terms of n. [4]\n(d) Verify your rule by showing that it gives the correct value of M at stage 8, which is 88. [2]\n(e) Use your rule to predict the value of M at stage 40. [3]\n(f) Find the stage n at which M = 208. [3]\n(g) Owen says that there is a stage in which M is exactly 130. Justify whether Owen is correct. [3]\n(h) Explain how counting the horizontal and the vertical matchsticks separately leads to a quadratic rule for M. [3]\n(i) Design B is a straight ramp with 8 matchsticks added at each stage and a base of 6 matchsticks. Stage 1 needs 14, stage 2 needs 22 and stage 3 needs 30 matchsticks. Let R be the number of matchsticks in the ramp at stage n. Find a rule for R in terms of n. [3]\n(j) Find the stage number(s) n at which M = R, giving a reason for your answer. [3]\n(k) Comment on one limitation of your rule for M when n becomes very large. [2]",
+  "answer": "(a) 18, 28, 40\n(b) differences 6, 8, 10, ... increase by 2 each time\n(c) M = n² + 3n\n(d) M = 88\n(e) 1720\n(f) n = 13\n(g) Correct: n = 10 gives M = 130\n(h) There are n(n + 3)/2 horizontal matchsticks (column k has k + 1 of them) and also n(n + 3)/2 vertical matchsticks, so the total is n(n + 3) = n² + 3n; it is quadratic because both the number of columns and their heights grow with n.\n(i) R = 8n + 6\n(j) n = 6\n(k) A real matchstick structure of large n would collapse and the model ignores glue or thickness; it also needs n to be a whole number.",
+  "markScheme": "(a) BP1 (1): Stage 3: 18\nBP2 (1): Stage 4: 28\nBP3 (1): Stage 5: 40\n(b) BP1 (1): Compares consecutive values / finds differences\nBP2 (1): States the pattern: differences 6, 8, 10, ... increase by 2 each time\n(c) BP1 (1): Identifies a quadratic pattern (constant second difference, n² term)\nBP2 (1): Correct coefficient of n²\nBP3 (1): Correct coefficient of n and constant\nBP4 (1): Correct rule M = n² + 3n (1) (accept equivalent forms)\n(d) BP1 (1): Substitutes n = 8 into the rule\nBP2 (1): Evaluates correctly to 88\n(e) BP1 (1): Substitutes n = 40\nBP2 (1): Correct evaluation of the n² / product term\nBP3 (1): M = 1720\n(f) BP1 (1): Forms the equation n² + 3n = 208\nBP2 (1): Valid method: trial and improvement, factorising or formula\nBP3 (1): n = 13 (reject any negative or non-integer solution)\n(g) BP1 (1): Sets n² + 3n = 130 or tests values of n\nBP2 (1): Finds n = 10, a whole number\nBP3 (1): Concludes that Owen is correct because the stage exists\n(h) BP1 (1): Identifies the repeated/growing part of the structure\nBP2 (1): Links this to the correct term of the rule with reference to the diagram\nBP3 (1): Explains any remaining term (constant or adjustment) or the halving/second-difference correctly\n(i) BP1 (1): Identifies constant difference 8\nBP2 (1): Rule has form 8n + c\nBP3 (1): Correct rule R = 8n + 6\n(j) BP1 (1): Sets n² + 3n = 8n + 6\nBP2 (1): Rearranges and solves, or tests values systematically\nBP3 (1): States n = 6 and checks both values agree\n(k) BP1 (1): Identifies a valid limitation linked to the context\nBP2 (1): Explains why it affects the rule or the predictions",
+  "commandTerms": [
+   "Calculate",
+   "Comment",
+   "Complete",
+   "Describe",
+   "Explain",
+   "Find",
+   "Justify",
+   "Show that",
+   "Write down"
+  ],
+  "criterion": "B",
+  "criteria": {
+   "B": 20,
+   "C": 11
+  },
+  "calculator": true,
+  "format": "B-INVESTIGATION",
+  "tags": [
+   "pp",
+   "B-INVESTIGATION"
+  ]
+ },
+ {
+  "id": "STD-PP-024",
+  "subject": "Standard Mathematics",
+  "topic": "Investigating patterns (Criterion B)",
+  "subtopic": "Investigating patterns",
+  "difficulty": "HARD",
+  "qType": "STRUCTURED",
+  "maxMarks": 32,
+  "title": "Investigating patterns (Criterion B): A board game has a chessboard-style pattern of black and white unit sq",
+  "text": "A board game has a chessboard-style pattern of black and white unit squares. Stage n is a square board with side (2n + 1) squares, coloured so that the four corner squares are black and colours alternate. Stage 1 is a 3 by 3 board with 5 black squares, stage 2 is 5 by 5 with 13 black squares and stage 3 is 7 by 7 with 25 black squares. Let B be the number of black squares at stage n.\n\n(a) Complete the table for stages 3, 4 and 5.\n\n| Stage n | B |\n|---|---|\n| 1 | 5 |\n| 2 | 13 |\n| 3 |  |\n| 4 |  |\n| 5 |  | [3]\n(b) Describe, in words, a pattern that you notice in the values of B in your table. [2]\n(c) Explain why the number of black squares is one more than the number of white squares on a board with an odd side length. [3]\n(d) Write down a general rule for B in terms of n. [4]\n(e) Verify your rule by showing that it gives the correct value of B at stage 7, which is 113. [2]\n(f) Find B for stage 50. [3]\n(g) Find the stage n at which B = 181. [3]\n(h) Yara says that there is a stage in which B is exactly 86. Justify whether Yara is correct. [3]\n(i) A longer board has width (2n + 1) squares and length (2n + 3) squares, with the same colouring and black corners. Stage 1 is a 3 by 5 board with 8 black squares, stage 2 is a 5 by 7 board with 18 black squares and stage 3 is a 7 by 9 board with 32 black squares. Let L be the number of black squares at stage n. Find a rule for L in terms of n. [4]\n(j) Find an expression for L − B in terms of n. Hence compare the two designs. [3]\n(k) Suggest one reason why the rule for B might not give a correct value in practice. [2]",
+  "answer": "(a) 25, 41, 61\n(b) differences 8, 12, 16, ... increase by 4 each time\n(c) On an odd by odd board the colours alternate along each row, and every row starts and ends with black, so each row has one more black than white; with an odd number of rows that gives exactly one more black overall.\n(d) B = 2n² + 2n + 1\n(e) B = 113\n(f) 5101\n(g) n = 9\n(h) Incorrect: 85 at n = 6, 113 at n = 7, so 86 never occurs\n(i) L = 2n² + 4n + 2\n(j) L − B = 2n + 1; L is greater than B at every stage\n(k) The rule applies only when corners are black and the sides are odd; a board with an even side would have equal black and white squares.",
+  "markScheme": "(a) BP1 (1): Stage 3: 25\nBP2 (1): Stage 4: 41\nBP3 (1): Stage 5: 61\n(b) BP1 (1): Compares consecutive values / finds differences\nBP2 (1): States the pattern: differences 8, 12, 16, ... increase by 4 each time\n(c) BP1 (1): Identifies the repeated/growing part of the structure\nBP2 (1): Links this to the correct term of the rule with reference to the diagram\nBP3 (1): Explains any remaining term (constant or adjustment) or the halving/second-difference correctly\n(d) BP1 (1): Identifies a quadratic pattern (constant second difference, n² term)\nBP2 (1): Correct coefficient of n²\nBP3 (1): Correct coefficient of n and constant\nBP4 (1): Correct rule B = 2n² + 2n + 1 (1) (accept equivalent forms)\n(e) BP1 (1): Substitutes n = 7 into the rule\nBP2 (1): Evaluates correctly to 113\n(f) BP1 (1): Substitutes n = 50\nBP2 (1): Correct evaluation of the n² / product term\nBP3 (1): B = 5101\n(g) BP1 (1): Forms the equation 2n² + 2n + 1 = 181\nBP2 (1): Valid method: trial and improvement, factorising or formula\nBP3 (1): n = 9 (reject any negative or non-integer solution)\n(h) BP1 (1): Tests / solves 2n² + 2n + 1 = 86\nBP2 (1): Shows n is not a whole number (or that 86 lies between 85 at n = 6 and 113 at n = 7)\nBP3 (1): Concludes that Yara is not correct because no stage has 86\n(i) BP1 (1): Identifies structure / differences in the new values\nBP2 (1): Correct n² coefficient\nBP3 (1): Correct remaining terms\nBP4 (1): Correct rule L = 2n² + 4n + 2 (1) (accept equivalent forms)\n(j) BP1 (1): Subtracts the two rules correctly\nBP2 (1): Simplifies to 2n + 1\nBP3 (1): Concludes L is greater than B at every stage, with a reason\n(k) BP1 (1): Identifies a valid limitation linked to the context\nBP2 (1): Explains why it affects the rule or the predictions",
+  "commandTerms": [
+   "Calculate",
+   "Complete",
+   "Describe",
+   "Explain",
+   "Find",
+   "Justify",
+   "Show that",
+   "Suggest",
+   "Write down"
+  ],
+  "criterion": "B",
+  "criteria": {
+   "B": 21,
+   "C": 11
+  },
+  "calculator": true,
+  "format": "B-INVESTIGATION",
+  "tags": [
+   "pp",
+   "B-INVESTIGATION"
+  ]
+ },
+ {
+  "id": "STD-PP-025",
+  "subject": "Standard Mathematics",
+  "topic": "Investigating patterns (Criterion B)",
+  "subtopic": "Investigating patterns",
+  "difficulty": "HARD",
+  "qType": "STRUCTURED",
+  "maxMarks": 32,
+  "title": "Investigating patterns (Criterion B): A toy maker builds 3D cube staircases. Stage n has n steps, 3 cubes de",
+  "text": "A toy maker builds 3D cube staircases. Stage n has n steps, 3 cubes deep. Step 1 is 1 cube high, step 2 is 2 cubes high, and so on up to n. Stage 1 uses 3 cubes, stage 2 uses 9 cubes and stage 3 uses 18 cubes. Let C be the number of cubes at stage n.\n\n(a) Complete the table for stages 3, 4 and 5.\n\n| Stage n | C |\n|---|---|\n| 1 | 3 |\n| 2 | 9 |\n| 3 |  |\n| 4 |  |\n| 5 |  | [3]\n(b) Describe the pattern in the values of C as n increases. [2]\n(c) Formulate an expression for C in terms of n. [4]\n(d) Mia draws stage 8 and counts 108 cubes. Show that your rule gives this value. [2]\n(e) Use your rule to predict the value of C at stage 60. [3]\n(f) A design needs exactly 165 cubes. Calculate the value of n for this design. [3]\n(g) Pavel says that there is a stage in which C is exactly 84. Justify whether Pavel is correct. [3]\n(h) Explain how adding the heights 1 + 2 + 3 + ... + n leads to the factor n(n + 1)/2 in the rule. [3]\n(i) A larger model makes the staircase 5 cubes deep instead of 3, with the same step heights. Stage 1 uses 5 cubes, stage 2 uses 15 cubes and stage 3 uses 30 cubes. Let D be the number of cubes at stage n. Find a rule for D in terms of n. [4]\n(j) Find an expression for D − C in terms of n. Hence compare the two designs. [3]\n(k) State one limitation of using the rule for C to model the real situation. [2]",
+  "answer": "(a) 18, 30, 45\n(b) differences 6, 9, 12, ... increase by 3 each time\n(c) C = 3n(n + 1)/2\n(d) C = 108\n(e) 5490\n(f) n = 10\n(g) Correct: n = 7 gives C = 84\n(h) The number of cubes in one slice of the staircase is the triangular number 1 + 2 + ... + n = n(n + 1)/2, and with 3 identical slices the total is 3n(n + 1)/2.\n(i) D = 5n(n + 1)/2\n(j) D − C = n² + n; D is greater than C at every stage\n(k) Real cubes are fixed size so very large models become impractical, and the rule needs integer n only.",
+  "markScheme": "(a) BP1 (1): Stage 3: 18\nBP2 (1): Stage 4: 30\nBP3 (1): Stage 5: 45\n(b) BP1 (1): Compares consecutive values / finds differences\nBP2 (1): States the pattern: differences 6, 9, 12, ... increase by 3 each time\n(c) BP1 (1): Identifies a quadratic pattern (constant second difference, n² term)\nBP2 (1): Correct coefficient of n²\nBP3 (1): Correct coefficient of n and constant\nBP4 (1): Correct rule C = 3n(n + 1)/2 (1) (accept equivalent forms)\n(d) BP1 (1): Substitutes n = 8 into the rule\nBP2 (1): Evaluates correctly to 108\n(e) BP1 (1): Substitutes n = 60\nBP2 (1): Correct evaluation of the n² / product term\nBP3 (1): C = 5490\n(f) BP1 (1): Forms the equation 3n(n + 1)/2 = 165\nBP2 (1): Valid method: trial and improvement, factorising or formula\nBP3 (1): n = 10 (reject any negative or non-integer solution)\n(g) BP1 (1): Sets 3n(n + 1)/2 = 84 or tests values of n\nBP2 (1): Finds n = 7, a whole number\nBP3 (1): Concludes that Pavel is correct because the stage exists\n(h) BP1 (1): Identifies the repeated/growing part of the structure\nBP2 (1): Links this to the correct term of the rule with reference to the diagram\nBP3 (1): Explains any remaining term (constant or adjustment) or the halving/second-difference correctly\n(i) BP1 (1): Identifies structure / differences in the new values\nBP2 (1): Correct n² coefficient\nBP3 (1): Correct remaining terms\nBP4 (1): Correct rule D = 5n(n + 1)/2 (1) (accept equivalent forms)\n(j) BP1 (1): Subtracts the two rules correctly\nBP2 (1): Simplifies to n² + n\nBP3 (1): Concludes D is greater than C at every stage, with a reason\n(k) BP1 (1): Identifies a valid limitation linked to the context\nBP2 (1): Explains why it affects the rule or the predictions",
+  "commandTerms": [
+   "Calculate",
+   "Complete",
+   "Describe",
+   "Explain",
+   "Find",
+   "Formulate",
+   "Justify",
+   "Show that",
+   "State"
+  ],
+  "criterion": "B",
+  "criteria": {
+   "B": 21,
+   "C": 11
+  },
+  "calculator": true,
+  "format": "B-INVESTIGATION",
+  "tags": [
+   "pp",
+   "B-INVESTIGATION"
+  ]
+ },
+ {
+  "id": "STD-PP-026",
+  "subject": "Standard Mathematics",
+  "topic": "Investigating patterns (Criterion B)",
+  "subtopic": "Investigating patterns",
+  "difficulty": "HARD",
+  "qType": "STRUCTURED",
+  "maxMarks": 31,
+  "title": "Investigating patterns (Criterion B): A baker cuts a flat round pancake using n straight cuts, each cut cros",
+  "text": "A baker cuts a flat round pancake using n straight cuts, each cut crossing every other cut at a different point inside the pancake, to make as many pieces as possible. 1 cut gives 2 pieces (stage 1), 2 cuts give 4 pieces (stage 2), 3 cuts give 7 pieces (stage 3) and 4 cuts give 11 pieces. Let P be the greatest number of pieces after n cuts.\n\n(a) Complete the table for stages 3, 4 and 5.\n\n| Stage n | P |\n|---|---|\n| 1 | 2 |\n| 2 | 4 |\n| 3 |  |\n| 4 |  |\n| 5 |  | [3]\n(b) Describe how P changes from one stage to the next. [2]\n(c) Explain why the nth cut can add n new pieces to a pancake. [3]\n(d) Formulate an expression for P in terms of n. [4]\n(e) Mia draws stage 8 and counts 37 pieces. Show that your rule gives this value. [2]\n(f) Find P for stage 30. [3]\n(g) A design needs exactly 106 pieces. Calculate the value of n for this design. [3]\n(h) Lina says that there is a stage in which P is exactly 68. Justify whether Lina is correct. [3]\n(i) The baker then cuts a loaf of bread into slices using n parallel cuts. 1 cut gives 2 pieces, 2 cuts give 3 pieces and 3 cuts give 4 pieces. Let S be the number of slices after n parallel cuts. Find a rule for S in terms of n. [3]\n(j) Find the stage number(s) n at which P = S, giving a reason for your answer. [3]\n(k) Comment on one limitation of your rule for P when n becomes very large. [2]",
+  "answer": "(a) 7, 11, 16\n(b) differences 2, 3, 4, ... increase by 1 each time\n(c) The nth cut crosses the previous n − 1 cuts at n − 1 points, which splits the cut into n segments; each segment divides an existing piece into two, adding n new pieces.\n(d) P = (n² + n + 2)/2\n(e) P = 37\n(f) 466\n(g) n = 14\n(h) Incorrect: 67 at n = 11, 79 at n = 12, so 68 never occurs\n(i) S = n + 1\n(j) n = 1\n(k) The rule needs every pair of cuts to cross inside the pancake at distinct points, which becomes impossible with a knife of limited width for very large n.",
+  "markScheme": "(a) BP1 (1): Stage 3: 7\nBP2 (1): Stage 4: 11\nBP3 (1): Stage 5: 16\n(b) BP1 (1): Compares consecutive values / finds differences\nBP2 (1): States the pattern: differences 2, 3, 4, ... increase by 1 each time\n(c) BP1 (1): Identifies the repeated/growing part of the structure\nBP2 (1): Links this to the correct term of the rule with reference to the diagram\nBP3 (1): Explains any remaining term (constant or adjustment) or the halving/second-difference correctly\n(d) BP1 (1): Identifies a quadratic pattern (constant second difference, n² term)\nBP2 (1): Correct coefficient of n²\nBP3 (1): Correct coefficient of n and constant\nBP4 (1): Correct rule P = (n² + n + 2)/2 (1) (accept equivalent forms)\n(e) BP1 (1): Substitutes n = 8 into the rule\nBP2 (1): Evaluates correctly to 37\n(f) BP1 (1): Substitutes n = 30\nBP2 (1): Correct evaluation of the n² / product term\nBP3 (1): P = 466\n(g) BP1 (1): Forms the equation (n² + n + 2)/2 = 106\nBP2 (1): Valid method: trial and improvement, factorising or formula\nBP3 (1): n = 14 (reject any negative or non-integer solution)\n(h) BP1 (1): Tests / solves (n² + n + 2)/2 = 68\nBP2 (1): Shows n is not a whole number (or that 68 lies between 67 at n = 11 and 79 at n = 12)\nBP3 (1): Concludes that Lina is not correct because no stage has 68\n(i) BP1 (1): Identifies constant difference 1\nBP2 (1): Rule has form 1n + c\nBP3 (1): Correct rule S = n + 1\n(j) BP1 (1): Sets (n² + n + 2)/2 = n + 1\nBP2 (1): Rearranges and solves, or tests values systematically\nBP3 (1): States n = 1 and checks both values agree\n(k) BP1 (1): Identifies a valid limitation linked to the context\nBP2 (1): Explains why it affects the rule or the predictions",
+  "commandTerms": [
+   "Calculate",
+   "Comment",
+   "Complete",
+   "Describe",
+   "Explain",
+   "Find",
+   "Formulate",
+   "Justify",
+   "Show that"
+  ],
+  "criterion": "B",
+  "criteria": {
+   "B": 20,
+   "C": 11
+  },
+  "calculator": true,
+  "format": "B-INVESTIGATION",
+  "tags": [
+   "pp",
+   "B-INVESTIGATION"
+  ]
+ },
+ {
+  "id": "STD-PP-027",
+  "subject": "Standard Mathematics",
+  "topic": "Investigating patterns (Criterion B)",
+  "subtopic": "Investigating patterns",
+  "difficulty": "HARD",
+  "qType": "STRUCTURED",
+  "maxMarks": 31,
+  "title": "Investigating patterns (Criterion B): A wall is built in n courses (rows) with the courses getting longer to",
+  "text": "A wall is built in n courses (rows) with the courses getting longer towards the base. The top course has 3 bricks, the course below it has 4 bricks, and each lower course has one more brick, so course k from the top has (k + 2) bricks. Stage 1 has 3 bricks, stage 2 has 7 bricks and stage 3 has 12 bricks. Let W be the total number of bricks in a wall with n courses.\n\n(a) Complete the table for stages 3, 4 and 5.\n\n| Stage n | W |\n|---|---|\n| 1 | 3 |\n| 2 | 7 |\n| 3 |  |\n| 4 |  |\n| 5 |  | [3]\n(b) Describe, in words, a pattern that you notice in the values of W in your table. [2]\n(c) Formulate an expression for W in terms of n. [4]\n(d) A student works out by hand that stage 9 has 63 bricks. Show that your rule agrees. [2]\n(e) Use your rule to predict the value of W at stage 30. [3]\n(f) A design needs exactly 102 bricks. Calculate the value of n for this design. [3]\n(g) Samir says that there is a stage in which W is exactly 63. Justify whether Samir is correct. [3]\n(h) Explain how the sum 3 + 4 + 5 + ... + (n + 2) is related to the triangular numbers. [3]\n(i) A straight-sided wall of the same height has 4 bricks in every course. Stage 1 has 4 bricks, stage 2 has 8 and stage 3 has 12. Let S be the number of bricks in the straight wall at stage n. Find a rule for S in terms of n. [3]\n(j) Find the stage number(s) n at which W = S, giving a reason for your answer. [3]\n(k) Suggest one reason why the rule for W might not give a correct value in practice. [2]",
+  "answer": "(a) 12, 18, 25\n(b) differences 4, 5, 6, ... increase by 1 each time\n(c) W = n(n + 5)/2\n(d) W = 63\n(e) 525\n(f) n = 12\n(g) Correct: n = 9 gives W = 63\n(h) The sum is (1 + 2 + ... + n) + 2n, because each course has k + 2 bricks; n(n + 1)/2 + 2n = n(n + 5)/2.\n(i) S = 4n\n(j) n = 3\n(k) The rule assumes every course is exactly one brick longer than the one above, all the way down; a real wall has a limited site width and mortar gaps, so the rule cannot be extended to very large n.",
+  "markScheme": "(a) BP1 (1): Stage 3: 12\nBP2 (1): Stage 4: 18\nBP3 (1): Stage 5: 25\n(b) BP1 (1): Compares consecutive values / finds differences\nBP2 (1): States the pattern: differences 4, 5, 6, ... increase by 1 each time\n(c) BP1 (1): Identifies a quadratic pattern (constant second difference, n² term)\nBP2 (1): Correct coefficient of n²\nBP3 (1): Correct coefficient of n and constant\nBP4 (1): Correct rule W = n(n + 5)/2 (1) (accept equivalent forms)\n(d) BP1 (1): Substitutes n = 9 into the rule\nBP2 (1): Evaluates correctly to 63\n(e) BP1 (1): Substitutes n = 30\nBP2 (1): Correct evaluation of the n² / product term\nBP3 (1): W = 525\n(f) BP1 (1): Forms the equation n(n + 5)/2 = 102\nBP2 (1): Valid method: trial and improvement, factorising or formula\nBP3 (1): n = 12 (reject any negative or non-integer solution)\n(g) BP1 (1): Sets n(n + 5)/2 = 63 or tests values of n\nBP2 (1): Finds n = 9, a whole number\nBP3 (1): Concludes that Samir is correct because the stage exists\n(h) BP1 (1): Identifies the repeated/growing part of the structure\nBP2 (1): Links this to the correct term of the rule with reference to the diagram\nBP3 (1): Explains any remaining term (constant or adjustment) or the halving/second-difference correctly\n(i) BP1 (1): Identifies constant difference 4\nBP2 (1): Rule has form 4n + c\nBP3 (1): Correct rule S = 4n\n(j) BP1 (1): Sets n(n + 5)/2 = 4n\nBP2 (1): Rearranges and solves, or tests values systematically\nBP3 (1): States n = 3 and checks both values agree\n(k) BP1 (1): Identifies a valid limitation linked to the context\nBP2 (1): Explains why it affects the rule or the predictions",
+  "commandTerms": [
+   "Calculate",
+   "Complete",
+   "Describe",
+   "Explain",
+   "Find",
+   "Formulate",
+   "Justify",
+   "Show that",
+   "Suggest"
+  ],
+  "criterion": "B",
+  "criteria": {
+   "B": 20,
+   "C": 11
+  },
+  "calculator": true,
+  "format": "B-INVESTIGATION",
+  "tags": [
+   "pp",
+   "B-INVESTIGATION"
+  ]
+ },
+ {
+  "id": "STD-PP-028",
+  "subject": "Standard Mathematics",
+  "topic": "Investigating patterns (Criterion B)",
+  "subtopic": "Investigating patterns",
+  "difficulty": "HARD",
+  "qType": "STRUCTURED",
+  "maxMarks": 31,
+  "title": "Investigating patterns (Criterion B): A designer draws regular polygons. Stage 1 is a triangle, stage 2 is a",
+  "text": "A designer draws regular polygons. Stage 1 is a triangle, stage 2 is a square (4 sides), stage 3 is a pentagon (5 sides) and stage n is a polygon with (n + 2) sides. She draws every diagonal (a straight line joining two vertices that are not neighbours). The triangle has 0 diagonals, the square has 2, the pentagon has 5 and the hexagon has 9. Let D be the number of diagonals at stage n.\n\n(a) Complete the table for stages 3, 4 and 5.\n\n| Stage n | D |\n|---|---|\n| 1 | 0 |\n| 2 | 2 |\n| 3 |  |\n| 4 |  |\n| 5 |  | [3]\n(b) Describe the pattern in the values of D as n increases. [2]\n(c) Explain why each vertex of an (n + 2)-sided polygon has (n − 1) diagonals and why the total must be halved. [3]\n(d) Find a general rule for D in terms of n. [4]\n(e) A student works out by hand that stage 8 has 35 diagonals. Show that your rule agrees. [2]\n(f) Find D for stage 48. [3]\n(g) Samir has a display that contains 90 diagonals. Find the stage n that matches. [3]\n(h) Tess says that there is a stage in which D is exactly 55. Justify whether Tess is correct. [3]\n(i) She then draws diagonals only from one chosen vertex, so the polygon is split into triangles. Stage 1 gives 1 triangle, stage 2 gives 2 triangles and stage 3 gives 3 triangles. Let T be the number of triangles at stage n. Find a rule for T in terms of n. [3]\n(j) Find the stage number(s) n at which D = T, giving a reason for your answer. [3]\n(k) State one limitation of using the rule for D to model the real situation. [2]",
+  "answer": "(a) 5, 9, 14\n(b) differences 2, 3, 4, ... increase by 1 each time\n(c) From a vertex you can draw a diagonal to every vertex except itself and its 2 neighbours: (n + 2) − 3 = n − 1; each diagonal is counted from both ends so the total is (n + 2)(n − 1)/2.\n(d) D = (n + 2)(n − 1)/2\n(e) D = 35\n(f) 1175\n(g) n = 13\n(h) Incorrect: 54 at n = 10, 65 at n = 11, so 55 never occurs\n(i) T = n\n(j) n = 2\n(k) The rule is for polygons with whole-number numbers of sides only; for very large n the polygon is practically a circle and the diagonals cannot be drawn clearly.",
+  "markScheme": "(a) BP1 (1): Stage 3: 5\nBP2 (1): Stage 4: 9\nBP3 (1): Stage 5: 14\n(b) BP1 (1): Compares consecutive values / finds differences\nBP2 (1): States the pattern: differences 2, 3, 4, ... increase by 1 each time\n(c) BP1 (1): Identifies the repeated/growing part of the structure\nBP2 (1): Links this to the correct term of the rule with reference to the diagram\nBP3 (1): Explains any remaining term (constant or adjustment) or the halving/second-difference correctly\n(d) BP1 (1): Identifies a quadratic pattern (constant second difference, n² term)\nBP2 (1): Correct coefficient of n²\nBP3 (1): Correct coefficient of n and constant\nBP4 (1): Correct rule D = (n + 2)(n − 1)/2 (1) (accept equivalent forms)\n(e) BP1 (1): Substitutes n = 8 into the rule\nBP2 (1): Evaluates correctly to 35\n(f) BP1 (1): Substitutes n = 48\nBP2 (1): Correct evaluation of the n² / product term\nBP3 (1): D = 1175\n(g) BP1 (1): Forms the equation (n + 2)(n − 1)/2 = 90\nBP2 (1): Valid method: trial and improvement, factorising or formula\nBP3 (1): n = 13 (reject any negative or non-integer solution)\n(h) BP1 (1): Tests / solves (n + 2)(n − 1)/2 = 55\nBP2 (1): Shows n is not a whole number (or that 55 lies between 54 at n = 10 and 65 at n = 11)\nBP3 (1): Concludes that Tess is not correct because no stage has 55\n(i) BP1 (1): Identifies constant difference 1\nBP2 (1): Rule has form 1n + c\nBP3 (1): Correct rule T = n\n(j) BP1 (1): Sets (n + 2)(n − 1)/2 = n\nBP2 (1): Rearranges and solves, or tests values systematically\nBP3 (1): States n = 2 and checks both values agree\n(k) BP1 (1): Identifies a valid limitation linked to the context\nBP2 (1): Explains why it affects the rule or the predictions",
+  "commandTerms": [
+   "Calculate",
+   "Complete",
+   "Describe",
+   "Explain",
+   "Find",
+   "Justify",
+   "Show that",
+   "State"
+  ],
+  "criterion": "B",
+  "criteria": {
+   "B": 20,
+   "C": 11
+  },
+  "calculator": true,
+  "format": "B-INVESTIGATION",
+  "tags": [
+   "pp",
+   "B-INVESTIGATION"
+  ]
+ },
+ {
+  "id": "STD-PP-029",
+  "subject": "Standard Mathematics",
+  "topic": "Investigating patterns (Criterion B)",
+  "subtopic": "Investigating patterns",
+  "difficulty": "HARD",
+  "qType": "STRUCTURED",
+  "maxMarks": 31,
+  "title": "Investigating patterns (Criterion B): In a school football league, n teams each play every other team twice,",
+  "text": "In a school football league, n teams each play every other team twice, once at home and once away. Stage 1 is 1 team and 0 matches. Stage 2 has 2 teams and 2 matches, stage 3 has 3 teams and 6 matches and stage 4 has 4 teams and 12 matches. Let G be the total number of matches played at stage n.\n\n(a) Complete the table for stages 3, 4 and 5.\n\n| Stage n | G |\n|---|---|\n| 1 | 0 |\n| 2 | 2 |\n| 3 |  |\n| 4 |  |\n| 5 |  | [3]\n(b) Describe how G changes from one stage to the next. [2]\n(c) Find a general rule for G in terms of n. [4]\n(d) Verify your rule by showing that it gives the correct value of G at stage 9, which is 72. [2]\n(e) Use your rule to predict the value of G at stage 30. [3]\n(f) Tess has a display that contains 182 matches. Find the stage n that matches. [3]\n(g) Rafael says that there is a stage in which G is exactly 110. Justify whether Rafael is correct. [3]\n(h) Explain why the rule for G does not need to be divided by 2, unlike the number of handshakes among n people. [3]\n(i) A knockout tournament with n teams has one team eliminated in every match. Stage 1 has 0 matches, stage 2 has 1 match and stage 3 has 2 matches. Let K be the number of matches in the knockout tournament at stage n. Find a rule for K in terms of n. [3]\n(j) Find the stage number(s) n at which G = K, giving a reason for your answer. [3]\n(k) Comment on one limitation of your rule for G when n becomes very large. [2]",
+  "answer": "(a) 6, 12, 20\n(b) differences 2, 4, 6, ... increase by 2 each time\n(c) G = n(n − 1)\n(d) G = 72\n(e) 870\n(f) n = 14\n(g) Correct: n = 11 gives G = 110\n(h) A home match and an away match between two teams are different matches, so ordered pairs are counted: each of the n teams hosts n − 1 matches, giving n(n − 1) with nothing double counted.\n(i) K = n − 1\n(j) n = 1\n(k) The rule assumes all teams play the same number of matches and no matches are cancelled; for large n the season would be too long to complete.",
+  "markScheme": "(a) BP1 (1): Stage 3: 6\nBP2 (1): Stage 4: 12\nBP3 (1): Stage 5: 20\n(b) BP1 (1): Compares consecutive values / finds differences\nBP2 (1): States the pattern: differences 2, 4, 6, ... increase by 2 each time\n(c) BP1 (1): Identifies a quadratic pattern (constant second difference, n² term)\nBP2 (1): Correct coefficient of n²\nBP3 (1): Correct coefficient of n and constant\nBP4 (1): Correct rule G = n(n − 1) (1) (accept equivalent forms)\n(d) BP1 (1): Substitutes n = 9 into the rule\nBP2 (1): Evaluates correctly to 72\n(e) BP1 (1): Substitutes n = 30\nBP2 (1): Correct evaluation of the n² / product term\nBP3 (1): G = 870\n(f) BP1 (1): Forms the equation n(n − 1) = 182\nBP2 (1): Valid method: trial and improvement, factorising or formula\nBP3 (1): n = 14 (reject any negative or non-integer solution)\n(g) BP1 (1): Sets n(n − 1) = 110 or tests values of n\nBP2 (1): Finds n = 11, a whole number\nBP3 (1): Concludes that Rafael is correct because the stage exists\n(h) BP1 (1): Identifies the repeated/growing part of the structure\nBP2 (1): Links this to the correct term of the rule with reference to the diagram\nBP3 (1): Explains any remaining term (constant or adjustment) or the halving/second-difference correctly\n(i) BP1 (1): Identifies constant difference 1\nBP2 (1): Rule has form 1n + c\nBP3 (1): Correct rule K = n − 1\n(j) BP1 (1): Sets n(n − 1) = n − 1\nBP2 (1): Rearranges and solves, or tests values systematically\nBP3 (1): States n = 1 and checks both values agree\n(k) BP1 (1): Identifies a valid limitation linked to the context\nBP2 (1): Explains why it affects the rule or the predictions",
+  "commandTerms": [
+   "Calculate",
+   "Comment",
+   "Complete",
+   "Describe",
+   "Explain",
+   "Find",
+   "Justify",
+   "Show that"
+  ],
+  "criterion": "B",
+  "criteria": {
+   "B": 20,
+   "C": 11
+  },
+  "calculator": true,
+  "format": "B-INVESTIGATION",
+  "tags": [
+   "pp",
+   "B-INVESTIGATION"
+  ]
+ },
+ {
+  "id": "STD-PP-030",
+  "subject": "Standard Mathematics",
+  "topic": "Investigating patterns (Criterion B)",
+  "subtopic": "Investigating patterns",
+  "difficulty": "HARD",
+  "qType": "STRUCTURED",
+  "maxMarks": 32,
+  "title": "Investigating patterns (Criterion B): A pattern of dots is built in layers. Layer 1 is a single dot. Each ne",
+  "text": "A pattern of dots is built in layers. Layer 1 is a single dot. Each new layer k adds a V-shaped group of (4k − 3) dots. Stage n consists of layers 1 up to n. Stage 1 has 1 dot, stage 2 has 6 dots (1 + 5), stage 3 has 15 dots (6 + 9) and stage 4 has 28 dots (15 + 13). Let V be the total number of dots at stage n.\n\n(a) Complete the table for stages 3, 4 and 5.\n\n| Stage n | V |\n|---|---|\n| 1 | 1 |\n| 2 | 6 |\n| 3 |  |\n| 4 |  |\n| 5 |  | [3]\n(b) Describe, in words, a pattern that you notice in the values of V in your table. [2]\n(c) Explain why the differences between stages 1, 6, 15, 28 increase by 4 each time. [3]\n(d) Find a general rule for V in terms of n. [4]\n(e) Verify your rule by showing that it gives the correct value of V at stage 7, which is 91. [2]\n(f) Find V for stage 40. [3]\n(g) Rafael has a display that contains 435 dots. Find the stage n that matches. [3]\n(h) Amina says that there is a stage in which V is exactly 277. Justify whether Amina is correct. [3]\n(i) A second pattern has stage n arranged as a square of n dots by n dots. Stage 1 has 1 dot, stage 2 has 4 dots and stage 3 has 9 dots. Let Q be the number of dots in the square pattern at stage n. Find a rule for Q in terms of n. [4]\n(j) Find the stage number(s) n at which V = Q, giving a reason for your answer. [3]\n(k) Suggest one reason why the rule for V might not give a correct value in practice. [2]",
+  "answer": "(a) 15, 28, 45\n(b) differences 5, 9, 13, ... increase by 4 each time\n(c) The difference between stage k and stage k − 1 is the new layer, 4k − 3 dots. These layers grow by 4 dots each time (5, 9, 13, ...), so the second difference is a constant 4, which means the rule has an n² term with coefficient 4/2 = 2.\n(d) V = 2n² − n\n(e) V = 91\n(f) 3160\n(g) n = 15\n(h) Incorrect: 276 at n = 12, 325 at n = 13, so 277 never occurs\n(i) Q = n²\n(j) n = 1\n(k) The rule assumes the layers are regular V shapes without overlapping, so the dots would no longer fit on the page for large n.",
+  "markScheme": "(a) BP1 (1): Stage 3: 15\nBP2 (1): Stage 4: 28\nBP3 (1): Stage 5: 45\n(b) BP1 (1): Compares consecutive values / finds differences\nBP2 (1): States the pattern: differences 5, 9, 13, ... increase by 4 each time\n(c) BP1 (1): Identifies the repeated/growing part of the structure\nBP2 (1): Links this to the correct term of the rule with reference to the diagram\nBP3 (1): Explains any remaining term (constant or adjustment) or the halving/second-difference correctly\n(d) BP1 (1): Identifies a quadratic pattern (constant second difference, n² term)\nBP2 (1): Correct coefficient of n²\nBP3 (1): Correct coefficient of n and constant\nBP4 (1): Correct rule V = 2n² − n (1) (accept equivalent forms)\n(e) BP1 (1): Substitutes n = 7 into the rule\nBP2 (1): Evaluates correctly to 91\n(f) BP1 (1): Substitutes n = 40\nBP2 (1): Correct evaluation of the n² / product term\nBP3 (1): V = 3160\n(g) BP1 (1): Forms the equation 2n² − n = 435\nBP2 (1): Valid method: trial and improvement, factorising or formula\nBP3 (1): n = 15 (reject any negative or non-integer solution)\n(h) BP1 (1): Tests / solves 2n² − n = 277\nBP2 (1): Shows n is not a whole number (or that 277 lies between 276 at n = 12 and 325 at n = 13)\nBP3 (1): Concludes that Amina is not correct because no stage has 277\n(i) BP1 (1): Identifies structure / differences in the new values\nBP2 (1): Correct n² coefficient\nBP3 (1): Correct remaining terms\nBP4 (1): Correct rule Q = n² (1) (accept equivalent forms)\n(j) BP1 (1): Sets 2n² − n = n²\nBP2 (1): Rearranges and solves, or tests values systematically\nBP3 (1): States n = 1 and checks both values agree\n(k) BP1 (1): Identifies a valid limitation linked to the context\nBP2 (1): Explains why it affects the rule or the predictions",
+  "commandTerms": [
+   "Calculate",
+   "Complete",
+   "Describe",
+   "Explain",
+   "Find",
+   "Justify",
+   "Show that",
+   "Suggest"
+  ],
+  "criterion": "B",
+  "criteria": {
+   "B": 21,
+   "C": 11
+  },
+  "calculator": true,
+  "format": "B-INVESTIGATION",
+  "tags": [
+   "pp",
+   "B-INVESTIGATION"
+  ]
+ }
+]

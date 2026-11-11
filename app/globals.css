@@ -1,0 +1,578 @@
+﻿@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* ── Atlas design tokens ("Chart": forest, sage, stone, one champagne accent) ───
+   RGB triplets so Tailwind alpha works. Token NAMES are unchanged from the
+   previous theme, so every page re-themes without touching component logic. */
+:root {
+  --font-sans: "Jost", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-display: "Cormorant Garamond", Georgia, "Times New Roman", serif;
+  --font-mono: ui-monospace, "SF Mono", Menlo, Consolas, "Liberation Mono", monospace;
+  --color-bg: 244 240 232;            /* #F4F0E8 ivory */
+  --color-surface: 250 248 243;       /* #FAF8F3 */
+  --color-surface-alt: 233 228 216;   /* #E9E4D8 */
+  --color-border: 214 208 194;        /* #D6D0C2 */
+  --color-text-primary: 20 32 27;     /* #14201B ink */
+  --color-text-body: 62 76 68;        /* #3E4C44 */
+  --color-text-muted: 100 112 104;    /* #647068 */
+  --color-accent: 28 58 49;           /* #1C3A31 forest */
+  --color-accent-light: 224 230 217;  /* #E0E6D9 sage tint */
+  --color-success: 62 110 88;         /* #3E6E58 */
+  --color-warning: 156 122 52;        /* #9C7A34 */
+  --color-error: 160 78 66;           /* #A04E42 */
+  --color-premium: 140 110 58;        /* #8C6E3A champagne, dark enough for white text */
+  --color-on-accent: 255 255 255;
+}
+
+.dark {
+  --color-bg: 11 21 18;               /* #0B1512 */
+  --color-surface: 18 31 26;          /* #121F1A */
+  --color-surface-alt: 27 44 37;
+  --color-border: 43 62 54;
+  --color-text-primary: 236 231 218;
+  --color-text-body: 201 207 196;
+  --color-text-muted: 150 162 153;
+  --color-accent: 76 118 98;          /* #4C7662, white text stays readable */
+  --color-accent-light: 31 52 44;
+  --color-success: 108 168 138;
+  --color-warning: 200 165 98;
+  --color-error: 204 118 104;
+  --color-premium: 160 128 72;
+}
+
+/* Tool surfaces (calculator, equation editor, Pip) — derived from the active palette so every theme reaches them. */
+:root, .force-light, .dark {
+  --t-ink: rgb(var(--color-text-primary));
+  --t-body: rgb(var(--color-text-body));
+  --t-mute: rgb(var(--color-text-muted));
+  --t-bg: rgb(var(--color-surface));
+  --t-field: color-mix(in srgb, rgb(var(--color-surface)) 88%, rgb(var(--color-bg)));
+  --t-bg2: rgb(var(--color-surface-alt));
+  --t-key: color-mix(in srgb, rgb(var(--color-surface-alt)) 78%, rgb(var(--color-border)));
+  --t-key-hi: color-mix(in srgb, rgb(var(--color-surface-alt)) 55%, rgb(var(--color-border)));
+  --t-line: rgb(var(--color-border));
+  --t-line2: color-mix(in srgb, rgb(var(--color-border)) 70%, rgb(var(--color-text-muted)));
+  --t-accent: rgb(var(--color-accent));
+  --t-accent-hi: color-mix(in srgb, rgb(var(--color-accent)) 88%, rgb(var(--color-text-primary)));
+  --t-head: color-mix(in srgb, rgb(var(--color-accent)) 82%, rgb(var(--color-bg)));
+  --t-on: rgb(var(--color-on-accent));
+  --t-err: rgb(var(--color-error));
+  --t-err-bg: color-mix(in srgb, rgb(var(--color-error)) 14%, rgb(var(--color-surface)));
+  --t-tint: rgb(var(--color-accent-light));
+}
+/* Text that sits on the accent colour follows the palette, not hard white. */
+html[data-palette] .bg-accent.text-white,
+html[data-palette] .bg-accent .text-white { color: rgb(var(--color-on-accent)); }
+
+/* Public pages are always shown in the light "paper" theme, whatever the system/dashboard theme is. */
+.force-light {
+  --color-bg: 244 240 232;
+  --color-surface: 250 248 243;
+  --color-surface-alt: 233 228 216;
+  --color-border: 214 208 194;
+  --color-text-primary: 20 32 27;
+  --color-text-body: 62 76 68;
+  --color-text-muted: 100 112 104;
+  --color-accent: 28 58 49;
+  --color-accent-light: 224 230 217;
+  --color-success: 62 110 88;
+  --color-warning: 156 122 52;
+  --color-error: 160 78 66;
+  --color-premium: 140 110 58;
+  background-color: rgb(var(--color-bg));
+  color: rgb(var(--color-text-body));
+  color-scheme: light;
+}
+
+html {
+  scroll-behavior: smooth;
+  -webkit-text-size-adjust: 100%;
+  text-size-adjust: 100%;
+  overscroll-behavior-y: none;
+  scrollbar-gutter: stable;
+}
+body { text-rendering: optimizeLegibility; -webkit-font-smoothing: antialiased; }
+
+/* Backdrop blur over a large area is costly in Chromium; a plain dim is just as clear. */
+[data-radix-popper-content-wrapper], .backdrop-blur-sm { -webkit-backdrop-filter: none; backdrop-filter: none; }
+/* Keep animations on the compositor. */
+.pip-dock, .pip-owl, .pip-catcher { transform: translateZ(0); backface-visibility: hidden; }
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-bg text-text-body antialiased;
+  }
+  h1, h2, h3, h4 {
+    @apply text-text-primary;
+  }
+  /* Display serif for page-level headings */
+  h1, h2, h3, h4 {
+    font-feature-settings: "lnum" 1;
+  }
+  h1, h2 {
+    font-family: var(--font-display), Georgia, serif;
+    font-weight: 500;
+    letter-spacing: -0.01em;
+  }
+  /* Accessible focus rings everywhere */
+  :focus-visible {
+    @apply outline-none ring-2 ring-accent ring-offset-2 ring-offset-bg;
+  }
+  ::selection {
+    background: rgb(var(--color-premium) / 0.35);
+  }
+}
+
+@keyframes page-in {
+  from {
+    opacity: 0;
+    transform: translateY(14px);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+@keyframes contour-drift {
+  from {
+    transform: scale(1) translate3d(0, 0, 0);
+  }
+  to {
+    transform: scale(1.06) translate3d(-2%, 1.5%, 0);
+  }
+}
+@keyframes compass-turn {
+  to {
+    transform: rotate(360deg);
+  }
+}
+@keyframes contour-surface {
+  from {
+    opacity: 0;
+    transform: scale(0.84);
+  }
+}
+@keyframes bar-fill {
+  from {
+    transform: scaleX(0);
+  }
+}
+
+.contour-drift {
+  animation: contour-drift 18s ease-in-out infinite alternate;
+}
+.contour-drift path {
+  transform-box: fill-box;
+  transform-origin: center;
+  animation: contour-surface 1.2s cubic-bezier(0.2, 0.7, 0.1, 1) both;
+}
+.contour-drift path:nth-child(2) { animation-delay: 0.08s; }
+.contour-drift path:nth-child(3) { animation-delay: 0.16s; }
+.contour-drift path:nth-child(4) { animation-delay: 0.24s; }
+.contour-drift path:nth-child(5) { animation-delay: 0.32s; }
+.contour-drift path:nth-child(6) { animation-delay: 0.4s; }
+.contour-drift path:nth-child(7) { animation-delay: 0.48s; }
+.contour-drift path:nth-child(8) { animation-delay: 0.56s; }
+.compass-turn {
+  animation: compass-turn 90s linear infinite;
+}
+.compass-needle {
+  transform-origin: 100px 100px;
+  animation: compass-turn 28s linear infinite reverse;
+}
+
+/* Pip, the mascot */
+.mascot-svg {
+  display: block;
+  width: 100%;
+  height: auto;
+  overflow: visible;
+}
+.m-eyes {
+  transform-box: fill-box;
+  transform-origin: center;
+  animation: m-blink 6s infinite;
+}
+@keyframes m-blink {
+  0%, 93%, 100% { transform: scaleY(1); }
+  96% { transform: scaleY(0.08); }
+}
+@keyframes m-bob {
+  50% { transform: translateY(-6px); }
+}
+.mascot-float .mascot-svg,
+.mascot-perch .mascot-svg,
+.mascot-faq .mascot-svg,
+.mascot-close .mascot-svg {
+  animation: m-bob 5s ease-in-out infinite;
+}
+
+/* Pip help chat */
+.pip-launcher {
+  animation: pip-drop 0.9s 0.6s cubic-bezier(0.34, 1.56, 0.64, 1) both;
+  transition: box-shadow 0.2s, border-color 0.2s;
+}
+.pip-launcher:hover { border-color: rgb(var(--color-accent)); }
+.pip-launcher:hover .pip-launcher-owl { animation: pip-wiggle 0.7s ease-in-out; }
+.pip-launcher:active .pip-launcher-owl { transform: scale(0.92); }
+.pip-launcher-owl { display: block; transition: transform 0.15s; }
+.pip-badge {
+  position: absolute; top: -2px; right: -2px;
+  display: grid; place-items: center;
+  width: 1.25rem; height: 1.25rem; border-radius: 9999px;
+  background: #C4A672; color: #14201B; font-size: 0.7rem; font-weight: 600;
+  animation: pip-pop 0.5s 1.6s cubic-bezier(0.34, 1.56, 0.64, 1) both;
+}
+.pip-bubble { transform-origin: bottom right; animation: pip-pop 0.45s cubic-bezier(0.34, 1.56, 0.64, 1) both; }
+.pip-panel { transform-origin: bottom right; animation: pip-panel-in 0.45s cubic-bezier(0.34, 1.56, 0.64, 1) both; }
+.pip-msg { animation: pip-rise 0.35s cubic-bezier(0.2, 0.7, 0.1, 1) both; }
+.pip-chip { animation: pip-rise 0.4s cubic-bezier(0.2, 0.7, 0.1, 1) both; }
+.pip-dot { width: 6px; height: 6px; border-radius: 9999px; background: #7BD3A4; display: inline-block; }
+.pip-typing { display: inline-flex; gap: 4px; align-items: center; height: 1rem; }
+.pip-typing i {
+  width: 6px; height: 6px; border-radius: 9999px; background: rgb(var(--color-accent));
+  animation: pip-dots 1s ease-in-out infinite;
+}
+.pip-typing i:nth-child(2) { animation-delay: 0.15s; }
+.pip-typing i:nth-child(3) { animation-delay: 0.3s; }
+.pip-sparks { position: absolute; inset: 0; pointer-events: none; }
+.pip-sparks i {
+  position: absolute; left: 50%; top: 50%; width: 6px; height: 6px; margin: -3px;
+  border-radius: 9999px; background: #C4A672;
+  animation: pip-spark 0.8s 0.1s ease-out both;
+}
+@keyframes pip-drop {
+  0% { transform: translateY(40px) scale(0.4); opacity: 0; }
+  100% { transform: none; opacity: 1; }
+}
+@keyframes pip-pop {
+  0% { transform: scale(0.3); opacity: 0; }
+  100% { transform: none; opacity: 1; }
+}
+@keyframes pip-panel-in {
+  0% { transform: translateY(24px) scale(0.55); opacity: 0; }
+  100% { transform: none; opacity: 1; }
+}
+@keyframes pip-rise {
+  0% { transform: translateY(10px); opacity: 0; }
+  100% { transform: none; opacity: 1; }
+}
+@keyframes pip-wiggle {
+  0%, 100% { transform: rotate(0); }
+  25% { transform: rotate(-10deg); }
+  60% { transform: rotate(8deg); }
+}
+@keyframes pip-dots {
+  0%, 100% { transform: translateY(0); opacity: 0.4; }
+  40% { transform: translateY(-5px); opacity: 1; }
+}
+@keyframes pip-spark {
+  0% { transform: rotate(var(--a)) translateY(0) scale(1); opacity: 1; }
+  100% { transform: rotate(var(--a)) translateY(-34px) scale(0); opacity: 0; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .pip-launcher, .pip-badge, .pip-bubble, .pip-panel, .pip-msg, .pip-chip, .pip-typing i, .pip-sparks i,
+  .pip-launcher:hover .pip-launcher-owl { animation: none; }
+}
+
+/* Pip first-visit experience */
+.pip-touring .pip-root { display: none; }
+
+/* One class on <html>, owned by lib/scroll-lock.ts (reference counted: the last locker out always clears it). */
+html.pip-lock, html.pip-lock body { overflow: hidden; overscroll-behavior: none; }
+html.pip-lock body { touch-action: none; }
+
+/* Cover painted from the very first frame of a first visit, so the intro starts on a blank screen. */
+html.pip-cine { overflow: hidden; }
+html.pip-cine::before {
+  content: ""; position: fixed; inset: 0; z-index: 99; background: #0F1F1A; pointer-events: none;
+  animation: pip-cover-failsafe 0.01s 9s forwards; /* if scripts never load, never leave the page covered */
+}
+@keyframes pip-cover-failsafe { to { opacity: 0; visibility: hidden; } }
+
+/* Cinematic: blank → Pip falls, crashes, says "excuse me", then drags the dark panel off to the left. */
+.pip-cine {
+  --pw: clamp(120px, 15vw, 176px);
+  --runx: calc(47vw - var(--pw) / 2);
+  position: fixed; inset: 0; z-index: 100; overflow: hidden; contain: layout paint; pointer-events: auto;
+}
+.pip-cine-panel { position: absolute; inset: 0; background: #0F1F1A; will-change: transform; }
+.pip-cine[data-s="pull"] .pip-cine-panel { animation: pip-pull 1.2s cubic-bezier(0.6, 0, 0.25, 1) both; }
+.pip-cine[data-s="pull"] .pip-cine-skip { display: none; }
+.pip-cine-world { position: absolute; inset: 0; }
+.pip-cine-world[data-s="impact"] { animation: pip-shake 0.5s ease-out; }
+.pip-cine-floor { position: absolute; left: 0; right: 0; top: 72%; bottom: 0; background: #132820; opacity: 0; }
+.pip-cine-ground {
+  position: absolute; left: 0; right: 0; top: 72%; height: 2px; opacity: 0; transform: scaleX(0.15);
+  background: #C4A672;
+}
+.pip-cine-world:not([data-s="blank"]) .pip-cine-floor { animation: pip-fade 0.9s both; }
+.pip-cine-world:not([data-s="blank"]) .pip-cine-ground { animation: pip-ground-in 0.9s cubic-bezier(0.2, 0.7, 0.1, 1) both; }
+.pip-cine-spot { position: absolute; left: 50%; top: 72%; width: var(--pw); margin-left: calc(var(--pw) / -2); }
+.pip-cine-pip { position: absolute; left: 0; right: 0; bottom: 0; transform-origin: 50% 100%; opacity: 0; will-change: transform, opacity; }
+.pip-cine-world[data-s="fall"] .pip-cine-pip { animation: pip-cine-fall 1.05s cubic-bezier(0.5, 0, 0.9, 0.55) both; }
+.pip-cine-world[data-s="impact"] .pip-cine-pip { opacity: 1; animation: pip-cine-splat 0.55s cubic-bezier(0.2, 0.7, 0.2, 1) both; }
+.pip-cine-world[data-s="dizzy"] .pip-cine-pip { opacity: 1; transform: rotate(-9deg) scale(1.06, 0.94); animation: pip-cine-wobble 1.1s ease-in-out infinite alternate; }
+.pip-cine-world[data-s="up"] .pip-cine-pip { opacity: 1; animation: pip-cine-up 0.7s cubic-bezier(0.34, 1.56, 0.64, 1) both; }
+.pip-cine-world[data-s="run"] .pip-cine-pip { opacity: 1; animation: pip-cine-run 0.7s cubic-bezier(0.4, 0, 0.3, 1) both; }
+.pip-cine-world[data-s="pull"] .pip-cine-pip {
+  opacity: 1; transform: translate(var(--runx), -4%) scale(-1, 1) rotate(4deg); animation: pip-cine-tug 0.38s ease-in-out infinite alternate;
+}
+.pip-cine-trail { position: absolute; left: 50%; bottom: 100%; width: 3px; height: 38vh; margin-left: -1.5px; opacity: 0; background: rgba(196, 166, 114, 0.55); }
+.pip-cine-world[data-s="fall"] .pip-cine-trail { animation: pip-cine-trail 1.05s cubic-bezier(0.5, 0, 0.9, 0.55) both; }
+.pip-cine-stars { position: absolute; left: 50%; top: -6%; width: 0; height: 0; opacity: 0; }
+.pip-cine-world[data-s="dizzy"] .pip-cine-stars { opacity: 1; animation: pip-spin 1.2s linear infinite; }
+.pip-cine-stars i {
+  position: absolute; width: 12px; height: 12px; margin: -6px; background: #E7B86A;
+  clip-path: polygon(50% 0, 62% 38%, 100% 50%, 62% 62%, 50% 100%, 38% 62%, 0 50%, 38% 38%);
+}
+.pip-cine-stars i:nth-child(1) { transform: translate(-42px, 0); }
+.pip-cine-stars i:nth-child(2) { transform: translate(42px, 0); }
+.pip-cine-stars i:nth-child(3) { transform: translate(0, -18px) scale(0.8); }
+.pip-cine-dust { position: absolute; left: 50%; bottom: 0; width: 0; height: 0; }
+.pip-cine-dust i { position: absolute; width: 34px; height: 34px; margin: -17px; border-radius: 9999px; background: rgba(244, 240, 232, 0.28); opacity: 0; }
+.pip-cine-world[data-s="impact"] .pip-cine-dust i { animation: pip-dust 0.8s ease-out both; }
+.pip-cine-bubble {
+  position: absolute; left: 50%; top: calc(72% + 26px); margin-left: calc(min(22rem, calc(100vw - 2rem)) / -2); width: min(22rem, calc(100vw - 2rem));
+  padding: 14px 18px; border-radius: 16px; background: #FAF8F3; color: #3E4C44; text-align: center; font-size: 16px; line-height: 1.5;
+  animation: pip-pop 0.4s cubic-bezier(0.34, 1.56, 0.64, 1) both; transform-origin: top center;
+}
+.pip-cine-bubble::before { content: ""; position: absolute; left: 50%; top: -7px; margin-left: -7px; width: 14px; height: 14px; background: #FAF8F3; transform: rotate(45deg); }
+.pip-cine-skip {
+  position: absolute; right: 14px; bottom: calc(12px + env(safe-area-inset-bottom, 0px)); z-index: 2; padding: 10px 14px; font-size: 13px;
+  color: rgba(244, 240, 232, 0.6); border-radius: 6px; transition: color 0.2s, background-color 0.2s;
+}
+.pip-cine-skip:hover { color: #F4F0E8; background: rgba(255, 255, 255, 0.08); }
+@keyframes pip-ground-in { from { opacity: 0; transform: scaleX(0.15); } to { opacity: 1; transform: scaleX(1); } }
+@keyframes pip-shake {
+  0%, 100% { transform: none; }
+  15% { transform: translate(-7px, 5px); }
+  30% { transform: translate(6px, -4px); }
+  50% { transform: translate(-4px, 3px); }
+  70% { transform: translate(2px, -2px); }
+}
+@keyframes pip-cine-fall {
+  0% { opacity: 1; transform: translateY(-115vh) rotate(-380deg) scale(0.3); }
+  100% { opacity: 1; transform: translateY(0) rotate(-9deg) scale(1); }
+}
+@keyframes pip-cine-trail {
+  0% { opacity: 0; transform: translateY(-115vh); }
+  25%, 85% { opacity: 1; }
+  100% { opacity: 0; transform: translateY(0); }
+}
+@keyframes pip-cine-splat {
+  0% { transform: rotate(-9deg) scale(1, 1); }
+  25% { transform: rotate(-9deg) scale(1.45, 0.5); }
+  55% { transform: rotate(-9deg) scale(0.92, 1.12) translateY(-6%); }
+  100% { transform: rotate(-9deg) scale(1.06, 0.94); }
+}
+@keyframes pip-cine-wobble {
+  from { transform: rotate(-11deg) scale(1.06, 0.94); }
+  to { transform: rotate(-6deg) scale(1.06, 0.94); }
+}
+@keyframes pip-cine-up {
+  0% { transform: rotate(-9deg) scale(1.06, 0.94); }
+  45% { transform: rotate(0) translateY(-16%) scale(0.96, 1.06); }
+  100% { transform: none; }
+}
+@keyframes pip-cine-run {
+  0% { transform: none; }
+  35% { transform: translate(calc(var(--runx) * 0.3), -14%); }
+  70% { transform: translate(calc(var(--runx) * 0.7), 0); }
+  100% { transform: translate(var(--runx), -4%) scale(-1, 1); }
+}
+@keyframes pip-cine-tug {
+  from { transform: translate(var(--runx), -4%) scale(-1, 1) rotate(5deg); }
+  to { transform: translate(var(--runx), -4%) scale(-1, 1) rotate(-3deg); }
+}
+@keyframes pip-pull { from { transform: translate3d(0, 0, 0); } to { transform: translate3d(-102%, 0, 0); } }
+@keyframes pip-dust {
+  0% { opacity: 0.7; transform: translate(0, 0) scale(0.3); }
+  100% { opacity: 0; transform: translate(var(--dx), var(--dy)) scale(1.6); }
+}
+@keyframes pip-spin { to { transform: rotate(360deg); } }
+@keyframes pip-calm-in { from { opacity: 0; transform: translateY(-8vh) rotate(-9deg); } to { opacity: 1; transform: rotate(-9deg); } }
+@keyframes pip-panel-fade { to { opacity: 0; } }
+
+/* Gentle version for people who asked their device to reduce motion: no shake, tumble, dust or slide. */
+.pip-cine[data-calm] .pip-cine-world[data-s="impact"] { animation: none; }
+.pip-cine[data-calm] .pip-cine-world[data-s="fall"] .pip-cine-pip { animation: pip-calm-in 0.9s ease-out both; }
+.pip-cine[data-calm] .pip-cine-world[data-s="impact"] .pip-cine-pip { animation: none; opacity: 1; transform: rotate(-9deg); }
+.pip-cine[data-calm] .pip-cine-world[data-s="dizzy"] .pip-cine-pip { animation: none; transform: rotate(-9deg); }
+.pip-cine[data-calm] .pip-cine-world[data-s="up"] .pip-cine-pip { animation: none; transform: none; }
+.pip-cine[data-calm] .pip-cine-world[data-s="run"] .pip-cine-pip { animation: none; transform: none; }
+.pip-cine[data-calm] .pip-cine-world[data-s="pull"] .pip-cine-pip { animation: none; transform: none; }
+.pip-cine[data-calm] .pip-cine-stars, .pip-cine[data-calm] .pip-cine-trail, .pip-cine[data-calm] .pip-cine-dust { display: none; }
+.pip-cine[data-calm][data-s="pull"] .pip-cine-panel { animation: pip-panel-fade 0.9s ease both; }
+
+/* The landing page builds itself, piece by piece (fill-mode backwards: nothing sticks afterwards). */
+@keyframes pip-build-in {
+  from { opacity: 0; transform: translateY(34px); }
+  to { opacity: 1; transform: none; }
+}
+html.pip-build header { animation: pip-build-in 0.7s 0.05s backwards; }
+html.pip-build .lp .hero h1 { animation: pip-build-in 0.8s 0.4s backwards; }
+html.pip-build .lp .lede { animation: pip-build-in 0.8s 0.8s backwards; }
+html.pip-build .lp .stack .folder.f1 { animation: pip-build-in 0.7s 1.15s backwards; }
+html.pip-build .lp .stack .folder.f2 { animation: pip-build-in 0.7s 1.35s backwards; }
+html.pip-build .lp .stack .folder.f3 { animation: pip-build-in 0.7s 1.55s backwards; }
+html.pip-build .lp .stack .folder.f4 { animation: pip-build-in 0.7s 1.75s backwards; }
+html.pip-build .lp .stack .folder.f5 { animation: pip-build-in 0.7s 1.95s backwards; }
+html.pip-build .lp .mascot-perch { animation: pip-build-in 0.6s 2.5s backwards; }
+
+/* The guide: one persistent Pip that flies between corners, a dim layer, a spotlight, and a "tap anywhere" layer. */
+.pip-dim { position: fixed; inset: 0; z-index: 79; background: rgba(15, 31, 26, 0.5); pointer-events: none; animation: pip-fade 0.4s both; }
+.pip-catcher { position: fixed; inset: 0; z-index: 78; touch-action: pan-y; cursor: pointer; -webkit-tap-highlight-color: transparent; }
+.pip-spot {
+  position: fixed; left: 0; top: 0; z-index: 79; pointer-events: none; border-radius: 16px; will-change: transform;
+  box-shadow: 0 0 0 9999px rgba(15, 31, 26, 0.62), 0 0 0 3px #C4A672; animation: pip-fade 0.35s both;
+}
+.pip-spot-tip { box-shadow: 0 0 0 3px #C4A672, 0 0 0 9px rgba(196, 166, 114, 0.28); }
+.pip-dock { position: fixed; left: 0; top: 0; z-index: 85; width: min(30rem, calc(100vw - 40px)); pointer-events: none; will-change: transform; }
+.pip-dock > * { pointer-events: auto; }
+.pip-dock-measuring { visibility: hidden; }
+.pip-dock-measuring .pip-peek { animation: none; }
+.pip-dock-ready { transition: transform 0.95s cubic-bezier(0.45, 0.05, 0.2, 1); }
+.pip-dock-ready .pip-peek { animation: pip-peek-in 0.85s cubic-bezier(0.34, 1.4, 0.64, 1) both; }
+.pip-bubble-tour { box-shadow: 0 18px 40px -14px rgba(0, 0, 0, 0.4); animation: pip-pop 0.4s 0.3s cubic-bezier(0.34, 1.56, 0.64, 1) backwards; transform-origin: bottom left; }
+.pip-owl { will-change: transform; }
+.pip-owl.pip-flying { animation: pip-fly-arc 0.95s cubic-bezier(0.45, 0, 0.55, 1); }
+.pip-caret { display: inline-block; width: 2px; height: 1em; margin-left: 2px; vertical-align: -2px; background: rgb(var(--color-accent)); animation: pip-blink 0.8s steps(1) infinite; }
+.pip-chip-fab { animation: pip-pop 0.4s cubic-bezier(0.34, 1.56, 0.64, 1) both; }
+.pip-confetti { position: absolute; top: -16px; width: 9px; height: 14px; border-radius: 2px; animation: pip-confetti 2.2s cubic-bezier(0.3, 0.2, 0.6, 1) both; }
+@keyframes pip-fade { from { opacity: 0; } to { opacity: 1; } }
+@keyframes pip-blink { 50% { opacity: 0; } }
+@keyframes pip-peek-in {
+  0% { transform: translateX(-130%) rotate(-14deg); opacity: 0; }
+  60% { opacity: 1; }
+  100% { transform: none; opacity: 1; }
+}
+@keyframes pip-fly-arc {
+  0% { transform: none; }
+  30% { transform: translateY(-28px) rotate(-9deg); }
+  62% { transform: translateY(-36px) rotate(7deg); }
+  100% { transform: none; }
+}
+@keyframes pip-hop {
+  0% { transform: translateY(30px) scale(0.5); opacity: 0; }
+  100% { transform: none; opacity: 1; }
+}
+@keyframes pip-confetti {
+  0% { transform: translateY(0) rotate(0); opacity: 1; }
+  100% { transform: translateY(110vh) rotate(720deg); opacity: 0.9; }
+}
+@media (prefers-reduced-motion: reduce) {
+  html.pip-build header, html.pip-build .lp * { animation: none !important; }
+  .pip-dim, .pip-spot, .pip-bubble-tour, .pip-chip-fab, .pip-confetti, .pip-caret, .pip-dock-ready .pip-peek, .pip-owl.pip-flying { animation: none; }
+  .pip-dock-ready { transition: none; }
+}
+
+/* Sections of a page rise in one after another. */
+.page-enter > * > *:nth-child(1) { animation: page-in 0.6s 0.04s cubic-bezier(0.2, 0.7, 0.1, 1) backwards; }
+.page-enter > * > *:nth-child(2) { animation: page-in 0.6s 0.12s cubic-bezier(0.2, 0.7, 0.1, 1) backwards; }
+.page-enter > * > *:nth-child(3) { animation: page-in 0.6s 0.2s cubic-bezier(0.2, 0.7, 0.1, 1) backwards; }
+.page-enter > * > *:nth-child(4) { animation: page-in 0.6s 0.28s cubic-bezier(0.2, 0.7, 0.1, 1) backwards; }
+.page-enter > * > *:nth-child(5) { animation: page-in 0.6s 0.36s cubic-bezier(0.2, 0.7, 0.1, 1) backwards; }
+.page-enter > * > *:nth-child(n + 6) { animation: page-in 0.6s 0.44s cubic-bezier(0.2, 0.7, 0.1, 1) backwards; }
+
+@layer utilities {
+  .page-enter {
+    animation: page-in 0.55s cubic-bezier(0.2, 0.7, 0.1, 1) backwards;
+  }
+
+  .text-balance {
+    text-wrap: balance;
+  }
+
+  /* The display serif has a small x-height; keep it optically level with the sans. */
+  .font-display {
+    font-feature-settings: "lnum" 1;
+    font-weight: 500;
+    letter-spacing: -0.01em;
+    font-size-adjust: 0.5;
+  }
+
+  /* Kept for compatibility with older markup: now a flat ink colour, no gradient. */
+  .text-foil {
+    color: rgb(var(--color-text-primary));
+  }
+
+  /* Kept for compatibility: a flat, hard-edged panel (no blur, no glass). */
+  .glass-panel {
+    background: rgb(var(--color-surface));
+    border: 1px solid rgb(var(--color-border));
+  }
+
+  /* Atlas thumb-index tab: the shared shape of the brand. */
+  .clip-tab {
+    clip-path: polygon(14px 0, calc(100% - 14px) 0, 100% 100%, 0 100%);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.001ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.001ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+/* ------------------------------------------------------------------
+   Apple-grade motion + touch polish (emil-design-eng / apple-design / mobile-native)
+   Strong ease-out, sub-300ms UI, press feedback, no stuck hover, no tap flash.
+   ------------------------------------------------------------------ */
+:root {
+  --ease-out: cubic-bezier(0.23, 1, 0.32, 1);
+  --ease-in-out: cubic-bezier(0.77, 0, 0.175, 1);
+  --ease-sheet: cubic-bezier(0.32, 0.72, 0, 1);
+}
+html { -webkit-tap-highlight-color: transparent; -webkit-text-size-adjust: 100%; text-rendering: optimizeLegibility; }
+button, a, [role="button"], summary, label { touch-action: manipulation; }
+button, [role="button"] { -webkit-user-select: none; user-select: none; }
+input, textarea, select { font-size: max(16px, 1em); }
+@media (min-width: 768px) and (pointer: fine) { input, textarea, select { font-size: inherit; } }
+
+/* Press feedback on anything pressable: instant, subtle, interruptible (transition, not keyframes). */
+button:not(:disabled), a.bg-accent, [role="button"]:not([aria-disabled="true"]) {
+  transition-property: transform, background-color, border-color, color, box-shadow, opacity;
+  transition-duration: 160ms; transition-timing-function: var(--ease-out);
+}
+button:not(:disabled):active, a.bg-accent:active, [role="button"]:not([aria-disabled="true"]):active { transform: scale(0.97); }
+.no-press:active { transform: none !important; }
+
+/* Page entrance: a fade and an 8px rise, 280ms, short stagger — not 600ms theatre on every navigation. */
+@keyframes page-in-fast { from { opacity: 0.6; transform: translateY(8px); } to { opacity: 1; transform: none; } }
+@layer utilities { .page-enter { animation: page-in-fast 280ms var(--ease-out) backwards; } }
+.page-enter > * > *:nth-child(1) { animation: page-in-fast 280ms 0ms var(--ease-out) backwards; }
+.page-enter > * > *:nth-child(2) { animation: page-in-fast 280ms 30ms var(--ease-out) backwards; }
+.page-enter > * > *:nth-child(3) { animation: page-in-fast 280ms 60ms var(--ease-out) backwards; }
+.page-enter > * > *:nth-child(4) { animation: page-in-fast 280ms 90ms var(--ease-out) backwards; }
+.page-enter > * > *:nth-child(n + 5) { animation: page-in-fast 280ms 110ms var(--ease-out) backwards; }
+
+/* Pip panel / bubbles: critically damped (no overshoot) — bounce is reserved for flicks. */
+.pip-panel { animation: pip-panel-in 260ms var(--ease-sheet) both; }
+.pip-bubble { animation: pip-pop 220ms var(--ease-out) both; }
+.pip-msg { animation-duration: 240ms; animation-timing-function: var(--ease-out); }
+.pip-chip { animation-duration: 240ms; animation-timing-function: var(--ease-out); }
+
+/* Tool surfaces use the palette (see --t-* tokens above). */
+.atlas-mt { background: var(--t-bg); color: var(--t-ink); border-color: var(--t-line); }
+
+@media (prefers-reduced-motion: reduce) {
+  .page-enter, .page-enter > * > * { animation: none !important; }
+  button:not(:disabled):active, a.bg-accent:active { transform: none; }
+}
+@keyframes pip-panel-in { 0% { transform: translateY(12px) scale(0.95); opacity: 0; } 100% { transform: none; opacity: 1; } }
+@keyframes pip-pop { 0% { transform: scale(0.95); opacity: 0; } 100% { transform: none; opacity: 1; } }
+
+/* Skip link: visible only when focused by keyboard */
+.skip-link { position: fixed; left: 12px; top: -64px; z-index: 10000; padding: 10px 16px; border-radius: 12px; background: rgb(var(--color-accent)); color: rgb(var(--color-on-accent)); font-weight: 600; transition: top 0.15s; }
+.skip-link:focus { top: 12px; outline: 2px solid rgb(var(--color-text-primary)); outline-offset: 2px; }

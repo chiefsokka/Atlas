@@ -1,0 +1,1057 @@
+[
+ {
+  "id": "BIO-PP-001",
+  "subject": "Biology",
+  "topic": "Cells and microscopy",
+  "subtopic": "A-CONTEXT",
+  "difficulty": "EASY",
+  "qType": "STRUCTURED",
+  "maxMarks": 8,
+  "title": "Cells and microscopy: A student prepares a slide of onion bulb epidermis, stains it with iod",
+  "text": "A student prepares a slide of onion bulb epidermis, stains it with iodine solution and views it under a light microscope. She draws one cell. On her drawing the cell is 60 mm long. She knows from a reference book that the real length of the cell is 0.12 mm.\n\n(a) Select the structure that is found in the onion cell but NOT in a human cheek cell. A  nucleus   B  cell wall   C  cell membrane   D  mitochondrion [1]\n(b) Calculate the magnification of the drawing. Use magnification = image size ÷ actual size. [2]\n(c) State the function of the cell vacuole. [1]\n(d) Explain why the student added iodine solution to the slide. [2]\n(e) Suggest why the onion bulb cells do not contain chloroplasts. [2]",
+  "answer": "(a) B cell wall\n(b) ×500\n(c) Stores cell sap and keeps the cell firm (turgid)\n(d) Stain to make structures visible\n(e) Underground, no light, no photosynthesis",
+  "markScheme": "(a) BP1 (1): B / cell wall\n(b) BP1 (1): Substitution 60 ÷ 0.12\nBP2 (1): ×500\n(c) BP1 (1): Stores cell sap / keeps the cell turgid / supports the cell\n(d) BP1 (1): Iodine stains parts of the cell (nucleus / starch)\nBP2 (1): so they can be seen more clearly because the cell is almost transparent\n(e) BP1 (1): The bulb grows underground where there is no light\nBP2 (1): so no photosynthesis takes place / chloroplasts are not needed",
+  "commandTerms": [
+   "Calculate",
+   "Explain",
+   "Select",
+   "State",
+   "Suggest"
+  ],
+  "criterion": "A",
+  "criteria": {
+   "A": 8
+  },
+  "calculator": false,
+  "format": "A-CONTEXT",
+  "tags": [
+   "pp",
+   "A-CONTEXT"
+  ]
+ },
+ {
+  "id": "BIO-PP-002",
+  "subject": "Biology",
+  "topic": "Cells and microscopy",
+  "subtopic": "A-CONTEXT",
+  "difficulty": "MEDIUM",
+  "qType": "STRUCTURED",
+  "maxMarks": 10,
+  "title": "Cells and microscopy: Escherichia coli is a bacterium that can cause food poisoning. A techn",
+  "text": "Escherichia coli is a bacterium that can cause food poisoning. A technician examines a sample of it using an electron microscope. One bacterium measures 46 mm long on the printed micrograph, which has a magnification of ×23 000. The technician compares bacterial cells with human cheek cells.\n\n(a) Complete the table with a tick (✓) or cross (✗) for each cell type: (i) has a nucleus enclosed by a membrane; (ii) has a cell wall. Table columns: Feature | Bacterial cell | Human cheek cell. [2]\n(b) State where the genetic material is found in a bacterial cell. [1]\n(c) Calculate the real length of the bacterium in micrometres (µm). 1 mm = 1000 µm. [3]\n(d) An antibiotic works by stopping bacteria from building their cell walls. Explain why it does not harm human cheek cells. [2]\n(e) Outline how bacteria reproduce. [2]",
+  "answer": "(a) Nucleus: ✗ / ✓; cell wall: ✓ / ✗\n(b) Circular chromosome in the cytoplasm\n(c) 2 µm\n(d) Human cells lack cell walls\n(e) Binary fission",
+  "markScheme": "(a) BP1 (1): (i) bacterial ✗, human ✓\nBP2 (1): (ii) bacterial ✓, human ✗\n(b) BP1 (1): Free in the cytoplasm as a single circular chromosome (nucleoid) / plasmids\n(c) BP1 (1): Real size = image ÷ magnification: 46 ÷ 23 000\nBP2 (1): = 0.002 mm\nBP3 (1): = 2 µm\n(d) BP1 (1): Human (animal) cells do not have cell walls\nBP2 (1): so the antibiotic has no target in human cells\n(e) BP1 (1): By binary fission: the cell copies its DNA\nBP2 (1): and divides into two identical cells",
+  "commandTerms": [
+   "Calculate",
+   "Complete",
+   "Explain",
+   "Outline",
+   "State"
+  ],
+  "criterion": "A",
+  "criteria": {
+   "A": 10
+  },
+  "calculator": false,
+  "format": "A-CONTEXT",
+  "tags": [
+   "pp",
+   "A-CONTEXT"
+  ]
+ },
+ {
+  "id": "BIO-PP-003",
+  "subject": "Biology",
+  "topic": "Cells and microscopy",
+  "subtopic": "A-CONTEXT",
+  "difficulty": "HARD",
+  "qType": "STRUCTURED",
+  "maxMarks": 9,
+  "title": "Cells and microscopy: Sports scientists took small samples of leg muscle from a group of cyc",
+  "text": "Sports scientists took small samples of leg muscle from a group of cyclists before and after 12 weeks of endurance training. A mean of 1200 mitochondria per muscle cell was counted before training and 1800 after training. Skin cells from the same people contained a mean of 300 mitochondria.\n\n(a) State the function of mitochondria. [1]\n(b) Calculate the percentage increase in the mean number of mitochondria per muscle cell after training. [2]\n(c) Explain why muscle cells contain more mitochondria than skin cells. [3]\n(d) Select the correct order of organisation, from smallest to largest. A  organ → tissue → cell → system   B  cell → tissue → organ → system   C  tissue → cell → system → organ   D  cell → organ → tissue → system [1]\n(e) After the cyclists stopped training for six months, the number of mitochondria fell. Suggest why. [2]",
+  "answer": "(a) Aerobic respiration\n(b) 50%\n(c) Muscle needs more energy so more mitochondria\n(d) B\n(e) Lower energy demand",
+  "markScheme": "(a) BP1 (1): Site of aerobic respiration / release energy from glucose\n(b) BP1 (1): (1800 − 1200) ÷ 1200 × 100\nBP2 (1): = 50%\n(c) BP1 (1): Muscle cells contract and need much more energy\nBP2 (1): so need more aerobic respiration / ATP\nBP3 (1): more mitochondria provide more sites for respiration\n(d) BP1 (1): B\n(e) BP1 (1): Energy demand by the muscle cells fell\nBP2 (1): so fewer mitochondria were needed / unused ones broken down",
+  "commandTerms": [
+   "Calculate",
+   "Explain",
+   "Select",
+   "State",
+   "Suggest"
+  ],
+  "criterion": "A",
+  "criteria": {
+   "A": 9
+  },
+  "calculator": false,
+  "format": "A-CONTEXT",
+  "tags": [
+   "pp",
+   "A-CONTEXT"
+  ]
+ },
+ {
+  "id": "BIO-PP-004",
+  "subject": "Biology",
+  "topic": "Transport in cells",
+  "subtopic": "A-CONTEXT",
+  "difficulty": "EASY",
+  "qType": "STRUCTURED",
+  "maxMarks": 9,
+  "title": "Transport in cells: A student cuts identical cylinders of potato and places each in a diff",
+  "text": "A student cuts identical cylinders of potato and places each in a different sucrose solution for 60 minutes. She measures the percentage change in mass. Results: 0.0 mol/dm³ sucrose, +12%; 0.2 mol/dm³, +5%; 0.4 mol/dm³, −3%; 0.6 mol/dm³, −10%.\n\n(a) Identify the dependent variable in this experiment. [1]\n(b) Estimate the sucrose concentration at which the potato cylinders would not change in mass. [2]\n(c) Explain why the cylinder in 0.0 mol/dm³ sucrose gained mass. [3]\n(d) A cylinder began at 2.50 g and finished at 2.80 g. Calculate its percentage change in mass. [2]\n(e) State the word used to describe a plant cell that is swollen and firm because it is full of water. [1]",
+  "answer": "(a) % change in mass\n(b) About 0.3 mol/dm³\n(c) Osmosis into cells\n(d) +12%\n(e) Turgid",
+  "markScheme": "(a) BP1 (1): Percentage change in mass of the potato cylinder\n(b) BP1 (1): Between 0.2 and 0.4 mol/dm³\nBP2 (1): Value about 0.33 mol/dm³ (accept 0.30-0.35)\n(c) BP1 (1): Water potential higher outside the potato / pure water\nBP2 (1): water moves into the cells by osmosis\nBP3 (1): through the partially permeable membrane\n(d) BP1 (1): (2.80 − 2.50) ÷ 2.50 × 100\nBP2 (1): = +12%\n(e) BP1 (1): Turgid",
+  "commandTerms": [
+   "Calculate",
+   "Estimate",
+   "Explain",
+   "Identify",
+   "State"
+  ],
+  "criterion": "A",
+  "criteria": {
+   "A": 9
+  },
+  "calculator": false,
+  "format": "A-CONTEXT",
+  "tags": [
+   "pp",
+   "A-CONTEXT"
+  ]
+ },
+ {
+  "id": "BIO-PP-005",
+  "subject": "Biology",
+  "topic": "Transport in cells",
+  "subtopic": "A-CONTEXT",
+  "difficulty": "MEDIUM",
+  "qType": "STRUCTURED",
+  "maxMarks": 8,
+  "title": "Transport in cells: Students make model cells from agar cubes containing a pH indicator th",
+  "text": "Students make model cells from agar cubes containing a pH indicator that turns from pink to colourless when acid diffuses in. They place cubes of side 1 cm, 2 cm and 3 cm in dilute acid and time how long each takes to turn completely colourless. Table: Cube | Surface area | Volume | SA:V ratio. 1 cm cube | surface area 6 cm² | volume 1 cm³ | SA:V ratio 6:1 ; 2 cm cube | surface area 24 cm² | volume 8 cm³ | SA:V ratio ? ; 3 cm cube | surface area 54 cm² | volume 27 cm³ | SA:V ratio ?.\n\n(a) Calculate the SA:V ratios for the 2 cm and 3 cm cubes. Give each ratio in the form n:1. [2]\n(b) State which cube will turn colourless first. [1]\n(c) Explain why the cube chosen in (b) changes colour first. [3]\n(d) Suggest why a large multicellular animal needs a circulatory system, but a single-celled amoeba does not. [2]",
+  "answer": "(a) 3:1 and 2:1\n(b) 1 cm cube\n(c) Highest SA:V, shortest diffusion distance\n(d) Small SA:V; diffusion too slow",
+  "markScheme": "(a) BP1 (1): 2 cm cube 24 ÷ 8 = 3:1\nBP2 (1): 3 cm cube 54 ÷ 27 = 2:1\n(b) BP1 (1): The 1 cm cube\n(c) BP1 (1): Largest SA:V ratio / more surface per unit volume\nBP2 (1): short diffusion distance to the centre\nBP3 (1): so acid reaches all of the cube sooner\n(d) BP1 (1): Large animal has a small SA:V ratio\nBP2 (1): diffusion alone is too slow to supply deep cells",
+  "commandTerms": [
+   "Complete",
+   "Explain",
+   "State",
+   "Suggest"
+  ],
+  "criterion": "A",
+  "criteria": {
+   "A": 8
+  },
+  "calculator": false,
+  "format": "A-CONTEXT",
+  "tags": [
+   "pp",
+   "A-CONTEXT"
+  ]
+ },
+ {
+  "id": "BIO-PP-006",
+  "subject": "Biology",
+  "topic": "Transport in cells",
+  "subtopic": "A-CONTEXT",
+  "difficulty": "HARD",
+  "qType": "STRUCTURED",
+  "maxMarks": 10,
+  "title": "Transport in cells: Barley roots were placed in a nitrate solution and the rate of nitrate",
+  "text": "Barley roots were placed in a nitrate solution and the rate of nitrate uptake was measured while the oxygen concentration around the roots was changed. Results (oxygen %, uptake in µmol per g per hour): 0%, 1.5; 5%, 4.0; 10%, 7.5; 21%, 9.0. Nitrate ions are at a lower concentration in the soil water than inside the root hair cells.\n\n(a) State what is meant by active transport. [2]\n(b) Describe the effect of oxygen concentration on the rate of nitrate uptake, using data. [2]\n(c) Explain these results. [3]\n(d) Suggest why the rate of uptake rises more slowly between 10% and 21% oxygen. [2]\n(e) Select the process by which water enters root hair cells. A  active transport   B  osmosis   C  transpiration   D  translocation [1]",
+  "answer": "(a) Against gradient using energy\n(b) Uptake rises with oxygen, 1.5 to 9.0\n(c) Active transport needs respiration\n(d) Limited by carrier proteins\n(e) B osmosis",
+  "markScheme": "(a) BP1 (1): Movement of particles against a concentration gradient\nBP2 (1): using energy from respiration\n(b) BP1 (1): Uptake increases as oxygen increases\nBP2 (1): from 1.5 to 9.0 µmol/g/h, an increase of 7.5\n(c) BP1 (1): Nitrate uptake is by active transport\nBP2 (1): which needs energy released by aerobic respiration\nBP3 (1): more oxygen means more respiration and more ATP\n(d) BP1 (1): Another factor is limiting, e.g. the number of carrier proteins\nBP2 (1): all carriers working at maximum rate\n(e) BP1 (1): B",
+  "commandTerms": [
+   "Describe",
+   "Explain",
+   "Select",
+   "State",
+   "Suggest"
+  ],
+  "criterion": "A",
+  "criteria": {
+   "A": 10
+  },
+  "calculator": false,
+  "format": "A-CONTEXT",
+  "tags": [
+   "pp",
+   "A-CONTEXT"
+  ]
+ },
+ {
+  "id": "BIO-PP-007",
+  "subject": "Biology",
+  "topic": "Enzymes and nutrition",
+  "subtopic": "A-CONTEXT",
+  "difficulty": "EASY",
+  "qType": "STRUCTURED",
+  "maxMarks": 8,
+  "title": "Enzymes and nutrition: Sam is lactose intolerant: his small intestine does not make enough of",
+  "text": "Sam is lactose intolerant: his small intestine does not make enough of the enzyme lactase, so he cannot digest the sugar lactose in milk. Cow's milk contains 4.8 g of lactose per 100 cm³. A supermarket sells lactose-free milk made by adding lactase to ordinary milk.\n\n(a) State the type of biological molecule that all enzymes are made of. [1]\n(b) State the two simple sugars produced when lactase digests lactose. [1]\n(c) Explain why lactase cannot digest starch. [3]\n(d) Calculate the mass of lactose in a 250 cm³ glass of ordinary milk. [1]\n(e) Suggest why Sam can drink lactose-free milk without symptoms. [2]",
+  "answer": "(a) Protein\n(b) Glucose and galactose\n(c) Active site specific to lactose\n(d) 12 g\n(e) Lactose already digested",
+  "markScheme": "(a) BP1 (1): Protein\n(b) BP1 (1): Glucose and galactose (both needed)\n(c) BP1 (1): Enzymes are specific\nBP2 (1): the active site of lactase has a shape complementary to lactose only\nBP3 (1): starch cannot fit / no enzyme-substrate complex forms\n(d) BP1 (1): 4.8 × 250 ÷ 100 = 12 g\n(e) BP1 (1): The lactose has already been broken down by added lactase\nBP2 (1): so no undigested lactose reaches the large intestine",
+  "commandTerms": [
+   "Calculate",
+   "Explain",
+   "State",
+   "Suggest"
+  ],
+  "criterion": "A",
+  "criteria": {
+   "A": 8
+  },
+  "calculator": false,
+  "format": "A-CONTEXT",
+  "tags": [
+   "pp",
+   "A-CONTEXT"
+  ]
+ },
+ {
+  "id": "BIO-PP-008",
+  "subject": "Biology",
+  "topic": "Enzymes and nutrition",
+  "subtopic": "A-CONTEXT",
+  "difficulty": "MEDIUM",
+  "qType": "STRUCTURED",
+  "maxMarks": 9,
+  "title": "Enzymes and nutrition: A washing powder manufacturer tests a protease enzyme. A piece of clot",
+  "text": "A washing powder manufacturer tests a protease enzyme. A piece of cloth stained with egg white is washed in detergent solution at different temperatures. The time for the stain to disappear is recorded: 20 °C, 120 s; 30 °C, 60 s; 40 °C, 30 s; 50 °C, 22 s; 60 °C, stain not removed after 150 s (no enzyme activity).\n\n(a) Identify the temperature at which the enzyme works fastest. [1]\n(b) Calculate the rate of reaction at 40 °C using rate = 1000 ÷ time (s). Give your answer to 1 decimal place. [2]\n(c) Explain why the rate increases from 20 °C to 50 °C. [3]\n(d) Explain why the stain was not removed at 60 °C. [2]\n(e) Select the stain that would NOT be removed by a protease. A  egg white   B  blood   C  butter   D  milk protein [1]",
+  "answer": "(a) 50 °C\n(b) 33.3\n(c) More kinetic energy, more collisions\n(d) Denatured\n(e) C butter",
+  "markScheme": "(a) BP1 (1): 50 °C\n(b) BP1 (1): 1000 ÷ 30\nBP2 (1): = 33.3\n(c) BP1 (1): Particles gain kinetic energy / move faster\nBP2 (1): more frequent collisions between enzyme and substrate\nBP3 (1): more collisions with enough energy to react / more enzyme-substrate complexes\n(d) BP1 (1): Enzyme is denatured\nBP2 (1): the active site changes shape so the substrate no longer fits\n(e) BP1 (1): C (butter / fat)",
+  "commandTerms": [
+   "Calculate",
+   "Explain",
+   "Identify",
+   "Select"
+  ],
+  "criterion": "A",
+  "criteria": {
+   "A": 9
+  },
+  "calculator": false,
+  "format": "A-CONTEXT",
+  "tags": [
+   "pp",
+   "A-CONTEXT"
+  ]
+ },
+ {
+  "id": "BIO-PP-009",
+  "subject": "Biology",
+  "topic": "Enzymes and nutrition",
+  "subtopic": "A-CONTEXT",
+  "difficulty": "HARD",
+  "qType": "STRUCTURED",
+  "maxMarks": 9,
+  "title": "Enzymes and nutrition: A 17-year-old swimmer trains twice a day and eats rice with chicken. P",
+  "text": "A 17-year-old swimmer trains twice a day and eats rice with chicken. Per 100 g, cooked rice contains 28 g carbohydrate, 2.7 g protein and 0.3 g fat. Energy released by food: carbohydrate 17 kJ/g, protein 17 kJ/g, fat 37 kJ/g. Her doctor finds she has low iron and tires easily.\n\n(a) Calculate the energy in a 150 g portion of cooked rice. Give your answer to the nearest kJ. [3]\n(b) Explain why a swimmer needs more protein than a person who does not exercise. [2]\n(c) Explain why low iron in the diet makes the swimmer tired. [3]\n(d) Suggest one food that she should eat more of to increase her iron intake. [1]",
+  "answer": "(a) 800 kJ\n(b) Amino acids for muscle repair\n(c) Less haemoglobin, less oxygen, less energy\n(d) Red meat or green leafy vegetables",
+  "markScheme": "(a) BP1 (1): Energy in 100 g = 28×17 + 2.7×17 + 0.3×37\nBP2 (1): = 533.0 kJ\nBP3 (1): × 1.5 = 800 kJ\n(b) BP1 (1): Protein supplies amino acids\nBP2 (1): for growth and repair of muscle tissue\n(c) BP1 (1): Iron is needed to make haemoglobin\nBP2 (1): fewer red blood cells / less haemoglobin carries less oxygen\nBP3 (1): less aerobic respiration so less energy released\n(d) BP1 (1): Red meat / liver / spinach / lentils / fortified cereal",
+  "commandTerms": [
+   "Calculate",
+   "Explain",
+   "Suggest"
+  ],
+  "criterion": "A",
+  "criteria": {
+   "A": 9
+  },
+  "calculator": false,
+  "format": "A-CONTEXT",
+  "tags": [
+   "pp",
+   "A-CONTEXT"
+  ]
+ },
+ {
+  "id": "BIO-PP-010",
+  "subject": "Biology",
+  "topic": "Circulatory system",
+  "subtopic": "A-CONTEXT",
+  "difficulty": "EASY",
+  "qType": "STRUCTURED",
+  "maxMarks": 7,
+  "title": "Circulatory system: Two friends train for a marathon. Their resting heart rates and stroke",
+  "text": "Two friends train for a marathon. Their resting heart rates and stroke volumes (volume of blood pumped by the left ventricle per beat) were measured. Untrained friend: 72 beats per minute, stroke volume 70 cm³. Trained friend: 52 beats per minute, stroke volume 100 cm³. Cardiac output = heart rate × stroke volume.\n\n(a) Calculate the cardiac output of the untrained friend in cm³ per minute. [2]\n(b) Calculate the cardiac output of the trained friend in cm³ per minute. [1]\n(c) Explain how the trained friend has a lower heart rate but a similar cardiac output. [2]\n(d) Select why heart rate increases during the marathon. A  muscles need more oxygen and glucose delivered   B  blood must be cooled to 0 °C   C  less carbon dioxide is made   D  veins need more pressure [1]\n(e) Name the blood vessels that supply the heart muscle itself with blood. [1]",
+  "answer": "(a) 5040 cm³/min\n(b) 5200 cm³/min\n(c) Bigger stroke volume\n(d) A\n(e) Coronary arteries",
+  "markScheme": "(a) BP1 (1): 72 × 70\nBP2 (1): = 5040 cm³/min\n(b) BP1 (1): 52 × 100 = 5200 cm³/min\n(c) BP1 (1): Training strengthens the heart muscle\nBP2 (1): so each beat pumps a larger volume of blood\n(d) BP1 (1): A\n(e) BP1 (1): Coronary arteries",
+  "commandTerms": [
+   "Calculate",
+   "Explain",
+   "Name",
+   "Select"
+  ],
+  "criterion": "A",
+  "criteria": {
+   "A": 7
+  },
+  "calculator": false,
+  "format": "A-CONTEXT",
+  "tags": [
+   "pp",
+   "A-CONTEXT"
+  ]
+ },
+ {
+  "id": "BIO-PP-011",
+  "subject": "Biology",
+  "topic": "Circulatory system",
+  "subtopic": "A-CONTEXT",
+  "difficulty": "MEDIUM",
+  "qType": "STRUCTURED",
+  "maxMarks": 8,
+  "title": "Circulatory system: At a blood donation centre, a donor gives 470 cm³ of blood. An adult h",
+  "text": "At a blood donation centre, a donor gives 470 cm³ of blood. An adult has about 5.0 dm³ of blood in total. Blood is a tissue made of plasma, red blood cells, white blood cells and platelets. The donor is given a drink and is advised to eat iron-rich food over the next few days.\n\n(a) State the function of platelets. [1]\n(b) Describe two features of a red blood cell that help it to carry oxygen. [2]\n(c) Calculate the percentage of the donor's blood that was donated. 1 dm³ = 1000 cm³. [2]\n(d) Suggest why the donor is advised to eat iron-rich food. [2]\n(e) Identify the blood vessel that carries deoxygenated blood from the heart to the lungs. [1]",
+  "answer": "(a) Blood clotting\n(b) Haemoglobin; biconcave; no nucleus\n(c) 9.4%\n(d) Iron to make new haemoglobin\n(e) Pulmonary artery",
+  "markScheme": "(a) BP1 (1): Help blood to clot at a wound / form scabs\n(b) BP1 (1): Contains haemoglobin\nBP2 (1): Biconcave shape gives large surface area / no nucleus leaves more room for haemoglobin\n(c) BP1 (1): 5.0 dm³ = 5000 cm³\nBP2 (1): 470 ÷ 5000 × 100 = 9.4%\n(d) BP1 (1): Iron is needed to make haemoglobin\nBP2 (1): to replace the red blood cells that were lost\n(e) BP1 (1): Pulmonary artery",
+  "commandTerms": [
+   "Calculate",
+   "Describe",
+   "Identify",
+   "State",
+   "Suggest"
+  ],
+  "criterion": "A",
+  "criteria": {
+   "A": 8
+  },
+  "calculator": false,
+  "format": "A-CONTEXT",
+  "tags": [
+   "pp",
+   "A-CONTEXT"
+  ]
+ },
+ {
+  "id": "BIO-PP-012",
+  "subject": "Biology",
+  "topic": "Respiration and gas exchange",
+  "subtopic": "A-CONTEXT",
+  "difficulty": "MEDIUM",
+  "qType": "STRUCTURED",
+  "maxMarks": 8,
+  "title": "Respiration and gas exchange: A baker investigates how temperature affects the rising of bread dough",
+  "text": "A baker investigates how temperature affects the rising of bread dough. Yeast in a sugar solution is kept at different temperatures and the number of carbon dioxide bubbles released per minute is counted. Results: 15 °C, 12 bubbles; 25 °C, 30 bubbles; 35 °C, 58 bubbles; 45 °C, 20 bubbles.\n\n(a) State the word equation for anaerobic respiration in yeast. [2]\n(b) Explain why bubbles of gas make the dough rise. [1]\n(c) Calculate the percentage increase in bubbles per minute from 25 °C to 35 °C. [2]\n(d) Explain why fewer bubbles were released at 45 °C than at 35 °C. [2]\n(e) State the product of anaerobic respiration in human muscles during sprinting. [1]",
+  "answer": "(a) glucose → ethanol + carbon dioxide\n(b) CO₂ trapped in dough\n(c) 93.3%\n(d) Enzymes denatured\n(e) Lactic acid",
+  "markScheme": "(a) BP1 (1): glucose →\nBP2 (1): ethanol + carbon dioxide\n(b) BP1 (1): Carbon dioxide gas is trapped in the dough, expanding it\n(c) BP1 (1): (58 − 30) ÷ 30 × 100\nBP2 (1): = 93.3%\n(d) BP1 (1): High temperature denatures the enzymes in yeast\nBP2 (1): so respiration / fermentation slows down\n(e) BP1 (1): Lactic acid",
+  "commandTerms": [
+   "Calculate",
+   "Explain",
+   "State"
+  ],
+  "criterion": "A",
+  "criteria": {
+   "A": 8
+  },
+  "calculator": false,
+  "format": "A-CONTEXT",
+  "tags": [
+   "pp",
+   "A-CONTEXT"
+  ]
+ },
+ {
+  "id": "BIO-PP-013",
+  "subject": "Biology",
+  "topic": "Respiration and gas exchange",
+  "subtopic": "A-CONTEXT",
+  "difficulty": "HARD",
+  "qType": "STRUCTURED",
+  "maxMarks": 11,
+  "title": "Respiration and gas exchange: Emphysema is a lung disease in which the walls of the alveoli break do",
+  "text": "Emphysema is a lung disease in which the walls of the alveoli break down, forming fewer, larger air spaces. In a healthy adult the total surface area of the alveoli is about 70 m². In a patient with emphysema, the surface area is measured as 42 m². The patient is breathless when walking up stairs.\n\n(a) Calculate the percentage reduction in alveolar surface area in the patient. [2]\n(b) Describe three features of healthy alveoli that make gas exchange efficient. [3]\n(c) Explain why the reduced surface area causes breathlessness and tiredness. [3]\n(d) Select the gas that diffuses from the blood into the alveoli. A  oxygen   B  nitrogen   C  carbon dioxide   D  hydrogen [1]\n(e) Suggest why the patient's breathing rate rises further during exercise. [2]",
+  "answer": "(a) 40%\n(b) Thin walls, capillaries, large SA\n(c) Less O₂ absorbed, less energy\n(d) C carbon dioxide\n(e) More O₂ needed, more CO₂ removed",
+  "markScheme": "(a) BP1 (1): (70 − 42) ÷ 70 × 100\nBP2 (1): = 40%\n(b) BP1 (1): Very thin walls, one cell thick\nBP2 (1): Surrounded by dense network of capillaries / good blood supply\nBP3 (1): Moist surface / large surface area\n(c) BP1 (1): Less oxygen diffuses into the blood\nBP2 (1): less oxygen reaches muscle cells so less aerobic respiration\nBP3 (1): less energy is released / patient breathes faster to compensate\n(d) BP1 (1): C\n(e) BP1 (1): Muscles respire faster, producing more carbon dioxide\nBP2 (1): to take in more oxygen / remove CO₂ faster",
+  "commandTerms": [
+   "Calculate",
+   "Describe",
+   "Explain",
+   "Select",
+   "Suggest"
+  ],
+  "criterion": "A",
+  "criteria": {
+   "A": 11
+  },
+  "calculator": false,
+  "format": "A-CONTEXT",
+  "tags": [
+   "pp",
+   "A-CONTEXT"
+  ]
+ },
+ {
+  "id": "BIO-PP-014",
+  "subject": "Biology",
+  "topic": "Respiration and gas exchange",
+  "subtopic": "A-CONTEXT",
+  "difficulty": "EASY",
+  "qType": "STRUCTURED",
+  "maxMarks": 8,
+  "title": "Respiration and gas exchange: A student compares inhaled and exhaled air. Inhaled air contains 21% o",
+  "text": "A student compares inhaled and exhaled air. Inhaled air contains 21% oxygen and 0.04% carbon dioxide. Exhaled air contains 16% oxygen and 4% carbon dioxide. During exercise, the student breathes 40 times per minute, and each breath moves 1.2 dm³ of air.\n\n(a) Calculate the percentage of oxygen that is removed from the air in the lungs. [1]\n(b) Name the process in body cells that produces carbon dioxide. [1]\n(c) Describe a test for carbon dioxide. [2]\n(d) Calculate the volume of air the student breathes in per minute during exercise. [2]\n(e) Explain why breathing rate increases during exercise. [2]",
+  "answer": "(a) 5%\n(b) Respiration\n(c) Limewater turns cloudy\n(d) 48 dm³/min\n(e) More O₂ needed, more CO₂ to remove",
+  "markScheme": "(a) BP1 (1): 21 − 16 = 5%\n(b) BP1 (1): Respiration / aerobic respiration\n(c) BP1 (1): Bubble gas through limewater\nBP2 (1): limewater turns milky / cloudy\n(d) BP1 (1): 40 × 1.2\nBP2 (1): = 48 dm³ per minute\n(e) BP1 (1): Muscles respire faster\nBP2 (1): more oxygen needed and more carbon dioxide to remove",
+  "commandTerms": [
+   "Calculate",
+   "Describe",
+   "Explain",
+   "Name"
+  ],
+  "criterion": "A",
+  "criteria": {
+   "A": 8
+  },
+  "calculator": false,
+  "format": "A-CONTEXT",
+  "tags": [
+   "pp",
+   "A-CONTEXT"
+  ]
+ },
+ {
+  "id": "BIO-PP-015",
+  "subject": "Biology",
+  "topic": "Plant nutrition and transport",
+  "subtopic": "A-CONTEXT",
+  "difficulty": "MEDIUM",
+  "qType": "STRUCTURED",
+  "maxMarks": 9,
+  "title": "Plant nutrition and transport: A community group grows lettuces on a city rooftop garden. A student m",
+  "text": "A community group grows lettuces on a city rooftop garden. A student measures photosynthesis in a lettuce leaf disc at different light intensities, counting oxygen bubbles per minute: light 10 units, 4; 20 units, 9; 30 units, 13; 40 units, 13; 50 units, 13. The temperature was kept constant.\n\n(a) State the word equation for photosynthesis. [2]\n(b) Describe the effect of light intensity on the rate of photosynthesis. [2]\n(c) Explain why the rate does not rise above 30 units of light. [2]\n(d) Suggest two ways the gardeners could increase the yield of lettuces in a greenhouse. [2]\n(e) Select the leaf layer containing most chloroplasts. A  upper epidermis   B  palisade mesophyll   C  spongy mesophyll   D  guard cells [1]",
+  "answer": "(a) carbon dioxide + water → glucose + oxygen\n(b) Increases then plateaus\n(c) Limiting factor\n(d) Raise CO₂, light, temperature, water\n(e) B",
+  "markScheme": "(a) BP1 (1): carbon dioxide + water\nBP2 (1): → glucose + oxygen, with light energy and chlorophyll\n(b) BP1 (1): Rate increases as light intensity increases up to 30 units\nBP2 (1): then stays constant at 13 bubbles per minute\n(c) BP1 (1): Another factor is limiting\nBP2 (1): e.g. carbon dioxide concentration or temperature\n(d) BP1 (1): Increase carbon dioxide concentration / add artificial light\nBP2 (1): Control temperature / provide water and minerals\n(e) BP1 (1): B",
+  "commandTerms": [
+   "Describe",
+   "Explain",
+   "Select",
+   "State",
+   "Suggest"
+  ],
+  "criterion": "A",
+  "criteria": {
+   "A": 9
+  },
+  "calculator": false,
+  "format": "A-CONTEXT",
+  "tags": [
+   "pp",
+   "A-CONTEXT"
+  ]
+ },
+ {
+  "id": "BIO-PP-016",
+  "subject": "Biology",
+  "topic": "Plant nutrition and transport",
+  "subtopic": "A-CONTEXT",
+  "difficulty": "HARD",
+  "qType": "STRUCTURED",
+  "maxMarks": 10,
+  "title": "Plant nutrition and transport: A student uses a potometer to measure water uptake by a leafy shoot. T",
+  "text": "A student uses a potometer to measure water uptake by a leafy shoot. The capillary tube has an internal radius of 0.5 mm. In still air the air bubble moved 36 mm in 10 minutes. The student then repeats the experiment with a fan blowing across the leaves.\n\n(a) Calculate the volume of water taken up in 10 minutes. Use volume = πr²l and give your answer in mm³ to 1 decimal place. [2]\n(b) Calculate the mean rate of water uptake in mm³ per minute (use your answer to (a)). [1]\n(c) Predict and explain the effect of the fan on the bubble movement. [3]\n(d) Explain how guard cells control transpiration. [2]\n(e) Suggest why the water uptake measured is not exactly equal to the water lost by transpiration. [2]",
+  "answer": "(a) 28.3 mm³\n(b) 2.83 mm³/min\n(c) Faster; steeper gradient\n(d) Stomata open/close\n(e) Some water used in plant",
+  "markScheme": "(a) BP1 (1): π × 0.5² × 36\nBP2 (1): = 28.3 mm³\n(b) BP1 (1): 28.3 ÷ 10 = 2.83 mm³/min\n(c) BP1 (1): Bubble moves faster / greater distance\nBP2 (1): fan removes water vapour near stomata, increasing the diffusion gradient\nBP3 (1): so faster transpiration pulls more water up the xylem\n(d) BP1 (1): Guard cells change shape to open and close stomata\nBP2 (1): closing stomata reduces water vapour loss\n(e) BP1 (1): Some water is used in photosynthesis\nBP2 (1): some water is used to keep cells turgid / kept in the plant",
+  "commandTerms": [
+   "Calculate",
+   "Explain",
+   "Suggest"
+  ],
+  "criterion": "A",
+  "criteria": {
+   "A": 10
+  },
+  "calculator": false,
+  "format": "A-CONTEXT",
+  "tags": [
+   "pp",
+   "A-CONTEXT"
+  ]
+ },
+ {
+  "id": "BIO-PP-017",
+  "subject": "Biology",
+  "topic": "Plant nutrition and transport",
+  "subtopic": "A-CONTEXT",
+  "difficulty": "EASY",
+  "qType": "STRUCTURED",
+  "maxMarks": 8,
+  "title": "Plant nutrition and transport: A gardener grows tomato plants in a small vegetable patch. After two m",
+  "text": "A gardener grows tomato plants in a small vegetable patch. After two months the older leaves of some plants turn yellow and the plants are shorter than average. The soil is poor in minerals. She adds home-made compost to the soil.\n\n(a) Select the mineral ion needed to make chlorophyll. A  magnesium   B  calcium   C  sodium   D  chloride [1]\n(b) State one use of nitrate ions in a plant. [1]\n(c) Describe how mineral ions move from the soil into the root hair cells. [2]\n(d) Explain how compost increases the mineral content of the soil. [3]\n(e) Name the tissue that carries water and minerals up the stem. [1]",
+  "answer": "(a) A magnesium\n(b) Make proteins\n(c) Active transport\n(d) Decomposers release minerals\n(e) Xylem",
+  "markScheme": "(a) BP1 (1): A\n(b) BP1 (1): To make amino acids / proteins\n(c) BP1 (1): By active transport\nBP2 (1): against the concentration gradient using energy from respiration\n(d) BP1 (1): Decomposers (bacteria and fungi) break down dead plant material\nBP2 (1): releasing mineral ions such as nitrates into the soil\nBP3 (1): which roots can then absorb\n(e) BP1 (1): Xylem",
+  "commandTerms": [
+   "Describe",
+   "Explain",
+   "Name",
+   "Select",
+   "State"
+  ],
+  "criterion": "A",
+  "criteria": {
+   "A": 8
+  },
+  "calculator": false,
+  "format": "A-CONTEXT",
+  "tags": [
+   "pp",
+   "A-CONTEXT"
+  ]
+ },
+ {
+  "id": "BIO-PP-018",
+  "subject": "Biology",
+  "topic": "Coordination and homeostasis",
+  "subtopic": "A-CONTEXT",
+  "difficulty": "MEDIUM",
+  "qType": "STRUCTURED",
+  "maxMarks": 9,
+  "title": "Coordination and homeostasis: After a meal, blood glucose concentrations (mmol/dm³) were measured in",
+  "text": "After a meal, blood glucose concentrations (mmol/dm³) were measured in a healthy person and in a person with type 1 diabetes. Healthy: 0 h, 5.0; 1 h, 7.8; 2 h, 6.0; 3 h, 5.2. Type 1 diabetes: 0 h, 9.0; 1 h, 14.0; 2 h, 13.0; 3 h, 11.5.\n\n(a) Name the hormone that lowers blood glucose and the organ that produces it. [2]\n(b) Describe how insulin lowers blood glucose concentration. [2]\n(c) Compare the changes in blood glucose in the two people. [2]\n(d) Explain why insulin is injected, not taken as a tablet. [2]\n(e) State the name of the type of control mechanism that keeps blood glucose constant. [1]",
+  "answer": "(a) Insulin; pancreas\n(b) Glucose to glycogen; more uptake\n(c) Healthy returns to normal; diabetic stays high\n(d) Protein digested\n(e) Negative feedback",
+  "markScheme": "(a) BP1 (1): Insulin\nBP2 (1): Pancreas\n(b) BP1 (1): Liver converts glucose to glycogen\nBP2 (1): cells take up more glucose from the blood\n(c) BP1 (1): In the healthy person glucose rises then falls back near the starting value\nBP2 (1): In the person with diabetes it stays high / does not return to normal\n(d) BP1 (1): Insulin is a protein\nBP2 (1): it would be digested by protease enzymes in the stomach/small intestine\n(e) BP1 (1): Negative feedback",
+  "commandTerms": [
+   "Compare",
+   "Describe",
+   "Explain",
+   "Name",
+   "State"
+  ],
+  "criterion": "A",
+  "criteria": {
+   "A": 9
+  },
+  "calculator": false,
+  "format": "A-CONTEXT",
+  "tags": [
+   "pp",
+   "A-CONTEXT"
+  ]
+ },
+ {
+  "id": "BIO-PP-019",
+  "subject": "Biology",
+  "topic": "Coordination and homeostasis",
+  "subtopic": "A-CONTEXT",
+  "difficulty": "HARD",
+  "qType": "STRUCTURED",
+  "maxMarks": 10,
+  "title": "Coordination and homeostasis: A hiker walks uphill on a hot day. Her core body temperature is normal",
+  "text": "A hiker walks uphill on a hot day. Her core body temperature is normally 37 °C. By the afternoon, her skin is red and she is sweating heavily. Later she rests in the shade and her temperature returns to normal.\n\n(a) State the part of the brain that monitors blood temperature. [1]\n(b) Describe two responses of the skin when body temperature rises. [2]\n(c) Explain how sweating cools the body. [2]\n(d) Explain how this is an example of negative feedback. [3]\n(e) Suggest why the hiker would also lose water and why she should drink. [2]",
+  "answer": "(a) Hypothalamus\n(b) Sweating; vasodilation\n(c) Evaporation removes heat\n(d) Change detected, reversed, returns to normal\n(e) Replace lost water",
+  "markScheme": "(a) BP1 (1): Hypothalamus\n(b) BP1 (1): Sweat glands release more sweat\nBP2 (1): Blood vessels near surface dilate (vasodilation)\n(c) BP1 (1): Sweat evaporates\nBP2 (1): taking heat energy from the skin\n(d) BP1 (1): Temperature rises above set point and is detected\nBP2 (1): responses reduce temperature\nBP3 (1): when back to normal, responses decrease/stop\n(e) BP1 (1): Sweat contains water and salts\nBP2 (1): replace lost water to prevent dehydration / keep blood volume",
+  "commandTerms": [
+   "Describe",
+   "Explain",
+   "State",
+   "Suggest"
+  ],
+  "criterion": "A",
+  "criteria": {
+   "A": 10
+  },
+  "calculator": false,
+  "format": "A-CONTEXT",
+  "tags": [
+   "pp",
+   "A-CONTEXT"
+  ]
+ },
+ {
+  "id": "BIO-PP-020",
+  "subject": "Biology",
+  "topic": "Coordination and homeostasis",
+  "subtopic": "A-CONTEXT",
+  "difficulty": "EASY",
+  "qType": "STRUCTURED",
+  "maxMarks": 8,
+  "title": "Coordination and homeostasis: Mia touches a hot saucepan handle and pulls her hand away before she f",
+  "text": "Mia touches a hot saucepan handle and pulls her hand away before she feels any pain. This is a reflex action. The signal travels from receptors in her fingertip, along nerves to her spinal cord, and back to the muscles in her arm.\n\n(a) Select the correct order of the reflex arc. A  receptor → relay neurone → sensory neurone → effector   B  receptor → sensory neurone → relay neurone → motor neurone → effector   C  effector → motor neurone → relay neurone → receptor   D  receptor → motor neurone → sensory neurone → effector [1]\n(b) Identify the effector in Mia's reflex. [1]\n(c) Explain why reflex actions are useful. [2]\n(d) Name the gap between two neurones. [1]\n(e) Describe how an impulse crosses this gap. [2]\n(f) State one difference between a nervous response and a hormonal response. [1]",
+  "answer": "(a) B\n(b) Arm muscle\n(c) Fast and protective\n(d) Synapse\n(e) Neurotransmitter diffuses across\n(f) Nervous is faster",
+  "markScheme": "(a) BP1 (1): B\n(b) BP1 (1): Muscle in the arm\n(c) BP1 (1): They are very fast / automatic\nBP2 (1): do not involve conscious thought, so protect the body from harm\n(d) BP1 (1): Synapse\n(e) BP1 (1): Neurotransmitter chemical released\nBP2 (1): diffuses across and binds to receptors on the next neurone\n(f) BP1 (1): Nervous is faster / short-lived; hormonal slower / longer-lasting",
+  "commandTerms": [
+   "Describe",
+   "Explain",
+   "Identify",
+   "Name",
+   "Select",
+   "State"
+  ],
+  "criterion": "A",
+  "criteria": {
+   "A": 8
+  },
+  "calculator": false,
+  "format": "A-CONTEXT",
+  "tags": [
+   "pp",
+   "A-CONTEXT"
+  ]
+ },
+ {
+  "id": "BIO-PP-021",
+  "subject": "Biology",
+  "topic": "Reproduction",
+  "subtopic": "A-CONTEXT",
+  "difficulty": "MEDIUM",
+  "qType": "STRUCTURED",
+  "maxMarks": 9,
+  "title": "Reproduction: Apple growers in an orchard noticed that fewer bees visit the trees. T",
+  "text": "Apple growers in an orchard noticed that fewer bees visit the trees. They place beehives next to the trees and count the apples per tree: 0 hives per hectare, 120 apples; 2 hives, 210; 4 hives, 300; 6 hives, 310. Apple flowers have brightly coloured petals and produce nectar.\n\n(a) Define pollination. [1]\n(b) Select the feature typical of an insect-pollinated flower. A  small dull petals   B  large feathery stigma   C  sticky or spiky pollen   D  anthers hanging outside the flower [1]\n(c) Calculate the percentage increase in apples per tree from 0 to 4 hives per hectare. [2]\n(d) Suggest why the yield increases very little from 4 to 6 hives. [2]\n(e) Explain what happens after pollination to form an apple. [3]",
+  "answer": "(a) Pollen from anther to stigma\n(b) C\n(c) 150%\n(d) Flowers already pollinated\n(e) Fertilisation; ovary becomes fruit",
+  "markScheme": "(a) BP1 (1): Transfer of pollen from anther to stigma\n(b) BP1 (1): C\n(c) BP1 (1): (300 − 120) ÷ 120 × 100\nBP2 (1): = 150%\n(d) BP1 (1): Nearly all flowers are already pollinated\nBP2 (1): another factor, e.g. water or minerals, limits fruit production\n(e) BP1 (1): Pollen tube grows to the ovule\nBP2 (1): male nucleus fuses with the egg: fertilisation\nBP3 (1): ovule forms seed and ovary develops into the fruit",
+  "commandTerms": [
+   "Calculate",
+   "Define",
+   "Explain",
+   "Select",
+   "Suggest"
+  ],
+  "criterion": "A",
+  "criteria": {
+   "A": 9
+  },
+  "calculator": false,
+  "format": "A-CONTEXT",
+  "tags": [
+   "pp",
+   "A-CONTEXT"
+  ]
+ },
+ {
+  "id": "BIO-PP-022",
+  "subject": "Biology",
+  "topic": "Reproduction",
+  "subtopic": "A-CONTEXT",
+  "difficulty": "HARD",
+  "qType": "STRUCTURED",
+  "maxMarks": 9,
+  "title": "Reproduction: A couple use IVF (in vitro fertilisation). The woman is given the horm",
+  "text": "A couple use IVF (in vitro fertilisation). The woman is given the hormone FSH, eggs are collected, fertilised in a laboratory and an embryo is placed in her uterus. She then receives progesterone injections. A clinic reports success rates: age 30, 32%; age 35, 26%; age 40, 12% of cycles lead to a birth.\n\n(a) State the role of FSH in the menstrual cycle. [1]\n(b) Describe two roles of oestrogen during the menstrual cycle. [2]\n(c) Explain why progesterone is given after the embryo is placed in the uterus. [2]\n(d) A clinic carries out 250 IVF cycles for women aged 35. Calculate the number expected to lead to a birth. [2]\n(e) Suggest two reasons why the success rate falls with age. [2]",
+  "answer": "(a) Stimulates egg maturation\n(b) Repairs uterus lining; stimulates LH\n(c) Maintains lining\n(d) 65\n(e) Egg quality falls",
+  "markScheme": "(a) BP1 (1): Stimulates egg maturation in follicle in ovary\n(b) BP1 (1): Repair and thicken the uterus lining\nBP2 (1): Triggers the LH surge / inhibits FSH\n(c) BP1 (1): Maintains the thick uterus lining\nBP2 (1): so the embryo can implant and the pregnancy is not lost\n(d) BP1 (1): 250 × 0.26\nBP2 (1): = 65\n(e) BP1 (1): Eggs/ovaries age (fewer or poorer-quality eggs)\nBP2 (1): Hormone levels change / uterus less suitable",
+  "commandTerms": [
+   "Calculate",
+   "Describe",
+   "Explain",
+   "State",
+   "Suggest"
+  ],
+  "criterion": "A",
+  "criteria": {
+   "A": 9
+  },
+  "calculator": false,
+  "format": "A-CONTEXT",
+  "tags": [
+   "pp",
+   "A-CONTEXT"
+  ]
+ },
+ {
+  "id": "BIO-PP-023",
+  "subject": "Biology",
+  "topic": "Genetics and inheritance",
+  "subtopic": "A-CONTEXT",
+  "difficulty": "EASY",
+  "qType": "STRUCTURED",
+  "maxMarks": 7,
+  "title": "Genetics and inheritance: Cystic fibrosis is an inherited disorder caused by a recessive allele ",
+  "text": "Cystic fibrosis is an inherited disorder caused by a recessive allele (f). The dominant allele is F. A healthy couple each carry one copy of the allele and ask a genetic counsellor about the chance that a child will have cystic fibrosis.\n\n(a) State the genotype of each parent. [1]\n(b) Complete a Punnett square for the cross Ff × Ff and write the four possible genotypes. [2]\n(c) State the probability that a child has cystic fibrosis. [1]\n(d) State the probability that a child is a healthy carrier. [1]\n(e) Explain why two parents who do not have cystic fibrosis can have a child who does. [2]",
+  "answer": "(a) Ff\n(b) FF, Ff, Ff, ff\n(c) 25%\n(d) 50%\n(e) Both pass recessive alleles",
+  "markScheme": "(a) BP1 (1): Ff\n(b) BP1 (1): Gametes F and f from each parent\nBP2 (1): Offspring FF, Ff, Ff, ff\n(c) BP1 (1): 1 in 4 / 25% / 0.25\n(d) BP1 (1): 50% / 1 in 2\n(e) BP1 (1): Both parents are carriers with one recessive allele\nBP2 (1): the child inherits one recessive allele from each parent (ff)",
+  "commandTerms": [
+   "Complete",
+   "Explain",
+   "State"
+  ],
+  "criterion": "A",
+  "criteria": {
+   "A": 7
+  },
+  "calculator": false,
+  "format": "A-CONTEXT",
+  "tags": [
+   "pp",
+   "A-CONTEXT"
+  ]
+ },
+ {
+  "id": "BIO-PP-024",
+  "subject": "Biology",
+  "topic": "Genetics and inheritance",
+  "subtopic": "A-CONTEXT",
+  "difficulty": "MEDIUM",
+  "qType": "STRUCTURED",
+  "maxMarks": 8,
+  "title": "Genetics and inheritance: Human ABO blood group is controlled by three alleles: IA and IB are co",
+  "text": "Human ABO blood group is controlled by three alleles: IA and IB are codominant, and i is recessive. A hospital checks a family. The mother has blood group A with genotype IAi. The father has blood group B with genotype IBi. A different man, genotype IAIB, claims to be the father of a baby with blood group O.\n\n(a) State the gametes the mother can produce. [1]\n(b) Complete a Punnett square for the mother and father and give the four child genotypes with blood groups. [2]\n(c) State the probability that a child of the mother and father has blood group O. [1]\n(d) Explain what is meant by codominant alleles. [2]\n(e) Justify why the man with genotype IAIB cannot be the father of a baby with blood group O. [2]",
+  "answer": "(a) IA and i\n(b) AB, A, B, O\n(c) 25%\n(d) Both expressed together\n(e) He has no i allele",
+  "markScheme": "(a) BP1 (1): IA and i\n(b) BP1 (2): IAIB (AB), IAi (A), IBi (B), ii (O)\n(c) BP1 (1): 25% / 1 in 4\n(d) BP1 (1): Both alleles are expressed in the phenotype of a heterozygote\nBP2 (1): e.g. IAIB gives group AB\n(e) BP1 (1): A group O baby has genotype ii and must inherit i from each parent\nBP2 (1): the man has no i allele",
+  "commandTerms": [
+   "Complete",
+   "Explain",
+   "Justify",
+   "State"
+  ],
+  "criterion": "A",
+  "criteria": {
+   "A": 8
+  },
+  "calculator": false,
+  "format": "A-CONTEXT",
+  "tags": [
+   "pp",
+   "A-CONTEXT"
+  ]
+ },
+ {
+  "id": "BIO-PP-025",
+  "subject": "Biology",
+  "topic": "Genetics and inheritance",
+  "subtopic": "A-CONTEXT",
+  "difficulty": "HARD",
+  "qType": "STRUCTURED",
+  "maxMarks": 10,
+  "title": "Genetics and inheritance: Red-green colour blindness is caused by a recessive allele (Xb) carrie",
+  "text": "Red-green colour blindness is caused by a recessive allele (Xb) carried on the X chromosome. The normal allele is XB. There is no matching gene on the Y chromosome. A woman who is a carrier (XBXb) has children with a man who has normal colour vision (XBY).\n\n(a) State the sex chromosomes in a human male. [1]\n(b) Draw a Punnett square for this cross and list the genotypes of the offspring. [2]\n(c) State the probability that (i) a son is colour blind and (ii) any child is colour blind. [2]\n(d) Explain why red-green colour blindness is more common in males than in females. [3]\n(e) Suggest why a daughter can only be colour blind if her father is colour blind. [2]",
+  "answer": "(a) XY\n(b) XBXB, XBXb, XBY, XbY\n(c) (i) 50%; (ii) 25%\n(d) Males have one X\n(e) Father's X must carry Xb",
+  "markScheme": "(a) BP1 (1): XY\n(b) BP1 (1): Mother gametes XB, Xb; father gametes XB, Y\nBP2 (1): XBXB, XBXb, XBY, XbY\n(c) BP1 (1): (i) 50% / 1 in 2\nBP2 (1): (ii) 25% / 1 in 4\n(d) BP1 (1): Males have only one X chromosome\nBP2 (1): one recessive allele is enough for them to be colour blind\nBP3 (1): females need two copies (no dominant allele to mask)\n(e) BP1 (1): She must inherit Xb from both parents\nBP2 (1): father gives her his X chromosome, so it must carry the allele",
+  "commandTerms": [
+   "Complete",
+   "Explain",
+   "State",
+   "Suggest"
+  ],
+  "criterion": "A",
+  "criteria": {
+   "A": 10
+  },
+  "calculator": false,
+  "format": "A-CONTEXT",
+  "tags": [
+   "pp",
+   "A-CONTEXT"
+  ]
+ },
+ {
+  "id": "BIO-PP-026",
+  "subject": "Biology",
+  "topic": "Evolution and natural selection",
+  "subtopic": "A-CONTEXT",
+  "difficulty": "MEDIUM",
+  "qType": "STRUCTURED",
+  "maxMarks": 10,
+  "title": "Evolution and natural selection: A hospital finds that an antibiotic is becoming less effective against",
+  "text": "A hospital finds that an antibiotic is becoming less effective against a bacterium that causes skin infections. A sample from a patient contained 2 000 000 bacteria, of which 0.0005% already carried a gene giving resistance to the antibiotic.\n\n(a) Describe how a gene for resistance can arise in a bacterial population. [2]\n(b) Explain, using natural selection, why the proportion of resistant bacteria increases when the antibiotic is used. [4]\n(c) Calculate the number of resistant bacteria in the sample. [2]\n(d) Suggest two ways doctors and patients can slow the spread of antibiotic resistance. [2]",
+  "answer": "(a) Random mutation\n(b) Selection for resistant bacteria\n(c) 10\n(d) Finish course; avoid overuse",
+  "markScheme": "(a) BP1 (1): A random mutation in the DNA\nBP2 (1): this produces a new allele that gives resistance\n(b) BP1 (1): Variation exists, some are resistant\nBP2 (1): antibiotic kills non-resistant bacteria\nBP3 (1): resistant bacteria survive and reproduce\nBP4 (1): passing the resistance allele to offspring\n(c) BP1 (1): 2 000 000 × 0.0005 ÷ 100\nBP2 (1): = 10\n(d) BP1 (1): Patients finish the full course\nBP2 (1): Doctors only prescribe antibiotics when needed",
+  "commandTerms": [
+   "Calculate",
+   "Describe",
+   "Explain",
+   "Suggest"
+  ],
+  "criterion": "A",
+  "criteria": {
+   "A": 10
+  },
+  "calculator": false,
+  "format": "A-CONTEXT",
+  "tags": [
+   "pp",
+   "A-CONTEXT"
+  ]
+ },
+ {
+  "id": "BIO-PP-027",
+  "subject": "Biology",
+  "topic": "Evolution and natural selection",
+  "subtopic": "A-CONTEXT",
+  "difficulty": "EASY",
+  "qType": "STRUCTURED",
+  "maxMarks": 8,
+  "title": "Evolution and natural selection: Beetles live on an island covered in black volcanic rock. The beetles ",
+  "text": "Beetles live on an island covered in black volcanic rock. The beetles are either pale tan or dark brown, and birds eat the beetles they see. A survey of 200 beetles at the start found 120 tan and 80 dark beetles. Three years later, a survey of 200 beetles found 30 tan and 170 dark beetles.\n\n(a) Calculate the percentage of dark beetles at the start of the survey. [1]\n(b) Calculate the percentage of dark beetles three years later. [1]\n(c) Explain why dark beetles became more common. [3]\n(d) State the name of this process. [1]\n(e) Suggest what would happen to the beetle colours if the rock weathered to pale sand. [2]",
+  "answer": "(a) 40%\n(b) 85%\n(c) Camouflage, survive, reproduce\n(d) Natural selection\n(e) Tan beetles increase",
+  "markScheme": "(a) BP1 (1): 80 ÷ 200 × 100 = 40%\n(b) BP1 (1): 170 ÷ 200 × 100 = 85%\n(c) BP1 (1): Dark beetles are better camouflaged on dark rock\nBP2 (1): fewer are eaten by birds so more survive and reproduce\nBP3 (1): passing on the allele for dark colour\n(d) BP1 (1): Natural selection\n(e) BP1 (1): Tan beetles become better camouflaged\nBP2 (1): so tan becomes more common over generations",
+  "commandTerms": [
+   "Calculate",
+   "Explain",
+   "State",
+   "Suggest"
+  ],
+  "criterion": "A",
+  "criteria": {
+   "A": 8
+  },
+  "calculator": false,
+  "format": "A-CONTEXT",
+  "tags": [
+   "pp",
+   "A-CONTEXT"
+  ]
+ },
+ {
+  "id": "BIO-PP-028",
+  "subject": "Biology",
+  "topic": "Evolution and natural selection",
+  "subtopic": "A-CONTEXT",
+  "difficulty": "HARD",
+  "qType": "STRUCTURED",
+  "maxMarks": 12,
+  "title": "Evolution and natural selection: A species of seed-eating bird arrived on two islands 200 000 years ago",
+  "text": "A species of seed-eating bird arrived on two islands 200 000 years ago. On island A the seeds are small and soft. On island B the seeds are large and hard. The mean beak depth of the birds is 8.2 mm on island A and 11.6 mm on island B. The two populations no longer interbreed.\n\n(a) Define the term species. [2]\n(b) Calculate the percentage by which mean beak depth on island B exceeds that on island A. Give your answer to the nearest whole number. [2]\n(c) Explain why birds with deeper beaks became more common on island B. [3]\n(d) Describe how geographical isolation can lead to the formation of a new species. [3]\n(e) Suggest how DNA analysis could show that the two island populations share a recent common ancestor. [2]",
+  "answer": "(a) Interbreed to produce fertile offspring\n(b) 42%\n(c) Selection for deeper beaks\n(d) Isolation, different selection, cannot interbreed\n(e) Similar DNA",
+  "markScheme": "(a) BP1 (1): A group of organisms that can interbreed\nBP2 (1): to produce fertile offspring\n(b) BP1 (1): (11.6 − 8.2) ÷ 8.2 × 100\nBP2 (1): = 42%\n(c) BP1 (1): Deeper beaks crack hard seeds more easily\nBP2 (1): so those birds get more food, survive and reproduce\nBP3 (1): passing the beak allele to offspring\n(d) BP1 (1): Populations separated, no gene flow\nBP2 (1): different selection pressures / mutations accumulate\nBP3 (1): eventually cannot interbreed\n(e) BP1 (1): DNA sequences are very similar\nBP2 (1): few differences means recent separation",
+  "commandTerms": [
+   "Calculate",
+   "Define",
+   "Describe",
+   "Explain",
+   "Suggest"
+  ],
+  "criterion": "A",
+  "criteria": {
+   "A": 12
+  },
+  "calculator": false,
+  "format": "A-CONTEXT",
+  "tags": [
+   "pp",
+   "A-CONTEXT"
+  ]
+ },
+ {
+  "id": "BIO-PP-029",
+  "subject": "Biology",
+  "topic": "Ecology and the environment",
+  "subtopic": "A-CONTEXT",
+  "difficulty": "MEDIUM",
+  "qType": "STRUCTURED",
+  "maxMarks": 10,
+  "title": "Ecology and the environment: Coral reefs are home to many species of fish. Corals contain microscop",
+  "text": "Coral reefs are home to many species of fish. Corals contain microscopic algae that photosynthesise and give the coral food and colour. When seawater becomes too warm, corals expel the algae and turn white (coral bleaching). Percentage coral cover on one reef: 2010, 62%; 2015, 48%; 2020, 31%.\n\n(a) Calculate the percentage decrease in coral cover between 2010 and 2020. [2]\n(b) Explain why the relationship between coral and algae is described as mutualism. [2]\n(c) Describe how bleached coral can die. [2]\n(d) Suggest how the loss of coral affects the fish that live on the reef. [2]\n(e) Suggest two actions that could help protect reefs. [2]",
+  "answer": "(a) 50%\n(b) Both benefit\n(c) Starves\n(d) Fish decline\n(e) Cut emissions, limit pollution",
+  "markScheme": "(a) BP1 (1): (62 − 31) ÷ 62 × 100\nBP2 (1): = 50%\n(b) BP1 (1): Both organisms benefit\nBP2 (1): algae get shelter and compounds; coral gets glucose / oxygen from photosynthesis\n(c) BP1 (1): Without algae the coral loses its main food supply\nBP2 (1): so it starves if the algae do not return\n(d) BP1 (1): Less shelter and food\nBP2 (1): fish numbers fall / food web disrupted, biodiversity decreases\n(e) BP1 (1): Reduce greenhouse gas emissions\nBP2 (1): Limit pollution run-off / regulate fishing and tourism",
+  "commandTerms": [
+   "Calculate",
+   "Describe",
+   "Explain",
+   "Suggest"
+  ],
+  "criterion": "A",
+  "criteria": {
+   "A": 10
+  },
+  "calculator": false,
+  "format": "A-CONTEXT",
+  "tags": [
+   "pp",
+   "A-CONTEXT"
+  ]
+ },
+ {
+  "id": "BIO-PP-030",
+  "subject": "Biology",
+  "topic": "Ecology and the environment",
+  "subtopic": "A-CONTEXT",
+  "difficulty": "EASY",
+  "qType": "STRUCTURED",
+  "maxMarks": 8,
+  "title": "Ecology and the environment: A pond food web contains these feeding relationships: algae are eaten ",
+  "text": "A pond food web contains these feeding relationships: algae are eaten by water fleas, snails and ducks; water fleas are eaten by dragonfly larvae and minnows; dragonfly larvae are eaten by minnows; snails are eaten by ducks; minnows are eaten by herons. The algae contain 20 000 kJ of energy.\n\n(a) Identify the producer in this food web. [1]\n(b) Write out a food chain with four organisms. [1]\n(c) A disease kills most of the water fleas. Explain what happens to the number of minnows in the short term. [2]\n(d) Explain why only about 10% of energy passes to the next trophic level. [2]\n(e) Assuming 10% transfer at each level, calculate the energy reaching the minnows through water fleas. [2]",
+  "answer": "(a) Algae\n(b) Algae → water flea → minnow → heron\n(c) Minnows decrease\n(d) Heat lost; not all eaten\n(e) 200 kJ",
+  "markScheme": "(a) BP1 (1): Algae\n(b) BP1 (1): Algae → water flea → minnow → heron (accept algae → water flea → dragonfly larva → minnow)\n(c) BP1 (1): Minnows lose a main food source and decrease\nBP2 (1): dragonfly larvae, also eaten by minnows, lose their food too so fewer prey overall\n(d) BP1 (1): Energy lost as heat from respiration\nBP2 (1): some not eaten / waste / used in movement\n(e) BP1 (1): Algae → water fleas = 2000 kJ\nBP2 (1): Water fleas → minnows = 200 kJ",
+  "commandTerms": [
+   "Calculate",
+   "Explain",
+   "Identify",
+   "Write"
+  ],
+  "criterion": "A",
+  "criteria": {
+   "A": 8
+  },
+  "calculator": false,
+  "format": "A-CONTEXT",
+  "tags": [
+   "pp",
+   "A-CONTEXT"
+  ]
+ },
+ {
+  "id": "BIO-PP-031",
+  "subject": "Biology",
+  "topic": "Ecology and the environment",
+  "subtopic": "A-CONTEXT",
+  "difficulty": "HARD",
+  "qType": "STRUCTURED",
+  "maxMarks": 10,
+  "title": "Ecology and the environment: A lake lies next to farmland. After heavy rain, fertiliser runs into t",
+  "text": "A lake lies next to farmland. After heavy rain, fertiliser runs into the lake, and over summer the surface becomes covered in green algae. Students sample a weed along the shore using 20 quadrats of area 0.25 m² and count 80 plants in total. The lake area is 1200 m².\n\n(a) Describe how fertiliser run-off can lead to the death of fish in the lake. [4]\n(b) Estimate the total number of weed plants in the 1200 m² lake, assuming the sample is representative. [3]\n(c) Suggest one way to reduce fertiliser run-off. [1]\n(d) Explain why biodiversity in the lake decreases. [2]",
+  "answer": "(a) Eutrophication\n(b) 19200\n(c) Buffer strip\n(d) Oxygen-dependent species die",
+  "markScheme": "(a) BP1 (1): Extra nitrates/phosphates cause algae to grow rapidly\nBP2 (1): algae block light so plants below die\nBP3 (1): bacteria decompose dead material using up oxygen\nBP4 (1): fish suffocate\n(b) BP1 (1): Area sampled = 20 × 0.25 = 5 m²\nBP2 (1): Density = 80 ÷ 5 = 16 per m²\nBP3 (1): × 1200 = 19200\n(c) BP1 (1): Use less fertiliser / leave unfarmed strip / apply when no rain is forecast\n(d) BP1 (1): Species that need oxygen die\nBP2 (1): fewer food sources / dominance by a few species",
+  "commandTerms": [
+   "Calculate",
+   "Describe",
+   "Explain",
+   "Suggest"
+  ],
+  "criterion": "A",
+  "criteria": {
+   "A": 10
+  },
+  "calculator": false,
+  "format": "A-CONTEXT",
+  "tags": [
+   "pp",
+   "A-CONTEXT"
+  ]
+ },
+ {
+  "id": "BIO-PP-032",
+  "subject": "Biology",
+  "topic": "Health and disease",
+  "subtopic": "A-CONTEXT",
+  "difficulty": "EASY",
+  "qType": "STRUCTURED",
+  "maxMarks": 8,
+  "title": "Health and disease: Measles is a disease caused by a virus that spreads in droplets from c",
+  "text": "Measles is a disease caused by a virus that spreads in droplets from coughs. A town of 20 000 people runs a vaccination campaign. So far, 18 200 people have been vaccinated. Health officials say that 95% of the population needs to be vaccinated to protect the community.\n\n(a) Select what is in a vaccine. A  antibiotics   B  weakened or dead pathogens or their antigens   C  antibodies from another person   D  white blood cells [1]\n(b) Describe how a vaccine gives immunity. [3]\n(c) Calculate how many more people must be vaccinated to reach 95%. [2]\n(d) Explain what is meant by herd immunity. [2]",
+  "answer": "(a) B\n(b) Antibodies and memory cells\n(c) 800\n(d) Protects unvaccinated",
+  "markScheme": "(a) BP1 (1): B\n(b) BP1 (1): Antigens in the vaccine stimulate lymphocytes to make antibodies\nBP2 (1): memory cells are produced\nBP3 (1): on later infection a faster, stronger response\n(c) BP1 (1): 95% of 20 000 = 19 000\nBP2 (1): 19 000 − 18 200 = 800\n(d) BP1 (1): When enough of the population is immune\nBP2 (1): disease spreads less so non-immune people are protected",
+  "commandTerms": [
+   "Calculate",
+   "Describe",
+   "Explain",
+   "Select"
+  ],
+  "criterion": "A",
+  "criteria": {
+   "A": 8
+  },
+  "calculator": false,
+  "format": "A-CONTEXT",
+  "tags": [
+   "pp",
+   "A-CONTEXT"
+  ]
+ },
+ {
+  "id": "BIO-PP-033",
+  "subject": "Biology",
+  "topic": "Health and disease",
+  "subtopic": "A-CONTEXT",
+  "difficulty": "EASY",
+  "qType": "STRUCTURED",
+  "maxMarks": 8,
+  "title": "Health and disease: Malaria is caused by a single-celled organism, Plasmodium, that lives ",
+  "text": "Malaria is caused by a single-celled organism, Plasmodium, that lives in red blood cells. It is spread by female mosquitoes that bite people. In a village, health workers distributed insecticide-treated bed nets and drained stagnant pools. Reported malaria cases in the year before: 450; in the year after: 180.\n\n(a) Identify the vector that spreads malaria. [1]\n(b) Calculate the percentage reduction in malaria cases. [2]\n(c) Explain how bed nets reduce the spread of malaria. [2]\n(d) Suggest why draining stagnant pools helps. [2]\n(e) Explain why antibiotics are not used to treat malaria. [1]",
+  "answer": "(a) Mosquito\n(b) 60%\n(c) Prevent bites\n(d) Removes breeding sites\n(e) Not a bacterium",
+  "markScheme": "(a) BP1 (1): Anopheles mosquito (accept female mosquito)\n(b) BP1 (1): (450 − 180) ÷ 450 × 100\nBP2 (1): = 60%\n(c) BP1 (1): Mosquitoes bite at night\nBP2 (1): nets prevent contact and insecticide kills mosquitoes\n(d) BP1 (1): Mosquitoes lay eggs in still water\nBP2 (1): fewer breeding sites so fewer mosquitoes\n(e) BP1 (1): Antibiotics target bacteria; Plasmodium is a protist",
+  "commandTerms": [
+   "Calculate",
+   "Explain",
+   "Identify",
+   "Suggest"
+  ],
+  "criterion": "A",
+  "criteria": {
+   "A": 8
+  },
+  "calculator": false,
+  "format": "A-CONTEXT",
+  "tags": [
+   "pp",
+   "A-CONTEXT"
+  ]
+ },
+ {
+  "id": "BIO-PP-034",
+  "subject": "Biology",
+  "topic": "Health and disease",
+  "subtopic": "A-CONTEXT",
+  "difficulty": "HARD",
+  "qType": "STRUCTURED",
+  "maxMarks": 11,
+  "title": "Health and disease: Jonas cuts his knee in a bike accident. The wound bleeds, then a clot ",
+  "text": "Jonas cuts his knee in a bike accident. The wound bleeds, then a clot forms. Over the next week, the area becomes red and swollen as white blood cells arrive. The wound area is 8.0 cm² on day 0, 5.6 cm² on day 4 and 3.2 cm² on day 8.\n\n(a) Describe how a blood clot forms. [2]\n(b) Explain two ways the clot helps the body. [2]\n(c) Explain how phagocytes help prevent infection in the wound. [2]\n(d) Describe the role of antibodies in defending against a pathogen. [3]\n(e) Calculate the mean rate of wound healing between day 0 and day 8 in cm² per day. [2]",
+  "answer": "(a) Platelets; fibrin mesh\n(b) Stops bleeding; barrier\n(c) Engulf and digest\n(d) Specific antibodies bind pathogens\n(e) 0.6 cm²/day",
+  "markScheme": "(a) BP1 (1): Platelets release chemicals\nBP2 (1): soluble fibrinogen is converted to insoluble fibrin fibres that trap red blood cells\n(b) BP1 (1): Prevents blood loss\nBP2 (1): Forms a barrier to pathogens\n(c) BP1 (1): Phagocytes engulf pathogens\nBP2 (1): and digest them with enzymes\n(d) BP1 (1): Lymphocytes make antibodies specific to the antigen\nBP2 (1): antibodies bind to the pathogen\nBP3 (1): causing clumping / marking for destruction\n(e) BP1 (1): (8.0 − 3.2) ÷ 8\nBP2 (1): = 0.6 cm² per day",
+  "commandTerms": [
+   "Calculate",
+   "Describe",
+   "Explain"
+  ],
+  "criterion": "A",
+  "criteria": {
+   "A": 11
+  },
+  "calculator": false,
+  "format": "A-CONTEXT",
+  "tags": [
+   "pp",
+   "A-CONTEXT"
+  ]
+ },
+ {
+  "id": "BIO-PP-035",
+  "subject": "Biology",
+  "topic": "Biotechnology and applications",
+  "subtopic": "A-CONTEXT",
+  "difficulty": "MEDIUM",
+  "qType": "STRUCTURED",
+  "maxMarks": 10,
+  "title": "Biotechnology and applications: Bt maize has been genetically modified by adding a gene from a soil ba",
+  "text": "Bt maize has been genetically modified by adding a gene from a soil bacterium that produces a protein poisonous to caterpillar pests. A farmer compares yields: conventional maize 6.2 tonnes per hectare, Bt maize 7.8 tonnes per hectare. Some people are worried about the use of GM crops.\n\n(a) Define genetically modified organism. [1]\n(b) Outline the main steps in producing Bt maize. [3]\n(c) Calculate the percentage increase in yield for Bt maize. Give your answer to 1 decimal place. [2]\n(d) Suggest two concerns people may have about GM crops. [2]\n(e) Explain how growing Bt maize may reduce the use of pesticides. [2]",
+  "answer": "(a) DNA altered with a foreign gene\n(b) Cut gene, insert, grow\n(c) 25.8%\n(d) Gene spread; safety\n(e) Plants make own toxin",
+  "markScheme": "(a) BP1 (1): An organism whose DNA has been altered by inserting a gene from another organism\n(b) BP1 (1): Cut out the Bt gene using restriction enzymes\nBP2 (1): Insert it into a vector/plasmid and into maize cells\nBP3 (1): Grow the cells into whole plants\n(c) BP1 (1): (7.8 − 6.2) ÷ 6.2 × 100\nBP2 (1): = 25.8%\n(d) BP1 (1): Gene may spread to wild plants\nBP2 (1): Effects on food safety / non-target insects / cost to farmers\n(e) BP1 (1): Plants make their own toxin\nBP2 (1): so less spraying is needed",
+  "commandTerms": [
+   "Calculate",
+   "Define",
+   "Explain",
+   "Outline",
+   "Suggest"
+  ],
+  "criterion": "A",
+  "criteria": {
+   "A": 10
+  },
+  "calculator": false,
+  "format": "A-CONTEXT",
+  "tags": [
+   "pp",
+   "A-CONTEXT"
+  ]
+ },
+ {
+  "id": "BIO-PP-036",
+  "subject": "Biology",
+  "topic": "Biotechnology and applications",
+  "subtopic": "A-CONTEXT",
+  "difficulty": "HARD",
+  "qType": "STRUCTURED",
+  "maxMarks": 11,
+  "title": "Biotechnology and applications: Human insulin is made by genetically engineered E. coli bacteria grown",
+  "text": "Human insulin is made by genetically engineered E. coli bacteria grown in a large fermenter at 37 °C. The bacteria contain the human insulin gene on a plasmid. In the fermenter, the bacterial population doubles every 30 minutes. A fermenter is started with 500 bacteria.\n\n(a) State the enzyme used to cut the plasmid and the gene. [1]\n(b) State the enzyme used to join the gene into the plasmid. [1]\n(c) Explain why bacteria are suitable for making human insulin. [3]\n(d) Explain why the fermenter is kept at 37 °C and stirred with oxygen supplied. [3]\n(e) Calculate the number of bacteria after 6 hours. [2]\n(f) Suggest one advantage of bacterial insulin over insulin from pigs. [1]",
+  "answer": "(a) Restriction enzyme\n(b) Ligase\n(c) Fast reproduction; plasmids\n(d) Optimum temperature, mixing, aeration\n(e) 2,048,000\n(f) Identical to human insulin",
+  "markScheme": "(a) BP1 (1): Restriction enzyme\n(b) BP1 (1): DNA ligase\n(c) BP1 (1): They reproduce rapidly\nBP2 (1): They can take up plasmids\nBP3 (1): They make human insulin using the human gene\n(d) BP1 (1): 37 °C is the optimum temperature for the enzymes\nBP2 (1): Stirring mixes nutrients and bacteria\nBP3 (1): Oxygen allows aerobic respiration / faster growth\n(e) BP1 (1): 6 hours = 12 doublings\nBP2 (1): 500 × 2¹² = 2,048,000\n(f) BP1 (1): It is identical to human insulin / fewer allergic reactions, or unlimited supply, or ethical",
+  "commandTerms": [
+   "Calculate",
+   "Explain",
+   "State",
+   "Suggest"
+  ],
+  "criterion": "A",
+  "criteria": {
+   "A": 11
+  },
+  "calculator": false,
+  "format": "A-CONTEXT",
+  "tags": [
+   "pp",
+   "A-CONTEXT"
+  ]
+ }
+]

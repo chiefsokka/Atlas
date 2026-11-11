@@ -1,0 +1,1234 @@
+[
+ {
+  "id": "EXT-PP-001",
+  "subject": "Extended Mathematics",
+  "topic": "Geometry and trigonometry",
+  "subtopic": "A-SET",
+  "difficulty": "EASY",
+  "qType": "STRUCTURED",
+  "maxMarks": 6,
+  "title": "Geometry and trigonometry: A soap maker packs cube-shaped soaps of side 4 cm into a cuboid gift b",
+  "text": "A soap maker packs cube-shaped soaps of side 4 cm into a cuboid gift box measuring 40 cm by 32 cm by 12 cm (internal dimensions). The box is made of card.\n\n(a) Calculate the volume of the box. [2]\n(b) Select the expression for the total surface area of the box in cm².  A: 40 × 32 × 12   B: 2(40 × 32 + 32 × 12 + 40 × 12)   C: 40 × 32 + 32 × 12 + 40 × 12   D: 4(40 + 32 + 12).  Justify your choice. [2]\n(c) Work out how many soaps fill the box exactly when they are stacked without gaps. [2]",
+  "answer": "(a) 15360 cm³\n(b) B\n(c) 240",
+  "markScheme": "(a) BP1 (1): Multiplies 40 × 32 × 12\nBP2 (1): 15360 cm³\n(b) BP1 (1): Selects B\nBP2 (1): Six faces form three pairs of equal rectangles, so each product is doubled\n(c) BP1 (1): 10 × 8 × 3 or 15360 ÷ 64\nBP2 (1): 240 soaps",
+  "commandTerms": [
+   "Calculate",
+   "Select"
+  ],
+  "criterion": "A",
+  "criteria": {
+   "A": 6
+  },
+  "calculator": true,
+  "format": "A-SET",
+  "tags": [
+   "pp",
+   "A-SET"
+  ]
+ },
+ {
+  "id": "EXT-PP-002",
+  "subject": "Extended Mathematics",
+  "topic": "Geometry and trigonometry",
+  "subtopic": "A-SET",
+  "difficulty": "EASY",
+  "qType": "STRUCTURED",
+  "maxMarks": 8,
+  "title": "Geometry and trigonometry: A rotating sprinkler on a golf green waters a sector of grass. The spr",
+  "text": "A rotating sprinkler on a golf green waters a sector of grass. The sprinkler turns through 150° and the water reaches 12 m from the sprinkler.\n\n(a) Select the fraction of a full circle that is watered.  A: 150/360   B: 150/180   C: 30/360   D: 150/(2π).  Justify your choice. [2]\n(b) Calculate the length of the curved edge of the watered region. [2]\n(c) Calculate the area of grass watered. [2]\n(d) A thin hose is laid round the whole boundary of the watered region. Calculate its length. [2]",
+  "answer": "(a) A\n(b) 31.4 m\n(c) 188 m²\n(d) 55.4 m",
+  "markScheme": "(a) BP1 (1): Selects A\nBP2 (1): A full turn is 360°, so the fraction is angle ÷ 360\n(b) BP1 (1): 150/360 × 2π × 12\nBP2 (1): 31.4 m\n(c) BP1 (1): 150/360 × π × 12²\nBP2 (1): 188 m²\n(d) BP1 (1): Adds two radii 24 to the arc\nBP2 (1): 55.4 m",
+  "commandTerms": [
+   "Calculate",
+   "Select"
+  ],
+  "criterion": "A",
+  "criteria": {
+   "A": 8
+  },
+  "calculator": true,
+  "format": "A-SET",
+  "tags": [
+   "pp",
+   "A-SET"
+  ]
+ },
+ {
+  "id": "EXT-PP-003",
+  "subject": "Extended Mathematics",
+  "topic": "Geometry and trigonometry",
+  "subtopic": "A-SET",
+  "difficulty": "EASY",
+  "qType": "STRUCTURED",
+  "maxMarks": 8,
+  "title": "Geometry and trigonometry: A wheelchair ramp at a library entrance rises 0.45 m above the pavemen",
+  "text": "A wheelchair ramp at a library entrance rises 0.45 m above the pavement and makes an angle of 4.8° with the horizontal. The ramp surface is a straight slope.\n\n(a) Select the trigonometric ratio that links the ramp length L, the rise 0.45 m and the angle 4.8°.  A: cos 4.8° = 0.45/L   B: sin 4.8° = 0.45/L   C: tan 4.8° = 0.45/L   D: sin 4.8° = L/0.45.  Justify your choice. [2]\n(b) Calculate the length L of the ramp surface. [2]\n(c) Calculate the horizontal distance covered by the ramp. [2]\n(d) The ramp is redesigned with the same rise but a surface length of 4.5 m. Calculate the new angle with the horizontal. [2]",
+  "answer": "(a) B\n(b) 5.38 m\n(c) 5.36 m\n(d) 5.74°",
+  "markScheme": "(a) BP1 (1): Selects B\nBP2 (1): Rise is opposite the angle and L is the hypotenuse, so sine is used\n(b) BP1 (1): L = 0.45 ÷ sin 4.8°\nBP2 (1): 5.38 m\n(c) BP1 (1): 0.45 ÷ tan 4.8°\nBP2 (1): 5.36 m\n(d) BP1 (1): sin θ = 0.45/4.5\nBP2 (1): 5.74°",
+  "commandTerms": [
+   "Calculate",
+   "Select"
+  ],
+  "criterion": "A",
+  "criteria": {
+   "A": 8
+  },
+  "calculator": true,
+  "format": "A-SET",
+  "tags": [
+   "pp",
+   "A-SET"
+  ]
+ },
+ {
+  "id": "EXT-PP-004",
+  "subject": "Extended Mathematics",
+  "topic": "Geometry and trigonometry",
+  "subtopic": "A-SET",
+  "difficulty": "EASY",
+  "qType": "STRUCTURED",
+  "maxMarks": 7,
+  "title": "Geometry and trigonometry: A model of a lighthouse is built to a scale of 1 : 50. The model is 0.",
+  "text": "A model of a lighthouse is built to a scale of 1 : 50. The model is 0.84 m tall, its base has an area of 0.12 m² and it holds 0.015 m³ of water in its tank.\n\n(a) Calculate the height of the real lighthouse in metres. [1]\n(b) Select the scale factor for areas between the model and the real lighthouse.  A: 50   B: 100   C: 2500   D: 125 000.  Justify your choice. [2]\n(c) Calculate the area of the real base. [2]\n(d) Calculate the capacity of the real water tank. [2]",
+  "answer": "(a) 42 m\n(b) C\n(c) 300 m²\n(d) 1875 m³",
+  "markScheme": "(a) BP1 (1): 0.84 × 50 = 42 m\n(b) BP1 (1): Selects C\nBP2 (1): Area scale factor is the length scale factor squared, 50²\n(c) BP1 (1): 0.12 × 2500\nBP2 (1): 300 m²\n(d) BP1 (1): 0.015 × 50³ = 0.015 × 125 000\nBP2 (1): 1875 m³",
+  "commandTerms": [
+   "Calculate",
+   "Select"
+  ],
+  "criterion": "A",
+  "criteria": {
+   "A": 7
+  },
+  "calculator": false,
+  "format": "A-SET",
+  "tags": [
+   "pp",
+   "A-SET"
+  ]
+ },
+ {
+  "id": "EXT-PP-005",
+  "subject": "Extended Mathematics",
+  "topic": "Geometry and trigonometry",
+  "subtopic": "A-SET",
+  "difficulty": "EASY",
+  "qType": "STRUCTURED",
+  "maxMarks": 6,
+  "title": "Geometry and trigonometry: A ferry leaves port P and sails 18 km on a bearing of 065° to reach is",
+  "text": "A ferry leaves port P and sails 18 km on a bearing of 065° to reach island Q. Bearings are measured clockwise from north. The sea is calm and the path is straight.\n\n(a) Write down the bearing of P from Q. [2]\n(b) Calculate how far north of P the island Q lies. [2]\n(c) Calculate how far east of P the island Q lies. [2]",
+  "answer": "(a) 245°\n(b) 7.61 km\n(c) 16.3 km",
+  "markScheme": "(a) BP1 (1): 065° + 180°\nBP2 (1): 245°\n(b) BP1 (1): 18 × cos 65°\nBP2 (1): 7.61 km\n(c) BP1 (1): 18 × sin 65°\nBP2 (1): 16.3 km",
+  "commandTerms": [
+   "Calculate",
+   "State"
+  ],
+  "criterion": "A",
+  "criteria": {
+   "A": 6
+  },
+  "calculator": true,
+  "format": "A-SET",
+  "tags": [
+   "pp",
+   "A-SET"
+  ]
+ },
+ {
+  "id": "EXT-PP-006",
+  "subject": "Extended Mathematics",
+  "topic": "Geometry and trigonometry",
+  "subtopic": "A-SET",
+  "difficulty": "EASY",
+  "qType": "STRUCTURED",
+  "maxMarks": 7,
+  "title": "Geometry and trigonometry: On the plan of a treetop adventure park, one grid unit represents 10 m",
+  "text": "On the plan of a treetop adventure park, one grid unit represents 10 m. A zipline runs in a straight line from platform A(1, 2) to platform B(9, 8).\n\n(a) Show that the zipline is 100 m long. [2]\n(b) Find the gradient of AB. [1]\n(c) Find the coordinates of the midpoint of AB, where a rest hut is built. [2]\n(d) Find the equation of the line AB in the form y = mx + c. [2]",
+  "answer": "(a) 100 m\n(b) 3/4\n(c) (5, 5)\n(d) y = 3x/4 + 5/4",
+  "markScheme": "(a) BP1 (1): √(8² + 6²) = √100 = 10 units\nBP2 (1): 10 × 10 m = 100 m\n(b) BP1 (1): 6/8 = 3/4\n(c) BP1 (1): ((1+9)/2, (2+8)/2)\nBP2 (1): (5, 5)\n(d) BP1 (1): y = 3/4 x + c with a point substituted\nBP2 (1): y = 0.75x + 1.25",
+  "commandTerms": [
+   "Calculate",
+   "Determine",
+   "Show"
+  ],
+  "criterion": "A",
+  "criteria": {
+   "A": 7
+  },
+  "calculator": false,
+  "format": "A-SET",
+  "tags": [
+   "pp",
+   "A-SET"
+  ]
+ },
+ {
+  "id": "EXT-PP-007",
+  "subject": "Extended Mathematics",
+  "topic": "Geometry and trigonometry",
+  "subtopic": "A-SET",
+  "difficulty": "EASY",
+  "qType": "STRUCTURED",
+  "maxMarks": 6,
+  "title": "Geometry and trigonometry: A circular skylight has centre O. AB is a diameter and C is a point on",
+  "text": "A circular skylight has centre O. AB is a diameter and C is a point on the circumference, so that triangle ABC is drawn on the skylight frame. Angle CAB = 37°.\n\n(a) Find angle ACB. Give a reason. [2]\n(b) Find angle ABC. [1]\n(c) Find angle COB. [1]\n(d) Select the circle theorem used in part (c).  A: angles in the same segment are equal   B: the angle at the centre is twice the angle at the circumference   C: opposite angles of a cyclic quadrilateral add to 180°   D: the angle between tangent and radius is 90°.  Justify your choice. [2]",
+  "answer": "(a) 90°\n(b) 53°\n(c) 74°\n(d) B",
+  "markScheme": "(a) BP1 (1): 90°\nBP2 (1): Angle in a semicircle is a right angle\n(b) BP1 (1): 180 − 90 − 37 = 53°\n(c) BP1 (1): 74°\n(d) BP1 (1): Selects B\nBP2 (1): Angle COB at the centre and angle CAB at the circumference stand on the same arc CB",
+  "commandTerms": [
+   "Calculate",
+   "Select"
+  ],
+  "criterion": "A",
+  "criteria": {
+   "A": 6
+  },
+  "calculator": false,
+  "format": "A-SET",
+  "tags": [
+   "pp",
+   "A-SET"
+  ]
+ },
+ {
+  "id": "EXT-PP-008",
+  "subject": "Extended Mathematics",
+  "topic": "Geometry and trigonometry",
+  "subtopic": "A-SET",
+  "difficulty": "EASY",
+  "qType": "STRUCTURED",
+  "maxMarks": 7,
+  "title": "Geometry and trigonometry: A drone inspecting a wind farm flies from base O. It first moves with ",
+  "text": "A drone inspecting a wind farm flies from base O. It first moves with displacement p = (3, 4) km and then with displacement q = (−1, 5) km, where the first number is east and the second is north.\n\n(a) Write p + q as a column vector. [1]\n(b) Find the magnitude of p. [1]\n(c) Find the straight-line distance of the drone from O after both moves. [2]\n(d) Write down the displacement vector that returns the drone directly to O. [1]\n(e) Select the true statement about the vector 2p.  A: same direction as p, twice as long   B: opposite direction to p, twice as long   C: same direction as p, half as long   D: perpendicular to p.  Justify your choice. [2]",
+  "answer": "(a) (2, 9)\n(b) 5 km\n(c) 9.22 km\n(d) (−2, −9)\n(e) A",
+  "markScheme": "(a) BP1 (1): (2, 9)\n(b) BP1 (1): √(9 + 16) = 5 km\n(c) BP1 (1): √(2² + 9²) = √85\nBP2 (1): 9.22 km\n(d) BP1 (1): (−2, −9)\n(e) BP1 (1): Selects A\nBP2 (1): Multiplying by a positive scalar 2 keeps direction and doubles the magnitude, 2p = (6, 8)",
+  "commandTerms": [
+   "Calculate",
+   "Select",
+   "Write down"
+  ],
+  "criterion": "A",
+  "criteria": {
+   "A": 7
+  },
+  "calculator": false,
+  "format": "A-SET",
+  "tags": [
+   "pp",
+   "A-SET"
+  ]
+ },
+ {
+  "id": "EXT-PP-009",
+  "subject": "Extended Mathematics",
+  "topic": "Geometry and trigonometry",
+  "subtopic": "A-SET",
+  "difficulty": "EASY",
+  "qType": "STRUCTURED",
+  "maxMarks": 8,
+  "title": "Geometry and trigonometry: A mosaic artist plans a triangular tile pattern on a coordinate grid. ",
+  "text": "A mosaic artist plans a triangular tile pattern on a coordinate grid. The first tile, T, has vertices A(1, 1), B(4, 1) and C(4, 3).\n\n(a) Write down the coordinates of the image of T after reflection in the x-axis. [2]\n(b) Write down the coordinates of the image of T after translation by the vector (−5, 2). [2]\n(c) T is enlarged with scale factor 2 and centre the origin. Write down the new coordinates. [2]\n(d) Select how the area of the enlarged tile compares with T.  A: 2 times   B: 4 times   C: 8 times   D: the same.  Justify your choice. [2]",
+  "answer": "(a) (1,−1), (4,−1), (4,−3)\n(b) (−4,3), (−1,3), (−1,5)\n(c) (2,2), (8,2), (8,6)\n(d) B",
+  "markScheme": "(a) BP1 (1): (1, −1), (4, −1)\nBP2 (1): (4, −3)\n(b) BP1 (1): (−4, 3), (−1, 3)\nBP2 (1): (−1, 5)\n(c) BP1 (1): (2, 2), (8, 2)\nBP2 (1): (8, 6)\n(d) BP1 (1): Selects B\nBP2 (1): Area scales by the square of the scale factor: 2² = 4 (accept 12 cm² vs 3 square units)",
+  "commandTerms": [
+   "Select",
+   "Write down"
+  ],
+  "criterion": "A",
+  "criteria": {
+   "A": 8
+  },
+  "calculator": false,
+  "format": "A-SET",
+  "tags": [
+   "pp",
+   "A-SET"
+  ]
+ },
+ {
+  "id": "EXT-PP-010",
+  "subject": "Extended Mathematics",
+  "topic": "Geometry and trigonometry",
+  "subtopic": "A-SET",
+  "difficulty": "EASY",
+  "qType": "STRUCTURED",
+  "maxMarks": 8,
+  "title": "Geometry and trigonometry: A workshop oil funnel is a hollow cone. The circular opening has radiu",
+  "text": "A workshop oil funnel is a hollow cone. The circular opening has radius 6 cm and the vertical height from the opening to the tip is 8 cm. Oil flows through at 25 cm³ per second.\n\n(a) Show that the slant height of the funnel is 10 cm. [2]\n(b) Calculate the volume of the funnel. [2]\n(c) Calculate the area of sheet metal in the curved surface. [2]\n(d) Calculate the time to drain a completely full funnel. [2]",
+  "answer": "(a) 10 cm\n(b) 302 cm³\n(c) 188 cm²\n(d) 12.1 s",
+  "markScheme": "(a) BP1 (1): √(6² + 8²)\nBP2 (1): √100 = 10 cm\n(b) BP1 (1): 1/3 × π × 6² × 8\nBP2 (1): 302 cm³\n(c) BP1 (1): π × 6 × 10\nBP2 (1): 188 cm²\n(d) BP1 (1): 301.6 ÷ 25\nBP2 (1): 12.1 s",
+  "commandTerms": [
+   "Calculate",
+   "Show"
+  ],
+  "criterion": "A",
+  "criteria": {
+   "A": 8
+  },
+  "calculator": true,
+  "format": "A-SET",
+  "tags": [
+   "pp",
+   "A-SET"
+  ]
+ },
+ {
+  "id": "EXT-PP-011",
+  "subject": "Extended Mathematics",
+  "topic": "Geometry and trigonometry",
+  "subtopic": "A-SET",
+  "difficulty": "EASY",
+  "qType": "STRUCTURED",
+  "maxMarks": 7,
+  "title": "Geometry and trigonometry: A glass terrarium is shaped like a hemisphere of internal radius 9 cm,",
+  "text": "A glass terrarium is shaped like a hemisphere of internal radius 9 cm, placed with its flat circular rim facing up and open to the air.\n\n(a) Select the formula for the volume of a hemisphere of radius r.  A: 4/3 πr³   B: 2/3 πr³   C: 2πr²   D: 1/3 πr³.  Justify your choice. [2]\n(b) Calculate the volume of the terrarium. [2]\n(c) Give the capacity in litres. (1 litre = 1000 cm³) [1]\n(d) The curved glass surface is polished. Calculate its area. [2]",
+  "answer": "(a) B\n(b) 1530 cm³\n(c) 1.53 L\n(d) 509 cm²",
+  "markScheme": "(a) BP1 (1): Selects B\nBP2 (1): A hemisphere is half of a sphere, so half of 4/3 πr³\n(b) BP1 (1): 2/3 × π × 9³\nBP2 (1): 1530 cm³\n(c) BP1 (1): 1.53 litres\n(d) BP1 (1): 2π × 9²\nBP2 (1): 509 cm²",
+  "commandTerms": [
+   "Calculate",
+   "Select"
+  ],
+  "criterion": "A",
+  "criteria": {
+   "A": 7
+  },
+  "calculator": true,
+  "format": "A-SET",
+  "tags": [
+   "pp",
+   "A-SET"
+  ]
+ },
+ {
+  "id": "EXT-PP-012",
+  "subject": "Extended Mathematics",
+  "topic": "Geometry and trigonometry",
+  "subtopic": "A-SET",
+  "difficulty": "EASY",
+  "qType": "STRUCTURED",
+  "maxMarks": 8,
+  "title": "Geometry and trigonometry: Two triangular roof braces, PQR and STU, are cut for a timber barn. PQ",
+  "text": "Two triangular roof braces, PQR and STU, are cut for a timber barn. PQ = ST = 5.2 m, PR = SU = 6.1 m and angle QPR = angle TSU = 48°.\n\n(a) Select the condition that proves the braces are congruent.  A: SSS   B: SAS   C: ASA   D: RHS.  Justify your choice. [2]\n(b) State the side of triangle STU that equals QR. [1]\n(c) A carpenter says that two equal sides and any equal angle always prove congruence. Explain why this is incorrect. [2]\n(d) Calculate the length QR. [3]",
+  "answer": "(a) B\n(b) TU\n(c) Angle must be included\n(d) 4.67 m",
+  "markScheme": "(a) BP1 (1): Selects B\nBP2 (1): Two sides and the included angle are equal\n(b) BP1 (1): TU\n(c) BP1 (1): The angle must be between the two sides (included)\nBP2 (1): Otherwise two different triangles can be drawn (ambiguous case, SSA)\n(d) BP1 (1): QR² = 5.2² + 6.1² − 2 × 5.2 × 6.1 × cos 48°\nBP2 (1): QR² = 21.80\nBP3 (1): QR = 4.67 m",
+  "commandTerms": [
+   "Calculate",
+   "Explain",
+   "Select",
+   "State"
+  ],
+  "criterion": "A",
+  "criteria": {
+   "A": 6,
+   "C": 2
+  },
+  "calculator": true,
+  "format": "A-SET",
+  "tags": [
+   "pp",
+   "A-SET"
+  ]
+ },
+ {
+  "id": "EXT-PP-013",
+  "subject": "Extended Mathematics",
+  "topic": "Geometry and trigonometry",
+  "subtopic": "A-SET",
+  "difficulty": "EASY",
+  "qType": "STRUCTURED",
+  "maxMarks": 7,
+  "title": "Geometry and trigonometry: From a kayak on the sea, a climber sees the top of a vertical sea clif",
+  "text": "From a kayak on the sea, a climber sees the top of a vertical sea cliff at an angle of elevation of 38°. The kayak is 120 m horizontally from the foot of the cliff.\n\n(a) Calculate the height of the cliff. [2]\n(b) State the angle of depression of the kayak from the top of the cliff. Give a reason. [2]\n(c) The kayak paddles 50 m towards the cliff. Calculate the new angle of elevation of the top. [3]",
+  "answer": "(a) 93.8 m\n(b) 38°\n(c) 53.3°",
+  "markScheme": "(a) BP1 (1): 120 × tan 38°\nBP2 (1): 93.8 m\n(b) BP1 (1): 38°\nBP2 (1): Alternate angles between parallel lines (horizontal and sea level)\n(c) BP1 (1): Horizontal distance 70 m\nBP2 (1): tan θ = 93.75/70\nBP3 (1): 53.3°",
+  "commandTerms": [
+   "Calculate",
+   "State"
+  ],
+  "criterion": "A",
+  "criteria": {
+   "A": 7
+  },
+  "calculator": true,
+  "format": "A-SET",
+  "tags": [
+   "pp",
+   "A-SET"
+  ]
+ },
+ {
+  "id": "EXT-PP-014",
+  "subject": "Extended Mathematics",
+  "topic": "Geometry and trigonometry",
+  "subtopic": "A-SET",
+  "difficulty": "EASY",
+  "qType": "STRUCTURED",
+  "maxMarks": 6,
+  "title": "Geometry and trigonometry: The front of a barn roof is an isosceles triangle. The base is 9.6 m w",
+  "text": "The front of a barn roof is an isosceles triangle. The base is 9.6 m wide and each sloping side is 7.5 m long. A vertical post is fitted from the apex to the midpoint of the base.\n\n(a) Calculate the height of the post. [2]\n(b) Calculate the angle between a sloping side and the base. [2]\n(c) Calculate the angle at the apex of the roof. [2]",
+  "answer": "(a) 5.76 m\n(b) 50.2°\n(c) 79.6°",
+  "markScheme": "(a) BP1 (1): √(7.5² − 4.8²)\nBP2 (1): 5.76 m\n(b) BP1 (1): cos θ = 4.8/7.5\nBP2 (1): 50.2°\n(c) BP1 (1): 180° − 2 × 50.2°\nBP2 (1): 79.6°",
+  "commandTerms": [
+   "Calculate"
+  ],
+  "criterion": "A",
+  "criteria": {
+   "A": 6
+  },
+  "calculator": true,
+  "format": "A-SET",
+  "tags": [
+   "pp",
+   "A-SET"
+  ]
+ },
+ {
+  "id": "EXT-PP-015",
+  "subject": "Extended Mathematics",
+  "topic": "Geometry and trigonometry",
+  "subtopic": "A-SET",
+  "difficulty": "EASY",
+  "qType": "STRUCTURED",
+  "maxMarks": 7,
+  "title": "Geometry and trigonometry: A triangular vegetable plot has two straight edges of 48 m and 65 m th",
+  "text": "A triangular vegetable plot has two straight edges of 48 m and 65 m that meet at an angle of 72°. The third edge is to be fenced.\n\n(a) Select the formula that gives the area of the plot.  A: ½ × 48 × 65   B: ½ × 48 × 65 × sin 72°   C: 48 × 65 × cos 72°   D: ½ × 48 × 65 × tan 72°.  Justify your choice. [2]\n(b) Calculate the area of the plot. [2]\n(c) Calculate the length of the third edge to be fenced. [3]",
+  "answer": "(a) B\n(b) 1480 m²\n(c) 67.8 m",
+  "markScheme": "(a) BP1 (1): Selects B\nBP2 (1): Area = ½ab sin C uses two sides and the included angle\n(b) BP1 (1): ½ × 48 × 65 × sin 72°\nBP2 (1): 1480 m²\n(c) BP1 (1): x² = 48² + 65² − 2 × 48 × 65 × cos 72°\nBP2 (1): x² = 4601\nBP3 (1): 67.8 m",
+  "commandTerms": [
+   "Calculate",
+   "Select"
+  ],
+  "criterion": "A",
+  "criteria": {
+   "A": 7
+  },
+  "calculator": true,
+  "format": "A-SET",
+  "tags": [
+   "pp",
+   "A-SET"
+  ]
+ },
+ {
+  "id": "EXT-PP-016",
+  "subject": "Extended Mathematics",
+  "topic": "Geometry and trigonometry",
+  "subtopic": "A-SET",
+  "difficulty": "MEDIUM",
+  "qType": "STRUCTURED",
+  "maxMarks": 7,
+  "title": "Geometry and trigonometry: A rectangular tool shed measures 5 m by 4 m on level ground. A goat is",
+  "text": "A rectangular tool shed measures 5 m by 4 m on level ground. A goat is tied by a 6 m rope to one corner A of the shed, on the outside. The rope cannot pass through the shed. The goat can graze everywhere the rope reaches.\n\n(a) State the fraction of a full circle that the goat reaches when the rope is fully stretched around corner A. [1]\n(b) Calculate the area of this part of the grazing region. [2]\n(c) The rope can also swing round the two neighbouring corners of the shed. Calculate the total area of the two extra quarter-circles that the goat can reach. [3]\n(d) Write down the total grazing area. [1]",
+  "answer": "(a) 3/4\n(b) 84.8 m²\n(c) 3.93 m²\n(d) 88.7 m²",
+  "markScheme": "(a) BP1 (1): 3/4 (accept 270°)\n(b) BP1 (1): 3/4 × π × 6²\nBP2 (1): 84.8 m²\n(c) BP1 (1): Rope left is 6 − 5 = 1 m and 6 − 4 = 2 m\nBP2 (1): 1/4 × π × 1² + 1/4 × π × 2²\nBP3 (1): 3.93 m²\n(d) BP1 (1): 88.7 m² (accept 88.8; ECF)",
+  "commandTerms": [
+   "Calculate",
+   "State"
+  ],
+  "criterion": "A",
+  "criteria": {
+   "A": 7
+  },
+  "calculator": true,
+  "format": "A-SET",
+  "tags": [
+   "pp",
+   "A-SET"
+  ]
+ },
+ {
+  "id": "EXT-PP-017",
+  "subject": "Extended Mathematics",
+  "topic": "Geometry and trigonometry",
+  "subtopic": "A-SET",
+  "difficulty": "MEDIUM",
+  "qType": "STRUCTURED",
+  "maxMarks": 7,
+  "title": "Geometry and trigonometry: Three rescue beacons A, B and C stand on a coastline forming triangle ",
+  "text": "Three rescue beacons A, B and C stand on a coastline forming triangle ABC. BC = 85 m, angle BAC = 52° and angle ABC = 68°. A cable is to be laid between each pair of beacons.\n\n(a) Find angle ACB. [1]\n(b) Select the rule needed to find AC.  A: Pythagoras' theorem   B: the sine rule   C: the cosine rule   D: area = ½ab sin C.  Justify your choice. [2]\n(c) Calculate AC. [2]\n(d) Calculate AB. [2]",
+  "answer": "(a) 60°\n(b) B\n(c) 100 m\n(d) 93.4 m",
+  "markScheme": "(a) BP1 (1): 180 − 52 − 68 = 60°\n(b) BP1 (1): Selects B\nBP2 (1): A side and its opposite angle (BC, 52°) are known, with the angle opposite AC (68°)\n(c) BP1 (1): AC/sin 68° = 85/sin 52°\nBP2 (1): 100 m\n(d) BP1 (1): AB/sin 60° = 85/sin 52°\nBP2 (1): 93.4 m",
+  "commandTerms": [
+   "Calculate",
+   "Select"
+  ],
+  "criterion": "A",
+  "criteria": {
+   "A": 7
+  },
+  "calculator": true,
+  "format": "A-SET",
+  "tags": [
+   "pp",
+   "A-SET"
+  ]
+ },
+ {
+  "id": "EXT-PP-018",
+  "subject": "Extended Mathematics",
+  "topic": "Geometry and trigonometry",
+  "subtopic": "A-SET",
+  "difficulty": "MEDIUM",
+  "qType": "STRUCTURED",
+  "maxMarks": 7,
+  "title": "Geometry and trigonometry: A triangular shade sail for a market stall has edges of length 7.4 m, ",
+  "text": "A triangular shade sail for a market stall has edges of length 7.4 m, 9.1 m and 12.3 m. The designer needs to know its corner angles so that the fixing brackets can be bent correctly.\n\n(a) State which angle is the largest and give a reason. [1]\n(b) Calculate the largest angle. [3]\n(c) Calculate the smallest angle. [2]\n(d) A bracket is made for a 90° corner. Comment on whether it fits any corner of this sail. [1]",
+  "answer": "(a) Angle opposite 12.3 m\n(b) 95.8°\n(c) 36.8°\n(d) No",
+  "markScheme": "(a) BP1 (1): The angle opposite the 12.3 m edge, as it is the longest side\n(b) BP1 (1): cos C = (7.4² + 9.1² − 12.3²)/(2 × 7.4 × 9.1)\nBP2 (1): cos C = −0.1019\nBP3 (1): 95.8°\n(c) BP1 (1): sin A / 7.4 = sin C / 12.3\nBP2 (1): 36.8°\n(d) BP1 (1): No: the angles are about 95.8°, 36.8° and 47.4°; none is 90°",
+  "commandTerms": [
+   "Calculate",
+   "Comment",
+   "State"
+  ],
+  "criterion": "A",
+  "criteria": {
+   "A": 6,
+   "C": 1
+  },
+  "calculator": true,
+  "format": "A-SET",
+  "tags": [
+   "pp",
+   "A-SET"
+  ]
+ },
+ {
+  "id": "EXT-PP-019",
+  "subject": "Extended Mathematics",
+  "topic": "Geometry and trigonometry",
+  "subtopic": "A-SET",
+  "difficulty": "MEDIUM",
+  "qType": "STRUCTURED",
+  "maxMarks": 8,
+  "title": "Geometry and trigonometry: A research ship leaves port A and sails 40 km on a bearing of 070° to ",
+  "text": "A research ship leaves port A and sails 40 km on a bearing of 070° to a buoy B. It then sails 55 km on a bearing of 150° to a second buoy C. Bearings are measured clockwise from north.\n\n(a) Show that angle ABC is 100°. [2]\n(b) Calculate the direct distance AC. [3]\n(c) Calculate the bearing of C from A. [3]",
+  "answer": "(a) 100°\n(b) 73.4 km\n(c) 118°",
+  "markScheme": "(a) BP1 (1): Bearing of A from B = 250°\nBP2 (1): 250° − 150° = 100°\n(b) BP1 (1): AC² = 40² + 55² − 2 × 40 × 55 × cos 100°\nBP2 (1): AC² = 5389.1\nBP3 (1): AC = 73.4 km\n(c) BP1 (1): sin BAC = 55 × sin 100° ÷ 73.41\nBP2 (1): Angle BAC = 47.5°\nBP3 (1): Bearing = 070° + 47.5° = 118° (accept 117.5° to 118°)",
+  "commandTerms": [
+   "Calculate",
+   "Show"
+  ],
+  "criterion": "A",
+  "criteria": {
+   "A": 8
+  },
+  "calculator": true,
+  "format": "A-SET",
+  "tags": [
+   "pp",
+   "A-SET"
+  ]
+ },
+ {
+  "id": "EXT-PP-020",
+  "subject": "Extended Mathematics",
+  "topic": "Geometry and trigonometry",
+  "subtopic": "A-SET",
+  "difficulty": "MEDIUM",
+  "qType": "STRUCTURED",
+  "maxMarks": 8,
+  "title": "Geometry and trigonometry: A stained-glass panel is made from a circle with four points A, B, C a",
+  "text": "A stained-glass panel is made from a circle with four points A, B, C and D on its circumference, in that order, so that ABCD is a cyclic quadrilateral. Angle ABC = 104°, angle BAD = 88° and angle DBC = 31°.\n\n(a) Find angle ADC. Give a reason. [2]\n(b) Find angle BCD. [2]\n(c) Find angle DAC. Give a reason. [2]\n(d) Select the reason used in part (b).  A: angle at the centre is twice the angle at the circumference   B: opposite angles of a cyclic quadrilateral are supplementary   C: tangent is perpendicular to the radius   D: alternate segment theorem.  Justify your choice. [2]",
+  "answer": "(a) 76°\n(b) 92°\n(c) 31°\n(d) B",
+  "markScheme": "(a) BP1 (1): 76°\nBP2 (1): Opposite angles of a cyclic quadrilateral add to 180°\n(b) BP1 (1): 180° − 88°\nBP2 (1): 92°\n(c) BP1 (1): 31°\nBP2 (1): Angles in the same segment on chord DC are equal (angle DBC)\n(d) BP1 (1): Selects B\nBP2 (1): A and C are opposite corners of the cyclic quadrilateral, 88° + 92° = 180°",
+  "commandTerms": [
+   "Calculate",
+   "Select"
+  ],
+  "criterion": "A",
+  "criteria": {
+   "A": 8
+  },
+  "calculator": false,
+  "format": "A-SET",
+  "tags": [
+   "pp",
+   "A-SET"
+  ]
+ },
+ {
+  "id": "EXT-PP-021",
+  "subject": "Extended Mathematics",
+  "topic": "Geometry and trigonometry",
+  "subtopic": "A-SET",
+  "difficulty": "MEDIUM",
+  "qType": "STRUCTURED",
+  "maxMarks": 8,
+  "title": "Geometry and trigonometry: A circular fountain has centre O and radius 7.5 m. A straight path tou",
+  "text": "A circular fountain has centre O and radius 7.5 m. A straight path touches the fountain at T. A bench is placed at P on the path, 10 m from T. A second straight path from P touches the fountain at S.\n\n(a) State the size of angle OTP and give a reason. [1]\n(b) Calculate the distance OP. [2]\n(c) Calculate angle TPO. [2]\n(d) State the length PS and give a reason. [1]\n(e) Calculate the area of quadrilateral OTPS. [2]",
+  "answer": "(a) 90°\n(b) 12.5 m\n(c) 36.9°\n(d) 10 m\n(e) 75 m²",
+  "markScheme": "(a) BP1 (1): 90°, a tangent is perpendicular to the radius at the point of contact\n(b) BP1 (1): √(7.5² + 10²)\nBP2 (1): 12.5 m\n(c) BP1 (1): tan(TPO) = 7.5/10\nBP2 (1): 36.9°\n(d) BP1 (1): 10 m, tangents from an external point are equal in length\n(e) BP1 (1): 2 × ½ × 7.5 × 10\nBP2 (1): 75 m²",
+  "commandTerms": [
+   "Calculate",
+   "State"
+  ],
+  "criterion": "A",
+  "criteria": {
+   "A": 8
+  },
+  "calculator": false,
+  "format": "A-SET",
+  "tags": [
+   "pp",
+   "A-SET"
+  ]
+ },
+ {
+  "id": "EXT-PP-022",
+  "subject": "Extended Mathematics",
+  "topic": "Geometry and trigonometry",
+  "subtopic": "A-SET",
+  "difficulty": "MEDIUM",
+  "qType": "STRUCTURED",
+  "maxMarks": 7,
+  "title": "Geometry and trigonometry: A museum owns two geometrically similar bronze statues. The small stat",
+  "text": "A museum owns two geometrically similar bronze statues. The small statue is 1.2 m tall, has a surface area of 2.4 m² to be re-gilded and a mass of 90 kg. The large statue is 1.8 m tall.\n\n(a) Write down the length scale factor from the small to the large statue. [1]\n(b) Calculate the surface area of the large statue to be gilded. [2]\n(c) Calculate the mass of the large statue. [2]\n(d) A third similar statue has mass 40 kg. Calculate its height. [2]",
+  "answer": "(a) 1.5\n(b) 5.4 m²\n(c) 304 kg\n(d) 0.916 m",
+  "markScheme": "(a) BP1 (1): 1.8 ÷ 1.2 = 1.5\n(b) BP1 (1): 2.4 × 1.5²\nBP2 (1): 5.4 m²\n(c) BP1 (1): 90 × 1.5³\nBP2 (1): 304 kg (accept 303.75)\n(d) BP1 (1): 1.2 × ∛(40/90)\nBP2 (1): 0.916 m",
+  "commandTerms": [
+   "Calculate"
+  ],
+  "criterion": "A",
+  "criteria": {
+   "A": 7
+  },
+  "calculator": true,
+  "format": "A-SET",
+  "tags": [
+   "pp",
+   "A-SET"
+  ]
+ },
+ {
+  "id": "EXT-PP-023",
+  "subject": "Extended Mathematics",
+  "topic": "Geometry and trigonometry",
+  "subtopic": "A-SET",
+  "difficulty": "MEDIUM",
+  "qType": "STRUCTURED",
+  "maxMarks": 8,
+  "title": "Geometry and trigonometry: A ceramic lamp base is a frustum: a cone of base radius 8 cm and heigh",
+  "text": "A ceramic lamp base is a frustum: a cone of base radius 8 cm and height 12 cm with a small cone of height 6 cm removed from the top. The small cone is similar to the large cone. The ceramic has density 2.4 g/cm³ and the frustum is solid.\n\n(a) Find the radius of the top face of the frustum. Justify your answer. [2]\n(b) Calculate the volume of the large cone. [2]\n(c) Calculate the volume of the frustum. [2]\n(d) Calculate the mass of the lamp base in kilograms. [2]",
+  "answer": "(a) 4 cm\n(b) 804 cm³\n(c) 704 cm³\n(d) 1.69 kg",
+  "markScheme": "(a) BP1 (1): Radius = 8 × 6/12 = 4 cm\nBP2 (1): The cones are similar, so lengths are in the same ratio 6 : 12\n(b) BP1 (1): 1/3 × π × 8² × 12\nBP2 (1): 804 cm³\n(c) BP1 (1): Small cone = 1/3 × π × 4² × 6 = 101\nBP2 (1): 704 cm³\n(d) BP1 (1): 703.7 × 2.4 = 1689 g\nBP2 (1): 1.69 kg",
+  "commandTerms": [
+   "Calculate"
+  ],
+  "criterion": "A",
+  "criteria": {
+   "A": 8
+  },
+  "calculator": true,
+  "format": "A-SET",
+  "tags": [
+   "pp",
+   "A-SET"
+  ]
+ },
+ {
+  "id": "EXT-PP-024",
+  "subject": "Extended Mathematics",
+  "topic": "Geometry and trigonometry",
+  "subtopic": "A-SET",
+  "difficulty": "MEDIUM",
+  "qType": "STRUCTURED",
+  "maxMarks": 6,
+  "title": "Geometry and trigonometry: Diagram: a triangular solar panel has corners P, Q and R. The vector P",
+  "text": "Diagram: a triangular solar panel has corners P, Q and R. The vector PQ = q and the vector PR = r. M is the midpoint of QR and N is the midpoint of PQ.\n\n(a) Write down QR in terms of q and r. [1]\n(b) Find PM in terms of q and r. [2]\n(c) Show that NM is parallel to PR and state the ratio of their lengths. [3]",
+  "answer": "(a) r − q\n(b) ½(q + r)\n(c) NM = ½r, ratio 1:2",
+  "markScheme": "(a) BP1 (1): r − q\n(b) BP1 (1): PM = q + ½(r − q)\nBP2 (1): ½(q + r)\n(c) BP1 (1): NM = PM − PN = ½(q + r) − ½q\nBP2 (1): NM = ½r, a scalar multiple of r so parallel\nBP3 (1): NM : PR = 1 : 2",
+  "commandTerms": [
+   "Find",
+   "Show",
+   "Write down"
+  ],
+  "criterion": "A",
+  "criteria": {
+   "A": 3,
+   "C": 3
+  },
+  "calculator": false,
+  "format": "A-SET",
+  "tags": [
+   "pp",
+   "A-SET"
+  ]
+ },
+ {
+  "id": "EXT-PP-025",
+  "subject": "Extended Mathematics",
+  "topic": "Geometry and trigonometry",
+  "subtopic": "A-SET",
+  "difficulty": "MEDIUM",
+  "qType": "STRUCTURED",
+  "maxMarks": 7,
+  "title": "Geometry and trigonometry: On a map where each unit is 1 km, mobile phone towers stand at A(−2, 3",
+  "text": "On a map where each unit is 1 km, mobile phone towers stand at A(−2, 3) and B(6, 7). A third tower is to be built on the x-axis at a point X that is the same distance from A and B.\n\n(a) Find the midpoint of AB. [1]\n(b) Find the gradient of AB. [1]\n(c) Find the equation of the perpendicular bisector of AB. [3]\n(d) Show that X is at (4.5, 0) by using the perpendicular bisector, then verify that X is equally far from A and B. [2]",
+  "answer": "(a) (2, 5)\n(b) 1/2\n(c) y = −2x + 9\n(d) (4.5, 0)",
+  "markScheme": "(a) BP1 (1): (2, 5)\n(b) BP1 (1): 4/8 = 1/2\n(c) BP1 (1): Perpendicular gradient −2\nBP2 (1): y − 5 = −2(x − 2)\nBP3 (1): y = −2x + 9\n(d) BP1 (1): y = 0 gives x = 4.5\nBP2 (1): XA² = 6.5² + 3² = 51.25 = XB² = 1.5² + 7²",
+  "commandTerms": [
+   "Find",
+   "Show"
+  ],
+  "criterion": "A",
+  "criteria": {
+   "A": 5,
+   "C": 2
+  },
+  "calculator": false,
+  "format": "A-SET",
+  "tags": [
+   "pp",
+   "A-SET"
+  ]
+ },
+ {
+  "id": "EXT-PP-026",
+  "subject": "Extended Mathematics",
+  "topic": "Geometry and trigonometry",
+  "subtopic": "A-SET",
+  "difficulty": "MEDIUM",
+  "qType": "STRUCTURED",
+  "maxMarks": 8,
+  "title": "Geometry and trigonometry: A street-food seller makes paper cones for chips by cutting a sector o",
+  "text": "A street-food seller makes paper cones for chips by cutting a sector of radius 15 cm and angle 192° from a flat sheet and joining the two straight edges. The curved edge of the sector becomes the circular rim of the cone.\n\n(a) Calculate the length of the curved edge of the sector in terms of π. [2]\n(b) Show that the radius of the rim of the cone is 8 cm. [2]\n(c) Calculate the vertical height of the cone. [2]\n(d) Calculate the volume of the cone. [2]",
+  "answer": "(a) 16π cm\n(b) 8 cm\n(c) 12.7 cm\n(d) 850 cm³",
+  "markScheme": "(a) BP1 (1): 192/360 × 2π × 15\nBP2 (1): 16π cm\n(b) BP1 (1): 2πr = 16π\nBP2 (1): r = 8 cm\n(c) BP1 (1): √(15² − 8²)\nBP2 (1): 12.7 cm\n(d) BP1 (1): 1/3 × π × 8² × h\nBP2 (1): 850 cm³",
+  "commandTerms": [
+   "Calculate",
+   "Show"
+  ],
+  "criterion": "A",
+  "criteria": {
+   "A": 8
+  },
+  "calculator": true,
+  "format": "A-SET",
+  "tags": [
+   "pp",
+   "A-SET"
+  ]
+ },
+ {
+  "id": "EXT-PP-027",
+  "subject": "Extended Mathematics",
+  "topic": "Geometry and trigonometry",
+  "subtopic": "A-SET",
+  "difficulty": "MEDIUM",
+  "qType": "STRUCTURED",
+  "maxMarks": 7,
+  "title": "Geometry and trigonometry: A crate for transporting a glass sculpture is a cuboid of internal len",
+  "text": "A crate for transporting a glass sculpture is a cuboid of internal length 1.2 m, width 0.9 m and height 0.8 m. A straight steel rod is to be placed inside the crate.\n\n(a) Calculate the length of the diagonal of the base. [2]\n(b) Calculate the length of the longest rod that fits inside the crate. [2]\n(c) Calculate the angle between this longest rod and the base. [2]\n(d) A rod of length 1.75 m is delivered. Justify whether it fits in the crate. [1]",
+  "answer": "(a) 1.5 m\n(b) 1.7 m\n(c) 28.1°\n(d) No",
+  "markScheme": "(a) BP1 (1): √(1.2² + 0.9²)\nBP2 (1): 1.5 m\n(b) BP1 (1): √(1.5² + 0.8²)\nBP2 (1): 1.7 m\n(c) BP1 (1): tan θ = 0.8/1.5\nBP2 (1): 28.1°\n(d) BP1 (1): No, 1.75 > 1.7 m",
+  "commandTerms": [
+   "Calculate",
+   "Justify"
+  ],
+  "criterion": "A",
+  "criteria": {
+   "A": 6,
+   "C": 1
+  },
+  "calculator": true,
+  "format": "A-SET",
+  "tags": [
+   "pp",
+   "A-SET"
+  ]
+ },
+ {
+  "id": "EXT-PP-028",
+  "subject": "Extended Mathematics",
+  "topic": "Geometry and trigonometry",
+  "subtopic": "A-SET",
+  "difficulty": "MEDIUM",
+  "qType": "STRUCTURED",
+  "maxMarks": 7,
+  "title": "Geometry and trigonometry: A pixel-art designer draws a triangular sprite PQR on a coordinate gri",
+  "text": "A pixel-art designer draws a triangular sprite PQR on a coordinate grid, with P(2, 1), Q(5, 1) and R(5, 3). The sprite is enlarged with scale factor −2 and centre the origin to make P'Q'R'.\n\n(a) Write down the coordinates of P', Q' and R'. [3]\n(b) Describe fully the single transformation that maps P'Q'R' back onto PQR. [2]\n(c) The sprite PQR has area 3 square units. Write down the area of P'Q'R' and the ratio of the perimeters of P'Q'R' to PQR. [2]",
+  "answer": "(a) P'(−4,−2), Q'(−10,−2), R'(−10,−6)\n(b) Enlargement, SF −1/2, centre O\n(c) 12; 2:1",
+  "markScheme": "(a) BP1 (1): P' (−4, −2)\nBP2 (1): Q' (−10, −2)\nBP3 (1): R' (−10, −6)\n(b) BP1 (1): Enlargement\nBP2 (1): scale factor −1/2, centre (0, 0)\n(c) BP1 (1): Area = 12 square units\nBP2 (1): Perimeter ratio 2 : 1",
+  "commandTerms": [
+   "Calculate",
+   "Describe",
+   "Write down"
+  ],
+  "criterion": "A",
+  "criteria": {
+   "A": 7
+  },
+  "calculator": false,
+  "format": "A-SET",
+  "tags": [
+   "pp",
+   "A-SET"
+  ]
+ },
+ {
+  "id": "EXT-PP-029",
+  "subject": "Extended Mathematics",
+  "topic": "Geometry and trigonometry",
+  "subtopic": "A-SET",
+  "difficulty": "MEDIUM",
+  "qType": "STRUCTURED",
+  "maxMarks": 8,
+  "title": "Geometry and trigonometry: A circular garden bed has centre O and radius 7 m. A straight path AB,",
+  "text": "A circular garden bed has centre O and radius 7 m. A straight path AB, 10 m long, is laid across the bed as a chord. The smaller segment cut off by the path is planted with lavender.\n\n(a) Calculate angle AOB. [3]\n(b) Calculate the area of sector OAB. [2]\n(c) Calculate the area of triangle OAB. [2]\n(d) Calculate the area of the lavender segment. [1]",
+  "answer": "(a) 91.2°\n(b) 39.0 m²\n(c) 24.5 m²\n(d) 14.5 m²",
+  "markScheme": "(a) BP1 (1): Half-chord 5 m, sin(½θ) = 5/7\nBP2 (1): ½θ = 45.58°\nBP3 (1): 91.2°\n(b) BP1 (1): 91.17/360 × π × 7²\nBP2 (1): 39.0 m²\n(c) BP1 (1): ½ × 7 × 7 × sin 91.17°\nBP2 (1): 24.5 m²\n(d) BP1 (1): 14.5 m²",
+  "commandTerms": [
+   "Calculate"
+  ],
+  "criterion": "A",
+  "criteria": {
+   "A": 8
+  },
+  "calculator": true,
+  "format": "A-SET",
+  "tags": [
+   "pp",
+   "A-SET"
+  ]
+ },
+ {
+  "id": "EXT-PP-030",
+  "subject": "Extended Mathematics",
+  "topic": "Geometry and trigonometry",
+  "subtopic": "A-SET",
+  "difficulty": "MEDIUM",
+  "qType": "STRUCTURED",
+  "maxMarks": 7,
+  "title": "Geometry and trigonometry: On a town plan, Ash Street is a straight road through (1, 5) with grad",
+  "text": "On a town plan, Ash Street is a straight road through (1, 5) with gradient 2/3. Birch Lane is built perpendicular to Ash Street and crosses it at (1, 5).\n\n(a) Write down the gradient of Birch Lane. [1]\n(b) Find the equation of Birch Lane. [2]\n(c) Find the x-coordinate of the point where Birch Lane meets the x-axis. [2]\n(d) Select the point that lies on Birch Lane.  A: (3, 2)   B: (5, −1)   C: (2, 4)   D: (−1, 4).  Justify your choice. [2]",
+  "answer": "(a) −3/2\n(b) y = −3x/2 + 13/2\n(c) 13/3\n(d) A",
+  "markScheme": "(a) BP1 (1): −3/2\n(b) BP1 (1): y − 5 = −3/2(x − 1)\nBP2 (1): y = −1.5x + 6.5\n(c) BP1 (1): 0 = −1.5x + 6.5\nBP2 (1): x = 13/3 = 4.33\n(d) BP1 (1): Selects A\nBP2 (1): −1.5 × 3 + 6.5 = 2, so the coordinates satisfy the equation",
+  "commandTerms": [
+   "Find",
+   "Select",
+   "Write down"
+  ],
+  "criterion": "A",
+  "criteria": {
+   "A": 5,
+   "C": 2
+  },
+  "calculator": false,
+  "format": "A-SET",
+  "tags": [
+   "pp",
+   "A-SET"
+  ]
+ },
+ {
+  "id": "EXT-PP-031",
+  "subject": "Extended Mathematics",
+  "topic": "Geometry and trigonometry",
+  "subtopic": "A-SET",
+  "difficulty": "HARD",
+  "qType": "STRUCTURED",
+  "maxMarks": 7,
+  "title": "Geometry and trigonometry: Diagram: a quadrilateral plot of land has corners A, B, C and D with p",
+  "text": "Diagram: a quadrilateral plot of land has corners A, B, C and D with position vectors a, b, c and d from a fixed origin O. A drone flies along straight paths joining the midpoints P, Q, R and S of the sides AB, BC, CD and DA in that order.\n\n(a) Write down the position vector of P in terms of a and b. [1]\n(b) Find the vector PQ in terms of a and c. [2]\n(c) Find the vector SR in terms of a and c. [2]\n(d) Hence justify that PQRS is a parallelogram whatever the shape of ABCD. [2]",
+  "answer": "(a) ½(a + b)\n(b) ½(c − a)\n(c) ½(c − a)\n(d) PQ = SR so parallelogram",
+  "markScheme": "(a) BP1 (1): ½(a + b)\n(b) BP1 (1): OQ = ½(b + c)\nBP2 (1): PQ = ½(b + c) − ½(a + b) = ½(c − a)\n(c) BP1 (1): OS = ½(d + a), OR = ½(c + d)\nBP2 (1): SR = ½(c + d) − ½(d + a) = ½(c − a)\n(d) BP1 (1): PQ = SR (equal and parallel vectors)\nBP2 (1): One pair of opposite sides equal and parallel, so a parallelogram",
+  "commandTerms": [
+   "Find",
+   "Justify",
+   "Write down"
+  ],
+  "criterion": "A",
+  "criteria": {
+   "A": 5,
+   "C": 2
+  },
+  "calculator": false,
+  "format": "A-SET",
+  "tags": [
+   "pp",
+   "A-SET"
+  ]
+ },
+ {
+  "id": "EXT-PP-032",
+  "subject": "Extended Mathematics",
+  "topic": "Geometry and trigonometry",
+  "subtopic": "A-SET",
+  "difficulty": "HARD",
+  "qType": "STRUCTURED",
+  "maxMarks": 9,
+  "title": "Geometry and trigonometry: A coastguard tower T watches two vessels. Vessel A is 8 km from T on a",
+  "text": "A coastguard tower T watches two vessels. Vessel A is 8 km from T on a bearing of 040°. Vessel B is 11 km from T on a bearing of 165°. Bearings are measured clockwise from north.\n\n(a) Calculate angle ATB. [1]\n(b) Calculate the distance between the vessels. [3]\n(c) Calculate the bearing of B from A. [3]\n(d) Calculate the area of triangle ATB. [2]",
+  "answer": "(a) 125°\n(b) 16.9 km\n(c) 188°\n(d) 36.0 km²",
+  "markScheme": "(a) BP1 (1): 165° − 40° = 125°\n(b) BP1 (1): AB² = 8² + 11² − 2 × 8 × 11 × cos 125°\nBP2 (1): AB² = 285.95\nBP3 (1): AB = 16.9 km\n(c) BP1 (1): sin(TAB) = 11 × sin 125° ÷ 16.91 gives angle TAB = 32.2°\nBP2 (1): Bearing of T from A = 040° + 180° = 220°\nBP3 (1): Bearing of B from A = 188° (accept ±0.5°)\n(d) BP1 (1): ½ × 8 × 11 × sin 125°\nBP2 (1): 36.0 km²",
+  "commandTerms": [
+   "Calculate"
+  ],
+  "criterion": "A",
+  "criteria": {
+   "A": 9
+  },
+  "calculator": true,
+  "format": "A-SET",
+  "tags": [
+   "pp",
+   "A-SET"
+  ]
+ },
+ {
+  "id": "EXT-PP-033",
+  "subject": "Extended Mathematics",
+  "topic": "Geometry and trigonometry",
+  "subtopic": "A-SET",
+  "difficulty": "HARD",
+  "qType": "STRUCTURED",
+  "maxMarks": 8,
+  "title": "Geometry and trigonometry: A circular mirror has three points A, B and C on its rim. A straight m",
+  "text": "A circular mirror has three points A, B and C on its rim. A straight metal strip PAQ touches the rim at A only. Angle PAB = 48° and angle QAC = 67°.\n\n(a) Find angle BAC. Give a reason. [2]\n(b) Find angle ACB and give the circle theorem used. [2]\n(c) Find angle ABC. [1]\n(d) Select the longest side of triangle ABC.  A: AB   B: BC   C: AC   D: they are equal.  Justify your choice. [2]\n(e) Explain why angle PAB is called the angle in the alternate segment to angle ACB. [1]",
+  "answer": "(a) 65°\n(b) 48°\n(c) 67°\n(d) C\n(e) Tangent-chord angle equals angle in alternate segment",
+  "markScheme": "(a) BP1 (1): 180° − 48° − 67°\nBP2 (1): 65°, angles on a straight line add to 180°\n(b) BP1 (1): 48°\nBP2 (1): Alternate segment theorem\n(c) BP1 (1): 67°\n(d) BP1 (1): Selects C\nBP2 (1): AC is opposite the largest angle ABC = 67°\n(e) BP1 (1): It is formed by the tangent and chord AB, equal to the angle in the segment on the other side of AB from the angle",
+  "commandTerms": [
+   "Calculate",
+   "Explain",
+   "Select"
+  ],
+  "criterion": "A",
+  "criteria": {
+   "A": 5,
+   "C": 3
+  },
+  "calculator": false,
+  "format": "A-SET",
+  "tags": [
+   "pp",
+   "A-SET"
+  ]
+ },
+ {
+  "id": "EXT-PP-034",
+  "subject": "Extended Mathematics",
+  "topic": "Geometry and trigonometry",
+  "subtopic": "A-SET",
+  "difficulty": "HARD",
+  "qType": "STRUCTURED",
+  "maxMarks": 9,
+  "title": "Geometry and trigonometry: A glass pyramid in a botanical garden has a horizontal square base of ",
+  "text": "A glass pyramid in a botanical garden has a horizontal square base of side 10 m. Its apex is vertically above the centre of the base at a height of 12 m.\n\n(a) Calculate the volume of the pyramid. [2]\n(b) Calculate the length of a sloping edge from a base corner to the apex. [3]\n(c) Calculate the angle between a sloping edge and the base. [2]\n(d) Calculate the angle between a triangular face and the base. [2]",
+  "answer": "(a) 400 m³\n(b) 13.9 m\n(c) 59.5°\n(d) 67.4°",
+  "markScheme": "(a) BP1 (1): 1/3 × 10² × 12\nBP2 (1): 400 m³\n(b) BP1 (1): Half of base diagonal = ½ × √200 = 7.071 m\nBP2 (1): √(7.071² + 12²)\nBP3 (1): 13.9 m\n(c) BP1 (1): tan θ = 12 ÷ 7.071\nBP2 (1): 59.5°\n(d) BP1 (1): Distance from centre to midpoint of a side = 5 m, tan φ = 12/5\nBP2 (1): 67.4°",
+  "commandTerms": [
+   "Calculate"
+  ],
+  "criterion": "A",
+  "criteria": {
+   "A": 9
+  },
+  "calculator": true,
+  "format": "A-SET",
+  "tags": [
+   "pp",
+   "A-SET"
+  ]
+ },
+ {
+  "id": "EXT-PP-035",
+  "subject": "Extended Mathematics",
+  "topic": "Geometry and trigonometry",
+  "subtopic": "A-SET",
+  "difficulty": "HARD",
+  "qType": "STRUCTURED",
+  "maxMarks": 9,
+  "title": "Geometry and trigonometry: A grain hopper is an inverted cone with the tip at the bottom. Its cir",
+  "text": "A grain hopper is an inverted cone with the tip at the bottom. Its circular top has radius 2 m and its vertical height is 5 m. Grain fills the hopper to a depth of 3 m, measured from the tip.\n\n(a) Calculate the radius of the grain surface. [2]\n(b) Calculate the volume of the full hopper. [2]\n(c) Use the volume scale factor to calculate the volume of grain in the hopper. [2]\n(d) More grain is added until the hopper is exactly half full by volume. Calculate the depth of grain from the tip. [3]",
+  "answer": "(a) 1.2 m\n(b) 20.9 m³\n(c) 4.52 m³\n(d) 3.97 m",
+  "markScheme": "(a) BP1 (1): Similar cones: r/2 = 3/5\nBP2 (1): 1.2 m\n(b) BP1 (1): 1/3 × π × 2² × 5\nBP2 (1): 20.9 m³\n(c) BP1 (1): Scale factor (3/5)³ = 0.216\nBP2 (1): 4.52 m³\n(d) BP1 (1): (h/5)³ = 1/2\nBP2 (1): h = 5 × ∛0.5\nBP3 (1): 3.97 m",
+  "commandTerms": [
+   "Calculate"
+  ],
+  "criterion": "A",
+  "criteria": {
+   "A": 9
+  },
+  "calculator": true,
+  "format": "A-SET",
+  "tags": [
+   "pp",
+   "A-SET"
+  ]
+ },
+ {
+  "id": "EXT-PP-036",
+  "subject": "Extended Mathematics",
+  "topic": "Geometry and trigonometry",
+  "subtopic": "A-SET",
+  "difficulty": "HARD",
+  "qType": "STRUCTURED",
+  "maxMarks": 8,
+  "title": "Geometry and trigonometry: A circular cheese wheel of radius 10 cm is cut by two parallel straigh",
+  "text": "A circular cheese wheel of radius 10 cm is cut by two parallel straight slices, AB and CD, as seen from above. The slice AB is 16 cm long and the slice CD is 12 cm long. The centre O of the wheel lies between the two chords.\n\n(a) Calculate the perpendicular distance from O to AB. Give a reason for your method. [3]\n(b) Calculate angle AOB. [2]\n(c) Calculate the distance between the two parallel chords. [2]\n(d) Explain why the distance would be 2 cm if both chords were on the same side of O. [1]",
+  "answer": "(a) 6 cm\n(b) 106°\n(c) 14 cm\n(d) 8 − 6 = 2",
+  "markScheme": "(a) BP1 (1): The perpendicular from the centre bisects the chord, half-chord 8 cm\nBP2 (1): √(10² − 8²)\nBP3 (1): 6 cm\n(b) BP1 (1): sin(½AOB) = 8/10\nBP2 (1): 106°\n(c) BP1 (1): Distance from O to CD = √(10² − 6²) = 8 cm\nBP2 (1): 6 + 8 = 14 cm\n(d) BP1 (1): 8 − 6 = 2 cm, both are measured from O along the same perpendicular line",
+  "commandTerms": [
+   "Calculate",
+   "Explain"
+  ],
+  "criterion": "A",
+  "criteria": {
+   "A": 7,
+   "C": 1
+  },
+  "calculator": false,
+  "format": "A-SET",
+  "tags": [
+   "pp",
+   "A-SET"
+  ]
+ },
+ {
+  "id": "EXT-PP-037",
+  "subject": "Extended Mathematics",
+  "topic": "Geometry and trigonometry",
+  "subtopic": "A-SET",
+  "difficulty": "HARD",
+  "qType": "STRUCTURED",
+  "maxMarks": 8,
+  "title": "Geometry and trigonometry: A canopy over an arena is a triangle ABC. D lies on BC so that AD is p",
+  "text": "A canopy over an arena is a triangle ABC. D lies on BC so that AD is perpendicular to BC. Angle ABC = 45°, angle ACB = 30° and AD = 6 m. Answers must be given in exact form (with surds), without a calculator.\n\n(a) Find BD. Give a reason. [1]\n(b) Show that DC = 6√3 m. [2]\n(c) Find AB, giving your answer in the form k√2. [2]\n(d) Find the area of triangle ABC in the form a + b√3. [3]",
+  "answer": "(a) 6 m\n(b) 6√3\n(c) 6√2 m\n(d) 18 + 18√3 m²",
+  "markScheme": "(a) BP1 (1): BD = 6 m, triangle ABD is isosceles right-angled\n(b) BP1 (1): tan 30° = 6/DC with tan 30° = 1/√3\nBP2 (1): DC = 6√3\n(c) BP1 (1): AB = 6 ÷ sin 45° = 6 ÷ (√2/2)\nBP2 (1): 6√2 m\n(d) BP1 (1): BC = 6 + 6√3\nBP2 (1): ½ × (6 + 6√3) × 6\nBP3 (1): 18 + 18√3 m²",
+  "commandTerms": [
+   "Find"
+  ],
+  "criterion": "A",
+  "criteria": {
+   "A": 8
+  },
+  "calculator": false,
+  "format": "A-SET",
+  "tags": [
+   "pp",
+   "A-SET"
+  ]
+ },
+ {
+  "id": "EXT-PP-038",
+  "subject": "Extended Mathematics",
+  "topic": "Geometry and trigonometry",
+  "subtopic": "A-SET",
+  "difficulty": "HARD",
+  "qType": "STRUCTURED",
+  "maxMarks": 7,
+  "title": "Geometry and trigonometry: A decorative fan window is a sector of a circle with angle 135° and ar",
+  "text": "A decorative fan window is a sector of a circle with angle 135° and area 120 cm². The sector's radius is r cm. A metal trim is to be fitted along the entire edge of the window.\n\n(a) Show that r² = 320/π. [2]\n(b) Calculate r. [1]\n(c) Calculate the length of the curved edge. [2]\n(d) Calculate the length of trim needed. [2]",
+  "answer": "(a) r² = 320/π\n(b) 10.1 cm\n(c) 23.8 cm\n(d) 44.0 cm",
+  "markScheme": "(a) BP1 (1): 135/360 × π × r² = 120\nBP2 (1): r² = 120 × 360 ÷ (135π) = 320/π\n(b) BP1 (1): 10.1 cm\n(c) BP1 (1): 135/360 × 2π × r\nBP2 (1): 23.8 cm\n(d) BP1 (1): Curved edge + 2r = 23.78 + 20.19\nBP2 (1): 44.0 cm",
+  "commandTerms": [
+   "Calculate",
+   "Show"
+  ],
+  "criterion": "A",
+  "criteria": {
+   "A": 7
+  },
+  "calculator": true,
+  "format": "A-SET",
+  "tags": [
+   "pp",
+   "A-SET"
+  ]
+ },
+ {
+  "id": "EXT-PP-039",
+  "subject": "Extended Mathematics",
+  "topic": "Geometry and trigonometry",
+  "subtopic": "A-SET",
+  "difficulty": "HARD",
+  "qType": "STRUCTURED",
+  "maxMarks": 9,
+  "title": "Geometry and trigonometry: Diagram: a triangular wind sail has corners O, A and B, with vector OA",
+  "text": "Diagram: a triangular wind sail has corners O, A and B, with vector OA = a and vector OB = b. M is the midpoint of OA and N is the point on OB such that ON = ¾ OB. The support wires AN and BM cross at X.\n\n(a) Find the vector AN in terms of a and b. [1]\n(b) Given AX = λ AN, show that OX = (1 − λ)a + ¾λ b. [2]\n(c) Given BX = μ BM, find OX in terms of μ, a and b. [2]\n(d) Equate the two expressions for OX to find λ and μ. [3]\n(e) Write down OX in terms of a and b. [1]",
+  "answer": "(a) −a + ¾b\n(b) OX = (1−λ)a + ¾λb\n(c) ½μa + (1−μ)b\n(d) λ = 0.8, μ = 0.4\n(e) OX = 0.2a + 0.6b",
+  "markScheme": "(a) BP1 (1): −a + ¾b\n(b) BP1 (1): OX = OA + λAN\nBP2 (1): = a + λ(−a + ¾b) = (1 − λ)a + ¾λb\n(c) BP1 (1): BM = ½a − b\nBP2 (1): OX = b + μ(½a − b) = ½μ a + (1 − μ)b\n(d) BP1 (1): 1 − λ = ½μ and ¾λ = 1 − μ\nBP2 (1): Eliminates to find λ = 0.8\nBP3 (1): μ = 0.4\n(e) BP1 (1): OX = 0.2a + 0.6b",
+  "commandTerms": [
+   "Determine",
+   "Find",
+   "Write down"
+  ],
+  "criterion": "A",
+  "criteria": {
+   "A": 7,
+   "C": 2
+  },
+  "calculator": false,
+  "format": "A-SET",
+  "tags": [
+   "pp",
+   "A-SET"
+  ]
+ },
+ {
+  "id": "EXT-PP-040",
+  "subject": "Extended Mathematics",
+  "topic": "Geometry and trigonometry",
+  "subtopic": "A-SET",
+  "difficulty": "HARD",
+  "qType": "STRUCTURED",
+  "maxMarks": 8,
+  "title": "Geometry and trigonometry: A museum displays a solid glass sphere of radius r so that it fits exa",
+  "text": "A museum displays a solid glass sphere of radius r so that it fits exactly inside a cylindrical case: the sphere touches the top, bottom and curved wall of the case. The case is then filled with clear gel up to the top, around the sphere.\n\n(a) Write down the height of the case in terms of r. [1]\n(b) Show that the volume of the sphere is two-thirds of the volume of the case. [3]\n(c) For r = 6 cm, calculate the volume of gel in terms of π. [2]\n(d) The case is open at the top and the sphere is lifted out, leaving only the gel (r = 6 cm). Calculate the new depth of gel in the case. [2]",
+  "answer": "(a) 2r\n(b) (4/3 πr³)/(2πr³) = 2/3\n(c) 144π cm³\n(d) 4 cm",
+  "markScheme": "(a) BP1 (1): 2r\n(b) BP1 (1): Case volume πr² × 2r = 2πr³\nBP2 (1): Sphere volume 4/3 πr³\nBP3 (1): 4/3 ÷ 2 = 2/3\n(c) BP1 (1): Gel = 1/3 of 2π × 6³ = 1/3 × 432π\nBP2 (1): 144π cm³\n(d) BP1 (1): Gel volume 144π ÷ base area π × 6²\nBP2 (1): 4 cm",
+  "commandTerms": [
+   "Calculate",
+   "Show",
+   "Write down"
+  ],
+  "criterion": "A",
+  "criteria": {
+   "A": 3,
+   "C": 3,
+   "D": 2
+  },
+  "calculator": false,
+  "format": "A-SET",
+  "tags": [
+   "pp",
+   "A-SET"
+  ]
+ },
+ {
+  "id": "EXT-PP-041",
+  "subject": "Extended Mathematics",
+  "topic": "Geometry and trigonometry",
+  "subtopic": "A-SET",
+  "difficulty": "HARD",
+  "qType": "STRUCTURED",
+  "maxMarks": 8,
+  "title": "Geometry and trigonometry: A radio mast AB stands vertically on level ground, with A at the base ",
+  "text": "A radio mast AB stands vertically on level ground, with A at the base and B at the top, and AB = 15 m. Two straight guy wires run from B to ground anchors C and D. AC = 12 m, AD = 9 m and angle CAD = 70°.\n\n(a) Calculate the distance CD between the anchors. [3]\n(b) Calculate the length of each guy wire, BC and BD. [2]\n(c) Calculate angle CBD between the two wires. [3]",
+  "answer": "(a) 12.3 m\n(b) BC = 19.2 m, BD = 17.5 m\n(c) 38.8°",
+  "markScheme": "(a) BP1 (1): CD² = 12² + 9² − 2 × 12 × 9 × cos 70°\nBP2 (1): CD² = 151.12\nBP3 (1): CD = 12.3 m\n(b) BP1 (1): BC = √(15² + 12²) = 19.2 m\nBP2 (1): BD = √(15² + 9²) = 17.5 m\n(c) BP1 (1): cos CBD = (BC² + BD² − CD²) ÷ (2 × BC × BD)\nBP2 (1): cos CBD = 0.7795\nBP3 (1): 38.8°",
+  "commandTerms": [
+   "Calculate"
+  ],
+  "criterion": "A",
+  "criteria": {
+   "A": 8
+  },
+  "calculator": true,
+  "format": "A-SET",
+  "tags": [
+   "pp",
+   "A-SET"
+  ]
+ },
+ {
+  "id": "EXT-PP-042",
+  "subject": "Extended Mathematics",
+  "topic": "Geometry and trigonometry",
+  "subtopic": "A-SET",
+  "difficulty": "HARD",
+  "qType": "STRUCTURED",
+  "maxMarks": 8,
+  "title": "Geometry and trigonometry: A robot-arm designer tracks a triangular plate PQR on a coordinate gri",
+  "text": "A robot-arm designer tracks a triangular plate PQR on a coordinate grid, with P(3, 2), Q(6, 2) and R(6, 4). The plate is rotated through 90° anticlockwise about the point (2, 0) to give the image P'Q'R'.\n\n(a) Find the coordinates of P', Q' and R'. [3]\n(b) State two properties of the plate that are unchanged by the rotation. [2]\n(c) Describe fully the single transformation that maps P'Q'R' onto PQR. [3]",
+  "answer": "(a) P'(0,1), Q'(0,4), R'(−2,4)\n(b) Lengths and angles unchanged\n(c) Rotation 90° clockwise about (2, 0)",
+  "markScheme": "(a) BP1 (1): P' (0, 1)\nBP2 (1): Q' (0, 4)\nBP3 (1): R' (−2, 4)\n(b) BP1 (1): Side lengths (perimeter)\nBP2 (1): Angles (or area, shape, size)\n(c) BP1 (1): Rotation\nBP2 (1): 90° clockwise\nBP3 (1): about (2, 0)",
+  "commandTerms": [
+   "Describe",
+   "Find",
+   "State"
+  ],
+  "criterion": "A",
+  "criteria": {
+   "A": 8
+  },
+  "calculator": false,
+  "format": "A-SET",
+  "tags": [
+   "pp",
+   "A-SET"
+  ]
+ },
+ {
+  "id": "EXT-PP-043",
+  "subject": "Extended Mathematics",
+  "topic": "Geometry and trigonometry",
+  "subtopic": "A-SET",
+  "difficulty": "HARD",
+  "qType": "STRUCTURED",
+  "maxMarks": 8,
+  "title": "Geometry and trigonometry: On a map in which 1 unit represents 100 m, a straight road passes thro",
+  "text": "On a map in which 1 unit represents 100 m, a straight road passes through A(0, 2) and B(4, 4). A sensor station is at P(7, 1) and a cable is to be laid from P to the road by the shortest route.\n\n(a) Find the equation of the road AB. [2]\n(b) Find the equation of the line through P perpendicular to AB. [2]\n(c) Find the coordinates of the point F where the cable meets the road. [2]\n(d) Calculate the length of the shortest cable in metres. [2]",
+  "answer": "(a) y = x/2 + 2\n(b) y = −2x + 15\n(c) (5.2, 4.6)\n(d) 402 m",
+  "markScheme": "(a) BP1 (1): Gradient 1/2\nBP2 (1): y = ½x + 2\n(b) BP1 (1): Gradient −2\nBP2 (1): y = −2x + 15\n(c) BP1 (1): ½x + 2 = −2x + 15\nBP2 (1): F(5.2, 4.6)\n(d) BP1 (1): PF = √(1.8² + 3.6²) = √16.2\nBP2 (1): 402 m (accept 402 m)",
+  "commandTerms": [
+   "Calculate",
+   "Find"
+  ],
+  "criterion": "A",
+  "criteria": {
+   "A": 8
+  },
+  "calculator": false,
+  "format": "A-SET",
+  "tags": [
+   "pp",
+   "A-SET"
+  ]
+ },
+ {
+  "id": "EXT-PP-044",
+  "subject": "Extended Mathematics",
+  "topic": "Geometry and trigonometry",
+  "subtopic": "A-SET",
+  "difficulty": "HARD",
+  "qType": "STRUCTURED",
+  "maxMarks": 8,
+  "title": "Geometry and trigonometry: Two weather stations A and B are 5 km apart, with B due east of A. A l",
+  "text": "Two weather stations A and B are 5 km apart, with B due east of A. A lightning strike at T is observed from A on a bearing of 035° and from B on a bearing of 312°. Bearings are measured clockwise from north.\n\n(a) Calculate angle TAB. [1]\n(b) Calculate angle ATB. [2]\n(c) Calculate the distance AT. [2]\n(d) Calculate how far north of line AB the strike occurred. [2]\n(e) State the bearing of A from T. [1]",
+  "answer": "(a) 55°\n(b) 83°\n(c) 3.37 km\n(d) 2.76 km\n(e) 215°",
+  "markScheme": "(a) BP1 (1): 90° − 35° = 55°\n(b) BP1 (1): Angle TBA = 312° − 270° = 42°\nBP2 (1): 180° − 55° − 42° = 83°\n(c) BP1 (1): AT/sin 42° = 5/sin 83°\nBP2 (1): 3.37 km\n(d) BP1 (1): AT × cos 35°\nBP2 (1): 2.76 km\n(e) BP1 (1): 215°",
+  "commandTerms": [
+   "Calculate",
+   "State"
+  ],
+  "criterion": "A",
+  "criteria": {
+   "A": 8
+  },
+  "calculator": true,
+  "format": "A-SET",
+  "tags": [
+   "pp",
+   "A-SET"
+  ]
+ },
+ {
+  "id": "EXT-PP-045",
+  "subject": "Extended Mathematics",
+  "topic": "Geometry and trigonometry",
+  "subtopic": "A-SET",
+  "difficulty": "HARD",
+  "qType": "STRUCTURED",
+  "maxMarks": 9,
+  "title": "Geometry and trigonometry: Diagram: a lathe belt passes tightly round two circular pulleys with c",
+  "text": "Diagram: a lathe belt passes tightly round two circular pulleys with centres A and B. The big pulley has radius 6 cm, the small one radius 2 cm and AB = 20 cm. The straight parts of the belt touch the pulleys at P and Q and are common tangents with AP and BQ perpendicular to PQ.\n\n(a) Show that the straight section PQ is 19.6 cm long, correct to 3 significant figures. [3]\n(b) Calculate angle PAB. [2]\n(c) Calculate the length of belt in contact with the big pulley. [2]\n(d) Given that the belt is in contact with the small pulley for 5.48 cm, calculate the total length of the belt. [2]",
+  "answer": "(a) 19.6 cm\n(b) 78.5°\n(c) 21.3 cm\n(d) 65.9 cm",
+  "markScheme": "(a) BP1 (1): Draw BR parallel to QP with R on AP, so AR = 6 − 2 = 4 and BR = PQ\nBP2 (1): PQ² = 20² − 4²\nBP3 (1): PQ = √384 = 19.6 cm\n(b) BP1 (1): cos(PAB) = 4/20\nBP2 (1): 78.5°\n(c) BP1 (1): Angle of contact = 360° − 2 × 78.46° = 203.1°\nBP2 (1): 21.3 cm\n(d) BP1 (1): 2 × 19.60 + 21.27 + 5.48\nBP2 (1): 65.9 cm (accept 65.9)",
+  "commandTerms": [
+   "Calculate",
+   "Show"
+  ],
+  "criterion": "A",
+  "criteria": {
+   "C": 3,
+   "A": 6
+  },
+  "calculator": true,
+  "format": "A-SET",
+  "tags": [
+   "pp",
+   "A-SET"
+  ]
+ }
+]

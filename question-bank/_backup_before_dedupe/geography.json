@@ -1,0 +1,4399 @@
+[
+ {
+  "id": "GEO-001",
+  "subject": "Geography",
+  "topic": "Population and settlement",
+  "subtopic": "Population density",
+  "difficulty": "EASY",
+  "qType": "STRUCTURED",
+  "maxMarks": 3,
+  "title": "Population density: A region has a population of 15,000,000 and an area of 800 km².",
+  "text": "A region has a population of 15,000,000 and an area of 800 km².\n(a) Calculate its population density (people per km²), to the nearest whole number. [2]\n(b) State one problem that could result from very high population density. [1]",
+  "answer": "(a) 18750 per km²",
+  "markScheme": "(a) BP1 (1): population ÷ area = 15000000 ÷ 800\nBP2 (1): 18750 people per km²\n(b) BP1 (1): pressure on housing / services / traffic congestion / pollution",
+  "commandTerms": [
+   "Calculate",
+   "State"
+  ],
+  "calculator": true,
+  "criteria": {
+   "A": 2,
+   "D": 1
+  },
+  "criterion": "A"
+ },
+ {
+  "id": "GEO-002",
+  "subject": "Geography",
+  "topic": "Population and settlement",
+  "subtopic": "Natural increase",
+  "difficulty": "EASY",
+  "qType": "STRUCTURED",
+  "maxMarks": 3,
+  "title": "Natural increase: A country has a birth rate of 40 per 1000 and a death rate of 10 per 1",
+  "text": "A country has a birth rate of 40 per 1000 and a death rate of 10 per 1000.\n(a) Calculate the natural increase rate as a percentage. [2]\n(b) State what the result suggests about the population. [1]",
+  "answer": "(a) 3%",
+  "markScheme": "(a) BP1 (1): (40 − 10) per 1000 = 30 per 1000\nBP2 (1): 3%\n(b) BP1 (1): the population is growing naturally",
+  "commandTerms": [
+   "Calculate",
+   "State"
+  ],
+  "calculator": false,
+  "criteria": {
+   "A": 2,
+   "D": 1
+  },
+  "criterion": "A"
+ },
+ {
+  "id": "GEO-003",
+  "subject": "Geography",
+  "topic": "Physical geography and hazards",
+  "subtopic": "Gradient from a contour map",
+  "difficulty": "EASY",
+  "qType": "STRUCTURED",
+  "maxMarks": 3,
+  "title": "Gradient from a contour map: On a map, a path rises 640 m over a horizontal distance of 800 m.",
+  "text": "On a map, a path rises 640 m over a horizontal distance of 800 m.\n(a) Calculate the gradient as a ratio 1 : n, to the nearest whole number. [2]\n(b) Explain why a steep gradient affects the speed of river flow. [1]",
+  "answer": "1 : 1",
+  "markScheme": "(a) BP1 (1): 800 ÷ 640\nBP2 (1): 1 : 1\n(b) BP1 (1): steeper slopes give more gravitational energy so water flows faster and erodes more",
+  "commandTerms": [
+   "Calculate",
+   "Explain"
+  ],
+  "calculator": true,
+  "criteria": {
+   "A": 2,
+   "D": 1
+  },
+  "criterion": "A"
+ },
+ {
+  "id": "GEO-004",
+  "subject": "Geography",
+  "topic": "Geographical skills",
+  "subtopic": "Map scale",
+  "difficulty": "EASY",
+  "qType": "SHORT",
+  "maxMarks": 2,
+  "title": "Map scale: A map has a scale of 1 : 100,000. Two towns are 7.5 cm apart on the ma",
+  "text": "A map has a scale of 1 : 100,000. Two towns are 7.5 cm apart on the map. Calculate the real distance in km. [2]",
+  "answer": "7.5 km",
+  "markScheme": "BP1 (1): 7.5 × 100000 = 750000 cm\nBP2 (1): 7.5 km",
+  "commandTerms": [
+   "Calculate"
+  ],
+  "calculator": false,
+  "criteria": {
+   "A": 2
+  },
+  "criterion": "A"
+ },
+ {
+  "id": "GEO-005",
+  "subject": "Geography",
+  "topic": "Geographical skills",
+  "subtopic": "Mean and range of climate data",
+  "difficulty": "EASY",
+  "qType": "STRUCTURED",
+  "maxMarks": 3,
+  "title": "Mean and range of climate data: Monthly rainfall (mm) at a station over five months: 93, 144, 197, 74,",
+  "text": "Monthly rainfall (mm) at a station over five months: 93, 144, 197, 74, 104.\n(a) Calculate the mean monthly rainfall. [1]\n(b) Calculate the range. [1]\n(c) Suggest one way the station could improve reliability of its data. [1]",
+  "answer": "(a) 122.4 mm (b) 123 mm",
+  "markScheme": "(a) BP1 (1): 612 ÷ 5 = 122.4 mm\n(b) BP1 (1): 197 − 74 = 123 mm\n(c) BP1 (1): record for a longer period / use several gauges / consistent siting",
+  "commandTerms": [
+   "Calculate",
+   "Suggest"
+  ],
+  "calculator": false,
+  "tags": [
+   "criterion-B"
+  ],
+  "criteria": {
+   "A": 2,
+   "B": 1
+  },
+  "criterion": "A"
+ },
+ {
+  "id": "GEO-006",
+  "subject": "Geography",
+  "topic": "Population and settlement",
+  "subtopic": "Population density",
+  "difficulty": "EASY",
+  "qType": "STRUCTURED",
+  "maxMarks": 3,
+  "title": "Population density: A region has a population of 8,700,000 and an area of 300 km².",
+  "text": "A region has a population of 8,700,000 and an area of 300 km².\n(a) Calculate its population density (people per km²), to the nearest whole number. [2]\n(b) State one problem that could result from very high population density. [1]",
+  "answer": "(a) 29000 per km²",
+  "markScheme": "(a) BP1 (1): population ÷ area = 8700000 ÷ 300\nBP2 (1): 29000 people per km²\n(b) BP1 (1): pressure on housing / services / traffic congestion / pollution",
+  "commandTerms": [
+   "Calculate",
+   "State"
+  ],
+  "calculator": true,
+  "criteria": {
+   "A": 2,
+   "D": 1
+  },
+  "criterion": "A"
+ },
+ {
+  "id": "GEO-007",
+  "subject": "Geography",
+  "topic": "Population and settlement",
+  "subtopic": "Natural increase",
+  "difficulty": "EASY",
+  "qType": "STRUCTURED",
+  "maxMarks": 3,
+  "title": "Natural increase: A country has a birth rate of 25 per 1000 and a death rate of 8 per 10",
+  "text": "A country has a birth rate of 25 per 1000 and a death rate of 8 per 1000.\n(a) Calculate the natural increase rate as a percentage. [2]\n(b) State what the result suggests about the population. [1]",
+  "answer": "(a) 1.7%",
+  "markScheme": "(a) BP1 (1): (25 − 8) per 1000 = 17 per 1000\nBP2 (1): 1.7%\n(b) BP1 (1): the population is growing naturally",
+  "commandTerms": [
+   "Calculate",
+   "State"
+  ],
+  "calculator": false,
+  "criteria": {
+   "A": 2,
+   "D": 1
+  },
+  "criterion": "A"
+ },
+ {
+  "id": "GEO-008",
+  "subject": "Geography",
+  "topic": "Physical geography and hazards",
+  "subtopic": "Gradient from a contour map",
+  "difficulty": "EASY",
+  "qType": "STRUCTURED",
+  "maxMarks": 3,
+  "title": "Gradient from a contour map: On a map, a path rises 120 m over a horizontal distance of 800 m.",
+  "text": "On a map, a path rises 120 m over a horizontal distance of 800 m.\n(a) Calculate the gradient as a ratio 1 : n, to the nearest whole number. [2]\n(b) Explain why a steep gradient affects the speed of river flow. [1]",
+  "answer": "1 : 7",
+  "markScheme": "(a) BP1 (1): 800 ÷ 120\nBP2 (1): 1 : 7\n(b) BP1 (1): steeper slopes give more gravitational energy so water flows faster and erodes more",
+  "commandTerms": [
+   "Calculate",
+   "Explain"
+  ],
+  "calculator": true,
+  "criteria": {
+   "A": 2,
+   "D": 1
+  },
+  "criterion": "A"
+ },
+ {
+  "id": "GEO-009",
+  "subject": "Geography",
+  "topic": "Geographical skills",
+  "subtopic": "Map scale",
+  "difficulty": "EASY",
+  "qType": "SHORT",
+  "maxMarks": 2,
+  "title": "Map scale: A map has a scale of 1 : 50,000. Two towns are 7.5 cm apart on the map",
+  "text": "A map has a scale of 1 : 50,000. Two towns are 7.5 cm apart on the map. Calculate the real distance in km. [2]",
+  "answer": "3.75 km",
+  "markScheme": "BP1 (1): 7.5 × 50000 = 375000 cm\nBP2 (1): 3.75 km",
+  "commandTerms": [
+   "Calculate"
+  ],
+  "calculator": false,
+  "criteria": {
+   "A": 2
+  },
+  "criterion": "A"
+ },
+ {
+  "id": "GEO-010",
+  "subject": "Geography",
+  "topic": "Geographical skills",
+  "subtopic": "Mean and range of climate data",
+  "difficulty": "EASY",
+  "qType": "STRUCTURED",
+  "maxMarks": 3,
+  "title": "Mean and range of climate data: Monthly rainfall (mm) at a station over five months: 103, 81, 183, 123",
+  "text": "Monthly rainfall (mm) at a station over five months: 103, 81, 183, 123, 128.\n(a) Calculate the mean monthly rainfall. [1]\n(b) Calculate the range. [1]\n(c) Suggest one way the station could improve reliability of its data. [1]",
+  "answer": "(a) 123.6 mm (b) 102 mm",
+  "markScheme": "(a) BP1 (1): 618 ÷ 5 = 123.6 mm\n(b) BP1 (1): 183 − 81 = 102 mm\n(c) BP1 (1): record for a longer period / use several gauges / consistent siting",
+  "commandTerms": [
+   "Calculate",
+   "Suggest"
+  ],
+  "calculator": false,
+  "tags": [
+   "criterion-B"
+  ],
+  "criteria": {
+   "A": 2,
+   "B": 1
+  },
+  "criterion": "A"
+ },
+ {
+  "id": "GEO-011",
+  "subject": "Geography",
+  "topic": "Population and settlement",
+  "subtopic": "Population density",
+  "difficulty": "EASY",
+  "qType": "STRUCTURED",
+  "maxMarks": 3,
+  "title": "Population density: A region has a population of 450,000 and an area of 300 km².",
+  "text": "A region has a population of 450,000 and an area of 300 km².\n(a) Calculate its population density (people per km²), to the nearest whole number. [2]\n(b) State one problem that could result from very high population density. [1]",
+  "answer": "(a) 1500 per km²",
+  "markScheme": "(a) BP1 (1): population ÷ area = 450000 ÷ 300\nBP2 (1): 1500 people per km²\n(b) BP1 (1): pressure on housing / services / traffic congestion / pollution",
+  "commandTerms": [
+   "Calculate",
+   "State"
+  ],
+  "calculator": true,
+  "criteria": {
+   "A": 2,
+   "D": 1
+  },
+  "criterion": "A"
+ },
+ {
+  "id": "GEO-012",
+  "subject": "Geography",
+  "topic": "Population and settlement",
+  "subtopic": "Natural increase",
+  "difficulty": "EASY",
+  "qType": "STRUCTURED",
+  "maxMarks": 3,
+  "title": "Natural increase: A country has a birth rate of 32 per 1000 and a death rate of 12 per 1",
+  "text": "A country has a birth rate of 32 per 1000 and a death rate of 12 per 1000.\n(a) Calculate the natural increase rate as a percentage. [2]\n(b) State what the result suggests about the population. [1]",
+  "answer": "(a) 2%",
+  "markScheme": "(a) BP1 (1): (32 − 12) per 1000 = 20 per 1000\nBP2 (1): 2%\n(b) BP1 (1): the population is growing naturally",
+  "commandTerms": [
+   "Calculate",
+   "State"
+  ],
+  "calculator": false,
+  "criteria": {
+   "A": 2,
+   "D": 1
+  },
+  "criterion": "A"
+ },
+ {
+  "id": "GEO-013",
+  "subject": "Geography",
+  "topic": "Physical geography and hazards",
+  "subtopic": "Gradient from a contour map",
+  "difficulty": "EASY",
+  "qType": "STRUCTURED",
+  "maxMarks": 3,
+  "title": "Gradient from a contour map: On a map, a path rises 300 m over a horizontal distance of 1500 m.",
+  "text": "On a map, a path rises 300 m over a horizontal distance of 1500 m.\n(a) Calculate the gradient as a ratio 1 : n, to the nearest whole number. [2]\n(b) Explain why a steep gradient affects the speed of river flow. [1]",
+  "answer": "1 : 5",
+  "markScheme": "(a) BP1 (1): 1500 ÷ 300\nBP2 (1): 1 : 5\n(b) BP1 (1): steeper slopes give more gravitational energy so water flows faster and erodes more",
+  "commandTerms": [
+   "Calculate",
+   "Explain"
+  ],
+  "calculator": true,
+  "criteria": {
+   "A": 2,
+   "D": 1
+  },
+  "criterion": "A"
+ },
+ {
+  "id": "GEO-014",
+  "subject": "Geography",
+  "topic": "Geographical skills",
+  "subtopic": "Map scale",
+  "difficulty": "EASY",
+  "qType": "SHORT",
+  "maxMarks": 2,
+  "title": "Map scale: A map has a scale of 1 : 25,000. Two towns are 10 cm apart on the map.",
+  "text": "A map has a scale of 1 : 25,000. Two towns are 10 cm apart on the map. Calculate the real distance in km. [2]",
+  "answer": "2.5 km",
+  "markScheme": "BP1 (1): 10 × 25000 = 250000 cm\nBP2 (1): 2.5 km",
+  "commandTerms": [
+   "Calculate"
+  ],
+  "calculator": false,
+  "criteria": {
+   "A": 2
+  },
+  "criterion": "A"
+ },
+ {
+  "id": "GEO-015",
+  "subject": "Geography",
+  "topic": "Geographical skills",
+  "subtopic": "Mean and range of climate data",
+  "difficulty": "EASY",
+  "qType": "STRUCTURED",
+  "maxMarks": 3,
+  "title": "Mean and range of climate data: Monthly rainfall (mm) at a station over five months: 190, 88, 121, 117",
+  "text": "Monthly rainfall (mm) at a station over five months: 190, 88, 121, 117, 78.\n(a) Calculate the mean monthly rainfall. [1]\n(b) Calculate the range. [1]\n(c) Suggest one way the station could improve reliability of its data. [1]",
+  "answer": "(a) 118.8 mm (b) 112 mm",
+  "markScheme": "(a) BP1 (1): 594 ÷ 5 = 118.8 mm\n(b) BP1 (1): 190 − 78 = 112 mm\n(c) BP1 (1): record for a longer period / use several gauges / consistent siting",
+  "commandTerms": [
+   "Calculate",
+   "Suggest"
+  ],
+  "calculator": false,
+  "tags": [
+   "criterion-B"
+  ],
+  "criteria": {
+   "A": 2,
+   "B": 1
+  },
+  "criterion": "A"
+ },
+ {
+  "id": "GEO-018",
+  "subject": "Geography",
+  "topic": "Physical geography and hazards",
+  "subtopic": "Gradient from a contour map",
+  "difficulty": "EASY",
+  "qType": "STRUCTURED",
+  "maxMarks": 3,
+  "title": "Gradient from a contour map: On a map, a path rises 50 m over a horizontal distance of 4000 m.",
+  "text": "On a map, a path rises 50 m over a horizontal distance of 4000 m.\n(a) Calculate the gradient as a ratio 1 : n, to the nearest whole number. [2]\n(b) Explain why a steep gradient affects the speed of river flow. [1]",
+  "answer": "1 : 80",
+  "markScheme": "(a) BP1 (1): 4000 ÷ 50\nBP2 (1): 1 : 80\n(b) BP1 (1): steeper slopes give more gravitational energy so water flows faster and erodes more",
+  "commandTerms": [
+   "Calculate",
+   "Explain"
+  ],
+  "calculator": true,
+  "criteria": {
+   "A": 2,
+   "D": 1
+  },
+  "criterion": "A"
+ },
+ {
+  "id": "GEO-019",
+  "subject": "Geography",
+  "topic": "Geographical skills",
+  "subtopic": "Map scale",
+  "difficulty": "EASY",
+  "qType": "SHORT",
+  "maxMarks": 2,
+  "title": "Map scale: A map has a scale of 1 : 25,000. Two towns are 7.5 cm apart on the map",
+  "text": "A map has a scale of 1 : 25,000. Two towns are 7.5 cm apart on the map. Calculate the real distance in km. [2]",
+  "answer": "1.875 km",
+  "markScheme": "BP1 (1): 7.5 × 25000 = 187500 cm\nBP2 (1): 1.875 km",
+  "commandTerms": [
+   "Calculate"
+  ],
+  "calculator": false,
+  "criteria": {
+   "A": 2
+  },
+  "criterion": "A"
+ },
+ {
+  "id": "GEO-020",
+  "subject": "Geography",
+  "topic": "Geographical skills",
+  "subtopic": "Mean and range of climate data",
+  "difficulty": "EASY",
+  "qType": "STRUCTURED",
+  "maxMarks": 3,
+  "title": "Mean and range of climate data: Monthly rainfall (mm) at a station over five months: 114, 200, 112, 22",
+  "text": "Monthly rainfall (mm) at a station over five months: 114, 200, 112, 22, 87.\n(a) Calculate the mean monthly rainfall. [1]\n(b) Calculate the range. [1]\n(c) Suggest one way the station could improve reliability of its data. [1]",
+  "answer": "(a) 107 mm (b) 178 mm",
+  "markScheme": "(a) BP1 (1): 535 ÷ 5 = 107 mm\n(b) BP1 (1): 200 − 22 = 178 mm\n(c) BP1 (1): record for a longer period / use several gauges / consistent siting",
+  "commandTerms": [
+   "Calculate",
+   "Suggest"
+  ],
+  "calculator": false,
+  "tags": [
+   "criterion-B"
+  ],
+  "criteria": {
+   "A": 2,
+   "B": 1
+  },
+  "criterion": "A"
+ },
+ {
+  "id": "GEO-022",
+  "subject": "Geography",
+  "topic": "Population and settlement",
+  "subtopic": "Natural increase",
+  "difficulty": "EASY",
+  "qType": "STRUCTURED",
+  "maxMarks": 3,
+  "title": "Natural increase: A country has a birth rate of 12 per 1000 and a death rate of 12 per 1",
+  "text": "A country has a birth rate of 12 per 1000 and a death rate of 12 per 1000.\n(a) Calculate the natural increase rate as a percentage. [2]\n(b) State what the result suggests about the population. [1]",
+  "answer": "(a) 0%",
+  "markScheme": "(a) BP1 (1): (12 − 12) per 1000 = 0 per 1000\nBP2 (1): 0%\n(b) BP1 (1): the population is declining or stable",
+  "commandTerms": [
+   "Calculate",
+   "State"
+  ],
+  "calculator": false,
+  "criteria": {
+   "A": 2,
+   "D": 1
+  },
+  "criterion": "A"
+ },
+ {
+  "id": "GEO-023",
+  "subject": "Geography",
+  "topic": "Physical geography and hazards",
+  "subtopic": "Gradient from a contour map",
+  "difficulty": "EASY",
+  "qType": "STRUCTURED",
+  "maxMarks": 3,
+  "title": "Gradient from a contour map: On a map, a path rises 120 m over a horizontal distance of 2400 m.",
+  "text": "On a map, a path rises 120 m over a horizontal distance of 2400 m.\n(a) Calculate the gradient as a ratio 1 : n, to the nearest whole number. [2]\n(b) Explain why a steep gradient affects the speed of river flow. [1]",
+  "answer": "1 : 20",
+  "markScheme": "(a) BP1 (1): 2400 ÷ 120\nBP2 (1): 1 : 20\n(b) BP1 (1): steeper slopes give more gravitational energy so water flows faster and erodes more",
+  "commandTerms": [
+   "Calculate",
+   "Explain"
+  ],
+  "calculator": true,
+  "criteria": {
+   "A": 2,
+   "D": 1
+  },
+  "criterion": "A"
+ },
+ {
+  "id": "GEO-024",
+  "subject": "Geography",
+  "topic": "Geographical skills",
+  "subtopic": "Map scale",
+  "difficulty": "EASY",
+  "qType": "SHORT",
+  "maxMarks": 2,
+  "title": "Map scale: A map has a scale of 1 : 25,000. Two towns are 3 cm apart on the map. ",
+  "text": "A map has a scale of 1 : 25,000. Two towns are 3 cm apart on the map. Calculate the real distance in km. [2]",
+  "answer": "0.75 km",
+  "markScheme": "BP1 (1): 3 × 25000 = 75000 cm\nBP2 (1): 0.75 km",
+  "commandTerms": [
+   "Calculate"
+  ],
+  "calculator": false,
+  "criteria": {
+   "A": 2
+  },
+  "criterion": "A"
+ },
+ {
+  "id": "GEO-025",
+  "subject": "Geography",
+  "topic": "Geographical skills",
+  "subtopic": "Mean and range of climate data",
+  "difficulty": "EASY",
+  "qType": "STRUCTURED",
+  "maxMarks": 3,
+  "title": "Mean and range of climate data: Monthly rainfall (mm) at a station over five months: 187, 165, 141, 62",
+  "text": "Monthly rainfall (mm) at a station over five months: 187, 165, 141, 62, 147.\n(a) Calculate the mean monthly rainfall. [1]\n(b) Calculate the range. [1]\n(c) Suggest one way the station could improve reliability of its data. [1]",
+  "answer": "(a) 140.4 mm (b) 125 mm",
+  "markScheme": "(a) BP1 (1): 702 ÷ 5 = 140.4 mm\n(b) BP1 (1): 187 − 62 = 125 mm\n(c) BP1 (1): record for a longer period / use several gauges / consistent siting",
+  "commandTerms": [
+   "Calculate",
+   "Suggest"
+  ],
+  "calculator": false,
+  "tags": [
+   "criterion-B"
+  ],
+  "criteria": {
+   "A": 2,
+   "B": 1
+  },
+  "criterion": "A"
+ },
+ {
+  "id": "GEO-026",
+  "subject": "Geography",
+  "topic": "Population and settlement",
+  "subtopic": "Population density",
+  "difficulty": "EASY",
+  "qType": "STRUCTURED",
+  "maxMarks": 3,
+  "title": "Population density: A region has a population of 15,000,000 and an area of 1,500 km².",
+  "text": "A region has a population of 15,000,000 and an area of 1,500 km².\n(a) Calculate its population density (people per km²), to the nearest whole number. [2]\n(b) State one problem that could result from very high population density. [1]",
+  "answer": "(a) 10000 per km²",
+  "markScheme": "(a) BP1 (1): population ÷ area = 15000000 ÷ 1500\nBP2 (1): 10000 people per km²\n(b) BP1 (1): pressure on housing / services / traffic congestion / pollution",
+  "commandTerms": [
+   "Calculate",
+   "State"
+  ],
+  "calculator": true,
+  "criteria": {
+   "A": 2,
+   "D": 1
+  },
+  "criterion": "A"
+ },
+ {
+  "id": "GEO-027",
+  "subject": "Geography",
+  "topic": "Population and settlement",
+  "subtopic": "Natural increase",
+  "difficulty": "EASY",
+  "qType": "STRUCTURED",
+  "maxMarks": 3,
+  "title": "Natural increase: A country has a birth rate of 18 per 1000 and a death rate of 15 per 1",
+  "text": "A country has a birth rate of 18 per 1000 and a death rate of 15 per 1000.\n(a) Calculate the natural increase rate as a percentage. [2]\n(b) State what the result suggests about the population. [1]",
+  "answer": "(a) 0.3%",
+  "markScheme": "(a) BP1 (1): (18 − 15) per 1000 = 3 per 1000\nBP2 (1): 0.3%\n(b) BP1 (1): the population is growing naturally",
+  "commandTerms": [
+   "Calculate",
+   "State"
+  ],
+  "calculator": false,
+  "criteria": {
+   "A": 2,
+   "D": 1
+  },
+  "criterion": "A"
+ },
+ {
+  "id": "GEO-028",
+  "subject": "Geography",
+  "topic": "Physical geography and hazards",
+  "subtopic": "Gradient from a contour map",
+  "difficulty": "EASY",
+  "qType": "STRUCTURED",
+  "maxMarks": 3,
+  "title": "Gradient from a contour map: On a map, a path rises 50 m over a horizontal distance of 800 m.",
+  "text": "On a map, a path rises 50 m over a horizontal distance of 800 m.\n(a) Calculate the gradient as a ratio 1 : n, to the nearest whole number. [2]\n(b) Explain why a steep gradient affects the speed of river flow. [1]",
+  "answer": "1 : 16",
+  "markScheme": "(a) BP1 (1): 800 ÷ 50\nBP2 (1): 1 : 16\n(b) BP1 (1): steeper slopes give more gravitational energy so water flows faster and erodes more",
+  "commandTerms": [
+   "Calculate",
+   "Explain"
+  ],
+  "calculator": true,
+  "criteria": {
+   "A": 2,
+   "D": 1
+  },
+  "criterion": "A"
+ },
+ {
+  "id": "GEO-029",
+  "subject": "Geography",
+  "topic": "Geographical skills",
+  "subtopic": "Map scale",
+  "difficulty": "EASY",
+  "qType": "SHORT",
+  "maxMarks": 2,
+  "title": "Map scale: A map has a scale of 1 : 25,000. Two towns are 2 cm apart on the map. ",
+  "text": "A map has a scale of 1 : 25,000. Two towns are 2 cm apart on the map. Calculate the real distance in km. [2]",
+  "answer": "0.5 km",
+  "markScheme": "BP1 (1): 2 × 25000 = 50000 cm\nBP2 (1): 0.5 km",
+  "commandTerms": [
+   "Calculate"
+  ],
+  "calculator": false,
+  "criteria": {
+   "A": 2
+  },
+  "criterion": "A"
+ },
+ {
+  "id": "GEO-030",
+  "subject": "Geography",
+  "topic": "Geographical skills",
+  "subtopic": "Mean and range of climate data",
+  "difficulty": "EASY",
+  "qType": "STRUCTURED",
+  "maxMarks": 3,
+  "title": "Mean and range of climate data: Monthly rainfall (mm) at a station over five months: 199, 133, 50, 193",
+  "text": "Monthly rainfall (mm) at a station over five months: 199, 133, 50, 193, 200.\n(a) Calculate the mean monthly rainfall. [1]\n(b) Calculate the range. [1]\n(c) Suggest one way the station could improve reliability of its data. [1]",
+  "answer": "(a) 155 mm (b) 150 mm",
+  "markScheme": "(a) BP1 (1): 775 ÷ 5 = 155 mm\n(b) BP1 (1): 200 − 50 = 150 mm\n(c) BP1 (1): record for a longer period / use several gauges / consistent siting",
+  "commandTerms": [
+   "Calculate",
+   "Suggest"
+  ],
+  "calculator": false,
+  "tags": [
+   "criterion-B"
+  ],
+  "criteria": {
+   "A": 2,
+   "B": 1
+  },
+  "criterion": "A"
+ },
+ {
+  "id": "GEO-031",
+  "subject": "Geography",
+  "topic": "Population and settlement",
+  "subtopic": "Population density",
+  "difficulty": "EASY",
+  "qType": "STRUCTURED",
+  "maxMarks": 3,
+  "title": "Population density: A region has a population of 15,000,000 and an area of 12,000 km².",
+  "text": "A region has a population of 15,000,000 and an area of 12,000 km².\n(a) Calculate its population density (people per km²), to the nearest whole number. [2]\n(b) State one problem that could result from very high population density. [1]",
+  "answer": "(a) 1250 per km²",
+  "markScheme": "(a) BP1 (1): population ÷ area = 15000000 ÷ 12000\nBP2 (1): 1250 people per km²\n(b) BP1 (1): pressure on housing / services / traffic congestion / pollution",
+  "commandTerms": [
+   "Calculate",
+   "State"
+  ],
+  "calculator": true,
+  "criteria": {
+   "A": 2,
+   "D": 1
+  },
+  "criterion": "A"
+ },
+ {
+  "id": "GEO-032",
+  "subject": "Geography",
+  "topic": "Population and settlement",
+  "subtopic": "Natural increase",
+  "difficulty": "EASY",
+  "qType": "STRUCTURED",
+  "maxMarks": 3,
+  "title": "Natural increase: A country has a birth rate of 32 per 1000 and a death rate of 8 per 10",
+  "text": "A country has a birth rate of 32 per 1000 and a death rate of 8 per 1000.\n(a) Calculate the natural increase rate as a percentage. [2]\n(b) State what the result suggests about the population. [1]",
+  "answer": "(a) 2.4%",
+  "markScheme": "(a) BP1 (1): (32 − 8) per 1000 = 24 per 1000\nBP2 (1): 2.4%\n(b) BP1 (1): the population is growing naturally",
+  "commandTerms": [
+   "Calculate",
+   "State"
+  ],
+  "calculator": false,
+  "criteria": {
+   "A": 2,
+   "D": 1
+  },
+  "criterion": "A"
+ },
+ {
+  "id": "GEO-033",
+  "subject": "Geography",
+  "topic": "Physical geography and hazards",
+  "subtopic": "Gradient from a contour map",
+  "difficulty": "EASY",
+  "qType": "STRUCTURED",
+  "maxMarks": 3,
+  "title": "Gradient from a contour map: On a map, a path rises 120 m over a horizontal distance of 1500 m.",
+  "text": "On a map, a path rises 120 m over a horizontal distance of 1500 m.\n(a) Calculate the gradient as a ratio 1 : n, to the nearest whole number. [2]\n(b) Explain why a steep gradient affects the speed of river flow. [1]",
+  "answer": "1 : 12",
+  "markScheme": "(a) BP1 (1): 1500 ÷ 120\nBP2 (1): 1 : 12\n(b) BP1 (1): steeper slopes give more gravitational energy so water flows faster and erodes more",
+  "commandTerms": [
+   "Calculate",
+   "Explain"
+  ],
+  "calculator": true,
+  "criteria": {
+   "A": 2,
+   "D": 1
+  },
+  "criterion": "A"
+ },
+ {
+  "id": "GEO-035",
+  "subject": "Geography",
+  "topic": "Geographical skills",
+  "subtopic": "Mean and range of climate data",
+  "difficulty": "EASY",
+  "qType": "STRUCTURED",
+  "maxMarks": 3,
+  "title": "Mean and range of climate data: Monthly rainfall (mm) at a station over five months: 58, 99, 106, 116,",
+  "text": "Monthly rainfall (mm) at a station over five months: 58, 99, 106, 116, 37.\n(a) Calculate the mean monthly rainfall. [1]\n(b) Calculate the range. [1]\n(c) Suggest one way the station could improve reliability of its data. [1]",
+  "answer": "(a) 83.2 mm (b) 79 mm",
+  "markScheme": "(a) BP1 (1): 416 ÷ 5 = 83.2 mm\n(b) BP1 (1): 116 − 37 = 79 mm\n(c) BP1 (1): record for a longer period / use several gauges / consistent siting",
+  "commandTerms": [
+   "Calculate",
+   "Suggest"
+  ],
+  "calculator": false,
+  "tags": [
+   "criterion-B"
+  ],
+  "criteria": {
+   "A": 2,
+   "B": 1
+  },
+  "criterion": "A"
+ },
+ {
+  "id": "GEO-036",
+  "subject": "Geography",
+  "topic": "Population and settlement",
+  "subtopic": "Population density",
+  "difficulty": "EASY",
+  "qType": "STRUCTURED",
+  "maxMarks": 3,
+  "title": "Population density: A region has a population of 120,000 and an area of 12,000 km².",
+  "text": "A region has a population of 120,000 and an area of 12,000 km².\n(a) Calculate its population density (people per km²), to the nearest whole number. [2]\n(b) State one problem that could result from very high population density. [1]",
+  "answer": "(a) 10 per km²",
+  "markScheme": "(a) BP1 (1): population ÷ area = 120000 ÷ 12000\nBP2 (1): 10 people per km²\n(b) BP1 (1): pressure on housing / services / traffic congestion / pollution",
+  "commandTerms": [
+   "Calculate",
+   "State"
+  ],
+  "calculator": true,
+  "criteria": {
+   "A": 2,
+   "D": 1
+  },
+  "criterion": "A"
+ },
+ {
+  "id": "GEO-039",
+  "subject": "Geography",
+  "topic": "Geographical skills",
+  "subtopic": "Map scale",
+  "difficulty": "EASY",
+  "qType": "SHORT",
+  "maxMarks": 2,
+  "title": "Map scale: A map has a scale of 1 : 25,000. Two towns are 4 cm apart on the map. ",
+  "text": "A map has a scale of 1 : 25,000. Two towns are 4 cm apart on the map. Calculate the real distance in km. [2]",
+  "answer": "1 km",
+  "markScheme": "BP1 (1): 4 × 25000 = 100000 cm\nBP2 (1): 1 km",
+  "commandTerms": [
+   "Calculate"
+  ],
+  "calculator": false,
+  "criteria": {
+   "A": 2
+  },
+  "criterion": "A"
+ },
+ {
+  "id": "GEO-040",
+  "subject": "Geography",
+  "topic": "Geographical skills",
+  "subtopic": "Mean and range of climate data",
+  "difficulty": "EASY",
+  "qType": "STRUCTURED",
+  "maxMarks": 3,
+  "title": "Mean and range of climate data: Monthly rainfall (mm) at a station over five months: 91, 59, 84, 139, ",
+  "text": "Monthly rainfall (mm) at a station over five months: 91, 59, 84, 139, 72.\n(a) Calculate the mean monthly rainfall. [1]\n(b) Calculate the range. [1]\n(c) Suggest one way the station could improve reliability of its data. [1]",
+  "answer": "(a) 89 mm (b) 80 mm",
+  "markScheme": "(a) BP1 (1): 445 ÷ 5 = 89 mm\n(b) BP1 (1): 139 − 59 = 80 mm\n(c) BP1 (1): record for a longer period / use several gauges / consistent siting",
+  "commandTerms": [
+   "Calculate",
+   "Suggest"
+  ],
+  "calculator": false,
+  "tags": [
+   "criterion-B"
+  ],
+  "criteria": {
+   "A": 2,
+   "B": 1
+  },
+  "criterion": "A"
+ },
+ {
+  "id": "GEO-044",
+  "subject": "Geography",
+  "topic": "Geographical skills",
+  "subtopic": "Map scale",
+  "difficulty": "EASY",
+  "qType": "SHORT",
+  "maxMarks": 2,
+  "title": "Map scale: A map has a scale of 1 : 50,000. Two towns are 10 cm apart on the map.",
+  "text": "A map has a scale of 1 : 50,000. Two towns are 10 cm apart on the map. Calculate the real distance in km. [2]",
+  "answer": "5 km",
+  "markScheme": "BP1 (1): 10 × 50000 = 500000 cm\nBP2 (1): 5 km",
+  "commandTerms": [
+   "Calculate"
+  ],
+  "calculator": false,
+  "criteria": {
+   "A": 2
+  },
+  "criterion": "A"
+ },
+ {
+  "id": "GEO-045",
+  "subject": "Geography",
+  "topic": "Geographical skills",
+  "subtopic": "Mean and range of climate data",
+  "difficulty": "EASY",
+  "qType": "STRUCTURED",
+  "maxMarks": 3,
+  "title": "Mean and range of climate data: Monthly rainfall (mm) at a station over five months: 182, 121, 176, 13",
+  "text": "Monthly rainfall (mm) at a station over five months: 182, 121, 176, 137, 187.\n(a) Calculate the mean monthly rainfall. [1]\n(b) Calculate the range. [1]\n(c) Suggest one way the station could improve reliability of its data. [1]",
+  "answer": "(a) 160.6 mm (b) 66 mm",
+  "markScheme": "(a) BP1 (1): 803 ÷ 5 = 160.6 mm\n(b) BP1 (1): 187 − 121 = 66 mm\n(c) BP1 (1): record for a longer period / use several gauges / consistent siting",
+  "commandTerms": [
+   "Calculate",
+   "Suggest"
+  ],
+  "calculator": false,
+  "tags": [
+   "criterion-B"
+  ],
+  "criteria": {
+   "A": 2,
+   "B": 1
+  },
+  "criterion": "A"
+ },
+ {
+  "id": "GEO-046",
+  "subject": "Geography",
+  "topic": "Population and settlement",
+  "subtopic": "Population density",
+  "difficulty": "EASY",
+  "qType": "STRUCTURED",
+  "maxMarks": 3,
+  "title": "Population density: A region has a population of 15,000,000 and an area of 300 km².",
+  "text": "A region has a population of 15,000,000 and an area of 300 km².\n(a) Calculate its population density (people per km²), to the nearest whole number. [2]\n(b) State one problem that could result from very high population density. [1]",
+  "answer": "(a) 50000 per km²",
+  "markScheme": "(a) BP1 (1): population ÷ area = 15000000 ÷ 300\nBP2 (1): 50000 people per km²\n(b) BP1 (1): pressure on housing / services / traffic congestion / pollution",
+  "commandTerms": [
+   "Calculate",
+   "State"
+  ],
+  "calculator": true,
+  "criteria": {
+   "A": 2,
+   "D": 1
+  },
+  "criterion": "A"
+ },
+ {
+  "id": "GEO-048",
+  "subject": "Geography",
+  "topic": "Physical geography and hazards",
+  "subtopic": "Gradient from a contour map",
+  "difficulty": "EASY",
+  "qType": "STRUCTURED",
+  "maxMarks": 3,
+  "title": "Gradient from a contour map: On a map, a path rises 300 m over a horizontal distance of 4000 m.",
+  "text": "On a map, a path rises 300 m over a horizontal distance of 4000 m.\n(a) Calculate the gradient as a ratio 1 : n, to the nearest whole number. [2]\n(b) Explain why a steep gradient affects the speed of river flow. [1]",
+  "answer": "1 : 13",
+  "markScheme": "(a) BP1 (1): 4000 ÷ 300\nBP2 (1): 1 : 13\n(b) BP1 (1): steeper slopes give more gravitational energy so water flows faster and erodes more",
+  "commandTerms": [
+   "Calculate",
+   "Explain"
+  ],
+  "calculator": true,
+  "criteria": {
+   "A": 2,
+   "D": 1
+  },
+  "criterion": "A"
+ },
+ {
+  "id": "GEO-049",
+  "subject": "Geography",
+  "topic": "Geographical skills",
+  "subtopic": "Map scale",
+  "difficulty": "EASY",
+  "qType": "SHORT",
+  "maxMarks": 2,
+  "title": "Map scale: A map has a scale of 1 : 100,000. Two towns are 3 cm apart on the map.",
+  "text": "A map has a scale of 1 : 100,000. Two towns are 3 cm apart on the map. Calculate the real distance in km. [2]",
+  "answer": "3 km",
+  "markScheme": "BP1 (1): 3 × 100000 = 300000 cm\nBP2 (1): 3 km",
+  "commandTerms": [
+   "Calculate"
+  ],
+  "calculator": false,
+  "criteria": {
+   "A": 2
+  },
+  "criterion": "A"
+ },
+ {
+  "id": "GEO-050",
+  "subject": "Geography",
+  "topic": "Geographical skills",
+  "subtopic": "Mean and range of climate data",
+  "difficulty": "EASY",
+  "qType": "STRUCTURED",
+  "maxMarks": 3,
+  "title": "Mean and range of climate data: Monthly rainfall (mm) at a station over five months: 100, 105, 24, 54,",
+  "text": "Monthly rainfall (mm) at a station over five months: 100, 105, 24, 54, 93.\n(a) Calculate the mean monthly rainfall. [1]\n(b) Calculate the range. [1]\n(c) Suggest one way the station could improve reliability of its data. [1]",
+  "answer": "(a) 75.2 mm (b) 81 mm",
+  "markScheme": "(a) BP1 (1): 376 ÷ 5 = 75.2 mm\n(b) BP1 (1): 105 − 24 = 81 mm\n(c) BP1 (1): record for a longer period / use several gauges / consistent siting",
+  "commandTerms": [
+   "Calculate",
+   "Suggest"
+  ],
+  "calculator": false,
+  "tags": [
+   "criterion-B"
+  ],
+  "criteria": {
+   "A": 2,
+   "B": 1
+  },
+  "criterion": "A"
+ },
+ {
+  "id": "GEO-051",
+  "subject": "Geography",
+  "topic": "Population and settlement",
+  "subtopic": "Population density",
+  "difficulty": "EASY",
+  "qType": "STRUCTURED",
+  "maxMarks": 3,
+  "title": "Population density: A region has a population of 2,300,000 and an area of 1,500 km².",
+  "text": "A region has a population of 2,300,000 and an area of 1,500 km².\n(a) Calculate its population density (people per km²), to the nearest whole number. [2]\n(b) State one problem that could result from very high population density. [1]",
+  "answer": "(a) 1533 per km²",
+  "markScheme": "(a) BP1 (1): population ÷ area = 2300000 ÷ 1500\nBP2 (1): 1533 people per km²\n(b) BP1 (1): pressure on housing / services / traffic congestion / pollution",
+  "commandTerms": [
+   "Calculate",
+   "State"
+  ],
+  "calculator": true,
+  "criteria": {
+   "A": 2,
+   "D": 1
+  },
+  "criterion": "A"
+ },
+ {
+  "id": "GEO-053",
+  "subject": "Geography",
+  "topic": "Physical geography and hazards",
+  "subtopic": "Gradient from a contour map",
+  "difficulty": "EASY",
+  "qType": "STRUCTURED",
+  "maxMarks": 3,
+  "title": "Gradient from a contour map: On a map, a path rises 50 m over a horizontal distance of 1500 m.",
+  "text": "On a map, a path rises 50 m over a horizontal distance of 1500 m.\n(a) Calculate the gradient as a ratio 1 : n, to the nearest whole number. [2]\n(b) Explain why a steep gradient affects the speed of river flow. [1]",
+  "answer": "1 : 30",
+  "markScheme": "(a) BP1 (1): 1500 ÷ 50\nBP2 (1): 1 : 30\n(b) BP1 (1): steeper slopes give more gravitational energy so water flows faster and erodes more",
+  "commandTerms": [
+   "Calculate",
+   "Explain"
+  ],
+  "calculator": true,
+  "criteria": {
+   "A": 2,
+   "D": 1
+  },
+  "criterion": "A"
+ },
+ {
+  "id": "GEO-054",
+  "subject": "Geography",
+  "topic": "Geographical skills",
+  "subtopic": "Map scale",
+  "difficulty": "EASY",
+  "qType": "SHORT",
+  "maxMarks": 2,
+  "title": "Map scale: A map has a scale of 1 : 100,000. Two towns are 2 cm apart on the map.",
+  "text": "A map has a scale of 1 : 100,000. Two towns are 2 cm apart on the map. Calculate the real distance in km. [2]",
+  "answer": "2 km",
+  "markScheme": "BP1 (1): 2 × 100000 = 200000 cm\nBP2 (1): 2 km",
+  "commandTerms": [
+   "Calculate"
+  ],
+  "calculator": false,
+  "criteria": {
+   "A": 2
+  },
+  "criterion": "A"
+ },
+ {
+  "id": "GEO-055",
+  "subject": "Geography",
+  "topic": "Geographical skills",
+  "subtopic": "Mean and range of climate data",
+  "difficulty": "EASY",
+  "qType": "STRUCTURED",
+  "maxMarks": 3,
+  "title": "Mean and range of climate data: Monthly rainfall (mm) at a station over five months: 50, 57, 107, 51, ",
+  "text": "Monthly rainfall (mm) at a station over five months: 50, 57, 107, 51, 114.\n(a) Calculate the mean monthly rainfall. [1]\n(b) Calculate the range. [1]\n(c) Suggest one way the station could improve reliability of its data. [1]",
+  "answer": "(a) 75.8 mm (b) 64 mm",
+  "markScheme": "(a) BP1 (1): 379 ÷ 5 = 75.8 mm\n(b) BP1 (1): 114 − 50 = 64 mm\n(c) BP1 (1): record for a longer period / use several gauges / consistent siting",
+  "commandTerms": [
+   "Calculate",
+   "Suggest"
+  ],
+  "calculator": false,
+  "tags": [
+   "criterion-B"
+  ],
+  "criteria": {
+   "A": 2,
+   "B": 1
+  },
+  "criterion": "A"
+ },
+ {
+  "id": "GEO-056",
+  "subject": "Geography",
+  "topic": "Population and settlement",
+  "subtopic": "Population density",
+  "difficulty": "EASY",
+  "qType": "STRUCTURED",
+  "maxMarks": 3,
+  "title": "Population density: A region has a population of 120,000 and an area of 5,000 km².",
+  "text": "A region has a population of 120,000 and an area of 5,000 km².\n(a) Calculate its population density (people per km²), to the nearest whole number. [2]\n(b) State one problem that could result from very high population density. [1]",
+  "answer": "(a) 24 per km²",
+  "markScheme": "(a) BP1 (1): population ÷ area = 120000 ÷ 5000\nBP2 (1): 24 people per km²\n(b) BP1 (1): pressure on housing / services / traffic congestion / pollution",
+  "commandTerms": [
+   "Calculate",
+   "State"
+  ],
+  "calculator": true,
+  "criteria": {
+   "A": 2,
+   "D": 1
+  },
+  "criterion": "A"
+ },
+ {
+  "id": "GEO-057",
+  "subject": "Geography",
+  "topic": "Population and settlement",
+  "subtopic": "Natural increase",
+  "difficulty": "EASY",
+  "qType": "STRUCTURED",
+  "maxMarks": 3,
+  "title": "Natural increase: A country has a birth rate of 18 per 1000 and a death rate of 10 per 1",
+  "text": "A country has a birth rate of 18 per 1000 and a death rate of 10 per 1000.\n(a) Calculate the natural increase rate as a percentage. [2]\n(b) State what the result suggests about the population. [1]",
+  "answer": "(a) 0.8%",
+  "markScheme": "(a) BP1 (1): (18 − 10) per 1000 = 8 per 1000\nBP2 (1): 0.8%\n(b) BP1 (1): the population is growing naturally",
+  "commandTerms": [
+   "Calculate",
+   "State"
+  ],
+  "calculator": false,
+  "criteria": {
+   "A": 2,
+   "D": 1
+  },
+  "criterion": "A"
+ },
+ {
+  "id": "GEO-058",
+  "subject": "Geography",
+  "topic": "Physical geography and hazards",
+  "subtopic": "Gradient from a contour map",
+  "difficulty": "EASY",
+  "qType": "STRUCTURED",
+  "maxMarks": 3,
+  "title": "Gradient from a contour map: On a map, a path rises 900 m over a horizontal distance of 6000 m.",
+  "text": "On a map, a path rises 900 m over a horizontal distance of 6000 m.\n(a) Calculate the gradient as a ratio 1 : n, to the nearest whole number. [2]\n(b) Explain why a steep gradient affects the speed of river flow. [1]",
+  "answer": "1 : 7",
+  "markScheme": "(a) BP1 (1): 6000 ÷ 900\nBP2 (1): 1 : 7\n(b) BP1 (1): steeper slopes give more gravitational energy so water flows faster and erodes more",
+  "commandTerms": [
+   "Calculate",
+   "Explain"
+  ],
+  "calculator": true,
+  "criteria": {
+   "A": 2,
+   "D": 1
+  },
+  "criterion": "A"
+ },
+ {
+  "id": "GEO-060",
+  "subject": "Geography",
+  "topic": "Geographical skills",
+  "subtopic": "Mean and range of climate data",
+  "difficulty": "EASY",
+  "qType": "STRUCTURED",
+  "maxMarks": 3,
+  "title": "Mean and range of climate data: Monthly rainfall (mm) at a station over five months: 101, 96, 193, 97,",
+  "text": "Monthly rainfall (mm) at a station over five months: 101, 96, 193, 97, 85.\n(a) Calculate the mean monthly rainfall. [1]\n(b) Calculate the range. [1]\n(c) Suggest one way the station could improve reliability of its data. [1]",
+  "answer": "(a) 114.4 mm (b) 108 mm",
+  "markScheme": "(a) BP1 (1): 572 ÷ 5 = 114.4 mm\n(b) BP1 (1): 193 − 85 = 108 mm\n(c) BP1 (1): record for a longer period / use several gauges / consistent siting",
+  "commandTerms": [
+   "Calculate",
+   "Suggest"
+  ],
+  "calculator": false,
+  "tags": [
+   "criterion-B"
+  ],
+  "criteria": {
+   "A": 2,
+   "B": 1
+  },
+  "criterion": "A"
+ },
+ {
+  "id": "GEO-061",
+  "subject": "Geography",
+  "topic": "Population and settlement",
+  "subtopic": "Population density",
+  "difficulty": "EASY",
+  "qType": "STRUCTURED",
+  "maxMarks": 3,
+  "title": "Population density: A region has a population of 450,000 and an area of 5,000 km².",
+  "text": "A region has a population of 450,000 and an area of 5,000 km².\n(a) Calculate its population density (people per km²), to the nearest whole number. [2]\n(b) State one problem that could result from very high population density. [1]",
+  "answer": "(a) 90 per km²",
+  "markScheme": "(a) BP1 (1): population ÷ area = 450000 ÷ 5000\nBP2 (1): 90 people per km²\n(b) BP1 (1): pressure on housing / services / traffic congestion / pollution",
+  "commandTerms": [
+   "Calculate",
+   "State"
+  ],
+  "calculator": true,
+  "criteria": {
+   "A": 2,
+   "D": 1
+  },
+  "criterion": "A"
+ },
+ {
+  "id": "GEO-062",
+  "subject": "Geography",
+  "topic": "Population and settlement",
+  "subtopic": "Natural increase",
+  "difficulty": "EASY",
+  "qType": "STRUCTURED",
+  "maxMarks": 3,
+  "title": "Natural increase: A country has a birth rate of 18 per 1000 and a death rate of 12 per 1",
+  "text": "A country has a birth rate of 18 per 1000 and a death rate of 12 per 1000.\n(a) Calculate the natural increase rate as a percentage. [2]\n(b) State what the result suggests about the population. [1]",
+  "answer": "(a) 0.6%",
+  "markScheme": "(a) BP1 (1): (18 − 12) per 1000 = 6 per 1000\nBP2 (1): 0.6%\n(b) BP1 (1): the population is growing naturally",
+  "commandTerms": [
+   "Calculate",
+   "State"
+  ],
+  "calculator": false,
+  "criteria": {
+   "A": 2,
+   "D": 1
+  },
+  "criterion": "A"
+ },
+ {
+  "id": "GEO-063",
+  "subject": "Geography",
+  "topic": "Physical geography and hazards",
+  "subtopic": "Gradient from a contour map",
+  "difficulty": "EASY",
+  "qType": "STRUCTURED",
+  "maxMarks": 3,
+  "title": "Gradient from a contour map: On a map, a path rises 300 m over a horizontal distance of 800 m.",
+  "text": "On a map, a path rises 300 m over a horizontal distance of 800 m.\n(a) Calculate the gradient as a ratio 1 : n, to the nearest whole number. [2]\n(b) Explain why a steep gradient affects the speed of river flow. [1]",
+  "answer": "1 : 3",
+  "markScheme": "(a) BP1 (1): 800 ÷ 300\nBP2 (1): 1 : 3\n(b) BP1 (1): steeper slopes give more gravitational energy so water flows faster and erodes more",
+  "commandTerms": [
+   "Calculate",
+   "Explain"
+  ],
+  "calculator": true,
+  "criteria": {
+   "A": 2,
+   "D": 1
+  },
+  "criterion": "A"
+ },
+ {
+  "id": "GEO-065",
+  "subject": "Geography",
+  "topic": "Geographical skills",
+  "subtopic": "Mean and range of climate data",
+  "difficulty": "EASY",
+  "qType": "STRUCTURED",
+  "maxMarks": 3,
+  "title": "Mean and range of climate data: Monthly rainfall (mm) at a station over five months: 132, 190, 33, 88,",
+  "text": "Monthly rainfall (mm) at a station over five months: 132, 190, 33, 88, 161.\n(a) Calculate the mean monthly rainfall. [1]\n(b) Calculate the range. [1]\n(c) Suggest one way the station could improve reliability of its data. [1]",
+  "answer": "(a) 120.8 mm (b) 157 mm",
+  "markScheme": "(a) BP1 (1): 604 ÷ 5 = 120.8 mm\n(b) BP1 (1): 190 − 33 = 157 mm\n(c) BP1 (1): record for a longer period / use several gauges / consistent siting",
+  "commandTerms": [
+   "Calculate",
+   "Suggest"
+  ],
+  "calculator": false,
+  "tags": [
+   "criterion-B"
+  ],
+  "criteria": {
+   "A": 2,
+   "B": 1
+  },
+  "criterion": "A"
+ },
+ {
+  "id": "GEO-067",
+  "subject": "Geography",
+  "topic": "Population and settlement",
+  "subtopic": "Natural increase",
+  "difficulty": "EASY",
+  "qType": "STRUCTURED",
+  "maxMarks": 3,
+  "title": "Natural increase: A country has a birth rate of 32 per 1000 and a death rate of 15 per 1",
+  "text": "A country has a birth rate of 32 per 1000 and a death rate of 15 per 1000.\n(a) Calculate the natural increase rate as a percentage. [2]\n(b) State what the result suggests about the population. [1]",
+  "answer": "(a) 1.7%",
+  "markScheme": "(a) BP1 (1): (32 − 15) per 1000 = 17 per 1000\nBP2 (1): 1.7%\n(b) BP1 (1): the population is growing naturally",
+  "commandTerms": [
+   "Calculate",
+   "State"
+  ],
+  "calculator": false,
+  "criteria": {
+   "A": 2,
+   "D": 1
+  },
+  "criterion": "A"
+ },
+ {
+  "id": "GEO-069",
+  "subject": "Geography",
+  "topic": "Geographical skills",
+  "subtopic": "Map scale",
+  "difficulty": "EASY",
+  "qType": "SHORT",
+  "maxMarks": 2,
+  "title": "Map scale: A map has a scale of 1 : 50,000. Two towns are 5 cm apart on the map. ",
+  "text": "A map has a scale of 1 : 50,000. Two towns are 5 cm apart on the map. Calculate the real distance in km. [2]",
+  "answer": "2.5 km",
+  "markScheme": "BP1 (1): 5 × 50000 = 250000 cm\nBP2 (1): 2.5 km",
+  "commandTerms": [
+   "Calculate"
+  ],
+  "calculator": false,
+  "criteria": {
+   "A": 2
+  },
+  "criterion": "A"
+ },
+ {
+  "id": "GEO-070",
+  "subject": "Geography",
+  "topic": "Geographical skills",
+  "subtopic": "Mean and range of climate data",
+  "difficulty": "EASY",
+  "qType": "STRUCTURED",
+  "maxMarks": 3,
+  "title": "Mean and range of climate data: Monthly rainfall (mm) at a station over five months: 56, 144, 182, 35,",
+  "text": "Monthly rainfall (mm) at a station over five months: 56, 144, 182, 35, 29.\n(a) Calculate the mean monthly rainfall. [1]\n(b) Calculate the range. [1]\n(c) Suggest one way the station could improve reliability of its data. [1]",
+  "answer": "(a) 89.2 mm (b) 153 mm",
+  "markScheme": "(a) BP1 (1): 446 ÷ 5 = 89.2 mm\n(b) BP1 (1): 182 − 29 = 153 mm\n(c) BP1 (1): record for a longer period / use several gauges / consistent siting",
+  "commandTerms": [
+   "Calculate",
+   "Suggest"
+  ],
+  "calculator": false,
+  "tags": [
+   "criterion-B"
+  ],
+  "criteria": {
+   "A": 2,
+   "B": 1
+  },
+  "criterion": "A"
+ },
+ {
+  "id": "GEO-071",
+  "subject": "Geography",
+  "topic": "Population and settlement",
+  "subtopic": "Population density",
+  "difficulty": "EASY",
+  "qType": "STRUCTURED",
+  "maxMarks": 3,
+  "title": "Population density: A region has a population of 2,300,000 and an area of 12,000 km².",
+  "text": "A region has a population of 2,300,000 and an area of 12,000 km².\n(a) Calculate its population density (people per km²), to the nearest whole number. [2]\n(b) State one problem that could result from very high population density. [1]",
+  "answer": "(a) 192 per km²",
+  "markScheme": "(a) BP1 (1): population ÷ area = 2300000 ÷ 12000\nBP2 (1): 192 people per km²\n(b) BP1 (1): pressure on housing / services / traffic congestion / pollution",
+  "commandTerms": [
+   "Calculate",
+   "State"
+  ],
+  "calculator": true,
+  "criteria": {
+   "A": 2,
+   "D": 1
+  },
+  "criterion": "A"
+ },
+ {
+  "id": "GEO-072",
+  "subject": "Geography",
+  "topic": "Population and settlement",
+  "subtopic": "Natural increase",
+  "difficulty": "EASY",
+  "qType": "STRUCTURED",
+  "maxMarks": 3,
+  "title": "Natural increase: A country has a birth rate of 12 per 1000 and a death rate of 5 per 10",
+  "text": "A country has a birth rate of 12 per 1000 and a death rate of 5 per 1000.\n(a) Calculate the natural increase rate as a percentage. [2]\n(b) State what the result suggests about the population. [1]",
+  "answer": "(a) 0.7%",
+  "markScheme": "(a) BP1 (1): (12 − 5) per 1000 = 7 per 1000\nBP2 (1): 0.7%\n(b) BP1 (1): the population is growing naturally",
+  "commandTerms": [
+   "Calculate",
+   "State"
+  ],
+  "calculator": false,
+  "criteria": {
+   "A": 2,
+   "D": 1
+  },
+  "criterion": "A"
+ },
+ {
+  "id": "GEO-073",
+  "subject": "Geography",
+  "topic": "Physical geography and hazards",
+  "subtopic": "Gradient from a contour map",
+  "difficulty": "EASY",
+  "qType": "STRUCTURED",
+  "maxMarks": 3,
+  "title": "Gradient from a contour map: On a map, a path rises 900 m over a horizontal distance of 4000 m.",
+  "text": "On a map, a path rises 900 m over a horizontal distance of 4000 m.\n(a) Calculate the gradient as a ratio 1 : n, to the nearest whole number. [2]\n(b) Explain why a steep gradient affects the speed of river flow. [1]",
+  "answer": "1 : 4",
+  "markScheme": "(a) BP1 (1): 4000 ÷ 900\nBP2 (1): 1 : 4\n(b) BP1 (1): steeper slopes give more gravitational energy so water flows faster and erodes more",
+  "commandTerms": [
+   "Calculate",
+   "Explain"
+  ],
+  "calculator": true,
+  "criteria": {
+   "A": 2,
+   "D": 1
+  },
+  "criterion": "A"
+ },
+ {
+  "id": "GEO-075",
+  "subject": "Geography",
+  "topic": "Geographical skills",
+  "subtopic": "Mean and range of climate data",
+  "difficulty": "EASY",
+  "qType": "STRUCTURED",
+  "maxMarks": 3,
+  "title": "Mean and range of climate data: Monthly rainfall (mm) at a station over five months: 126, 47, 87, 21, ",
+  "text": "Monthly rainfall (mm) at a station over five months: 126, 47, 87, 21, 81.\n(a) Calculate the mean monthly rainfall. [1]\n(b) Calculate the range. [1]\n(c) Suggest one way the station could improve reliability of its data. [1]",
+  "answer": "(a) 72.4 mm (b) 105 mm",
+  "markScheme": "(a) BP1 (1): 362 ÷ 5 = 72.4 mm\n(b) BP1 (1): 126 − 21 = 105 mm\n(c) BP1 (1): record for a longer period / use several gauges / consistent siting",
+  "commandTerms": [
+   "Calculate",
+   "Suggest"
+  ],
+  "calculator": false,
+  "tags": [
+   "criterion-B"
+  ],
+  "criteria": {
+   "A": 2,
+   "B": 1
+  },
+  "criterion": "A"
+ },
+ {
+  "id": "GEO-076",
+  "subject": "Geography",
+  "topic": "Population and settlement",
+  "subtopic": "Population density",
+  "difficulty": "EASY",
+  "qType": "STRUCTURED",
+  "maxMarks": 3,
+  "title": "Population density: A region has a population of 2,300,000 and an area of 800 km².",
+  "text": "A region has a population of 2,300,000 and an area of 800 km².\n(a) Calculate its population density (people per km²), to the nearest whole number. [2]\n(b) State one problem that could result from very high population density. [1]",
+  "answer": "(a) 2875 per km²",
+  "markScheme": "(a) BP1 (1): population ÷ area = 2300000 ÷ 800\nBP2 (1): 2875 people per km²\n(b) BP1 (1): pressure on housing / services / traffic congestion / pollution",
+  "commandTerms": [
+   "Calculate",
+   "State"
+  ],
+  "calculator": true,
+  "criteria": {
+   "A": 2,
+   "D": 1
+  },
+  "criterion": "A"
+ },
+ {
+  "id": "GEO-077",
+  "subject": "Geography",
+  "topic": "Population and settlement",
+  "subtopic": "Natural increase",
+  "difficulty": "EASY",
+  "qType": "STRUCTURED",
+  "maxMarks": 3,
+  "title": "Natural increase: A country has a birth rate of 40 per 1000 and a death rate of 5 per 10",
+  "text": "A country has a birth rate of 40 per 1000 and a death rate of 5 per 1000.\n(a) Calculate the natural increase rate as a percentage. [2]\n(b) State what the result suggests about the population. [1]",
+  "answer": "(a) 3.5%",
+  "markScheme": "(a) BP1 (1): (40 − 5) per 1000 = 35 per 1000\nBP2 (1): 3.5%\n(b) BP1 (1): the population is growing naturally",
+  "commandTerms": [
+   "Calculate",
+   "State"
+  ],
+  "calculator": false,
+  "criteria": {
+   "A": 2,
+   "D": 1
+  },
+  "criterion": "A"
+ },
+ {
+  "id": "GEO-080",
+  "subject": "Geography",
+  "topic": "Geographical skills",
+  "subtopic": "Mean and range of climate data",
+  "difficulty": "EASY",
+  "qType": "STRUCTURED",
+  "maxMarks": 3,
+  "title": "Mean and range of climate data: Monthly rainfall (mm) at a station over five months: 69, 134, 55, 29, ",
+  "text": "Monthly rainfall (mm) at a station over five months: 69, 134, 55, 29, 68.\n(a) Calculate the mean monthly rainfall. [1]\n(b) Calculate the range. [1]\n(c) Suggest one way the station could improve reliability of its data. [1]",
+  "answer": "(a) 71 mm (b) 105 mm",
+  "markScheme": "(a) BP1 (1): 355 ÷ 5 = 71 mm\n(b) BP1 (1): 134 − 29 = 105 mm\n(c) BP1 (1): record for a longer period / use several gauges / consistent siting",
+  "commandTerms": [
+   "Calculate",
+   "Suggest"
+  ],
+  "calculator": false,
+  "tags": [
+   "criterion-B"
+  ],
+  "criteria": {
+   "A": 2,
+   "B": 1
+  },
+  "criterion": "A"
+ },
+ {
+  "id": "GEO-082",
+  "subject": "Geography",
+  "topic": "Population and settlement",
+  "subtopic": "Natural increase",
+  "difficulty": "EASY",
+  "qType": "STRUCTURED",
+  "maxMarks": 3,
+  "title": "Natural increase: A country has a birth rate of 18 per 1000 and a death rate of 5 per 10",
+  "text": "A country has a birth rate of 18 per 1000 and a death rate of 5 per 1000.\n(a) Calculate the natural increase rate as a percentage. [2]\n(b) State what the result suggests about the population. [1]",
+  "answer": "(a) 1.3%",
+  "markScheme": "(a) BP1 (1): (18 − 5) per 1000 = 13 per 1000\nBP2 (1): 1.3%\n(b) BP1 (1): the population is growing naturally",
+  "commandTerms": [
+   "Calculate",
+   "State"
+  ],
+  "calculator": false,
+  "criteria": {
+   "A": 2,
+   "D": 1
+  },
+  "criterion": "A"
+ },
+ {
+  "id": "GEO-085",
+  "subject": "Geography",
+  "topic": "Geographical skills",
+  "subtopic": "Mean and range of climate data",
+  "difficulty": "EASY",
+  "qType": "STRUCTURED",
+  "maxMarks": 3,
+  "title": "Mean and range of climate data: Monthly rainfall (mm) at a station over five months: 188, 143, 52, 48,",
+  "text": "Monthly rainfall (mm) at a station over five months: 188, 143, 52, 48, 48.\n(a) Calculate the mean monthly rainfall. [1]\n(b) Calculate the range. [1]\n(c) Suggest one way the station could improve reliability of its data. [1]",
+  "answer": "(a) 95.8 mm (b) 140 mm",
+  "markScheme": "(a) BP1 (1): 479 ÷ 5 = 95.8 mm\n(b) BP1 (1): 188 − 48 = 140 mm\n(c) BP1 (1): record for a longer period / use several gauges / consistent siting",
+  "commandTerms": [
+   "Calculate",
+   "Suggest"
+  ],
+  "calculator": false,
+  "tags": [
+   "criterion-B"
+  ],
+  "criteria": {
+   "A": 2,
+   "B": 1
+  },
+  "criterion": "A"
+ },
+ {
+  "id": "GEO-087",
+  "subject": "Geography",
+  "topic": "Population and settlement",
+  "subtopic": "Natural increase",
+  "difficulty": "EASY",
+  "qType": "STRUCTURED",
+  "maxMarks": 3,
+  "title": "Natural increase: A country has a birth rate of 40 per 1000 and a death rate of 15 per 1",
+  "text": "A country has a birth rate of 40 per 1000 and a death rate of 15 per 1000.\n(a) Calculate the natural increase rate as a percentage. [2]\n(b) State what the result suggests about the population. [1]",
+  "answer": "(a) 2.5%",
+  "markScheme": "(a) BP1 (1): (40 − 15) per 1000 = 25 per 1000\nBP2 (1): 2.5%\n(b) BP1 (1): the population is growing naturally",
+  "commandTerms": [
+   "Calculate",
+   "State"
+  ],
+  "calculator": false,
+  "criteria": {
+   "A": 2,
+   "D": 1
+  },
+  "criterion": "A"
+ },
+ {
+  "id": "GEO-090",
+  "subject": "Geography",
+  "topic": "Geographical skills",
+  "subtopic": "Mean and range of climate data",
+  "difficulty": "EASY",
+  "qType": "STRUCTURED",
+  "maxMarks": 3,
+  "title": "Mean and range of climate data: Monthly rainfall (mm) at a station over five months: 35, 49, 93, 195, ",
+  "text": "Monthly rainfall (mm) at a station over five months: 35, 49, 93, 195, 155.\n(a) Calculate the mean monthly rainfall. [1]\n(b) Calculate the range. [1]\n(c) Suggest one way the station could improve reliability of its data. [1]",
+  "answer": "(a) 105.4 mm (b) 160 mm",
+  "markScheme": "(a) BP1 (1): 527 ÷ 5 = 105.4 mm\n(b) BP1 (1): 195 − 35 = 160 mm\n(c) BP1 (1): record for a longer period / use several gauges / consistent siting",
+  "commandTerms": [
+   "Calculate",
+   "Suggest"
+  ],
+  "calculator": false,
+  "tags": [
+   "criterion-B"
+  ],
+  "criteria": {
+   "A": 2,
+   "B": 1
+  },
+  "criterion": "A"
+ },
+ {
+  "id": "GEO-091",
+  "subject": "Geography",
+  "topic": "Population and settlement",
+  "subtopic": "Population density",
+  "difficulty": "EASY",
+  "qType": "STRUCTURED",
+  "maxMarks": 3,
+  "title": "Population density: A region has a population of 120,000 and an area of 300 km².",
+  "text": "A region has a population of 120,000 and an area of 300 km².\n(a) Calculate its population density (people per km²), to the nearest whole number. [2]\n(b) State one problem that could result from very high population density. [1]",
+  "answer": "(a) 400 per km²",
+  "markScheme": "(a) BP1 (1): population ÷ area = 120000 ÷ 300\nBP2 (1): 400 people per km²\n(b) BP1 (1): pressure on housing / services / traffic congestion / pollution",
+  "commandTerms": [
+   "Calculate",
+   "State"
+  ],
+  "calculator": true,
+  "criteria": {
+   "A": 2,
+   "D": 1
+  },
+  "criterion": "A"
+ },
+ {
+  "id": "GEO-092",
+  "subject": "Geography",
+  "topic": "Population and settlement",
+  "subtopic": "Natural increase",
+  "difficulty": "EASY",
+  "qType": "STRUCTURED",
+  "maxMarks": 3,
+  "title": "Natural increase: A country has a birth rate of 25 per 1000 and a death rate of 10 per 1",
+  "text": "A country has a birth rate of 25 per 1000 and a death rate of 10 per 1000.\n(a) Calculate the natural increase rate as a percentage. [2]\n(b) State what the result suggests about the population. [1]",
+  "answer": "(a) 1.5%",
+  "markScheme": "(a) BP1 (1): (25 − 10) per 1000 = 15 per 1000\nBP2 (1): 1.5%\n(b) BP1 (1): the population is growing naturally",
+  "commandTerms": [
+   "Calculate",
+   "State"
+  ],
+  "calculator": false,
+  "criteria": {
+   "A": 2,
+   "D": 1
+  },
+  "criterion": "A"
+ },
+ {
+  "id": "GEO-094",
+  "subject": "Geography",
+  "topic": "Geographical skills",
+  "subtopic": "Map scale",
+  "difficulty": "EASY",
+  "qType": "SHORT",
+  "maxMarks": 2,
+  "title": "Map scale: A map has a scale of 1 : 100,000. Two towns are 5 cm apart on the map.",
+  "text": "A map has a scale of 1 : 100,000. Two towns are 5 cm apart on the map. Calculate the real distance in km. [2]",
+  "answer": "5 km",
+  "markScheme": "BP1 (1): 5 × 100000 = 500000 cm\nBP2 (1): 5 km",
+  "commandTerms": [
+   "Calculate"
+  ],
+  "calculator": false,
+  "criteria": {
+   "A": 2
+  },
+  "criterion": "A"
+ },
+ {
+  "id": "GEO-095",
+  "subject": "Geography",
+  "topic": "Geographical skills",
+  "subtopic": "Mean and range of climate data",
+  "difficulty": "EASY",
+  "qType": "STRUCTURED",
+  "maxMarks": 3,
+  "title": "Mean and range of climate data: Monthly rainfall (mm) at a station over five months: 58, 182, 105, 198",
+  "text": "Monthly rainfall (mm) at a station over five months: 58, 182, 105, 198, 28.\n(a) Calculate the mean monthly rainfall. [1]\n(b) Calculate the range. [1]\n(c) Suggest one way the station could improve reliability of its data. [1]",
+  "answer": "(a) 114.2 mm (b) 170 mm",
+  "markScheme": "(a) BP1 (1): 571 ÷ 5 = 114.2 mm\n(b) BP1 (1): 198 − 28 = 170 mm\n(c) BP1 (1): record for a longer period / use several gauges / consistent siting",
+  "commandTerms": [
+   "Calculate",
+   "Suggest"
+  ],
+  "calculator": false,
+  "tags": [
+   "criterion-B"
+  ],
+  "criteria": {
+   "A": 2,
+   "B": 1
+  },
+  "criterion": "A"
+ },
+ {
+  "id": "GEO-096",
+  "subject": "Geography",
+  "topic": "Population and settlement",
+  "subtopic": "Population density",
+  "difficulty": "EASY",
+  "qType": "STRUCTURED",
+  "maxMarks": 3,
+  "title": "Population density: A region has a population of 450,000 and an area of 1,500 km².",
+  "text": "A region has a population of 450,000 and an area of 1,500 km².\n(a) Calculate its population density (people per km²), to the nearest whole number. [2]\n(b) State one problem that could result from very high population density. [1]",
+  "answer": "(a) 300 per km²",
+  "markScheme": "(a) BP1 (1): population ÷ area = 450000 ÷ 1500\nBP2 (1): 300 people per km²\n(b) BP1 (1): pressure on housing / services / traffic congestion / pollution",
+  "commandTerms": [
+   "Calculate",
+   "State"
+  ],
+  "calculator": true,
+  "criteria": {
+   "A": 2,
+   "D": 1
+  },
+  "criterion": "A"
+ },
+ {
+  "id": "GEO-098",
+  "subject": "Geography",
+  "topic": "Physical geography and hazards",
+  "subtopic": "Gradient from a contour map",
+  "difficulty": "EASY",
+  "qType": "STRUCTURED",
+  "maxMarks": 3,
+  "title": "Gradient from a contour map: On a map, a path rises 640 m over a horizontal distance of 1500 m.",
+  "text": "On a map, a path rises 640 m over a horizontal distance of 1500 m.\n(a) Calculate the gradient as a ratio 1 : n, to the nearest whole number. [2]\n(b) Explain why a steep gradient affects the speed of river flow. [1]",
+  "answer": "1 : 2",
+  "markScheme": "(a) BP1 (1): 1500 ÷ 640\nBP2 (1): 1 : 2\n(b) BP1 (1): steeper slopes give more gravitational energy so water flows faster and erodes more",
+  "commandTerms": [
+   "Calculate",
+   "Explain"
+  ],
+  "calculator": true,
+  "criteria": {
+   "A": 2,
+   "D": 1
+  },
+  "criterion": "A"
+ },
+ {
+  "id": "GEO-099",
+  "subject": "Geography",
+  "topic": "Geographical skills",
+  "subtopic": "Map scale",
+  "difficulty": "EASY",
+  "qType": "SHORT",
+  "maxMarks": 2,
+  "title": "Map scale: A map has a scale of 1 : 25,000. Two towns are 5 cm apart on the map. ",
+  "text": "A map has a scale of 1 : 25,000. Two towns are 5 cm apart on the map. Calculate the real distance in km. [2]",
+  "answer": "1.25 km",
+  "markScheme": "BP1 (1): 5 × 25000 = 125000 cm\nBP2 (1): 1.25 km",
+  "commandTerms": [
+   "Calculate"
+  ],
+  "calculator": false,
+  "criteria": {
+   "A": 2
+  },
+  "criterion": "A"
+ },
+ {
+  "id": "GEO-100",
+  "subject": "Geography",
+  "topic": "Geographical skills",
+  "subtopic": "Mean and range of climate data",
+  "difficulty": "EASY",
+  "qType": "STRUCTURED",
+  "maxMarks": 3,
+  "title": "Mean and range of climate data: Monthly rainfall (mm) at a station over five months: 146, 132, 144, 69",
+  "text": "Monthly rainfall (mm) at a station over five months: 146, 132, 144, 69, 90.\n(a) Calculate the mean monthly rainfall. [1]\n(b) Calculate the range. [1]\n(c) Suggest one way the station could improve reliability of its data. [1]",
+  "answer": "(a) 116.2 mm (b) 77 mm",
+  "markScheme": "(a) BP1 (1): 581 ÷ 5 = 116.2 mm\n(b) BP1 (1): 146 − 69 = 77 mm\n(c) BP1 (1): record for a longer period / use several gauges / consistent siting",
+  "commandTerms": [
+   "Calculate",
+   "Suggest"
+  ],
+  "calculator": false,
+  "tags": [
+   "criterion-B"
+  ],
+  "criteria": {
+   "A": 2,
+   "B": 1
+  },
+  "criterion": "A"
+ },
+ {
+  "id": "GEO-101",
+  "subject": "Geography",
+  "topic": "Population and settlement",
+  "subtopic": "Population density",
+  "difficulty": "EASY",
+  "qType": "STRUCTURED",
+  "maxMarks": 3,
+  "title": "Population density: A region has a population of 120,000 and an area of 800 km².",
+  "text": "A region has a population of 120,000 and an area of 800 km².\n(a) Calculate its population density (people per km²), to the nearest whole number. [2]\n(b) State one problem that could result from very high population density. [1]",
+  "answer": "(a) 150 per km²",
+  "markScheme": "(a) BP1 (1): population ÷ area = 120000 ÷ 800\nBP2 (1): 150 people per km²\n(b) BP1 (1): pressure on housing / services / traffic congestion / pollution",
+  "commandTerms": [
+   "Calculate",
+   "State"
+  ],
+  "calculator": true,
+  "criteria": {
+   "A": 2,
+   "D": 1
+  },
+  "criterion": "A"
+ },
+ {
+  "id": "GEO-102",
+  "subject": "Geography",
+  "topic": "Population and settlement",
+  "subtopic": "Natural increase",
+  "difficulty": "EASY",
+  "qType": "STRUCTURED",
+  "maxMarks": 3,
+  "title": "Natural increase: A country has a birth rate of 25 per 1000 and a death rate of 5 per 10",
+  "text": "A country has a birth rate of 25 per 1000 and a death rate of 5 per 1000.\n(a) Calculate the natural increase rate as a percentage. [2]\n(b) State what the result suggests about the population. [1]",
+  "answer": "(a) 2%",
+  "markScheme": "(a) BP1 (1): (25 − 5) per 1000 = 20 per 1000\nBP2 (1): 2%\n(b) BP1 (1): the population is growing naturally",
+  "commandTerms": [
+   "Calculate",
+   "State"
+  ],
+  "calculator": false,
+  "criteria": {
+   "A": 2,
+   "D": 1
+  },
+  "criterion": "A"
+ },
+ {
+  "id": "GEO-104",
+  "subject": "Geography",
+  "topic": "Geographical skills",
+  "subtopic": "Map scale",
+  "difficulty": "EASY",
+  "qType": "SHORT",
+  "maxMarks": 2,
+  "title": "Map scale: A map has a scale of 1 : 100,000. Two towns are 4 cm apart on the map.",
+  "text": "A map has a scale of 1 : 100,000. Two towns are 4 cm apart on the map. Calculate the real distance in km. [2]",
+  "answer": "4 km",
+  "markScheme": "BP1 (1): 4 × 100000 = 400000 cm\nBP2 (1): 4 km",
+  "commandTerms": [
+   "Calculate"
+  ],
+  "calculator": false,
+  "criteria": {
+   "A": 2
+  },
+  "criterion": "A"
+ },
+ {
+  "id": "GEO-105",
+  "subject": "Geography",
+  "topic": "Geographical skills",
+  "subtopic": "Mean and range of climate data",
+  "difficulty": "EASY",
+  "qType": "STRUCTURED",
+  "maxMarks": 3,
+  "title": "Mean and range of climate data: Monthly rainfall (mm) at a station over five months: 85, 171, 189, 184",
+  "text": "Monthly rainfall (mm) at a station over five months: 85, 171, 189, 184, 194.\n(a) Calculate the mean monthly rainfall. [1]\n(b) Calculate the range. [1]\n(c) Suggest one way the station could improve reliability of its data. [1]",
+  "answer": "(a) 164.6 mm (b) 109 mm",
+  "markScheme": "(a) BP1 (1): 823 ÷ 5 = 164.6 mm\n(b) BP1 (1): 194 − 85 = 109 mm\n(c) BP1 (1): record for a longer period / use several gauges / consistent siting",
+  "commandTerms": [
+   "Calculate",
+   "Suggest"
+  ],
+  "calculator": false,
+  "tags": [
+   "criterion-B"
+  ],
+  "criteria": {
+   "A": 2,
+   "B": 1
+  },
+  "criterion": "A"
+ },
+ {
+  "id": "GEO-110",
+  "subject": "Geography",
+  "topic": "Geographical skills",
+  "subtopic": "Mean and range of climate data",
+  "difficulty": "EASY",
+  "qType": "STRUCTURED",
+  "maxMarks": 3,
+  "title": "Mean and range of climate data: Monthly rainfall (mm) at a station over five months: 189, 25, 115, 143",
+  "text": "Monthly rainfall (mm) at a station over five months: 189, 25, 115, 143, 31.\n(a) Calculate the mean monthly rainfall. [1]\n(b) Calculate the range. [1]\n(c) Suggest one way the station could improve reliability of its data. [1]",
+  "answer": "(a) 100.6 mm (b) 164 mm",
+  "markScheme": "(a) BP1 (1): 503 ÷ 5 = 100.6 mm\n(b) BP1 (1): 189 − 25 = 164 mm\n(c) BP1 (1): record for a longer period / use several gauges / consistent siting",
+  "commandTerms": [
+   "Calculate",
+   "Suggest"
+  ],
+  "calculator": false,
+  "tags": [
+   "criterion-B"
+  ],
+  "criteria": {
+   "A": 2,
+   "B": 1
+  },
+  "criterion": "A"
+ },
+ {
+  "id": "GEO-114",
+  "subject": "Geography",
+  "topic": "Geographical skills",
+  "subtopic": "Map scale",
+  "difficulty": "EASY",
+  "qType": "SHORT",
+  "maxMarks": 2,
+  "title": "Map scale: A map has a scale of 1 : 50,000. Two towns are 3 cm apart on the map. ",
+  "text": "A map has a scale of 1 : 50,000. Two towns are 3 cm apart on the map. Calculate the real distance in km. [2]",
+  "answer": "1.5 km",
+  "markScheme": "BP1 (1): 3 × 50000 = 150000 cm\nBP2 (1): 1.5 km",
+  "commandTerms": [
+   "Calculate"
+  ],
+  "calculator": false,
+  "criteria": {
+   "A": 2
+  },
+  "criterion": "A"
+ },
+ {
+  "id": "GEO-115",
+  "subject": "Geography",
+  "topic": "Geographical skills",
+  "subtopic": "Mean and range of climate data",
+  "difficulty": "EASY",
+  "qType": "STRUCTURED",
+  "maxMarks": 3,
+  "title": "Mean and range of climate data: Monthly rainfall (mm) at a station over five months: 67, 127, 196, 189",
+  "text": "Monthly rainfall (mm) at a station over five months: 67, 127, 196, 189, 132.\n(a) Calculate the mean monthly rainfall. [1]\n(b) Calculate the range. [1]\n(c) Suggest one way the station could improve reliability of its data. [1]",
+  "answer": "(a) 142.2 mm (b) 129 mm",
+  "markScheme": "(a) BP1 (1): 711 ÷ 5 = 142.2 mm\n(b) BP1 (1): 196 − 67 = 129 mm\n(c) BP1 (1): record for a longer period / use several gauges / consistent siting",
+  "commandTerms": [
+   "Calculate",
+   "Suggest"
+  ],
+  "calculator": false,
+  "tags": [
+   "criterion-B"
+  ],
+  "criteria": {
+   "A": 2,
+   "B": 1
+  },
+  "criterion": "A"
+ },
+ {
+  "id": "GEO-120",
+  "subject": "Geography",
+  "topic": "Geographical skills",
+  "subtopic": "Mean and range of climate data",
+  "difficulty": "EASY",
+  "qType": "STRUCTURED",
+  "maxMarks": 3,
+  "title": "Mean and range of climate data: Monthly rainfall (mm) at a station over five months: 96, 79, 127, 154,",
+  "text": "Monthly rainfall (mm) at a station over five months: 96, 79, 127, 154, 31.\n(a) Calculate the mean monthly rainfall. [1]\n(b) Calculate the range. [1]\n(c) Suggest one way the station could improve reliability of its data. [1]",
+  "answer": "(a) 97.4 mm (b) 123 mm",
+  "markScheme": "(a) BP1 (1): 487 ÷ 5 = 97.4 mm\n(b) BP1 (1): 154 − 31 = 123 mm\n(c) BP1 (1): record for a longer period / use several gauges / consistent siting",
+  "commandTerms": [
+   "Calculate",
+   "Suggest"
+  ],
+  "calculator": false,
+  "tags": [
+   "criterion-B"
+  ],
+  "criteria": {
+   "A": 2,
+   "B": 1
+  },
+  "criterion": "A"
+ },
+ {
+  "id": "GEO-123",
+  "subject": "Geography",
+  "topic": "Physical geography and hazards",
+  "subtopic": "Gradient from a contour map",
+  "difficulty": "EASY",
+  "qType": "STRUCTURED",
+  "maxMarks": 3,
+  "title": "Gradient from a contour map: On a map, a path rises 640 m over a horizontal distance of 2400 m.",
+  "text": "On a map, a path rises 640 m over a horizontal distance of 2400 m.\n(a) Calculate the gradient as a ratio 1 : n, to the nearest whole number. [2]\n(b) Explain why a steep gradient affects the speed of river flow. [1]",
+  "answer": "1 : 4",
+  "markScheme": "(a) BP1 (1): 2400 ÷ 640\nBP2 (1): 1 : 4\n(b) BP1 (1): steeper slopes give more gravitational energy so water flows faster and erodes more",
+  "commandTerms": [
+   "Calculate",
+   "Explain"
+  ],
+  "calculator": true,
+  "criteria": {
+   "A": 2,
+   "D": 1
+  },
+  "criterion": "A"
+ },
+ {
+  "id": "GEO-125",
+  "subject": "Geography",
+  "topic": "Geographical skills",
+  "subtopic": "Mean and range of climate data",
+  "difficulty": "EASY",
+  "qType": "STRUCTURED",
+  "maxMarks": 3,
+  "title": "Mean and range of climate data: Monthly rainfall (mm) at a station over five months: 54, 113, 142, 82,",
+  "text": "Monthly rainfall (mm) at a station over five months: 54, 113, 142, 82, 54.\n(a) Calculate the mean monthly rainfall. [1]\n(b) Calculate the range. [1]\n(c) Suggest one way the station could improve reliability of its data. [1]",
+  "answer": "(a) 89 mm (b) 88 mm",
+  "markScheme": "(a) BP1 (1): 445 ÷ 5 = 89 mm\n(b) BP1 (1): 142 − 54 = 88 mm\n(c) BP1 (1): record for a longer period / use several gauges / consistent siting",
+  "commandTerms": [
+   "Calculate",
+   "Suggest"
+  ],
+  "calculator": false,
+  "tags": [
+   "criterion-B"
+  ],
+  "criteria": {
+   "A": 2,
+   "B": 1
+  },
+  "criterion": "A"
+ },
+ {
+  "id": "GEO-127",
+  "subject": "Geography",
+  "topic": "Population and settlement",
+  "subtopic": "Natural increase",
+  "difficulty": "EASY",
+  "qType": "STRUCTURED",
+  "maxMarks": 3,
+  "title": "Natural increase: A country has a birth rate of 32 per 1000 and a death rate of 5 per 10",
+  "text": "A country has a birth rate of 32 per 1000 and a death rate of 5 per 1000.\n(a) Calculate the natural increase rate as a percentage. [2]\n(b) State what the result suggests about the population. [1]",
+  "answer": "(a) 2.7%",
+  "markScheme": "(a) BP1 (1): (32 − 5) per 1000 = 27 per 1000\nBP2 (1): 2.7%\n(b) BP1 (1): the population is growing naturally",
+  "commandTerms": [
+   "Calculate",
+   "State"
+  ],
+  "calculator": false,
+  "criteria": {
+   "A": 2,
+   "D": 1
+  },
+  "criterion": "A"
+ },
+ {
+  "id": "GEO-130",
+  "subject": "Geography",
+  "topic": "Geographical skills",
+  "subtopic": "Mean and range of climate data",
+  "difficulty": "EASY",
+  "qType": "STRUCTURED",
+  "maxMarks": 3,
+  "title": "Mean and range of climate data: Monthly rainfall (mm) at a station over five months: 89, 108, 117, 62,",
+  "text": "Monthly rainfall (mm) at a station over five months: 89, 108, 117, 62, 39.\n(a) Calculate the mean monthly rainfall. [1]\n(b) Calculate the range. [1]\n(c) Suggest one way the station could improve reliability of its data. [1]",
+  "answer": "(a) 83 mm (b) 78 mm",
+  "markScheme": "(a) BP1 (1): 415 ÷ 5 = 83 mm\n(b) BP1 (1): 117 − 39 = 78 mm\n(c) BP1 (1): record for a longer period / use several gauges / consistent siting",
+  "commandTerms": [
+   "Calculate",
+   "Suggest"
+  ],
+  "calculator": false,
+  "tags": [
+   "criterion-B"
+  ],
+  "criteria": {
+   "A": 2,
+   "B": 1
+  },
+  "criterion": "A"
+ },
+ {
+  "id": "GEO-133",
+  "subject": "Geography",
+  "topic": "Physical geography and hazards",
+  "subtopic": "Gradient from a contour map",
+  "difficulty": "EASY",
+  "qType": "STRUCTURED",
+  "maxMarks": 3,
+  "title": "Gradient from a contour map: On a map, a path rises 640 m over a horizontal distance of 4000 m.",
+  "text": "On a map, a path rises 640 m over a horizontal distance of 4000 m.\n(a) Calculate the gradient as a ratio 1 : n, to the nearest whole number. [2]\n(b) Explain why a steep gradient affects the speed of river flow. [1]",
+  "answer": "1 : 6",
+  "markScheme": "(a) BP1 (1): 4000 ÷ 640\nBP2 (1): 1 : 6\n(b) BP1 (1): steeper slopes give more gravitational energy so water flows faster and erodes more",
+  "commandTerms": [
+   "Calculate",
+   "Explain"
+  ],
+  "calculator": true,
+  "criteria": {
+   "A": 2,
+   "D": 1
+  },
+  "criterion": "A"
+ },
+ {
+  "id": "GEO-135",
+  "subject": "Geography",
+  "topic": "Geographical skills",
+  "subtopic": "Mean and range of climate data",
+  "difficulty": "EASY",
+  "qType": "STRUCTURED",
+  "maxMarks": 3,
+  "title": "Mean and range of climate data: Monthly rainfall (mm) at a station over five months: 46, 23, 63, 85, 6",
+  "text": "Monthly rainfall (mm) at a station over five months: 46, 23, 63, 85, 60.\n(a) Calculate the mean monthly rainfall. [1]\n(b) Calculate the range. [1]\n(c) Suggest one way the station could improve reliability of its data. [1]",
+  "answer": "(a) 55.4 mm (b) 62 mm",
+  "markScheme": "(a) BP1 (1): 277 ÷ 5 = 55.4 mm\n(b) BP1 (1): 85 − 23 = 62 mm\n(c) BP1 (1): record for a longer period / use several gauges / consistent siting",
+  "commandTerms": [
+   "Calculate",
+   "Suggest"
+  ],
+  "calculator": false,
+  "tags": [
+   "criterion-B"
+  ],
+  "criteria": {
+   "A": 2,
+   "B": 1
+  },
+  "criterion": "A"
+ },
+ {
+  "id": "GEO-139",
+  "subject": "Geography",
+  "topic": "Geographical skills",
+  "subtopic": "Map scale",
+  "difficulty": "EASY",
+  "qType": "SHORT",
+  "maxMarks": 2,
+  "title": "Map scale: A map has a scale of 1 : 100,000. Two towns are 10 cm apart on the map",
+  "text": "A map has a scale of 1 : 100,000. Two towns are 10 cm apart on the map. Calculate the real distance in km. [2]",
+  "answer": "10 km",
+  "markScheme": "BP1 (1): 10 × 100000 = 1000000 cm\nBP2 (1): 10 km",
+  "commandTerms": [
+   "Calculate"
+  ],
+  "calculator": false,
+  "criteria": {
+   "A": 2
+  },
+  "criterion": "A"
+ },
+ {
+  "id": "GEO-140",
+  "subject": "Geography",
+  "topic": "Geographical skills",
+  "subtopic": "Mean and range of climate data",
+  "difficulty": "EASY",
+  "qType": "STRUCTURED",
+  "maxMarks": 3,
+  "title": "Mean and range of climate data: Monthly rainfall (mm) at a station over five months: 196, 42, 69, 55, ",
+  "text": "Monthly rainfall (mm) at a station over five months: 196, 42, 69, 55, 33.\n(a) Calculate the mean monthly rainfall. [1]\n(b) Calculate the range. [1]\n(c) Suggest one way the station could improve reliability of its data. [1]",
+  "answer": "(a) 79 mm (b) 163 mm",
+  "markScheme": "(a) BP1 (1): 395 ÷ 5 = 79 mm\n(b) BP1 (1): 196 − 33 = 163 mm\n(c) BP1 (1): record for a longer period / use several gauges / consistent siting",
+  "commandTerms": [
+   "Calculate",
+   "Suggest"
+  ],
+  "calculator": false,
+  "tags": [
+   "criterion-B"
+  ],
+  "criteria": {
+   "A": 2,
+   "B": 1
+  },
+  "criterion": "A"
+ },
+ {
+  "id": "GEO-143",
+  "subject": "Geography",
+  "topic": "Physical geography and hazards",
+  "subtopic": "Gradient from a contour map",
+  "difficulty": "EASY",
+  "qType": "STRUCTURED",
+  "maxMarks": 3,
+  "title": "Gradient from a contour map: On a map, a path rises 900 m over a horizontal distance of 1500 m.",
+  "text": "On a map, a path rises 900 m over a horizontal distance of 1500 m.\n(a) Calculate the gradient as a ratio 1 : n, to the nearest whole number. [2]\n(b) Explain why a steep gradient affects the speed of river flow. [1]",
+  "answer": "1 : 2",
+  "markScheme": "(a) BP1 (1): 1500 ÷ 900\nBP2 (1): 1 : 2\n(b) BP1 (1): steeper slopes give more gravitational energy so water flows faster and erodes more",
+  "commandTerms": [
+   "Calculate",
+   "Explain"
+  ],
+  "calculator": true,
+  "criteria": {
+   "A": 2,
+   "D": 1
+  },
+  "criterion": "A"
+ },
+ {
+  "id": "GEO-145",
+  "subject": "Geography",
+  "topic": "Geographical skills",
+  "subtopic": "Mean and range of climate data",
+  "difficulty": "EASY",
+  "qType": "STRUCTURED",
+  "maxMarks": 3,
+  "title": "Mean and range of climate data: Monthly rainfall (mm) at a station over five months: 67, 60, 147, 128,",
+  "text": "Monthly rainfall (mm) at a station over five months: 67, 60, 147, 128, 143.\n(a) Calculate the mean monthly rainfall. [1]\n(b) Calculate the range. [1]\n(c) Suggest one way the station could improve reliability of its data. [1]",
+  "answer": "(a) 109 mm (b) 87 mm",
+  "markScheme": "(a) BP1 (1): 545 ÷ 5 = 109 mm\n(b) BP1 (1): 147 − 60 = 87 mm\n(c) BP1 (1): record for a longer period / use several gauges / consistent siting",
+  "commandTerms": [
+   "Calculate",
+   "Suggest"
+  ],
+  "calculator": false,
+  "tags": [
+   "criterion-B"
+  ],
+  "criteria": {
+   "A": 2,
+   "B": 1
+  },
+  "criterion": "A"
+ },
+ {
+  "id": "GEO-148",
+  "subject": "Geography",
+  "topic": "Physical geography and hazards",
+  "subtopic": "Gradient from a contour map",
+  "difficulty": "EASY",
+  "qType": "STRUCTURED",
+  "maxMarks": 3,
+  "title": "Gradient from a contour map: On a map, a path rises 900 m over a horizontal distance of 2400 m.",
+  "text": "On a map, a path rises 900 m over a horizontal distance of 2400 m.\n(a) Calculate the gradient as a ratio 1 : n, to the nearest whole number. [2]\n(b) Explain why a steep gradient affects the speed of river flow. [1]",
+  "answer": "1 : 3",
+  "markScheme": "(a) BP1 (1): 2400 ÷ 900\nBP2 (1): 1 : 3\n(b) BP1 (1): steeper slopes give more gravitational energy so water flows faster and erodes more",
+  "commandTerms": [
+   "Calculate",
+   "Explain"
+  ],
+  "calculator": true,
+  "criteria": {
+   "A": 2,
+   "D": 1
+  },
+  "criterion": "A"
+ },
+ {
+  "id": "GEO-150",
+  "subject": "Geography",
+  "topic": "Geographical skills",
+  "subtopic": "Mean and range of climate data",
+  "difficulty": "EASY",
+  "qType": "STRUCTURED",
+  "maxMarks": 3,
+  "title": "Mean and range of climate data: Monthly rainfall (mm) at a station over five months: 29, 59, 88, 78, 1",
+  "text": "Monthly rainfall (mm) at a station over five months: 29, 59, 88, 78, 182.\n(a) Calculate the mean monthly rainfall. [1]\n(b) Calculate the range. [1]\n(c) Suggest one way the station could improve reliability of its data. [1]",
+  "answer": "(a) 87.2 mm (b) 153 mm",
+  "markScheme": "(a) BP1 (1): 436 ÷ 5 = 87.2 mm\n(b) BP1 (1): 182 − 29 = 153 mm\n(c) BP1 (1): record for a longer period / use several gauges / consistent siting",
+  "commandTerms": [
+   "Calculate",
+   "Suggest"
+  ],
+  "calculator": false,
+  "tags": [
+   "criterion-B"
+  ],
+  "criteria": {
+   "A": 2,
+   "B": 1
+  },
+  "criterion": "A"
+ },
+ {
+  "id": "GEO-152",
+  "subject": "Geography",
+  "topic": "Population and settlement",
+  "subtopic": "Natural increase",
+  "difficulty": "MEDIUM",
+  "qType": "STRUCTURED",
+  "maxMarks": 3,
+  "title": "Natural increase: A country has a birth rate of 18 per 1000 and a death rate of 8 per 10",
+  "text": "A country has a birth rate of 18 per 1000 and a death rate of 8 per 1000.\n(a) Calculate the natural increase rate as a percentage. [2]\n(b) State what the result suggests about the population. [1]",
+  "answer": "(a) 1%",
+  "markScheme": "(a) BP1 (1): (18 − 8) per 1000 = 10 per 1000\nBP2 (1): 1%\n(b) BP1 (1): the population is growing naturally",
+  "commandTerms": [
+   "Calculate",
+   "State"
+  ],
+  "calculator": false,
+  "criteria": {
+   "A": 2,
+   "D": 1
+  },
+  "criterion": "A"
+ },
+ {
+  "id": "GEO-155",
+  "subject": "Geography",
+  "topic": "Geographical skills",
+  "subtopic": "Mean and range of climate data",
+  "difficulty": "MEDIUM",
+  "qType": "STRUCTURED",
+  "maxMarks": 3,
+  "title": "Mean and range of climate data: Monthly rainfall (mm) at a station over five months: 101, 77, 166, 97,",
+  "text": "Monthly rainfall (mm) at a station over five months: 101, 77, 166, 97, 95.\n(a) Calculate the mean monthly rainfall. [1]\n(b) Calculate the range. [1]\n(c) Suggest one way the station could improve reliability of its data. [1]",
+  "answer": "(a) 107.2 mm (b) 89 mm",
+  "markScheme": "(a) BP1 (1): 536 ÷ 5 = 107.2 mm\n(b) BP1 (1): 166 − 77 = 89 mm\n(c) BP1 (1): record for a longer period / use several gauges / consistent siting",
+  "commandTerms": [
+   "Calculate",
+   "Suggest"
+  ],
+  "calculator": false,
+  "tags": [
+   "criterion-B"
+  ],
+  "criteria": {
+   "A": 2,
+   "B": 1
+  },
+  "criterion": "A"
+ },
+ {
+  "id": "GEO-159",
+  "subject": "Geography",
+  "topic": "Geographical skills",
+  "subtopic": "Map scale",
+  "difficulty": "MEDIUM",
+  "qType": "SHORT",
+  "maxMarks": 2,
+  "title": "Map scale: A map has a scale of 1 : 50,000. Two towns are 2 cm apart on the map. ",
+  "text": "A map has a scale of 1 : 50,000. Two towns are 2 cm apart on the map. Calculate the real distance in km. [2]",
+  "answer": "1 km",
+  "markScheme": "BP1 (1): 2 × 50000 = 100000 cm\nBP2 (1): 1 km",
+  "commandTerms": [
+   "Calculate"
+  ],
+  "calculator": false,
+  "criteria": {
+   "A": 2
+  },
+  "criterion": "A"
+ },
+ {
+  "id": "GEO-160",
+  "subject": "Geography",
+  "topic": "Geographical skills",
+  "subtopic": "Mean and range of climate data",
+  "difficulty": "MEDIUM",
+  "qType": "STRUCTURED",
+  "maxMarks": 3,
+  "title": "Mean and range of climate data: Monthly rainfall (mm) at a station over five months: 84, 74, 134, 146,",
+  "text": "Monthly rainfall (mm) at a station over five months: 84, 74, 134, 146, 167.\n(a) Calculate the mean monthly rainfall. [1]\n(b) Calculate the range. [1]\n(c) Suggest one way the station could improve reliability of its data. [1]",
+  "answer": "(a) 121 mm (b) 93 mm",
+  "markScheme": "(a) BP1 (1): 605 ÷ 5 = 121 mm\n(b) BP1 (1): 167 − 74 = 93 mm\n(c) BP1 (1): record for a longer period / use several gauges / consistent siting",
+  "commandTerms": [
+   "Calculate",
+   "Suggest"
+  ],
+  "calculator": false,
+  "tags": [
+   "criterion-B"
+  ],
+  "criteria": {
+   "A": 2,
+   "B": 1
+  },
+  "criterion": "A"
+ },
+ {
+  "id": "GEO-161",
+  "subject": "Geography",
+  "topic": "Population and settlement",
+  "subtopic": "Population density",
+  "difficulty": "MEDIUM",
+  "qType": "STRUCTURED",
+  "maxMarks": 3,
+  "title": "Population density: A region has a population of 450,000 and an area of 800 km².",
+  "text": "A region has a population of 450,000 and an area of 800 km².\n(a) Calculate its population density (people per km²), to the nearest whole number. [2]\n(b) State one problem that could result from very high population density. [1]",
+  "answer": "(a) 562 per km²",
+  "markScheme": "(a) BP1 (1): population ÷ area = 450000 ÷ 800\nBP2 (1): 562 people per km²\n(b) BP1 (1): pressure on housing / services / traffic congestion / pollution",
+  "commandTerms": [
+   "Calculate",
+   "State"
+  ],
+  "calculator": true,
+  "criteria": {
+   "A": 2,
+   "D": 1
+  },
+  "criterion": "A"
+ },
+ {
+  "id": "GEO-165",
+  "subject": "Geography",
+  "topic": "Geographical skills",
+  "subtopic": "Mean and range of climate data",
+  "difficulty": "MEDIUM",
+  "qType": "STRUCTURED",
+  "maxMarks": 3,
+  "title": "Mean and range of climate data: Monthly rainfall (mm) at a station over five months: 148, 172, 123, 35",
+  "text": "Monthly rainfall (mm) at a station over five months: 148, 172, 123, 35, 177.\n(a) Calculate the mean monthly rainfall. [1]\n(b) Calculate the range. [1]\n(c) Suggest one way the station could improve reliability of its data. [1]",
+  "answer": "(a) 131 mm (b) 142 mm",
+  "markScheme": "(a) BP1 (1): 655 ÷ 5 = 131 mm\n(b) BP1 (1): 177 − 35 = 142 mm\n(c) BP1 (1): record for a longer period / use several gauges / consistent siting",
+  "commandTerms": [
+   "Calculate",
+   "Suggest"
+  ],
+  "calculator": false,
+  "tags": [
+   "criterion-B"
+  ],
+  "criteria": {
+   "A": 2,
+   "B": 1
+  },
+  "criterion": "A"
+ },
+ {
+  "id": "GEO-167",
+  "subject": "Geography",
+  "topic": "Population and settlement",
+  "subtopic": "Natural increase",
+  "difficulty": "MEDIUM",
+  "qType": "STRUCTURED",
+  "maxMarks": 3,
+  "title": "Natural increase: A country has a birth rate of 12 per 1000 and a death rate of 8 per 10",
+  "text": "A country has a birth rate of 12 per 1000 and a death rate of 8 per 1000.\n(a) Calculate the natural increase rate as a percentage. [2]\n(b) State what the result suggests about the population. [1]",
+  "answer": "(a) 0.4%",
+  "markScheme": "(a) BP1 (1): (12 − 8) per 1000 = 4 per 1000\nBP2 (1): 0.4%\n(b) BP1 (1): the population is growing naturally",
+  "commandTerms": [
+   "Calculate",
+   "State"
+  ],
+  "calculator": false,
+  "criteria": {
+   "A": 2,
+   "D": 1
+  },
+  "criterion": "A"
+ },
+ {
+  "id": "GEO-168",
+  "subject": "Geography",
+  "topic": "Physical geography and hazards",
+  "subtopic": "Gradient from a contour map",
+  "difficulty": "MEDIUM",
+  "qType": "STRUCTURED",
+  "maxMarks": 3,
+  "title": "Gradient from a contour map: On a map, a path rises 120 m over a horizontal distance of 6000 m.",
+  "text": "On a map, a path rises 120 m over a horizontal distance of 6000 m.\n(a) Calculate the gradient as a ratio 1 : n, to the nearest whole number. [2]\n(b) Explain why a steep gradient affects the speed of river flow. [1]",
+  "answer": "1 : 50",
+  "markScheme": "(a) BP1 (1): 6000 ÷ 120\nBP2 (1): 1 : 50\n(b) BP1 (1): steeper slopes give more gravitational energy so water flows faster and erodes more",
+  "commandTerms": [
+   "Calculate",
+   "Explain"
+  ],
+  "calculator": true,
+  "criteria": {
+   "A": 2,
+   "D": 1
+  },
+  "criterion": "A"
+ },
+ {
+  "id": "GEO-170",
+  "subject": "Geography",
+  "topic": "Geographical skills",
+  "subtopic": "Mean and range of climate data",
+  "difficulty": "MEDIUM",
+  "qType": "STRUCTURED",
+  "maxMarks": 3,
+  "title": "Mean and range of climate data: Monthly rainfall (mm) at a station over five months: 118, 113, 149, 71",
+  "text": "Monthly rainfall (mm) at a station over five months: 118, 113, 149, 71, 184.\n(a) Calculate the mean monthly rainfall. [1]\n(b) Calculate the range. [1]\n(c) Suggest one way the station could improve reliability of its data. [1]",
+  "answer": "(a) 127 mm (b) 113 mm",
+  "markScheme": "(a) BP1 (1): 635 ÷ 5 = 127 mm\n(b) BP1 (1): 184 − 71 = 113 mm\n(c) BP1 (1): record for a longer period / use several gauges / consistent siting",
+  "commandTerms": [
+   "Calculate",
+   "Suggest"
+  ],
+  "calculator": false,
+  "tags": [
+   "criterion-B"
+  ],
+  "criteria": {
+   "A": 2,
+   "B": 1
+  },
+  "criterion": "A"
+ },
+ {
+  "id": "GEO-171",
+  "subject": "Geography",
+  "topic": "Population and settlement",
+  "subtopic": "Population density",
+  "difficulty": "MEDIUM",
+  "qType": "STRUCTURED",
+  "maxMarks": 3,
+  "title": "Population density: A region has a population of 15,000,000 and an area of 5,000 km².",
+  "text": "A region has a population of 15,000,000 and an area of 5,000 km².\n(a) Calculate its population density (people per km²), to the nearest whole number. [2]\n(b) State one problem that could result from very high population density. [1]",
+  "answer": "(a) 3000 per km²",
+  "markScheme": "(a) BP1 (1): population ÷ area = 15000000 ÷ 5000\nBP2 (1): 3000 people per km²\n(b) BP1 (1): pressure on housing / services / traffic congestion / pollution",
+  "commandTerms": [
+   "Calculate",
+   "State"
+  ],
+  "calculator": true,
+  "criteria": {
+   "A": 2,
+   "D": 1
+  },
+  "criterion": "A"
+ },
+ {
+  "id": "GEO-175",
+  "subject": "Geography",
+  "topic": "Geographical skills",
+  "subtopic": "Mean and range of climate data",
+  "difficulty": "MEDIUM",
+  "qType": "STRUCTURED",
+  "maxMarks": 3,
+  "title": "Mean and range of climate data: Monthly rainfall (mm) at a station over five months: 80, 99, 132, 102,",
+  "text": "Monthly rainfall (mm) at a station over five months: 80, 99, 132, 102, 37.\n(a) Calculate the mean monthly rainfall. [1]\n(b) Calculate the range. [1]\n(c) Suggest one way the station could improve reliability of its data. [1]",
+  "answer": "(a) 90 mm (b) 95 mm",
+  "markScheme": "(a) BP1 (1): 450 ÷ 5 = 90 mm\n(b) BP1 (1): 132 − 37 = 95 mm\n(c) BP1 (1): record for a longer period / use several gauges / consistent siting",
+  "commandTerms": [
+   "Calculate",
+   "Suggest"
+  ],
+  "calculator": false,
+  "tags": [
+   "criterion-B"
+  ],
+  "criteria": {
+   "A": 2,
+   "B": 1
+  },
+  "criterion": "A"
+ },
+ {
+  "id": "GEO-176",
+  "subject": "Geography",
+  "topic": "Population and settlement",
+  "subtopic": "Population density",
+  "difficulty": "MEDIUM",
+  "qType": "STRUCTURED",
+  "maxMarks": 3,
+  "title": "Population density: A region has a population of 8,700,000 and an area of 5,000 km².",
+  "text": "A region has a population of 8,700,000 and an area of 5,000 km².\n(a) Calculate its population density (people per km²), to the nearest whole number. [2]\n(b) State one problem that could result from very high population density. [1]",
+  "answer": "(a) 1740 per km²",
+  "markScheme": "(a) BP1 (1): population ÷ area = 8700000 ÷ 5000\nBP2 (1): 1740 people per km²\n(b) BP1 (1): pressure on housing / services / traffic congestion / pollution",
+  "commandTerms": [
+   "Calculate",
+   "State"
+  ],
+  "calculator": true,
+  "criteria": {
+   "A": 2,
+   "D": 1
+  },
+  "criterion": "A"
+ },
+ {
+  "id": "GEO-180",
+  "subject": "Geography",
+  "topic": "Geographical skills",
+  "subtopic": "Mean and range of climate data",
+  "difficulty": "MEDIUM",
+  "qType": "STRUCTURED",
+  "maxMarks": 3,
+  "title": "Mean and range of climate data: Monthly rainfall (mm) at a station over five months: 103, 37, 34, 40, ",
+  "text": "Monthly rainfall (mm) at a station over five months: 103, 37, 34, 40, 139.\n(a) Calculate the mean monthly rainfall. [1]\n(b) Calculate the range. [1]\n(c) Suggest one way the station could improve reliability of its data. [1]",
+  "answer": "(a) 70.6 mm (b) 105 mm",
+  "markScheme": "(a) BP1 (1): 353 ÷ 5 = 70.6 mm\n(b) BP1 (1): 139 − 34 = 105 mm\n(c) BP1 (1): record for a longer period / use several gauges / consistent siting",
+  "commandTerms": [
+   "Calculate",
+   "Suggest"
+  ],
+  "calculator": false,
+  "tags": [
+   "criterion-B"
+  ],
+  "criteria": {
+   "A": 2,
+   "B": 1
+  },
+  "criterion": "A"
+ },
+ {
+  "id": "GEO-181",
+  "subject": "Geography",
+  "topic": "Population and settlement",
+  "subtopic": "Population density",
+  "difficulty": "MEDIUM",
+  "qType": "STRUCTURED",
+  "maxMarks": 3,
+  "title": "Population density: A region has a population of 8,700,000 and an area of 1,500 km².",
+  "text": "A region has a population of 8,700,000 and an area of 1,500 km².\n(a) Calculate its population density (people per km²), to the nearest whole number. [2]\n(b) State one problem that could result from very high population density. [1]",
+  "answer": "(a) 5800 per km²",
+  "markScheme": "(a) BP1 (1): population ÷ area = 8700000 ÷ 1500\nBP2 (1): 5800 people per km²\n(b) BP1 (1): pressure on housing / services / traffic congestion / pollution",
+  "commandTerms": [
+   "Calculate",
+   "State"
+  ],
+  "calculator": true,
+  "criteria": {
+   "A": 2,
+   "D": 1
+  },
+  "criterion": "A"
+ },
+ {
+  "id": "GEO-185",
+  "subject": "Geography",
+  "topic": "Geographical skills",
+  "subtopic": "Mean and range of climate data",
+  "difficulty": "MEDIUM",
+  "qType": "STRUCTURED",
+  "maxMarks": 3,
+  "title": "Mean and range of climate data: Monthly rainfall (mm) at a station over five months: 93, 88, 168, 46, ",
+  "text": "Monthly rainfall (mm) at a station over five months: 93, 88, 168, 46, 56.\n(a) Calculate the mean monthly rainfall. [1]\n(b) Calculate the range. [1]\n(c) Suggest one way the station could improve reliability of its data. [1]",
+  "answer": "(a) 90.2 mm (b) 122 mm",
+  "markScheme": "(a) BP1 (1): 451 ÷ 5 = 90.2 mm\n(b) BP1 (1): 168 − 46 = 122 mm\n(c) BP1 (1): record for a longer period / use several gauges / consistent siting",
+  "commandTerms": [
+   "Calculate",
+   "Suggest"
+  ],
+  "calculator": false,
+  "tags": [
+   "criterion-B"
+  ],
+  "criteria": {
+   "A": 2,
+   "B": 1
+  },
+  "criterion": "A"
+ },
+ {
+  "id": "GEO-190",
+  "subject": "Geography",
+  "topic": "Geographical skills",
+  "subtopic": "Mean and range of climate data",
+  "difficulty": "MEDIUM",
+  "qType": "STRUCTURED",
+  "maxMarks": 3,
+  "title": "Mean and range of climate data: Monthly rainfall (mm) at a station over five months: 165, 106, 57, 126",
+  "text": "Monthly rainfall (mm) at a station over five months: 165, 106, 57, 126, 191.\n(a) Calculate the mean monthly rainfall. [1]\n(b) Calculate the range. [1]\n(c) Suggest one way the station could improve reliability of its data. [1]",
+  "answer": "(a) 129 mm (b) 134 mm",
+  "markScheme": "(a) BP1 (1): 645 ÷ 5 = 129 mm\n(b) BP1 (1): 191 − 57 = 134 mm\n(c) BP1 (1): record for a longer period / use several gauges / consistent siting",
+  "commandTerms": [
+   "Calculate",
+   "Suggest"
+  ],
+  "calculator": false,
+  "tags": [
+   "criterion-B"
+  ],
+  "criteria": {
+   "A": 2,
+   "B": 1
+  },
+  "criterion": "A"
+ },
+ {
+  "id": "GEO-194",
+  "subject": "Geography",
+  "topic": "Geographical skills",
+  "subtopic": "Map scale",
+  "difficulty": "MEDIUM",
+  "qType": "SHORT",
+  "maxMarks": 2,
+  "title": "Map scale: A map has a scale of 1 : 50,000. Two towns are 4 cm apart on the map. ",
+  "text": "A map has a scale of 1 : 50,000. Two towns are 4 cm apart on the map. Calculate the real distance in km. [2]",
+  "answer": "2 km",
+  "markScheme": "BP1 (1): 4 × 50000 = 200000 cm\nBP2 (1): 2 km",
+  "commandTerms": [
+   "Calculate"
+  ],
+  "calculator": false,
+  "criteria": {
+   "A": 2
+  },
+  "criterion": "A"
+ },
+ {
+  "id": "GEO-195",
+  "subject": "Geography",
+  "topic": "Geographical skills",
+  "subtopic": "Mean and range of climate data",
+  "difficulty": "MEDIUM",
+  "qType": "STRUCTURED",
+  "maxMarks": 3,
+  "title": "Mean and range of climate data: Monthly rainfall (mm) at a station over five months: 63, 39, 194, 99, ",
+  "text": "Monthly rainfall (mm) at a station over five months: 63, 39, 194, 99, 40.\n(a) Calculate the mean monthly rainfall. [1]\n(b) Calculate the range. [1]\n(c) Suggest one way the station could improve reliability of its data. [1]",
+  "answer": "(a) 87 mm (b) 155 mm",
+  "markScheme": "(a) BP1 (1): 435 ÷ 5 = 87 mm\n(b) BP1 (1): 194 − 39 = 155 mm\n(c) BP1 (1): record for a longer period / use several gauges / consistent siting",
+  "commandTerms": [
+   "Calculate",
+   "Suggest"
+  ],
+  "calculator": false,
+  "tags": [
+   "criterion-B"
+  ],
+  "criteria": {
+   "A": 2,
+   "B": 1
+  },
+  "criterion": "A"
+ },
+ {
+  "id": "GEO-200",
+  "subject": "Geography",
+  "topic": "Geographical skills",
+  "subtopic": "Mean and range of climate data",
+  "difficulty": "MEDIUM",
+  "qType": "STRUCTURED",
+  "maxMarks": 3,
+  "title": "Mean and range of climate data: Monthly rainfall (mm) at a station over five months: 155, 21, 93, 181,",
+  "text": "Monthly rainfall (mm) at a station over five months: 155, 21, 93, 181, 168.\n(a) Calculate the mean monthly rainfall. [1]\n(b) Calculate the range. [1]\n(c) Suggest one way the station could improve reliability of its data. [1]",
+  "answer": "(a) 123.6 mm (b) 160 mm",
+  "markScheme": "(a) BP1 (1): 618 ÷ 5 = 123.6 mm\n(b) BP1 (1): 181 − 21 = 160 mm\n(c) BP1 (1): record for a longer period / use several gauges / consistent siting",
+  "commandTerms": [
+   "Calculate",
+   "Suggest"
+  ],
+  "calculator": false,
+  "tags": [
+   "criterion-B"
+  ],
+  "criteria": {
+   "A": 2,
+   "B": 1
+  },
+  "criterion": "A"
+ },
+ {
+  "id": "GEO-202",
+  "subject": "Geography",
+  "topic": "Population and settlement",
+  "subtopic": "Natural increase",
+  "difficulty": "MEDIUM",
+  "qType": "STRUCTURED",
+  "maxMarks": 3,
+  "title": "Natural increase: A country has a birth rate of 32 per 1000 and a death rate of 10 per 1",
+  "text": "A country has a birth rate of 32 per 1000 and a death rate of 10 per 1000.\n(a) Calculate the natural increase rate as a percentage. [2]\n(b) State what the result suggests about the population. [1]",
+  "answer": "(a) 2.2%",
+  "markScheme": "(a) BP1 (1): (32 − 10) per 1000 = 22 per 1000\nBP2 (1): 2.2%\n(b) BP1 (1): the population is growing naturally",
+  "commandTerms": [
+   "Calculate",
+   "State"
+  ],
+  "calculator": false,
+  "criteria": {
+   "A": 2,
+   "D": 1
+  },
+  "criterion": "A"
+ },
+ {
+  "id": "GEO-205",
+  "subject": "Geography",
+  "topic": "Geographical skills",
+  "subtopic": "Mean and range of climate data",
+  "difficulty": "MEDIUM",
+  "qType": "STRUCTURED",
+  "maxMarks": 3,
+  "title": "Mean and range of climate data: Monthly rainfall (mm) at a station over five months: 37, 167, 47, 86, ",
+  "text": "Monthly rainfall (mm) at a station over five months: 37, 167, 47, 86, 98.\n(a) Calculate the mean monthly rainfall. [1]\n(b) Calculate the range. [1]\n(c) Suggest one way the station could improve reliability of its data. [1]",
+  "answer": "(a) 87 mm (b) 130 mm",
+  "markScheme": "(a) BP1 (1): 435 ÷ 5 = 87 mm\n(b) BP1 (1): 167 − 37 = 130 mm\n(c) BP1 (1): record for a longer period / use several gauges / consistent siting",
+  "commandTerms": [
+   "Calculate",
+   "Suggest"
+  ],
+  "calculator": false,
+  "tags": [
+   "criterion-B"
+  ],
+  "criteria": {
+   "A": 2,
+   "B": 1
+  },
+  "criterion": "A"
+ },
+ {
+  "id": "GEO-210",
+  "subject": "Geography",
+  "topic": "Geographical skills",
+  "subtopic": "Mean and range of climate data",
+  "difficulty": "MEDIUM",
+  "qType": "STRUCTURED",
+  "maxMarks": 3,
+  "title": "Mean and range of climate data: Monthly rainfall (mm) at a station over five months: 41, 153, 61, 154,",
+  "text": "Monthly rainfall (mm) at a station over five months: 41, 153, 61, 154, 171.\n(a) Calculate the mean monthly rainfall. [1]\n(b) Calculate the range. [1]\n(c) Suggest one way the station could improve reliability of its data. [1]",
+  "answer": "(a) 116 mm (b) 130 mm",
+  "markScheme": "(a) BP1 (1): 580 ÷ 5 = 116 mm\n(b) BP1 (1): 171 − 41 = 130 mm\n(c) BP1 (1): record for a longer period / use several gauges / consistent siting",
+  "commandTerms": [
+   "Calculate",
+   "Suggest"
+  ],
+  "calculator": false,
+  "tags": [
+   "criterion-B"
+  ],
+  "criteria": {
+   "A": 2,
+   "B": 1
+  },
+  "criterion": "A"
+ },
+ {
+  "id": "GEO-215",
+  "subject": "Geography",
+  "topic": "Geographical skills",
+  "subtopic": "Mean and range of climate data",
+  "difficulty": "MEDIUM",
+  "qType": "STRUCTURED",
+  "maxMarks": 3,
+  "title": "Mean and range of climate data: Monthly rainfall (mm) at a station over five months: 71, 195, 184, 177",
+  "text": "Monthly rainfall (mm) at a station over five months: 71, 195, 184, 177, 91.\n(a) Calculate the mean monthly rainfall. [1]\n(b) Calculate the range. [1]\n(c) Suggest one way the station could improve reliability of its data. [1]",
+  "answer": "(a) 143.6 mm (b) 124 mm",
+  "markScheme": "(a) BP1 (1): 718 ÷ 5 = 143.6 mm\n(b) BP1 (1): 195 − 71 = 124 mm\n(c) BP1 (1): record for a longer period / use several gauges / consistent siting",
+  "commandTerms": [
+   "Calculate",
+   "Suggest"
+  ],
+  "calculator": false,
+  "tags": [
+   "criterion-B"
+  ],
+  "criteria": {
+   "A": 2,
+   "B": 1
+  },
+  "criterion": "A"
+ },
+ {
+  "id": "GEO-217",
+  "subject": "Geography",
+  "topic": "Population and settlement",
+  "subtopic": "Natural increase",
+  "difficulty": "MEDIUM",
+  "qType": "STRUCTURED",
+  "maxMarks": 3,
+  "title": "Natural increase: A country has a birth rate of 25 per 1000 and a death rate of 15 per 1",
+  "text": "A country has a birth rate of 25 per 1000 and a death rate of 15 per 1000.\n(a) Calculate the natural increase rate as a percentage. [2]\n(b) State what the result suggests about the population. [1]",
+  "answer": "(a) 1%",
+  "markScheme": "(a) BP1 (1): (25 − 15) per 1000 = 10 per 1000\nBP2 (1): 1%\n(b) BP1 (1): the population is growing naturally",
+  "commandTerms": [
+   "Calculate",
+   "State"
+  ],
+  "calculator": false,
+  "criteria": {
+   "A": 2,
+   "D": 1
+  },
+  "criterion": "A"
+ },
+ {
+  "id": "GEO-220",
+  "subject": "Geography",
+  "topic": "Geographical skills",
+  "subtopic": "Mean and range of climate data",
+  "difficulty": "MEDIUM",
+  "qType": "STRUCTURED",
+  "maxMarks": 3,
+  "title": "Mean and range of climate data: Monthly rainfall (mm) at a station over five months: 155, 31, 159, 72,",
+  "text": "Monthly rainfall (mm) at a station over five months: 155, 31, 159, 72, 53.\n(a) Calculate the mean monthly rainfall. [1]\n(b) Calculate the range. [1]\n(c) Suggest one way the station could improve reliability of its data. [1]",
+  "answer": "(a) 94 mm (b) 128 mm",
+  "markScheme": "(a) BP1 (1): 470 ÷ 5 = 94 mm\n(b) BP1 (1): 159 − 31 = 128 mm\n(c) BP1 (1): record for a longer period / use several gauges / consistent siting",
+  "commandTerms": [
+   "Calculate",
+   "Suggest"
+  ],
+  "calculator": false,
+  "tags": [
+   "criterion-B"
+  ],
+  "criteria": {
+   "A": 2,
+   "B": 1
+  },
+  "criterion": "A"
+ },
+ {
+  "id": "GEO-223",
+  "subject": "Geography",
+  "topic": "Physical geography and hazards",
+  "subtopic": "Gradient from a contour map",
+  "difficulty": "MEDIUM",
+  "qType": "STRUCTURED",
+  "maxMarks": 3,
+  "title": "Gradient from a contour map: On a map, a path rises 120 m over a horizontal distance of 4000 m.",
+  "text": "On a map, a path rises 120 m over a horizontal distance of 4000 m.\n(a) Calculate the gradient as a ratio 1 : n, to the nearest whole number. [2]\n(b) Explain why a steep gradient affects the speed of river flow. [1]",
+  "answer": "1 : 33",
+  "markScheme": "(a) BP1 (1): 4000 ÷ 120\nBP2 (1): 1 : 33\n(b) BP1 (1): steeper slopes give more gravitational energy so water flows faster and erodes more",
+  "commandTerms": [
+   "Calculate",
+   "Explain"
+  ],
+  "calculator": true,
+  "criteria": {
+   "A": 2,
+   "D": 1
+  },
+  "criterion": "A"
+ },
+ {
+  "id": "GEO-225",
+  "subject": "Geography",
+  "topic": "Geographical skills",
+  "subtopic": "Mean and range of climate data",
+  "difficulty": "MEDIUM",
+  "qType": "STRUCTURED",
+  "maxMarks": 3,
+  "title": "Mean and range of climate data: Monthly rainfall (mm) at a station over five months: 148, 40, 45, 151,",
+  "text": "Monthly rainfall (mm) at a station over five months: 148, 40, 45, 151, 27.\n(a) Calculate the mean monthly rainfall. [1]\n(b) Calculate the range. [1]\n(c) Suggest one way the station could improve reliability of its data. [1]",
+  "answer": "(a) 82.2 mm (b) 124 mm",
+  "markScheme": "(a) BP1 (1): 411 ÷ 5 = 82.2 mm\n(b) BP1 (1): 151 − 27 = 124 mm\n(c) BP1 (1): record for a longer period / use several gauges / consistent siting",
+  "commandTerms": [
+   "Calculate",
+   "Suggest"
+  ],
+  "calculator": false,
+  "tags": [
+   "criterion-B"
+  ],
+  "criteria": {
+   "A": 2,
+   "B": 1
+  },
+  "criterion": "A"
+ },
+ {
+  "id": "GEO-226",
+  "subject": "Geography",
+  "topic": "Population and settlement",
+  "subtopic": "Population density",
+  "difficulty": "MEDIUM",
+  "qType": "STRUCTURED",
+  "maxMarks": 3,
+  "title": "Population density: A region has a population of 8,700,000 and an area of 800 km².",
+  "text": "A region has a population of 8,700,000 and an area of 800 km².\n(a) Calculate its population density (people per km²), to the nearest whole number. [2]\n(b) State one problem that could result from very high population density. [1]",
+  "answer": "(a) 10875 per km²",
+  "markScheme": "(a) BP1 (1): population ÷ area = 8700000 ÷ 800\nBP2 (1): 10875 people per km²\n(b) BP1 (1): pressure on housing / services / traffic congestion / pollution",
+  "commandTerms": [
+   "Calculate",
+   "State"
+  ],
+  "calculator": true,
+  "criteria": {
+   "A": 2,
+   "D": 1
+  },
+  "criterion": "A"
+ },
+ {
+  "id": "GEO-227",
+  "subject": "Geography",
+  "topic": "Population and settlement",
+  "subtopic": "Natural increase",
+  "difficulty": "MEDIUM",
+  "qType": "STRUCTURED",
+  "maxMarks": 3,
+  "title": "Natural increase: A country has a birth rate of 40 per 1000 and a death rate of 12 per 1",
+  "text": "A country has a birth rate of 40 per 1000 and a death rate of 12 per 1000.\n(a) Calculate the natural increase rate as a percentage. [2]\n(b) State what the result suggests about the population. [1]",
+  "answer": "(a) 2.8%",
+  "markScheme": "(a) BP1 (1): (40 − 12) per 1000 = 28 per 1000\nBP2 (1): 2.8%\n(b) BP1 (1): the population is growing naturally",
+  "commandTerms": [
+   "Calculate",
+   "State"
+  ],
+  "calculator": false,
+  "criteria": {
+   "A": 2,
+   "D": 1
+  },
+  "criterion": "A"
+ },
+ {
+  "id": "GEO-230",
+  "subject": "Geography",
+  "topic": "Geographical skills",
+  "subtopic": "Mean and range of climate data",
+  "difficulty": "MEDIUM",
+  "qType": "STRUCTURED",
+  "maxMarks": 3,
+  "title": "Mean and range of climate data: Monthly rainfall (mm) at a station over five months: 51, 66, 47, 191, ",
+  "text": "Monthly rainfall (mm) at a station over five months: 51, 66, 47, 191, 135.\n(a) Calculate the mean monthly rainfall. [1]\n(b) Calculate the range. [1]\n(c) Suggest one way the station could improve reliability of its data. [1]",
+  "answer": "(a) 98 mm (b) 144 mm",
+  "markScheme": "(a) BP1 (1): 490 ÷ 5 = 98 mm\n(b) BP1 (1): 191 − 47 = 144 mm\n(c) BP1 (1): record for a longer period / use several gauges / consistent siting",
+  "commandTerms": [
+   "Calculate",
+   "Suggest"
+  ],
+  "calculator": false,
+  "tags": [
+   "criterion-B"
+  ],
+  "criteria": {
+   "A": 2,
+   "B": 1
+  },
+  "criterion": "A"
+ },
+ {
+  "id": "GEO-235",
+  "subject": "Geography",
+  "topic": "Geographical skills",
+  "subtopic": "Mean and range of climate data",
+  "difficulty": "MEDIUM",
+  "qType": "STRUCTURED",
+  "maxMarks": 3,
+  "title": "Mean and range of climate data: Monthly rainfall (mm) at a station over five months: 105, 80, 143, 41,",
+  "text": "Monthly rainfall (mm) at a station over five months: 105, 80, 143, 41, 51.\n(a) Calculate the mean monthly rainfall. [1]\n(b) Calculate the range. [1]\n(c) Suggest one way the station could improve reliability of its data. [1]",
+  "answer": "(a) 84 mm (b) 102 mm",
+  "markScheme": "(a) BP1 (1): 420 ÷ 5 = 84 mm\n(b) BP1 (1): 143 − 41 = 102 mm\n(c) BP1 (1): record for a longer period / use several gauges / consistent siting",
+  "commandTerms": [
+   "Calculate",
+   "Suggest"
+  ],
+  "calculator": false,
+  "tags": [
+   "criterion-B"
+  ],
+  "criteria": {
+   "A": 2,
+   "B": 1
+  },
+  "criterion": "A"
+ },
+ {
+  "id": "GEO-237",
+  "subject": "Geography",
+  "topic": "Population and settlement",
+  "subtopic": "Natural increase",
+  "difficulty": "MEDIUM",
+  "qType": "STRUCTURED",
+  "maxMarks": 3,
+  "title": "Natural increase: A country has a birth rate of 40 per 1000 and a death rate of 8 per 10",
+  "text": "A country has a birth rate of 40 per 1000 and a death rate of 8 per 1000.\n(a) Calculate the natural increase rate as a percentage. [2]\n(b) State what the result suggests about the population. [1]",
+  "answer": "(a) 3.2%",
+  "markScheme": "(a) BP1 (1): (40 − 8) per 1000 = 32 per 1000\nBP2 (1): 3.2%\n(b) BP1 (1): the population is growing naturally",
+  "commandTerms": [
+   "Calculate",
+   "State"
+  ],
+  "calculator": false,
+  "criteria": {
+   "A": 2,
+   "D": 1
+  },
+  "criterion": "A"
+ },
+ {
+  "id": "GEO-238",
+  "subject": "Geography",
+  "topic": "Physical geography and hazards",
+  "subtopic": "Gradient from a contour map",
+  "difficulty": "MEDIUM",
+  "qType": "STRUCTURED",
+  "maxMarks": 3,
+  "title": "Gradient from a contour map: On a map, a path rises 640 m over a horizontal distance of 6000 m.",
+  "text": "On a map, a path rises 640 m over a horizontal distance of 6000 m.\n(a) Calculate the gradient as a ratio 1 : n, to the nearest whole number. [2]\n(b) Explain why a steep gradient affects the speed of river flow. [1]",
+  "answer": "1 : 9",
+  "markScheme": "(a) BP1 (1): 6000 ÷ 640\nBP2 (1): 1 : 9\n(b) BP1 (1): steeper slopes give more gravitational energy so water flows faster and erodes more",
+  "commandTerms": [
+   "Calculate",
+   "Explain"
+  ],
+  "calculator": true,
+  "criteria": {
+   "A": 2,
+   "D": 1
+  },
+  "criterion": "A"
+ },
+ {
+  "id": "GEO-240",
+  "subject": "Geography",
+  "topic": "Geographical skills",
+  "subtopic": "Mean and range of climate data",
+  "difficulty": "MEDIUM",
+  "qType": "STRUCTURED",
+  "maxMarks": 3,
+  "title": "Mean and range of climate data: Monthly rainfall (mm) at a station over five months: 82, 101, 95, 65, ",
+  "text": "Monthly rainfall (mm) at a station over five months: 82, 101, 95, 65, 33.\n(a) Calculate the mean monthly rainfall. [1]\n(b) Calculate the range. [1]\n(c) Suggest one way the station could improve reliability of its data. [1]",
+  "answer": "(a) 75.2 mm (b) 68 mm",
+  "markScheme": "(a) BP1 (1): 376 ÷ 5 = 75.2 mm\n(b) BP1 (1): 101 − 33 = 68 mm\n(c) BP1 (1): record for a longer period / use several gauges / consistent siting",
+  "commandTerms": [
+   "Calculate",
+   "Suggest"
+  ],
+  "calculator": false,
+  "tags": [
+   "criterion-B"
+  ],
+  "criteria": {
+   "A": 2,
+   "B": 1
+  },
+  "criterion": "A"
+ },
+ {
+  "id": "GEO-243",
+  "subject": "Geography",
+  "topic": "Physical geography and hazards",
+  "subtopic": "Gradient from a contour map",
+  "difficulty": "MEDIUM",
+  "qType": "STRUCTURED",
+  "maxMarks": 3,
+  "title": "Gradient from a contour map: On a map, a path rises 900 m over a horizontal distance of 800 m.",
+  "text": "On a map, a path rises 900 m over a horizontal distance of 800 m.\n(a) Calculate the gradient as a ratio 1 : n, to the nearest whole number. [2]\n(b) Explain why a steep gradient affects the speed of river flow. [1]",
+  "answer": "1 : 1",
+  "markScheme": "(a) BP1 (1): 800 ÷ 900\nBP2 (1): 1 : 1\n(b) BP1 (1): steeper slopes give more gravitational energy so water flows faster and erodes more",
+  "commandTerms": [
+   "Calculate",
+   "Explain"
+  ],
+  "calculator": true,
+  "criteria": {
+   "A": 2,
+   "D": 1
+  },
+  "criterion": "A"
+ },
+ {
+  "id": "GEO-245",
+  "subject": "Geography",
+  "topic": "Geographical skills",
+  "subtopic": "Mean and range of climate data",
+  "difficulty": "MEDIUM",
+  "qType": "STRUCTURED",
+  "maxMarks": 3,
+  "title": "Mean and range of climate data: Monthly rainfall (mm) at a station over five months: 38, 55, 180, 178,",
+  "text": "Monthly rainfall (mm) at a station over five months: 38, 55, 180, 178, 121.\n(a) Calculate the mean monthly rainfall. [1]\n(b) Calculate the range. [1]\n(c) Suggest one way the station could improve reliability of its data. [1]",
+  "answer": "(a) 114.4 mm (b) 142 mm",
+  "markScheme": "(a) BP1 (1): 572 ÷ 5 = 114.4 mm\n(b) BP1 (1): 180 − 38 = 142 mm\n(c) BP1 (1): record for a longer period / use several gauges / consistent siting",
+  "commandTerms": [
+   "Calculate",
+   "Suggest"
+  ],
+  "calculator": false,
+  "tags": [
+   "criterion-B"
+  ],
+  "criteria": {
+   "A": 2,
+   "B": 1
+  },
+  "criterion": "A"
+ },
+ {
+  "id": "GEO-246",
+  "subject": "Geography",
+  "topic": "Population and settlement",
+  "subtopic": "Population density",
+  "difficulty": "MEDIUM",
+  "qType": "STRUCTURED",
+  "maxMarks": 3,
+  "title": "Population density: A region has a population of 2,300,000 and an area of 300 km².",
+  "text": "A region has a population of 2,300,000 and an area of 300 km².\n(a) Calculate its population density (people per km²), to the nearest whole number. [2]\n(b) State one problem that could result from very high population density. [1]",
+  "answer": "(a) 7667 per km²",
+  "markScheme": "(a) BP1 (1): population ÷ area = 2300000 ÷ 300\nBP2 (1): 7667 people per km²\n(b) BP1 (1): pressure on housing / services / traffic congestion / pollution",
+  "commandTerms": [
+   "Calculate",
+   "State"
+  ],
+  "calculator": true,
+  "criteria": {
+   "A": 2,
+   "D": 1
+  },
+  "criterion": "A"
+ },
+ {
+  "id": "GEO-250",
+  "subject": "Geography",
+  "topic": "Geographical skills",
+  "subtopic": "Mean and range of climate data",
+  "difficulty": "MEDIUM",
+  "qType": "STRUCTURED",
+  "maxMarks": 3,
+  "title": "Mean and range of climate data: Monthly rainfall (mm) at a station over five months: 145, 104, 59, 107",
+  "text": "Monthly rainfall (mm) at a station over five months: 145, 104, 59, 107, 132.\n(a) Calculate the mean monthly rainfall. [1]\n(b) Calculate the range. [1]\n(c) Suggest one way the station could improve reliability of its data. [1]",
+  "answer": "(a) 109.4 mm (b) 86 mm",
+  "markScheme": "(a) BP1 (1): 547 ÷ 5 = 109.4 mm\n(b) BP1 (1): 145 − 59 = 86 mm\n(c) BP1 (1): record for a longer period / use several gauges / consistent siting",
+  "commandTerms": [
+   "Calculate",
+   "Suggest"
+  ],
+  "calculator": false,
+  "tags": [
+   "criterion-B"
+  ],
+  "criteria": {
+   "A": 2,
+   "B": 1
+  },
+  "criterion": "A"
+ },
+ {
+  "id": "GEO-255",
+  "subject": "Geography",
+  "topic": "Geographical skills",
+  "subtopic": "Mean and range of climate data",
+  "difficulty": "MEDIUM",
+  "qType": "STRUCTURED",
+  "maxMarks": 3,
+  "title": "Mean and range of climate data: Monthly rainfall (mm) at a station over five months: 189, 29, 160, 181",
+  "text": "Monthly rainfall (mm) at a station over five months: 189, 29, 160, 181, 78.\n(a) Calculate the mean monthly rainfall. [1]\n(b) Calculate the range. [1]\n(c) Suggest one way the station could improve reliability of its data. [1]",
+  "answer": "(a) 127.4 mm (b) 160 mm",
+  "markScheme": "(a) BP1 (1): 637 ÷ 5 = 127.4 mm\n(b) BP1 (1): 189 − 29 = 160 mm\n(c) BP1 (1): record for a longer period / use several gauges / consistent siting",
+  "commandTerms": [
+   "Calculate",
+   "Suggest"
+  ],
+  "calculator": false,
+  "tags": [
+   "criterion-B"
+  ],
+  "criteria": {
+   "A": 2,
+   "B": 1
+  },
+  "criterion": "A"
+ },
+ {
+  "id": "GEO-260",
+  "subject": "Geography",
+  "topic": "Geographical skills",
+  "subtopic": "Mean and range of climate data",
+  "difficulty": "MEDIUM",
+  "qType": "STRUCTURED",
+  "maxMarks": 3,
+  "title": "Mean and range of climate data: Monthly rainfall (mm) at a station over five months: 91, 110, 90, 84, ",
+  "text": "Monthly rainfall (mm) at a station over five months: 91, 110, 90, 84, 127.\n(a) Calculate the mean monthly rainfall. [1]\n(b) Calculate the range. [1]\n(c) Suggest one way the station could improve reliability of its data. [1]",
+  "answer": "(a) 100.4 mm (b) 43 mm",
+  "markScheme": "(a) BP1 (1): 502 ÷ 5 = 100.4 mm\n(b) BP1 (1): 127 − 84 = 43 mm\n(c) BP1 (1): record for a longer period / use several gauges / consistent siting",
+  "commandTerms": [
+   "Calculate",
+   "Suggest"
+  ],
+  "calculator": false,
+  "tags": [
+   "criterion-B"
+  ],
+  "criteria": {
+   "A": 2,
+   "B": 1
+  },
+  "criterion": "A"
+ },
+ {
+  "id": "GEO-265",
+  "subject": "Geography",
+  "topic": "Geographical skills",
+  "subtopic": "Mean and range of climate data",
+  "difficulty": "MEDIUM",
+  "qType": "STRUCTURED",
+  "maxMarks": 3,
+  "title": "Mean and range of climate data: Monthly rainfall (mm) at a station over five months: 46, 124, 172, 154",
+  "text": "Monthly rainfall (mm) at a station over five months: 46, 124, 172, 154, 197.\n(a) Calculate the mean monthly rainfall. [1]\n(b) Calculate the range. [1]\n(c) Suggest one way the station could improve reliability of its data. [1]",
+  "answer": "(a) 138.6 mm (b) 151 mm",
+  "markScheme": "(a) BP1 (1): 693 ÷ 5 = 138.6 mm\n(b) BP1 (1): 197 − 46 = 151 mm\n(c) BP1 (1): record for a longer period / use several gauges / consistent siting",
+  "commandTerms": [
+   "Calculate",
+   "Suggest"
+  ],
+  "calculator": false,
+  "tags": [
+   "criterion-B"
+  ],
+  "criteria": {
+   "A": 2,
+   "B": 1
+  },
+  "criterion": "A"
+ },
+ {
+  "id": "GEO-268",
+  "subject": "Geography",
+  "topic": "Physical geography and hazards",
+  "subtopic": "Gradient from a contour map",
+  "difficulty": "MEDIUM",
+  "qType": "STRUCTURED",
+  "maxMarks": 3,
+  "title": "Gradient from a contour map: On a map, a path rises 300 m over a horizontal distance of 2400 m.",
+  "text": "On a map, a path rises 300 m over a horizontal distance of 2400 m.\n(a) Calculate the gradient as a ratio 1 : n, to the nearest whole number. [2]\n(b) Explain why a steep gradient affects the speed of river flow. [1]",
+  "answer": "1 : 8",
+  "markScheme": "(a) BP1 (1): 2400 ÷ 300\nBP2 (1): 1 : 8\n(b) BP1 (1): steeper slopes give more gravitational energy so water flows faster and erodes more",
+  "commandTerms": [
+   "Calculate",
+   "Explain"
+  ],
+  "calculator": true,
+  "criteria": {
+   "A": 2,
+   "D": 1
+  },
+  "criterion": "A"
+ },
+ {
+  "id": "GEO-270",
+  "subject": "Geography",
+  "topic": "Geographical skills",
+  "subtopic": "Mean and range of climate data",
+  "difficulty": "MEDIUM",
+  "qType": "STRUCTURED",
+  "maxMarks": 3,
+  "title": "Mean and range of climate data: Monthly rainfall (mm) at a station over five months: 113, 75, 128, 152",
+  "text": "Monthly rainfall (mm) at a station over five months: 113, 75, 128, 152, 47.\n(a) Calculate the mean monthly rainfall. [1]\n(b) Calculate the range. [1]\n(c) Suggest one way the station could improve reliability of its data. [1]",
+  "answer": "(a) 103 mm (b) 105 mm",
+  "markScheme": "(a) BP1 (1): 515 ÷ 5 = 103 mm\n(b) BP1 (1): 152 − 47 = 105 mm\n(c) BP1 (1): record for a longer period / use several gauges / consistent siting",
+  "commandTerms": [
+   "Calculate",
+   "Suggest"
+  ],
+  "calculator": false,
+  "tags": [
+   "criterion-B"
+  ],
+  "criteria": {
+   "A": 2,
+   "B": 1
+  },
+  "criterion": "A"
+ },
+ {
+  "id": "GEO-275",
+  "subject": "Geography",
+  "topic": "Geographical skills",
+  "subtopic": "Mean and range of climate data",
+  "difficulty": "MEDIUM",
+  "qType": "STRUCTURED",
+  "maxMarks": 3,
+  "title": "Mean and range of climate data: Monthly rainfall (mm) at a station over five months: 93, 157, 36, 160,",
+  "text": "Monthly rainfall (mm) at a station over five months: 93, 157, 36, 160, 47.\n(a) Calculate the mean monthly rainfall. [1]\n(b) Calculate the range. [1]\n(c) Suggest one way the station could improve reliability of its data. [1]",
+  "answer": "(a) 98.6 mm (b) 124 mm",
+  "markScheme": "(a) BP1 (1): 493 ÷ 5 = 98.6 mm\n(b) BP1 (1): 160 − 36 = 124 mm\n(c) BP1 (1): record for a longer period / use several gauges / consistent siting",
+  "commandTerms": [
+   "Calculate",
+   "Suggest"
+  ],
+  "calculator": false,
+  "tags": [
+   "criterion-B"
+  ],
+  "criteria": {
+   "A": 2,
+   "B": 1
+  },
+  "criterion": "A"
+ },
+ {
+  "id": "GEO-280",
+  "subject": "Geography",
+  "topic": "Geographical skills",
+  "subtopic": "Mean and range of climate data",
+  "difficulty": "MEDIUM",
+  "qType": "STRUCTURED",
+  "maxMarks": 3,
+  "title": "Mean and range of climate data: Monthly rainfall (mm) at a station over five months: 87, 87, 196, 146,",
+  "text": "Monthly rainfall (mm) at a station over five months: 87, 87, 196, 146, 37.\n(a) Calculate the mean monthly rainfall. [1]\n(b) Calculate the range. [1]\n(c) Suggest one way the station could improve reliability of its data. [1]",
+  "answer": "(a) 110.6 mm (b) 159 mm",
+  "markScheme": "(a) BP1 (1): 553 ÷ 5 = 110.6 mm\n(b) BP1 (1): 196 − 37 = 159 mm\n(c) BP1 (1): record for a longer period / use several gauges / consistent siting",
+  "commandTerms": [
+   "Calculate",
+   "Suggest"
+  ],
+  "calculator": false,
+  "tags": [
+   "criterion-B"
+  ],
+  "criteria": {
+   "A": 2,
+   "B": 1
+  },
+  "criterion": "A"
+ },
+ {
+  "id": "GEO-285",
+  "subject": "Geography",
+  "topic": "Geographical skills",
+  "subtopic": "Mean and range of climate data",
+  "difficulty": "MEDIUM",
+  "qType": "STRUCTURED",
+  "maxMarks": 3,
+  "title": "Mean and range of climate data: Monthly rainfall (mm) at a station over five months: 163, 183, 198, 17",
+  "text": "Monthly rainfall (mm) at a station over five months: 163, 183, 198, 178, 182.\n(a) Calculate the mean monthly rainfall. [1]\n(b) Calculate the range. [1]\n(c) Suggest one way the station could improve reliability of its data. [1]",
+  "answer": "(a) 180.8 mm (b) 35 mm",
+  "markScheme": "(a) BP1 (1): 904 ÷ 5 = 180.8 mm\n(b) BP1 (1): 198 − 163 = 35 mm\n(c) BP1 (1): record for a longer period / use several gauges / consistent siting",
+  "commandTerms": [
+   "Calculate",
+   "Suggest"
+  ],
+  "calculator": false,
+  "tags": [
+   "criterion-B"
+  ],
+  "criteria": {
+   "A": 2,
+   "B": 1
+  },
+  "criterion": "A"
+ },
+ {
+  "id": "GEO-290",
+  "subject": "Geography",
+  "topic": "Geographical skills",
+  "subtopic": "Mean and range of climate data",
+  "difficulty": "MEDIUM",
+  "qType": "STRUCTURED",
+  "maxMarks": 3,
+  "title": "Mean and range of climate data: Monthly rainfall (mm) at a station over five months: 26, 90, 130, 142,",
+  "text": "Monthly rainfall (mm) at a station over five months: 26, 90, 130, 142, 101.\n(a) Calculate the mean monthly rainfall. [1]\n(b) Calculate the range. [1]\n(c) Suggest one way the station could improve reliability of its data. [1]",
+  "answer": "(a) 97.8 mm (b) 116 mm",
+  "markScheme": "(a) BP1 (1): 489 ÷ 5 = 97.8 mm\n(b) BP1 (1): 142 − 26 = 116 mm\n(c) BP1 (1): record for a longer period / use several gauges / consistent siting",
+  "commandTerms": [
+   "Calculate",
+   "Suggest"
+  ],
+  "calculator": false,
+  "tags": [
+   "criterion-B"
+  ],
+  "criteria": {
+   "A": 2,
+   "B": 1
+  },
+  "criterion": "A"
+ },
+ {
+  "id": "GEO-295",
+  "subject": "Geography",
+  "topic": "Geographical skills",
+  "subtopic": "Mean and range of climate data",
+  "difficulty": "MEDIUM",
+  "qType": "STRUCTURED",
+  "maxMarks": 3,
+  "title": "Mean and range of climate data: Monthly rainfall (mm) at a station over five months: 98, 58, 177, 163,",
+  "text": "Monthly rainfall (mm) at a station over five months: 98, 58, 177, 163, 163.\n(a) Calculate the mean monthly rainfall. [1]\n(b) Calculate the range. [1]\n(c) Suggest one way the station could improve reliability of its data. [1]",
+  "answer": "(a) 131.8 mm (b) 119 mm",
+  "markScheme": "(a) BP1 (1): 659 ÷ 5 = 131.8 mm\n(b) BP1 (1): 177 − 58 = 119 mm\n(c) BP1 (1): record for a longer period / use several gauges / consistent siting",
+  "commandTerms": [
+   "Calculate",
+   "Suggest"
+  ],
+  "calculator": false,
+  "tags": [
+   "criterion-B"
+  ],
+  "criteria": {
+   "A": 2,
+   "B": 1
+  },
+  "criterion": "A"
+ },
+ {
+  "id": "GEO-300",
+  "subject": "Geography",
+  "topic": "Geographical skills",
+  "subtopic": "Mean and range of climate data",
+  "difficulty": "MEDIUM",
+  "qType": "STRUCTURED",
+  "maxMarks": 3,
+  "title": "Mean and range of climate data: Monthly rainfall (mm) at a station over five months: 35, 79, 115, 103,",
+  "text": "Monthly rainfall (mm) at a station over five months: 35, 79, 115, 103, 178.\n(a) Calculate the mean monthly rainfall. [1]\n(b) Calculate the range. [1]\n(c) Suggest one way the station could improve reliability of its data. [1]",
+  "answer": "(a) 102 mm (b) 143 mm",
+  "markScheme": "(a) BP1 (1): 510 ÷ 5 = 102 mm\n(b) BP1 (1): 178 − 35 = 143 mm\n(c) BP1 (1): record for a longer period / use several gauges / consistent siting",
+  "commandTerms": [
+   "Calculate",
+   "Suggest"
+  ],
+  "calculator": false,
+  "tags": [
+   "criterion-B"
+  ],
+  "criteria": {
+   "A": 2,
+   "B": 1
+  },
+  "criterion": "A"
+ },
+ {
+  "id": "GEO-305",
+  "subject": "Geography",
+  "topic": "Geographical skills",
+  "subtopic": "Mean and range of climate data",
+  "difficulty": "HARD",
+  "qType": "STRUCTURED",
+  "maxMarks": 3,
+  "title": "Mean and range of climate data: Monthly rainfall (mm) at a station over five months: 152, 113, 156, 16",
+  "text": "Monthly rainfall (mm) at a station over five months: 152, 113, 156, 165, 116.\n(a) Calculate the mean monthly rainfall. [1]\n(b) Calculate the range. [1]\n(c) Suggest one way the station could improve reliability of its data. [1]",
+  "answer": "(a) 140.4 mm (b) 52 mm",
+  "markScheme": "(a) BP1 (1): 702 ÷ 5 = 140.4 mm\n(b) BP1 (1): 165 − 113 = 52 mm\n(c) BP1 (1): record for a longer period / use several gauges / consistent siting",
+  "commandTerms": [
+   "Calculate",
+   "Suggest"
+  ],
+  "calculator": false,
+  "tags": [
+   "criterion-B"
+  ],
+  "criteria": {
+   "A": 2,
+   "B": 1
+  },
+  "criterion": "A"
+ },
+ {
+  "id": "GEO-310",
+  "subject": "Geography",
+  "topic": "Geographical skills",
+  "subtopic": "Mean and range of climate data",
+  "difficulty": "HARD",
+  "qType": "STRUCTURED",
+  "maxMarks": 3,
+  "title": "Mean and range of climate data: Monthly rainfall (mm) at a station over five months: 143, 150, 177, 15",
+  "text": "Monthly rainfall (mm) at a station over five months: 143, 150, 177, 155, 123.\n(a) Calculate the mean monthly rainfall. [1]\n(b) Calculate the range. [1]\n(c) Suggest one way the station could improve reliability of its data. [1]",
+  "answer": "(a) 149.6 mm (b) 54 mm",
+  "markScheme": "(a) BP1 (1): 748 ÷ 5 = 149.6 mm\n(b) BP1 (1): 177 − 123 = 54 mm\n(c) BP1 (1): record for a longer period / use several gauges / consistent siting",
+  "commandTerms": [
+   "Calculate",
+   "Suggest"
+  ],
+  "calculator": false,
+  "tags": [
+   "criterion-B"
+  ],
+  "criteria": {
+   "A": 2,
+   "B": 1
+  },
+  "criterion": "A"
+ },
+ {
+  "id": "GEO-315",
+  "subject": "Geography",
+  "topic": "Geographical skills",
+  "subtopic": "Mean and range of climate data",
+  "difficulty": "HARD",
+  "qType": "STRUCTURED",
+  "maxMarks": 3,
+  "title": "Mean and range of climate data: Monthly rainfall (mm) at a station over five months: 21, 76, 34, 82, 1",
+  "text": "Monthly rainfall (mm) at a station over five months: 21, 76, 34, 82, 181.\n(a) Calculate the mean monthly rainfall. [1]\n(b) Calculate the range. [1]\n(c) Suggest one way the station could improve reliability of its data. [1]",
+  "answer": "(a) 78.8 mm (b) 160 mm",
+  "markScheme": "(a) BP1 (1): 394 ÷ 5 = 78.8 mm\n(b) BP1 (1): 181 − 21 = 160 mm\n(c) BP1 (1): record for a longer period / use several gauges / consistent siting",
+  "commandTerms": [
+   "Calculate",
+   "Suggest"
+  ],
+  "calculator": false,
+  "tags": [
+   "criterion-B"
+  ],
+  "criteria": {
+   "A": 2,
+   "B": 1
+  },
+  "criterion": "A"
+ },
+ {
+  "id": "GEO-316",
+  "subject": "Geography",
+  "topic": "Population and settlement",
+  "subtopic": "Population density",
+  "difficulty": "HARD",
+  "qType": "STRUCTURED",
+  "maxMarks": 3,
+  "title": "Population density: A region has a population of 2,300,000 and an area of 5,000 km².",
+  "text": "A region has a population of 2,300,000 and an area of 5,000 km².\n(a) Calculate its population density (people per km²), to the nearest whole number. [2]\n(b) State one problem that could result from very high population density. [1]",
+  "answer": "(a) 460 per km²",
+  "markScheme": "(a) BP1 (1): population ÷ area = 2300000 ÷ 5000\nBP2 (1): 460 people per km²\n(b) BP1 (1): pressure on housing / services / traffic congestion / pollution",
+  "commandTerms": [
+   "Calculate",
+   "State"
+  ],
+  "calculator": true,
+  "criteria": {
+   "A": 2,
+   "D": 1
+  },
+  "criterion": "A"
+ },
+ {
+  "id": "GEO-320",
+  "subject": "Geography",
+  "topic": "Geographical skills",
+  "subtopic": "Mean and range of climate data",
+  "difficulty": "HARD",
+  "qType": "STRUCTURED",
+  "maxMarks": 3,
+  "title": "Mean and range of climate data: Monthly rainfall (mm) at a station over five months: 156, 31, 146, 57,",
+  "text": "Monthly rainfall (mm) at a station over five months: 156, 31, 146, 57, 183.\n(a) Calculate the mean monthly rainfall. [1]\n(b) Calculate the range. [1]\n(c) Suggest one way the station could improve reliability of its data. [1]",
+  "answer": "(a) 114.6 mm (b) 152 mm",
+  "markScheme": "(a) BP1 (1): 573 ÷ 5 = 114.6 mm\n(b) BP1 (1): 183 − 31 = 152 mm\n(c) BP1 (1): record for a longer period / use several gauges / consistent siting",
+  "commandTerms": [
+   "Calculate",
+   "Suggest"
+  ],
+  "calculator": false,
+  "tags": [
+   "criterion-B"
+  ],
+  "criteria": {
+   "A": 2,
+   "B": 1
+  },
+  "criterion": "A"
+ },
+ {
+  "id": "GEO-325",
+  "subject": "Geography",
+  "topic": "Geographical skills",
+  "subtopic": "Mean and range of climate data",
+  "difficulty": "HARD",
+  "qType": "STRUCTURED",
+  "maxMarks": 3,
+  "title": "Mean and range of climate data: Monthly rainfall (mm) at a station over five months: 49, 199, 60, 158,",
+  "text": "Monthly rainfall (mm) at a station over five months: 49, 199, 60, 158, 98.\n(a) Calculate the mean monthly rainfall. [1]\n(b) Calculate the range. [1]\n(c) Suggest one way the station could improve reliability of its data. [1]",
+  "answer": "(a) 112.8 mm (b) 150 mm",
+  "markScheme": "(a) BP1 (1): 564 ÷ 5 = 112.8 mm\n(b) BP1 (1): 199 − 49 = 150 mm\n(c) BP1 (1): record for a longer period / use several gauges / consistent siting",
+  "commandTerms": [
+   "Calculate",
+   "Suggest"
+  ],
+  "calculator": false,
+  "tags": [
+   "criterion-B"
+  ],
+  "criteria": {
+   "A": 2,
+   "B": 1
+  },
+  "criterion": "A"
+ },
+ {
+  "id": "GEO-330",
+  "subject": "Geography",
+  "topic": "Geographical skills",
+  "subtopic": "Mean and range of climate data",
+  "difficulty": "HARD",
+  "qType": "STRUCTURED",
+  "maxMarks": 3,
+  "title": "Mean and range of climate data: Monthly rainfall (mm) at a station over five months: 147, 175, 181, 58",
+  "text": "Monthly rainfall (mm) at a station over five months: 147, 175, 181, 58, 142.\n(a) Calculate the mean monthly rainfall. [1]\n(b) Calculate the range. [1]\n(c) Suggest one way the station could improve reliability of its data. [1]",
+  "answer": "(a) 140.6 mm (b) 123 mm",
+  "markScheme": "(a) BP1 (1): 703 ÷ 5 = 140.6 mm\n(b) BP1 (1): 181 − 58 = 123 mm\n(c) BP1 (1): record for a longer period / use several gauges / consistent siting",
+  "commandTerms": [
+   "Calculate",
+   "Suggest"
+  ],
+  "calculator": false,
+  "tags": [
+   "criterion-B"
+  ],
+  "criteria": {
+   "A": 2,
+   "B": 1
+  },
+  "criterion": "A"
+ },
+ {
+  "id": "GEO-335",
+  "subject": "Geography",
+  "topic": "Geographical skills",
+  "subtopic": "Mean and range of climate data",
+  "difficulty": "HARD",
+  "qType": "STRUCTURED",
+  "maxMarks": 3,
+  "title": "Mean and range of climate data: Monthly rainfall (mm) at a station over five months: 181, 144, 152, 86",
+  "text": "Monthly rainfall (mm) at a station over five months: 181, 144, 152, 86, 148.\n(a) Calculate the mean monthly rainfall. [1]\n(b) Calculate the range. [1]\n(c) Suggest one way the station could improve reliability of its data. [1]",
+  "answer": "(a) 142.2 mm (b) 95 mm",
+  "markScheme": "(a) BP1 (1): 711 ÷ 5 = 142.2 mm\n(b) BP1 (1): 181 − 86 = 95 mm\n(c) BP1 (1): record for a longer period / use several gauges / consistent siting",
+  "commandTerms": [
+   "Calculate",
+   "Suggest"
+  ],
+  "calculator": false,
+  "tags": [
+   "criterion-B"
+  ],
+  "criteria": {
+   "A": 2,
+   "B": 1
+  },
+  "criterion": "A"
+ },
+ {
+  "id": "GEO-340",
+  "subject": "Geography",
+  "topic": "Geographical skills",
+  "subtopic": "Mean and range of climate data",
+  "difficulty": "HARD",
+  "qType": "STRUCTURED",
+  "maxMarks": 3,
+  "title": "Mean and range of climate data: Monthly rainfall (mm) at a station over five months: 40, 22, 114, 180,",
+  "text": "Monthly rainfall (mm) at a station over five months: 40, 22, 114, 180, 134.\n(a) Calculate the mean monthly rainfall. [1]\n(b) Calculate the range. [1]\n(c) Suggest one way the station could improve reliability of its data. [1]",
+  "answer": "(a) 98 mm (b) 158 mm",
+  "markScheme": "(a) BP1 (1): 490 ÷ 5 = 98 mm\n(b) BP1 (1): 180 − 22 = 158 mm\n(c) BP1 (1): record for a longer period / use several gauges / consistent siting",
+  "commandTerms": [
+   "Calculate",
+   "Suggest"
+  ],
+  "calculator": false,
+  "tags": [
+   "criterion-B"
+  ],
+  "criteria": {
+   "A": 2,
+   "B": 1
+  },
+  "criterion": "A"
+ },
+ {
+  "id": "GEO-343",
+  "subject": "Geography",
+  "topic": "Physical geography and hazards",
+  "subtopic": "Gradient from a contour map",
+  "difficulty": "HARD",
+  "qType": "STRUCTURED",
+  "maxMarks": 3,
+  "title": "Gradient from a contour map: On a map, a path rises 50 m over a horizontal distance of 2400 m.",
+  "text": "On a map, a path rises 50 m over a horizontal distance of 2400 m.\n(a) Calculate the gradient as a ratio 1 : n, to the nearest whole number. [2]\n(b) Explain why a steep gradient affects the speed of river flow. [1]",
+  "answer": "1 : 48",
+  "markScheme": "(a) BP1 (1): 2400 ÷ 50\nBP2 (1): 1 : 48\n(b) BP1 (1): steeper slopes give more gravitational energy so water flows faster and erodes more",
+  "commandTerms": [
+   "Calculate",
+   "Explain"
+  ],
+  "calculator": true,
+  "criteria": {
+   "A": 2,
+   "D": 1
+  },
+  "criterion": "A"
+ },
+ {
+  "id": "GEO-345",
+  "subject": "Geography",
+  "topic": "Geographical skills",
+  "subtopic": "Mean and range of climate data",
+  "difficulty": "HARD",
+  "qType": "STRUCTURED",
+  "maxMarks": 3,
+  "title": "Mean and range of climate data: Monthly rainfall (mm) at a station over five months: 74, 146, 172, 167",
+  "text": "Monthly rainfall (mm) at a station over five months: 74, 146, 172, 167, 181.\n(a) Calculate the mean monthly rainfall. [1]\n(b) Calculate the range. [1]\n(c) Suggest one way the station could improve reliability of its data. [1]",
+  "answer": "(a) 148 mm (b) 107 mm",
+  "markScheme": "(a) BP1 (1): 740 ÷ 5 = 148 mm\n(b) BP1 (1): 181 − 74 = 107 mm\n(c) BP1 (1): record for a longer period / use several gauges / consistent siting",
+  "commandTerms": [
+   "Calculate",
+   "Suggest"
+  ],
+  "calculator": false,
+  "tags": [
+   "criterion-B"
+  ],
+  "criteria": {
+   "A": 2,
+   "B": 1
+  },
+  "criterion": "A"
+ },
+ {
+  "id": "GEO-346",
+  "subject": "Geography",
+  "topic": "Population and settlement",
+  "subtopic": "Population density",
+  "difficulty": "HARD",
+  "qType": "STRUCTURED",
+  "maxMarks": 3,
+  "title": "Population density: A region has a population of 450,000 and an area of 12,000 km².",
+  "text": "A region has a population of 450,000 and an area of 12,000 km².\n(a) Calculate its population density (people per km²), to the nearest whole number. [2]\n(b) State one problem that could result from very high population density. [1]",
+  "answer": "(a) 38 per km²",
+  "markScheme": "(a) BP1 (1): population ÷ area = 450000 ÷ 12000\nBP2 (1): 38 people per km²\n(b) BP1 (1): pressure on housing / services / traffic congestion / pollution",
+  "commandTerms": [
+   "Calculate",
+   "State"
+  ],
+  "calculator": true,
+  "criteria": {
+   "A": 2,
+   "D": 1
+  },
+  "criterion": "A"
+ },
+ {
+  "id": "GEO-348",
+  "subject": "Geography",
+  "topic": "Physical geography and hazards",
+  "subtopic": "Gradient from a contour map",
+  "difficulty": "HARD",
+  "qType": "STRUCTURED",
+  "maxMarks": 3,
+  "title": "Gradient from a contour map: On a map, a path rises 300 m over a horizontal distance of 6000 m.",
+  "text": "On a map, a path rises 300 m over a horizontal distance of 6000 m.\n(a) Calculate the gradient as a ratio 1 : n, to the nearest whole number. [2]\n(b) Explain why a steep gradient affects the speed of river flow. [1]",
+  "answer": "1 : 20",
+  "markScheme": "(a) BP1 (1): 6000 ÷ 300\nBP2 (1): 1 : 20\n(b) BP1 (1): steeper slopes give more gravitational energy so water flows faster and erodes more",
+  "commandTerms": [
+   "Calculate",
+   "Explain"
+  ],
+  "calculator": true,
+  "criteria": {
+   "A": 2,
+   "D": 1
+  },
+  "criterion": "A"
+ },
+ {
+  "id": "GEO-350",
+  "subject": "Geography",
+  "topic": "Geographical skills",
+  "subtopic": "Mean and range of climate data",
+  "difficulty": "HARD",
+  "qType": "STRUCTURED",
+  "maxMarks": 3,
+  "title": "Mean and range of climate data: Monthly rainfall (mm) at a station over five months: 61, 64, 53, 32, 1",
+  "text": "Monthly rainfall (mm) at a station over five months: 61, 64, 53, 32, 113.\n(a) Calculate the mean monthly rainfall. [1]\n(b) Calculate the range. [1]\n(c) Suggest one way the station could improve reliability of its data. [1]",
+  "answer": "(a) 64.6 mm (b) 81 mm",
+  "markScheme": "(a) BP1 (1): 323 ÷ 5 = 64.6 mm\n(b) BP1 (1): 113 − 32 = 81 mm\n(c) BP1 (1): record for a longer period / use several gauges / consistent siting",
+  "commandTerms": [
+   "Calculate",
+   "Suggest"
+  ],
+  "calculator": false,
+  "tags": [
+   "criterion-B"
+  ],
+  "criteria": {
+   "A": 2,
+   "B": 1
+  },
+  "criterion": "A"
+ },
+ {
+  "id": "GEO-355",
+  "subject": "Geography",
+  "topic": "Geographical skills",
+  "subtopic": "Mean and range of climate data",
+  "difficulty": "HARD",
+  "qType": "STRUCTURED",
+  "maxMarks": 3,
+  "title": "Mean and range of climate data: Monthly rainfall (mm) at a station over five months: 52, 76, 151, 67, ",
+  "text": "Monthly rainfall (mm) at a station over five months: 52, 76, 151, 67, 125.\n(a) Calculate the mean monthly rainfall. [1]\n(b) Calculate the range. [1]\n(c) Suggest one way the station could improve reliability of its data. [1]",
+  "answer": "(a) 94.2 mm (b) 99 mm",
+  "markScheme": "(a) BP1 (1): 471 ÷ 5 = 94.2 mm\n(b) BP1 (1): 151 − 52 = 99 mm\n(c) BP1 (1): record for a longer period / use several gauges / consistent siting",
+  "commandTerms": [
+   "Calculate",
+   "Suggest"
+  ],
+  "calculator": false,
+  "tags": [
+   "criterion-B"
+  ],
+  "criteria": {
+   "A": 2,
+   "B": 1
+  },
+  "criterion": "A"
+ },
+ {
+  "id": "GEO-360",
+  "subject": "Geography",
+  "topic": "Geographical skills",
+  "subtopic": "Mean and range of climate data",
+  "difficulty": "HARD",
+  "qType": "STRUCTURED",
+  "maxMarks": 3,
+  "title": "Mean and range of climate data: Monthly rainfall (mm) at a station over five months: 164, 176, 128, 13",
+  "text": "Monthly rainfall (mm) at a station over five months: 164, 176, 128, 135, 72.\n(a) Calculate the mean monthly rainfall. [1]\n(b) Calculate the range. [1]\n(c) Suggest one way the station could improve reliability of its data. [1]",
+  "answer": "(a) 135 mm (b) 104 mm",
+  "markScheme": "(a) BP1 (1): 675 ÷ 5 = 135 mm\n(b) BP1 (1): 176 − 72 = 104 mm\n(c) BP1 (1): record for a longer period / use several gauges / consistent siting",
+  "commandTerms": [
+   "Calculate",
+   "Suggest"
+  ],
+  "calculator": false,
+  "tags": [
+   "criterion-B"
+  ],
+  "criteria": {
+   "A": 2,
+   "B": 1
+  },
+  "criterion": "A"
+ },
+ {
+  "id": "GEO-365",
+  "subject": "Geography",
+  "topic": "Geographical skills",
+  "subtopic": "Mean and range of climate data",
+  "difficulty": "HARD",
+  "qType": "STRUCTURED",
+  "maxMarks": 3,
+  "title": "Mean and range of climate data: Monthly rainfall (mm) at a station over five months: 176, 103, 46, 134",
+  "text": "Monthly rainfall (mm) at a station over five months: 176, 103, 46, 134, 119.\n(a) Calculate the mean monthly rainfall. [1]\n(b) Calculate the range. [1]\n(c) Suggest one way the station could improve reliability of its data. [1]",
+  "answer": "(a) 115.6 mm (b) 130 mm",
+  "markScheme": "(a) BP1 (1): 578 ÷ 5 = 115.6 mm\n(b) BP1 (1): 176 − 46 = 130 mm\n(c) BP1 (1): record for a longer period / use several gauges / consistent siting",
+  "commandTerms": [
+   "Calculate",
+   "Suggest"
+  ],
+  "calculator": false,
+  "tags": [
+   "criterion-B"
+  ],
+  "criteria": {
+   "A": 2,
+   "B": 1
+  },
+  "criterion": "A"
+ },
+ {
+  "id": "GEO-370",
+  "subject": "Geography",
+  "topic": "Geographical skills",
+  "subtopic": "Mean and range of climate data",
+  "difficulty": "HARD",
+  "qType": "STRUCTURED",
+  "maxMarks": 3,
+  "title": "Mean and range of climate data: Monthly rainfall (mm) at a station over five months: 121, 36, 78, 40, ",
+  "text": "Monthly rainfall (mm) at a station over five months: 121, 36, 78, 40, 200.\n(a) Calculate the mean monthly rainfall. [1]\n(b) Calculate the range. [1]\n(c) Suggest one way the station could improve reliability of its data. [1]",
+  "answer": "(a) 95 mm (b) 164 mm",
+  "markScheme": "(a) BP1 (1): 475 ÷ 5 = 95 mm\n(b) BP1 (1): 200 − 36 = 164 mm\n(c) BP1 (1): record for a longer period / use several gauges / consistent siting",
+  "commandTerms": [
+   "Calculate",
+   "Suggest"
+  ],
+  "calculator": false,
+  "tags": [
+   "criterion-B"
+  ],
+  "criteria": {
+   "A": 2,
+   "B": 1
+  },
+  "criterion": "A"
+ },
+ {
+  "id": "GEO-371",
+  "subject": "Geography",
+  "topic": "Population and settlement",
+  "subtopic": "Population density",
+  "difficulty": "HARD",
+  "qType": "STRUCTURED",
+  "maxMarks": 3,
+  "title": "Population density: A region has a population of 120,000 and an area of 1,500 km².",
+  "text": "A region has a population of 120,000 and an area of 1,500 km².\n(a) Calculate its population density (people per km²), to the nearest whole number. [2]\n(b) State one problem that could result from very high population density. [1]",
+  "answer": "(a) 80 per km²",
+  "markScheme": "(a) BP1 (1): population ÷ area = 120000 ÷ 1500\nBP2 (1): 80 people per km²\n(b) BP1 (1): pressure on housing / services / traffic congestion / pollution",
+  "commandTerms": [
+   "Calculate",
+   "State"
+  ],
+  "calculator": true,
+  "criteria": {
+   "A": 2,
+   "D": 1
+  },
+  "criterion": "A"
+ },
+ {
+  "id": "GEO-375",
+  "subject": "Geography",
+  "topic": "Geographical skills",
+  "subtopic": "Mean and range of climate data",
+  "difficulty": "HARD",
+  "qType": "STRUCTURED",
+  "maxMarks": 3,
+  "title": "Mean and range of climate data: Monthly rainfall (mm) at a station over five months: 107, 126, 66, 40,",
+  "text": "Monthly rainfall (mm) at a station over five months: 107, 126, 66, 40, 81.\n(a) Calculate the mean monthly rainfall. [1]\n(b) Calculate the range. [1]\n(c) Suggest one way the station could improve reliability of its data. [1]",
+  "answer": "(a) 84 mm (b) 86 mm",
+  "markScheme": "(a) BP1 (1): 420 ÷ 5 = 84 mm\n(b) BP1 (1): 126 − 40 = 86 mm\n(c) BP1 (1): record for a longer period / use several gauges / consistent siting",
+  "commandTerms": [
+   "Calculate",
+   "Suggest"
+  ],
+  "calculator": false,
+  "tags": [
+   "criterion-B"
+  ],
+  "criteria": {
+   "A": 2,
+   "B": 1
+  },
+  "criterion": "A"
+ },
+ {
+  "id": "GEO-377",
+  "subject": "Geography",
+  "topic": "Population and settlement",
+  "subtopic": "Natural increase",
+  "difficulty": "HARD",
+  "qType": "STRUCTURED",
+  "maxMarks": 3,
+  "title": "Natural increase: A country has a birth rate of 12 per 1000 and a death rate of 15 per 1",
+  "text": "A country has a birth rate of 12 per 1000 and a death rate of 15 per 1000.\n(a) Calculate the natural increase rate as a percentage. [2]\n(b) State what the result suggests about the population. [1]",
+  "answer": "(a) -0.3%",
+  "markScheme": "(a) BP1 (1): (12 − 15) per 1000 = -3 per 1000\nBP2 (1): -0.3%\n(b) BP1 (1): the population is declining or stable",
+  "commandTerms": [
+   "Calculate",
+   "State"
+  ],
+  "calculator": false,
+  "criteria": {
+   "A": 2,
+   "D": 1
+  },
+  "criterion": "A"
+ },
+ {
+  "id": "GEO-380",
+  "subject": "Geography",
+  "topic": "Geographical skills",
+  "subtopic": "Mean and range of climate data",
+  "difficulty": "HARD",
+  "qType": "STRUCTURED",
+  "maxMarks": 3,
+  "title": "Mean and range of climate data: Monthly rainfall (mm) at a station over five months: 83, 93, 93, 110, ",
+  "text": "Monthly rainfall (mm) at a station over five months: 83, 93, 93, 110, 47.\n(a) Calculate the mean monthly rainfall. [1]\n(b) Calculate the range. [1]\n(c) Suggest one way the station could improve reliability of its data. [1]",
+  "answer": "(a) 85.2 mm (b) 63 mm",
+  "markScheme": "(a) BP1 (1): 426 ÷ 5 = 85.2 mm\n(b) BP1 (1): 110 − 47 = 63 mm\n(c) BP1 (1): record for a longer period / use several gauges / consistent siting",
+  "commandTerms": [
+   "Calculate",
+   "Suggest"
+  ],
+  "calculator": false,
+  "tags": [
+   "criterion-B"
+  ],
+  "criteria": {
+   "A": 2,
+   "B": 1
+  },
+  "criterion": "A"
+ },
+ {
+  "id": "GEO-385",
+  "subject": "Geography",
+  "topic": "Geographical skills",
+  "subtopic": "Mean and range of climate data",
+  "difficulty": "HARD",
+  "qType": "STRUCTURED",
+  "maxMarks": 3,
+  "title": "Mean and range of climate data: Monthly rainfall (mm) at a station over five months: 70, 42, 160, 135,",
+  "text": "Monthly rainfall (mm) at a station over five months: 70, 42, 160, 135, 23.\n(a) Calculate the mean monthly rainfall. [1]\n(b) Calculate the range. [1]\n(c) Suggest one way the station could improve reliability of its data. [1]",
+  "answer": "(a) 86 mm (b) 137 mm",
+  "markScheme": "(a) BP1 (1): 430 ÷ 5 = 86 mm\n(b) BP1 (1): 160 − 23 = 137 mm\n(c) BP1 (1): record for a longer period / use several gauges / consistent siting",
+  "commandTerms": [
+   "Calculate",
+   "Suggest"
+  ],
+  "calculator": false,
+  "tags": [
+   "criterion-B"
+  ],
+  "criteria": {
+   "A": 2,
+   "B": 1
+  },
+  "criterion": "A"
+ },
+ {
+  "id": "GEO-390",
+  "subject": "Geography",
+  "topic": "Geographical skills",
+  "subtopic": "Mean and range of climate data",
+  "difficulty": "HARD",
+  "qType": "STRUCTURED",
+  "maxMarks": 3,
+  "title": "Mean and range of climate data: Monthly rainfall (mm) at a station over five months: 105, 109, 135, 87",
+  "text": "Monthly rainfall (mm) at a station over five months: 105, 109, 135, 87, 172.\n(a) Calculate the mean monthly rainfall. [1]\n(b) Calculate the range. [1]\n(c) Suggest one way the station could improve reliability of its data. [1]",
+  "answer": "(a) 121.6 mm (b) 85 mm",
+  "markScheme": "(a) BP1 (1): 608 ÷ 5 = 121.6 mm\n(b) BP1 (1): 172 − 87 = 85 mm\n(c) BP1 (1): record for a longer period / use several gauges / consistent siting",
+  "commandTerms": [
+   "Calculate",
+   "Suggest"
+  ],
+  "calculator": false,
+  "tags": [
+   "criterion-B"
+  ],
+  "criteria": {
+   "A": 2,
+   "B": 1
+  },
+  "criterion": "A"
+ },
+ {
+  "id": "GEO-391",
+  "subject": "Geography",
+  "topic": "Population and settlement",
+  "subtopic": "Population density",
+  "difficulty": "HARD",
+  "qType": "STRUCTURED",
+  "maxMarks": 3,
+  "title": "Population density: A region has a population of 8,700,000 and an area of 12,000 km².",
+  "text": "A region has a population of 8,700,000 and an area of 12,000 km².\n(a) Calculate its population density (people per km²), to the nearest whole number. [2]\n(b) State one problem that could result from very high population density. [1]",
+  "answer": "(a) 725 per km²",
+  "markScheme": "(a) BP1 (1): population ÷ area = 8700000 ÷ 12000\nBP2 (1): 725 people per km²\n(b) BP1 (1): pressure on housing / services / traffic congestion / pollution",
+  "commandTerms": [
+   "Calculate",
+   "State"
+  ],
+  "calculator": true,
+  "criteria": {
+   "A": 2,
+   "D": 1
+  },
+  "criterion": "A"
+ },
+ {
+  "id": "GEO-395",
+  "subject": "Geography",
+  "topic": "Geographical skills",
+  "subtopic": "Mean and range of climate data",
+  "difficulty": "HARD",
+  "qType": "STRUCTURED",
+  "maxMarks": 3,
+  "title": "Mean and range of climate data: Monthly rainfall (mm) at a station over five months: 81, 20, 100, 95, ",
+  "text": "Monthly rainfall (mm) at a station over five months: 81, 20, 100, 95, 87.\n(a) Calculate the mean monthly rainfall. [1]\n(b) Calculate the range. [1]\n(c) Suggest one way the station could improve reliability of its data. [1]",
+  "answer": "(a) 76.6 mm (b) 80 mm",
+  "markScheme": "(a) BP1 (1): 383 ÷ 5 = 76.6 mm\n(b) BP1 (1): 100 − 20 = 80 mm\n(c) BP1 (1): record for a longer period / use several gauges / consistent siting",
+  "commandTerms": [
+   "Calculate",
+   "Suggest"
+  ],
+  "calculator": false,
+  "tags": [
+   "criterion-B"
+  ],
+  "criteria": {
+   "A": 2,
+   "B": 1
+  },
+  "criterion": "A"
+ },
+ {
+  "id": "GEO-400",
+  "subject": "Geography",
+  "topic": "Geographical skills",
+  "subtopic": "Mean and range of climate data",
+  "difficulty": "HARD",
+  "qType": "STRUCTURED",
+  "maxMarks": 3,
+  "title": "Mean and range of climate data: Monthly rainfall (mm) at a station over five months: 170, 21, 109, 190",
+  "text": "Monthly rainfall (mm) at a station over five months: 170, 21, 109, 190, 180.\n(a) Calculate the mean monthly rainfall. [1]\n(b) Calculate the range. [1]\n(c) Suggest one way the station could improve reliability of its data. [1]",
+  "answer": "(a) 134 mm (b) 169 mm",
+  "markScheme": "(a) BP1 (1): 670 ÷ 5 = 134 mm\n(b) BP1 (1): 190 − 21 = 169 mm\n(c) BP1 (1): record for a longer period / use several gauges / consistent siting",
+  "commandTerms": [
+   "Calculate",
+   "Suggest"
+  ],
+  "calculator": false,
+  "tags": [
+   "criterion-B"
+  ],
+  "criteria": {
+   "A": 2,
+   "B": 1
+  },
+  "criterion": "A"
+ },
+ {
+  "id": "GEO-405",
+  "subject": "Geography",
+  "topic": "Geographical skills",
+  "subtopic": "Mean and range of climate data",
+  "difficulty": "HARD",
+  "qType": "STRUCTURED",
+  "maxMarks": 3,
+  "title": "Mean and range of climate data: Monthly rainfall (mm) at a station over five months: 181, 55, 50, 101,",
+  "text": "Monthly rainfall (mm) at a station over five months: 181, 55, 50, 101, 120.\n(a) Calculate the mean monthly rainfall. [1]\n(b) Calculate the range. [1]\n(c) Suggest one way the station could improve reliability of its data. [1]",
+  "answer": "(a) 101.4 mm (b) 131 mm",
+  "markScheme": "(a) BP1 (1): 507 ÷ 5 = 101.4 mm\n(b) BP1 (1): 181 − 50 = 131 mm\n(c) BP1 (1): record for a longer period / use several gauges / consistent siting",
+  "commandTerms": [
+   "Calculate",
+   "Suggest"
+  ],
+  "calculator": false,
+  "tags": [
+   "criterion-B"
+  ],
+  "criteria": {
+   "A": 2,
+   "B": 1
+  },
+  "criterion": "A"
+ },
+ {
+  "id": "GEO-410",
+  "subject": "Geography",
+  "topic": "Geographical skills",
+  "subtopic": "Mean and range of climate data",
+  "difficulty": "HARD",
+  "qType": "STRUCTURED",
+  "maxMarks": 3,
+  "title": "Mean and range of climate data: Monthly rainfall (mm) at a station over five months: 42, 155, 38, 24, ",
+  "text": "Monthly rainfall (mm) at a station over five months: 42, 155, 38, 24, 32.\n(a) Calculate the mean monthly rainfall. [1]\n(b) Calculate the range. [1]\n(c) Suggest one way the station could improve reliability of its data. [1]",
+  "answer": "(a) 58.2 mm (b) 131 mm",
+  "markScheme": "(a) BP1 (1): 291 ÷ 5 = 58.2 mm\n(b) BP1 (1): 155 − 24 = 131 mm\n(c) BP1 (1): record for a longer period / use several gauges / consistent siting",
+  "commandTerms": [
+   "Calculate",
+   "Suggest"
+  ],
+  "calculator": false,
+  "tags": [
+   "criterion-B"
+  ],
+  "criteria": {
+   "A": 2,
+   "B": 1
+  },
+  "criterion": "A"
+ },
+ {
+  "id": "GEO-415",
+  "subject": "Geography",
+  "topic": "Geographical skills",
+  "subtopic": "Mean and range of climate data",
+  "difficulty": "HARD",
+  "qType": "STRUCTURED",
+  "maxMarks": 3,
+  "title": "Mean and range of climate data: Monthly rainfall (mm) at a station over five months: 120, 170, 68, 133",
+  "text": "Monthly rainfall (mm) at a station over five months: 120, 170, 68, 133, 72.\n(a) Calculate the mean monthly rainfall. [1]\n(b) Calculate the range. [1]\n(c) Suggest one way the station could improve reliability of its data. [1]",
+  "answer": "(a) 112.6 mm (b) 102 mm",
+  "markScheme": "(a) BP1 (1): 563 ÷ 5 = 112.6 mm\n(b) BP1 (1): 170 − 68 = 102 mm\n(c) BP1 (1): record for a longer period / use several gauges / consistent siting",
+  "commandTerms": [
+   "Calculate",
+   "Suggest"
+  ],
+  "calculator": false,
+  "tags": [
+   "criterion-B"
+  ],
+  "criteria": {
+   "A": 2,
+   "B": 1
+  },
+  "criterion": "A"
+ },
+ {
+  "id": "GEO-420",
+  "subject": "Geography",
+  "topic": "Geographical skills",
+  "subtopic": "Mean and range of climate data",
+  "difficulty": "HARD",
+  "qType": "STRUCTURED",
+  "maxMarks": 3,
+  "title": "Mean and range of climate data: Monthly rainfall (mm) at a station over five months: 84, 124, 198, 36,",
+  "text": "Monthly rainfall (mm) at a station over five months: 84, 124, 198, 36, 33.\n(a) Calculate the mean monthly rainfall. [1]\n(b) Calculate the range. [1]\n(c) Suggest one way the station could improve reliability of its data. [1]",
+  "answer": "(a) 95 mm (b) 165 mm",
+  "markScheme": "(a) BP1 (1): 475 ÷ 5 = 95 mm\n(b) BP1 (1): 198 − 33 = 165 mm\n(c) BP1 (1): record for a longer period / use several gauges / consistent siting",
+  "commandTerms": [
+   "Calculate",
+   "Suggest"
+  ],
+  "calculator": false,
+  "tags": [
+   "criterion-B"
+  ],
+  "criteria": {
+   "A": 2,
+   "B": 1
+  },
+  "criterion": "A"
+ },
+ {
+  "id": "GEO-425",
+  "subject": "Geography",
+  "topic": "Geographical skills",
+  "subtopic": "Mean and range of climate data",
+  "difficulty": "HARD",
+  "qType": "STRUCTURED",
+  "maxMarks": 3,
+  "title": "Mean and range of climate data: Monthly rainfall (mm) at a station over five months: 184, 148, 158, 91",
+  "text": "Monthly rainfall (mm) at a station over five months: 184, 148, 158, 91, 151.\n(a) Calculate the mean monthly rainfall. [1]\n(b) Calculate the range. [1]\n(c) Suggest one way the station could improve reliability of its data. [1]",
+  "answer": "(a) 146.4 mm (b) 93 mm",
+  "markScheme": "(a) BP1 (1): 732 ÷ 5 = 146.4 mm\n(b) BP1 (1): 184 − 91 = 93 mm\n(c) BP1 (1): record for a longer period / use several gauges / consistent siting",
+  "commandTerms": [
+   "Calculate",
+   "Suggest"
+  ],
+  "calculator": false,
+  "tags": [
+   "criterion-B"
+  ],
+  "criteria": {
+   "A": 2,
+   "B": 1
+  },
+  "criterion": "A"
+ },
+ {
+  "id": "GEO-430",
+  "subject": "Geography",
+  "topic": "Geographical skills",
+  "subtopic": "Mean and range of climate data",
+  "difficulty": "HARD",
+  "qType": "STRUCTURED",
+  "maxMarks": 3,
+  "title": "Mean and range of climate data: Monthly rainfall (mm) at a station over five months: 92, 147, 155, 130",
+  "text": "Monthly rainfall (mm) at a station over five months: 92, 147, 155, 130, 152.\n(a) Calculate the mean monthly rainfall. [1]\n(b) Calculate the range. [1]\n(c) Suggest one way the station could improve reliability of its data. [1]",
+  "answer": "(a) 135.2 mm (b) 63 mm",
+  "markScheme": "(a) BP1 (1): 676 ÷ 5 = 135.2 mm\n(b) BP1 (1): 155 − 92 = 63 mm\n(c) BP1 (1): record for a longer period / use several gauges / consistent siting",
+  "commandTerms": [
+   "Calculate",
+   "Suggest"
+  ],
+  "calculator": false,
+  "tags": [
+   "criterion-B"
+  ],
+  "criteria": {
+   "A": 2,
+   "B": 1
+  },
+  "criterion": "A"
+ },
+ {
+  "id": "GEO-432",
+  "subject": "Geography",
+  "topic": "Population and settlement",
+  "subtopic": "Natural increase",
+  "difficulty": "HARD",
+  "qType": "STRUCTURED",
+  "maxMarks": 3,
+  "title": "Natural increase: A country has a birth rate of 25 per 1000 and a death rate of 12 per 1",
+  "text": "A country has a birth rate of 25 per 1000 and a death rate of 12 per 1000.\n(a) Calculate the natural increase rate as a percentage. [2]\n(b) State what the result suggests about the population. [1]",
+  "answer": "(a) 1.3%",
+  "markScheme": "(a) BP1 (1): (25 − 12) per 1000 = 13 per 1000\nBP2 (1): 1.3%\n(b) BP1 (1): the population is growing naturally",
+  "commandTerms": [
+   "Calculate",
+   "State"
+  ],
+  "calculator": false,
+  "criteria": {
+   "A": 2,
+   "D": 1
+  },
+  "criterion": "A"
+ },
+ {
+  "id": "GEO-435",
+  "subject": "Geography",
+  "topic": "Geographical skills",
+  "subtopic": "Mean and range of climate data",
+  "difficulty": "HARD",
+  "qType": "STRUCTURED",
+  "maxMarks": 3,
+  "title": "Mean and range of climate data: Monthly rainfall (mm) at a station over five months: 142, 29, 145, 83,",
+  "text": "Monthly rainfall (mm) at a station over five months: 142, 29, 145, 83, 65.\n(a) Calculate the mean monthly rainfall. [1]\n(b) Calculate the range. [1]\n(c) Suggest one way the station could improve reliability of its data. [1]",
+  "answer": "(a) 92.8 mm (b) 116 mm",
+  "markScheme": "(a) BP1 (1): 464 ÷ 5 = 92.8 mm\n(b) BP1 (1): 145 − 29 = 116 mm\n(c) BP1 (1): record for a longer period / use several gauges / consistent siting",
+  "commandTerms": [
+   "Calculate",
+   "Suggest"
+  ],
+  "calculator": false,
+  "tags": [
+   "criterion-B"
+  ],
+  "criteria": {
+   "A": 2,
+   "B": 1
+  },
+  "criterion": "A"
+ },
+ {
+  "id": "GEO-440",
+  "subject": "Geography",
+  "topic": "Geographical skills",
+  "subtopic": "Mean and range of climate data",
+  "difficulty": "HARD",
+  "qType": "STRUCTURED",
+  "maxMarks": 3,
+  "title": "Mean and range of climate data: Monthly rainfall (mm) at a station over five months: 87, 198, 195, 167",
+  "text": "Monthly rainfall (mm) at a station over five months: 87, 198, 195, 167, 123.\n(a) Calculate the mean monthly rainfall. [1]\n(b) Calculate the range. [1]\n(c) Suggest one way the station could improve reliability of its data. [1]",
+  "answer": "(a) 154 mm (b) 111 mm",
+  "markScheme": "(a) BP1 (1): 770 ÷ 5 = 154 mm\n(b) BP1 (1): 198 − 87 = 111 mm\n(c) BP1 (1): record for a longer period / use several gauges / consistent siting",
+  "commandTerms": [
+   "Calculate",
+   "Suggest"
+  ],
+  "calculator": false,
+  "tags": [
+   "criterion-B"
+  ],
+  "criteria": {
+   "A": 2,
+   "B": 1
+  },
+  "criterion": "A"
+ },
+ {
+  "id": "GEO-445",
+  "subject": "Geography",
+  "topic": "Geographical skills",
+  "subtopic": "Mean and range of climate data",
+  "difficulty": "HARD",
+  "qType": "STRUCTURED",
+  "maxMarks": 3,
+  "title": "Mean and range of climate data: Monthly rainfall (mm) at a station over five months: 175, 146, 162, 36",
+  "text": "Monthly rainfall (mm) at a station over five months: 175, 146, 162, 36, 105.\n(a) Calculate the mean monthly rainfall. [1]\n(b) Calculate the range. [1]\n(c) Suggest one way the station could improve reliability of its data. [1]",
+  "answer": "(a) 124.8 mm (b) 139 mm",
+  "markScheme": "(a) BP1 (1): 624 ÷ 5 = 124.8 mm\n(b) BP1 (1): 175 − 36 = 139 mm\n(c) BP1 (1): record for a longer period / use several gauges / consistent siting",
+  "commandTerms": [
+   "Calculate",
+   "Suggest"
+  ],
+  "calculator": false,
+  "tags": [
+   "criterion-B"
+  ],
+  "criteria": {
+   "A": 2,
+   "B": 1
+  },
+  "criterion": "A"
+ },
+ {
+  "id": "GEO-450",
+  "subject": "Geography",
+  "topic": "Geographical skills",
+  "subtopic": "Mean and range of climate data",
+  "difficulty": "HARD",
+  "qType": "STRUCTURED",
+  "maxMarks": 3,
+  "title": "Mean and range of climate data: Monthly rainfall (mm) at a station over five months: 156, 38, 145, 91,",
+  "text": "Monthly rainfall (mm) at a station over five months: 156, 38, 145, 91, 193.\n(a) Calculate the mean monthly rainfall. [1]\n(b) Calculate the range. [1]\n(c) Suggest one way the station could improve reliability of its data. [1]",
+  "answer": "(a) 124.6 mm (b) 155 mm",
+  "markScheme": "(a) BP1 (1): 623 ÷ 5 = 124.6 mm\n(b) BP1 (1): 193 − 38 = 155 mm\n(c) BP1 (1): record for a longer period / use several gauges / consistent siting",
+  "commandTerms": [
+   "Calculate",
+   "Suggest"
+  ],
+  "calculator": false,
+  "tags": [
+   "criterion-B"
+  ],
+  "criteria": {
+   "A": 2,
+   "B": 1
+  },
+  "criterion": "A"
+ }
+]
