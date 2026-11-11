@@ -166,10 +166,8 @@ function RouteChart({ tasks, done, toggle }: { tasks: Task[]; done: number[]; to
   return (
     <div className="dv-chart">
       <div className="dv-band" aria-hidden>
-        <svg viewBox="0 0 1000 132" preserveAspectRatio="none" style={V({ "--p": p })}>
-          <path className="p0" d={d} />
-          <path className="p1" d={d} pathLength={1} />
-        </svg>
+        <svg viewBox="0 0 1000 132" preserveAspectRatio="none"><path className="p0" d={d} /></svg>
+        <svg className="lit" viewBox="0 0 1000 132" preserveAspectRatio="none" style={V({ "--p": p })}><path className="p1" d={d} /></svg>
         {pts.map((q, i) => (
           <button key={i} type="button" tabIndex={-1} className={`dv-node${i === next ? " next" : ""}`} aria-pressed={done.includes(i)} style={{ left: `${q.x / 10}%`, top: q.y }} onClick={() => toggle(i)}>
             {done.includes(i) ? <Check className="h-3.5 w-3.5" /> : pad(i + 1)}
@@ -367,7 +365,7 @@ export function DashboardV2({ demo }: { demo?: boolean } = {}) {
       <section className="dv-block" aria-label="Signals" data-i style={V({ "--i": 8 })}>
         <Sec no={2}>Signals</Sec>
         <div className="dv-signals">
-          <div className={`dv-card ${mocks.length ? "dv-c4" : "dv-c5"}`}>
+          <div className="dv-card dv-c5">
             <p className="dv-tag"><b>A</b> / {perf?.adviceLine && perf.adviceFromPip ? "Pip says" : "Focus"}</p>
             <div className="dv-pip">
               <div>
@@ -398,7 +396,7 @@ export function DashboardV2({ demo }: { demo?: boolean } = {}) {
             )}
           </div>
           {mocks.length > 0 && (
-            <div className="dv-card dv-c4">
+            <div className="dv-card dv-c3">
               <p className="dv-tag"><b>C</b> / Recent mocks <Link href="/student/mock-exams">All</Link></p>
               <ul className="dv-list">
                 {mocks.map((m) => (
