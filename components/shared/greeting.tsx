@@ -4,7 +4,7 @@ import { useCallback, useEffect, useRef, useState } from "react";
 import { RefreshCw } from "lucide-react";
 import { cn } from "@/lib/utils";
 
-interface G {
+export interface G {
   text: string;
   /** shown under the date: what language, and what it means */
   note: string;
@@ -12,7 +12,7 @@ interface G {
 
 const hello = (lang: string) => `${lang} for "hello"`;
 
-function pool(hour: number): G[] {
+export function pool(hour: number): G[] {
   const tod = hour < 12 ? "Good morning" : hour < 18 ? "Good afternoon" : "Good evening";
   return [
     { text: tod, note: "English" },
