@@ -1,2 +1,3 @@
 - restore/2026-11-11-2349-qbank-exemplars — before: sitewide bug check, question audit, more questions, Drive exemplars
 - restore/2026-11-12-0034-dashboard-redesign — before: student dashboard redesign
+- restore/2026-11-12-0131-dashboard-v3 — before: dashboard v3 redesign
