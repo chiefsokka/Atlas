@@ -25,6 +25,7 @@ import "./themes.css";
 import "./theme-picker.css";
 import "./atlas-fx.css";
 import "./compass-ui.css";
+import "./premium.css";
 
 // Jost (sans) and Cormorant Garamond (display) are self-hosted in public/fonts (fonts.css) and loaded via <link>
 // in <head>; --font-sans / --font-display / --font-mono are defined in globals.css. Self-hosting keeps the build
