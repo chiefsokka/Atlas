@@ -68,7 +68,7 @@ const LANDING: Step[] = [
 ];
 
 const SIGNUP: Step[] = [
-  { mode: "tip", pose: "wave", target: '[role="tablist"]', text: "Step 1: tell me who you are. Students get a free 7-day Premium trial." },
+  { mode: "tip", pose: "wave", target: '[role="tablist"]', text: "Step 1: tell me who you are. Students start free and can upgrade each subject later." },
   {
     mode: "tip",
     pose: "read",

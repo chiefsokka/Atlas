@@ -20,3 +20,9 @@ Compared against PAPER-PATTERNS.md. "Duplicates" = questions identical to anothe
 Total number-swap duplicates in the STEM/Business subjects: 5,097.
 
 Not yet in the bank at all: History, Interdisciplinary Learning, Hindi, French, Spanish, English Acquisition (the last four are unreadable until the PDFs are supplied).
+
+## Update 2026-11-12
+- Duplicates: 0 number-swap duplicates and 0 duplicate ids in all 3,878 question files before this batch; two near-duplicate Extended Maths stems (>45% 4-gram overlap) were dropped from the new set.
+- Added 440 past-paper-style questions: Extended Maths +418 (A-SET, B-INVESTIGATION, D-REALLIFE), Standard Maths +10, History +6, Geography +6. Bank now about 4,318 questions.
+- Spot-checked arithmetic on the new Standard Maths set by hand and on sampled Extended Maths items; all consistent.
+- Open gaps: Economics and Business Management have 0 questions in the database; Geography/History/Interdisciplinary are still small (about 100 each); older Physics/Chemistry/Biology/Integrated Science files have 32-79 items each whose answer field reads "see mark scheme" (descriptive answers, acceptable but not model answers).

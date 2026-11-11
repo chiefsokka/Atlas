@@ -118,7 +118,7 @@ export default function SignupPage() {
   return (
     <AuthShell
       title="Create your account"
-      description="Free to start. Students get a 7-day premium trial."
+      description="Free to start. Add Plus or Pro per subject when you need more."
       aside="Start free."
     >
         <div>
