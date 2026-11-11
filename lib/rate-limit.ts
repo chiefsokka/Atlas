@@ -44,6 +44,8 @@ export async function rateLimit(opts: {
 const SHARED_PREFIXES = [
   "login:", "signup:", "otp-", "pw-", "devices:", "pip:", "export:", "mockwebhook:", "ptsubmit:",
   "attempt:", "chgpw:", "join:", "launch:", "coursework:", "chat:",
+  // AI-backed and code-guessing endpoints
+  "pw-tv:", "diagnostic:", "check:", "funfact:", "perfreport:", "ppideas:", "pipq:", "ptest:", "studyplan:",
 ];
 
 /** Fixed-window counter in one atomic statement. Returns the hit count for this window, or null if the database is unreachable. */
@@ -85,6 +87,16 @@ export async function enforceRateLimit(key: string, limit = 30, windowMs = 60_00
   }
 }
 
+/**
+ * Best-effort caller identity. Prefers the forwarded IP; when no IP header is present (so everyone would otherwise
+ * share one "unknown" bucket and a single heavy user could lock the rest out) it falls back to a hash of the
+ * User-Agent + Accept-Language so unrelated clients land in different buckets.
+ */
 export function clientIp(req: Request): string {
-  return req.headers.get("x-forwarded-for")?.split(",")[0]?.trim() ?? "unknown";
+  const ip = req.headers.get("x-forwarded-for")?.split(",")[0]?.trim() || req.headers.get("x-real-ip")?.trim();
+  if (ip) return ip;
+  const sig = `${req.headers.get("user-agent") ?? ""}|${req.headers.get("accept-language") ?? ""}`;
+  let h = 5381;
+  for (let i = 0; i < sig.length; i++) h = ((h << 5) + h + sig.charCodeAt(i)) | 0;
+  return `anon-${(h >>> 0).toString(36)}`;
 }

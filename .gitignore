@@ -24,3 +24,6 @@ RESTORE-*.bat
 neon-live-*.txt
 ship-*.log
 *.tsbuildinfo
+
+# local clutter moved here by cleanup
+_archive/

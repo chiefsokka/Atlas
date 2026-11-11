@@ -67,8 +67,6 @@ export const MYP_GROUPS: MypGroup[] = [
     subjects: [
       "History",
       "Geography",
-      "Economics",
-      "Business Management",
       "Global Politics",
       "Psychology",
       "Sociology",

@@ -12,8 +12,6 @@ const FILES = [
   { file: "chemistry.json", name: "Chemistry", group: "sciences", match: (n) => n === "Chemistry", color: "#BBF7D0", icon: "FlaskConical" },
   { file: "biology.json", name: "Biology", group: "sciences", match: (n) => n === "Biology", color: "#A7F3D0", icon: "Dna" },
   { file: "integrated-sciences.json", name: "Integrated Sciences", group: "sciences", match: (n) => /integrated sciences/i.test(n), color: "#FBCFE8", icon: "Microscope" },
-  { file: "economics.json", name: "Economics", group: "individuals-and-societies", match: (n) => n === "Economics", color: "#FDE68A", icon: "TrendingUp" },
-  { file: "business-management.json", name: "Business Management", group: "individuals-and-societies", match: (n) => n === "Business Management", color: "#BFDBFE", icon: "Briefcase" },
   { file: "geography.json", name: "Geography", group: "individuals-and-societies", match: (n) => n === "Geography", color: "#BBF7D0", icon: "Globe" },
   { file: "integrated-humanities.json", name: "Integrated Humanities", group: "individuals-and-societies", match: (n) => /integrated humanit/i.test(n), color: "#FDE68A", icon: "Landmark" },
   // Past-paper-style (context stem + lettered parts) sets, added to the same subjects

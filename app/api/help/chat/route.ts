@@ -1,7 +1,7 @@
 import { z } from "zod";
 import { aiErrorMessage } from "@/lib/gemini";
 import { handler } from "@/lib/validation";
-import { enforceRateLimit } from "@/lib/rate-limit";
+import { enforceRateLimit, clientIp } from "@/lib/rate-limit";
 import { streamPip } from "@/lib/pip";
 
 export const runtime = "nodejs";
@@ -16,8 +16,7 @@ const bodySchema = z.object({
 
 /** Pip help agent. Open to everyone (signed in or not), stateless and rate limited by IP. */
 export const POST = handler(async (req: Request) => {
-  const ip = req.headers.get("x-forwarded-for")?.split(",")[0]?.trim() || "anon";
-  await enforceRateLimit(`pip:${ip}`, 12, 60_000);
+  await enforceRateLimit(`pip:${clientIp(req)}`, 12, 60_000);
 
   const parsed = bodySchema.safeParse(await req.json().catch(() => null));
   if (!parsed.success) return Response.json({ error: "Invalid message." }, { status: 400 });
