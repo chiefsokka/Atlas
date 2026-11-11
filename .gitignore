@@ -27,3 +27,8 @@ ship-*.log
 
 # local clutter moved here by cleanup
 _archive/
+
+# database dumps contain student data, never commit
+*.dump
+*.sql
+*.sql.gz

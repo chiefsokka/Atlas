@@ -38,8 +38,12 @@ export const authOptions: NextAuthOptions = {
         try {
           const fwd = req?.headers?.["x-forwarded-for"];
           const ip = (Array.isArray(fwd) ? fwd[0] : fwd)?.split(",")[0]?.trim() || "unknown";
-          await enforceRateLimit(`login:email:${credentials.email.toLowerCase().trim()}`, 10, 15 * 60_000);
-          await enforceRateLimit(`login:ip:${ip}`, 80, 15 * 60_000);
+          const em = credentials.email.toLowerCase().trim();
+          // The tight limit is per email + network address, so a stranger cannot lock someone out of their own account;
+          // the per-email ceiling is only a backstop against a spread-out guessing attack.
+          await enforceRateLimit(`login:pair:${em}|${ip}`, 10, 15 * 60_000);
+          await enforceRateLimit(`login:email:${em}`, 40, 15 * 60_000);
+          await enforceRateLimit(`login:ip:${ip}`, 300, 15 * 60_000);
         } catch (e) {
           if (e instanceof Response) throw new Error("RATE_LIMITED");
           throw e;

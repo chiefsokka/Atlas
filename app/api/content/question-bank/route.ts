@@ -1,6 +1,7 @@
 ﻿import type { Prisma } from "@prisma/client";
 import { prisma } from "@/lib/prisma";
 import { requireAuth } from "@/lib/auth";
+import { enforceRateLimit } from "@/lib/rate-limit";
 import { lockQuestions, tierMap, tierFor, unlockedQuestionIds } from "@/lib/entitlement";
 import { handler } from "@/lib/validation";
 import { isArtsSubject } from "@/lib/arts";
@@ -13,6 +14,8 @@ export const dynamic = "force-dynamic";
  */
 export const GET = handler(async (req: Request) => {
   const session = await requireAuth();
+  // cheap per-user throttle (memory, fails open) so bulk copying of the library is slow; normal browsing never gets near it
+  await enforceRateLimit(`content:${session.user.id}`, 120, 60_000);
   const sp = new URL(req.url).searchParams;
   const subjectId = sp.get("subjectId");
   const unitId = sp.get("unitId");
@@ -22,9 +25,10 @@ export const GET = handler(async (req: Request) => {
   const q = sp.get("q")?.trim();
 
   const offset = Math.max(0, parseInt(sp.get("offset") ?? "0", 10) || 0);
-  const limit = Math.min(300, Math.max(1, parseInt(sp.get("limit") ?? "100", 10) || 100));
   // Bookmarked / flagged lists load by id, so they never depend on which pages happen to be loaded.
   const ids = (sp.get("ids") ?? "").split(",").map((x) => x.trim()).filter(Boolean).slice(0, 300);
+  // Ordinary browsing pages are capped at 100 rows (bulk copying of the library is slow); lists by id may take up to 300.
+  const limit = Math.min(ids.length ? 300 : 100, Math.max(1, parseInt(sp.get("limit") ?? "100", 10) || 100));
 
   const isStudent = session.user.role === "STUDENT";
   // null = no restriction; otherwise the subject ids this student has chosen on their profile

@@ -12,7 +12,7 @@ import { notify } from "@/lib/activity";
 import { isEphemeralEmail, sweepEphemeral } from "@/lib/ephemeral";
 
 export const POST = handler(async (req: Request) => {
-  await enforceRateLimit(`signup:${clientIp(req)}`, 10, 60_000);
+  await enforceRateLimit(`signup:${clientIp(req)}`, 40, 60_000);
   const data = await parseBody(req, signupSchema);
 
   const email = data.email.toLowerCase().trim();

@@ -8,7 +8,7 @@ const schema = z.object({ email: z.string().email() });
 
 /** Resend the sign-up code. Only works for an account that has not been verified yet. */
 export const POST = handler(async (req: Request) => {
-  await enforceRateLimit(`otp-send:${clientIp(req)}`, 12, 60_000);
+  await enforceRateLimit(`otp-send:${clientIp(req)}`, 40, 60_000);
   const { email: raw } = await parseBody(req, schema);
   const email = raw.toLowerCase().trim();
   const user = await prisma.user.findUnique({ where: { email }, select: { emailVerified: true, termsAcceptedAt: true } });

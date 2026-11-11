@@ -13,6 +13,8 @@ const TTL_MS = 10 * 60_000;
 const MAX_TRIES = 5;
 const COOLDOWN_MS = 30_000;
 const PER_HOUR = 5;
+/** Total wrong guesses allowed per address and purpose per hour, across ALL codes issued in that hour (a 4-digit code must not be guessable by asking for fresh codes). */
+const MAX_GUESSES_PER_HOUR = 15;
 
 const LABEL: Record<OtpPurpose, string> = {
   SIGNUP: "confirm your email address",
@@ -58,6 +60,8 @@ export async function verifyOtp(emailRaw: string, purpose: OtpPurpose, code: str
     orderBy: { createdAt: "desc" },
   });
   if (!row) return false;
+  const spent = await prisma.otpCode.aggregate({ where: { email, purpose, createdAt: { gt: new Date(Date.now() - 3_600_000) } }, _sum: { attempts: true } });
+  if ((spent._sum.attempts ?? 0) >= MAX_GUESSES_PER_HOUR) return false;
   // Claim one attempt atomically BEFORE comparing, so parallel guesses can't beat the cap.
   const claimed = await prisma.otpCode.updateMany({ where: { id: row.id, consumedAt: null, attempts: { lt: MAX_TRIES } }, data: { attempts: { increment: 1 } } });
   if (claimed.count === 0) return false;
