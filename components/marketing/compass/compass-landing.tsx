@@ -32,7 +32,7 @@ const PARTS: Part[] = [
   {
     key: "dial", piece: "Dial", tool: "Question bank", line: "Find where the marks are.",
     body: "Exam-style questions for every subject group, written in the shape of the real papers: a context, lettered parts and a worked mark scheme.",
-    points: ["3,900+ questions and growing", "Filter by topic, criterion and difficulty", "Write, type maths, or use the calculator"],
+    points: ["4,300+ questions and growing", "Filter by topic, criterion and difficulty", "Write, type maths, or use the calculator"],
     demo: (<div className="cx-demo cx-q"><small>Sciences · Atomic structure · 3 marks</small><p>An atom of sodium has atomic number 11 and mass number 23. State the number of protons, neutrons and electrons.</p><ul><li>Protons = 11 <b>[1]</b></li><li>Neutrons = 23 − 11 = 12 <b>[1]</b></li><li>Electrons = 11 <b>[1]</b></li></ul></div>),
   },
   {

@@ -1,12 +1,11 @@
 @echo off
-title Atlas db push + deploy
+title Atlas: exemplars + questions + deploy
 cd /d "%~dp0"
-echo === db push === > ship-all.log
-call npx prisma db push --skip-generate >> ship-all.log 2>&1
-echo PUSH_EXIT=%ERRORLEVEL% >> ship-all.log
-call npx prisma generate >> ship-all.log 2>&1
-echo GEN_EXIT=%ERRORLEVEL% >> ship-all.log
-echo === deploy === >> ship-all.log
-call npx --yes vercel@latest deploy --prod --yes >> ship-all.log 2>&1
+echo === ship-all === > ship-all.log
+call node scripts\add-exemplars.mjs >> ship-all.log 2>&1
+echo EXEMPLARS_EXIT=%ERRORLEVEL% >> ship-all.log
+call node scripts\import-question-bank.cjs >> ship-all.log 2>&1
+echo IMPORT_EXIT=%ERRORLEVEL% >> ship-all.log
+call npx --yes vercel@latest deploy --prod --yes --force >> ship-all.log 2>&1
 echo DEPLOY_EXIT=%ERRORLEVEL% >> ship-all.log
-echo SHIP_DONE >> ship-all.log
+echo SHIP_ALL_FINISHED >> ship-all.log
