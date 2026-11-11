@@ -46,7 +46,10 @@ async function callGemini(method: "generateContent" | "streamGenerateContent", b
   const qs = method === "streamGenerateContent" ? "?alt=sse" : "";
   let lastStatus = 500;
   let lastDetail = "";
+  const started = Date.now();
   for (const m of modelChain()) {
+    // Total budget: after 20s of trying models, stop (each try is capped at 7s, so one request can never pile up a minute of waiting)
+    if (Date.now() - started > 20_000) { lastDetail = lastDetail || "budget"; break; }
     // A model that does not answer within 7s is skipped (the connection stays open for streaming once headers arrive)
     const ctl = new AbortController();
     const timer = setTimeout(() => ctl.abort(), 7000);

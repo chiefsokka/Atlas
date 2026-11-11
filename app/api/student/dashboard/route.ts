@@ -10,7 +10,7 @@ export const GET = handler(async () => {
   const session = await requireRole(["STUDENT", "ADMIN"]);
   const userId = session.user.id;
 
-  const [profile, recentActivity, upcomingAssignments, latestDiagnostic, recentMocks, attemptStats] =
+  const [profile, recentActivity, upcomingAssignments, latestDiagnostic, recentMocks, attemptStats, perfRow, tiers, perSubject] =
     await Promise.all([
       prisma.studentProfile.findUnique({
         where: { userId },
@@ -48,31 +48,34 @@ export const GET = handler(async () => {
         where: { studentId: userId },
         _count: true,
       }),
+      prisma.performanceProfile.findUnique({ where: { studentId: userId } }),
+      tierMap(session.user).catch((e) => { console.error("[dashboard] tier lookup failed", e); return null; }),
+      // attempts and correct answers per subject in ONE query (was two joined counts per subject)
+      prisma.$queryRaw<{ subjectId: string; total: number; correct: number }[]>`
+        SELECT u."subjectId" AS "subjectId", count(*)::int AS total, (count(*) FILTER (WHERE a."isCorrect" = true))::int AS correct
+        FROM "QuestionAttempt" a
+        JOIN "TopicalQuestion" q ON q.id = a."questionId"
+        JOIN "Unit" u ON u.id = q."unitId"
+        WHERE a."studentId" = ${userId}
+        GROUP BY u."subjectId"`,
     ]);
 
-  // Per-subject progress: % of recent attempts correct (proxy until richer analytics).
-  const subjectProgress = await Promise.all(
-    (profile?.selectedSubjects ?? []).map(async (sel) => {
-      const [total, correct] = await Promise.all([
-        prisma.questionAttempt.count({
-          where: { studentId: userId, question: { unit: { subjectId: sel.subjectId } } },
-        }),
-        prisma.questionAttempt.count({
-          where: { studentId: userId, isCorrect: true, question: { unit: { subjectId: sel.subjectId } } },
-        }),
-      ]);
-      const targetGrades = (profile?.targetGrades ?? {}) as Record<string, number>;
-      return {
-        subject: sel.subject,
-        attempted: total,
-        accuracy: total ? Math.round((correct / total) * 100) : null,
-        targetGrade: targetGrades[sel.subjectId] ?? null,
-      };
-    })
-  );
+  // Per-subject progress: % of attempts correct (proxy until richer analytics).
+  const stat = new Map(perSubject.map((r) => [r.subjectId, r]));
+  const targetGrades = (profile?.targetGrades ?? {}) as Record<string, number>;
+  const subjectProgress = (profile?.selectedSubjects ?? []).map((sel) => {
+    const st = stat.get(sel.subjectId);
+    const total = st?.total ?? 0;
+    return {
+      subject: sel.subject,
+      attempted: total,
+      accuracy: total ? Math.round(((st?.correct ?? 0) / total) * 100) : null,
+      targetGrade: targetGrades[sel.subjectId] ?? null,
+    };
+  });
 
   // level + the line of advice for the home page (Pip's report when there is one, otherwise the lowest criterion/topic)
-  let perf = await prisma.performanceProfile.findUnique({ where: { studentId: userId } });
+  let perf = perfRow;
   if (!perf) perf = (await updatePerformance(userId).catch(() => null))?.row ?? null;
   let performance: Record<string, unknown> | null = null;
   try {
@@ -100,7 +103,7 @@ export const GET = handler(async () => {
   }
 
   let studyPlan: unknown = null;
-  try { studyPlan = hasAnyPro(await tierMap(session.user)) ? profile?.studyPlan ?? null : null; } catch (e) { console.error("[dashboard] tier lookup failed", e); }
+  if (tiers) studyPlan = hasAnyPro(tiers) ? profile?.studyPlan ?? null : null;
 
   return Response.json({
     performance,

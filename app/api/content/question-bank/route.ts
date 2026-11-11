@@ -29,14 +29,18 @@ export const GET = handler(async (req: Request) => {
   const isStudent = session.user.role === "STUDENT";
   // null = no restriction; otherwise the subject ids this student has chosen on their profile
   let allowed: string[] | null = null;
-  if (isStudent) {
-    const sel = await prisma.subjectSelection.findMany({
-      where: { studentProfile: { userId: session.user.id } },
-      select: { subjectId: true, subject: { select: { name: true } } },
-    });
-    // arts subjects are portfolio and performance based: no questions
-    allowed = sel.filter((s) => !isArtsSubject(s.subject.name)).map((s) => s.subjectId);
-  }
+  // The plan lookup does not depend on the subject list, so both run together.
+  const [sel, tiers] = await Promise.all([
+    isStudent
+      ? prisma.subjectSelection.findMany({
+          where: { studentProfile: { userId: session.user.id } },
+          select: { subjectId: true, subject: { select: { name: true } } },
+        })
+      : Promise.resolve(null),
+    tierMap(session.user),
+  ]);
+  // arts subjects are portfolio and performance based: no questions
+  if (sel) allowed = sel.filter((s) => !isArtsSubject(s.subject.name)).map((s) => s.subjectId);
 
   // A subject the student has not chosen returns nothing.
   if (allowed && (allowed.length === 0 || (subjectId && !allowed.includes(subjectId)))) {
@@ -44,14 +48,14 @@ export const GET = handler(async (req: Request) => {
   }
 
   // Only the questions this student's plan opens are listed at all: Free 25, Plus 200 per subject, Pro everything.
-  const tiers = await tierMap(session.user);
   let scope: Prisma.TopicalQuestionWhereInput = allowed ? { unit: { subjectId: { in: allowed } } } : {};
   if (allowed && !tiers.all) {
-    const parts: Prisma.TopicalQuestionWhereInput[] = [];
-    for (const sid of allowed) {
-      const ids = await unlockedQuestionIds(sid, tierFor(tiers, sid));
-      parts.push(ids === null ? { unit: { subjectId: sid } } : { id: { in: [...ids] } });
-    }
+    const parts: Prisma.TopicalQuestionWhereInput[] = await Promise.all(
+      allowed.map(async (sid) => {
+        const unlocked = await unlockedQuestionIds(sid, tierFor(tiers, sid));
+        return unlocked === null ? { unit: { subjectId: sid } } : { id: { in: [...unlocked] } };
+      }),
+    );
     scope = parts.length ? { OR: parts } : { id: { in: [] } };
   }
   const where: Prisma.TopicalQuestionWhereInput = {
@@ -67,34 +71,36 @@ export const GET = handler(async (req: Request) => {
       },
     ],
   };
-  const total = await prisma.topicalQuestion.count({ where });
-  const questions = await prisma.topicalQuestion.findMany({
-    where,
-    include: { unit: { select: { id: true, title: true, subject: { select: { id: true, name: true } } } } },
-    orderBy: [{ unit: { subject: { name: "asc" } } }, { unit: { order: "asc" } }, { createdAt: "asc" }, { id: "asc" }],
-    skip: offset,
-    take: limit,
-  });
-
-  // Topic list for the topic picker (independent of the take cap) and how many questions each topic / subject holds.
-  const unitRows = await prisma.unit.findMany({
-    where: { ...(subjectId ? { subjectId } : {}), ...(allowed ? { subjectId: subjectId ? subjectId : { in: allowed } } : {}) },
-    select: { id: true, title: true, subjectId: true, subject: { select: { name: true } } },
-    orderBy: [{ subject: { name: "asc" } }, { order: "asc" }],
-    take: 600,
-  });
+  // The page, its total, the topic list, the unit list and the per-topic counts are independent: one round trip.
+  const [total, questions, unitRows, everyUnit, counted] = await Promise.all([
+    prisma.topicalQuestion.count({ where }),
+    prisma.topicalQuestion.findMany({
+      where,
+      include: { unit: { select: { id: true, title: true, subject: { select: { id: true, name: true } } } } },
+      orderBy: [{ unit: { subject: { name: "asc" } } }, { unit: { order: "asc" } }, { createdAt: "asc" }, { id: "asc" }],
+      skip: offset,
+      take: limit,
+    }),
+    // Topic list for the topic picker (independent of the take cap)
+    prisma.unit.findMany({
+      where: { ...(subjectId ? { subjectId } : {}), ...(allowed ? { subjectId: subjectId ? subjectId : { in: allowed } } : {}) },
+      select: { id: true, title: true, subjectId: true, subject: { select: { name: true } } },
+      orderBy: [{ subject: { name: "asc" } }, { order: "asc" }],
+      take: 600,
+    }),
+    // Counts per topic and per subject (across every subject the viewer can see, so the subject list can show totals too)
+    prisma.unit.findMany({
+      where: allowed ? { subjectId: { in: allowed } } : {},
+      select: { id: true, subjectId: true },
+      take: 3000,
+    }),
+    prisma.topicalQuestion.groupBy({
+      by: ["unitId"],
+      where: { AND: [scope, allowed ? { unit: { subjectId: { in: allowed } } } : {}] },
+      _count: { _all: true },
+    }),
+  ]);
   const units = unitRows.map((u) => [u.id, subjectId ? u.title : `${u.subject.name}: ${u.title}`]);
-  // Counts per topic and per subject (across every subject the viewer can see, so the subject list can show totals too)
-  const everyUnit = await prisma.unit.findMany({
-    where: allowed ? { subjectId: { in: allowed } } : {},
-    select: { id: true, subjectId: true },
-    take: 3000,
-  });
-  const counted = await prisma.topicalQuestion.groupBy({
-    by: ["unitId"],
-    where: { AND: [scope, { unitId: { in: everyUnit.map((u) => u.id) } }] },
-    _count: { _all: true },
-  });
   const perUnit: Record<string, number> = {};
   for (const c of counted) perUnit[c.unitId] = c._count._all;
   const unitCounts: Record<string, number> = {};
