@@ -2891,5 +2891,167 @@
    "pp",
    "H-EXTENDED"
   ]
+ },
+ {
+  "id": "GEO-PP-101",
+  "subject": "Geography",
+  "topic": "Monsoon flooding in Bangladesh",
+  "subtopic": "Floods",
+  "difficulty": "EASY",
+  "qType": "STRUCTURED",
+  "maxMarks": 6,
+  "title": "Monsoon flooding in Bangladesh: Every year the monsoon brings heavy rain to Bangladesh, and the Ganges",
+  "text": "Every year the monsoon brings heavy rain to Bangladesh, and the Ganges, Brahmaputra and Meghna rivers overflow across the delta. In 2022 floods in the north-east affected about 7 million people.\n\n(a) List two human causes that can make flooding worse. [2]\n(b) Explain one impact of severe flooding on farmers. [4]",
+  "answer": "(a) Deforestation; building on floodplains / poor drainage\n(b) Crops are lost, so income and food fall and families may take on debt or migrate.",
+  "markScheme": "(a) BP1 (1): Deforestation upstream\nBP2 (1): Building on floodplains or blocking drainage\n(b) BP1 (1): Identifies an impact, e.g. crops destroyed\nBP2 (1): Explains how water covers fields before harvest\nBP3 (1): Develops: loss of income and food shortages\nBP4 (1): Links to longer-term effects, e.g. debt or migration",
+  "commandTerms": [
+   "Explain",
+   "List"
+  ],
+  "criterion": "A",
+  "criteria": {
+   "A": 6
+  },
+  "calculator": false,
+  "format": "H-Q1",
+  "tags": [
+   "pp",
+   "H-Q1"
+  ]
+ },
+ {
+  "id": "GEO-PP-102",
+  "subject": "Geography",
+  "topic": "Urbanisation of Dhaka",
+  "subtopic": "Urbanisation",
+  "difficulty": "MEDIUM",
+  "qType": "STRUCTURED",
+  "maxMarks": 6,
+  "title": "Urbanisation of Dhaka: Dhaka has grown from 3 million people in 1980 to over 20 million today",
+  "text": "Dhaka has grown from 3 million people in 1980 to over 20 million today. Many migrants arrive from rural areas hit by river erosion and live in informal settlements.\n\n(a) List two push factors that cause people to leave rural areas. [2]\n(b) Explain one problem caused by rapid urban growth in Dhaka. [4]",
+  "answer": "(a) Erosion/flooding; unemployment\n(b) Congestion wastes time, raises pollution and slows the economy.",
+  "markScheme": "(a) BP1 (1): River erosion or flooding destroying land\nBP2 (1): Lack of jobs or income\n(b) BP1 (1): Identifies a problem, e.g. traffic congestion\nBP2 (1): Explains cause: road capacity has not kept up with population\nBP3 (1): Develops: lost working hours and air pollution\nBP4 (1): Links to health or the economy",
+  "commandTerms": [
+   "Explain",
+   "List"
+  ],
+  "criterion": "A",
+  "criteria": {
+   "A": 6
+  },
+  "calculator": false,
+  "format": "H-Q1",
+  "tags": [
+   "pp",
+   "H-Q1"
+  ]
+ },
+ {
+  "id": "GEO-PP-103",
+  "subject": "Geography",
+  "topic": "Coral reefs and climate change",
+  "subtopic": "Coral bleaching",
+  "difficulty": "MEDIUM",
+  "qType": "STRUCTURED",
+  "maxMarks": 6,
+  "title": "Coral reefs and climate change: Between 2014 and 2017 a prolonged marine heatwave caused mass coral bl",
+  "text": "Between 2014 and 2017 a prolonged marine heatwave caused mass coral bleaching on the Great Barrier Reef, killing about half of the shallow-water corals in its northern section.\n\n(a) List two natural benefits of healthy coral reefs. [2]\n(b) Explain one effect of coral bleaching on local people. [4]",
+  "answer": "(a) Habitats; coastal protection\n(b) Less tourism and fewer fish reduce incomes and jobs.",
+  "markScheme": "(a) BP1 (1): Habitat for fish and marine life\nBP2 (1): Protects coasts from waves\n(b) BP1 (1): Identifies an effect, e.g. fewer tourists\nBP2 (1): Explains: reefs are less attractive to divers\nBP3 (1): Develops: loss of jobs and income\nBP4 (1): Links to fishing: fewer fish for communities",
+  "commandTerms": [
+   "Explain",
+   "List"
+  ],
+  "criterion": "A",
+  "criteria": {
+   "A": 6
+  },
+  "calculator": false,
+  "format": "H-Q1",
+  "tags": [
+   "pp",
+   "H-Q1"
+  ]
+ },
+ {
+  "id": "GEO-PP-104",
+  "subject": "Geography",
+  "topic": "Glacier retreat in the Himalayas",
+  "subtopic": "Glacier retreat",
+  "difficulty": "HARD",
+  "qType": "STRUCTURED",
+  "maxMarks": 6,
+  "title": "Glacier retreat in the Himalayas: Satellite images show that Himalayan glaciers lost about 0.3 metres of",
+  "text": "Satellite images show that Himalayan glaciers lost about 0.3 metres of ice thickness per year between 2000 and 2016. Meltwater feeds the rivers on which about 240 million people depend.\n\n(a) List two reasons glaciers are retreating. [2]\n(b) Explain one consequence of glacier retreat for people living downstream. [4]",
+  "answer": "(a) Warming; soot/black carbon\n(b) More meltwater floods at first, then dry-season shortages harm farming and drinking water.",
+  "markScheme": "(a) BP1 (1): Rising global temperatures\nBP2 (1): Soot or black carbon darkening the ice, so it absorbs more heat\n(b) BP1 (1): Identifies a consequence, e.g. flood risk increases at first\nBP2 (1): Explains: more meltwater and glacial lakes may burst\nBP3 (1): Develops: later, less water in dry seasons\nBP4 (1): Links to farming and drinking water supplies",
+  "commandTerms": [
+   "Explain",
+   "List"
+  ],
+  "criterion": "A",
+  "criteria": {
+   "A": 6
+  },
+  "calculator": false,
+  "format": "H-Q1",
+  "tags": [
+   "pp",
+   "H-Q1"
+  ]
+ },
+ {
+  "id": "GEO-PP-105",
+  "subject": "Geography",
+  "topic": "Plastic pollution",
+  "subtopic": "Plastic pollution",
+  "difficulty": "EASY",
+  "qType": "STRUCTURED",
+  "maxMarks": 6,
+  "title": "Plastic pollution: Scientists estimate that around 8 million tonnes of plastic enter the ",
+  "text": "Scientists estimate that around 8 million tonnes of plastic enter the oceans each year. A turtle in the Bay of Bengal was found with 21 plastic items in its stomach.\n\n(a) List two ways plastic can reach the ocean. [2]\n(b) Explain one effect of plastic pollution on marine life. [4]",
+  "answer": "(a) Rivers/drains; ships and nets\n(b) Animals swallow plastic, which blocks digestion and enters the food chain.",
+  "markScheme": "(a) BP1 (1): Washed from rivers or drains\nBP2 (1): Dumped or lost from ships and fishing gear\n(b) BP1 (1): Identifies an effect, e.g. animals eat plastic\nBP2 (1): Explains: they mistake it for food\nBP3 (1): Develops: blocked stomachs cause starvation\nBP4 (1): Links to the food chain or microplastics",
+  "commandTerms": [
+   "Explain",
+   "List"
+  ],
+  "criterion": "A",
+  "criteria": {
+   "A": 6
+  },
+  "calculator": false,
+  "format": "H-Q1",
+  "tags": [
+   "pp",
+   "H-Q1"
+  ]
+ },
+ {
+  "id": "GEO-PP-106",
+  "subject": "Geography",
+  "topic": "Deforestation in the Amazon",
+  "subtopic": "Deforestation",
+  "difficulty": "MEDIUM",
+  "qType": "STRUCTURED",
+  "maxMarks": 6,
+  "title": "Deforestation in the Amazon: Between 2000 and 2020 about 10% of the Amazon rainforest in Brazil was",
+  "text": "Between 2000 and 2020 about 10% of the Amazon rainforest in Brazil was cleared, mostly for cattle ranching and soy farming.\n\n(a) List two reasons forests are cleared. [2]\n(b) Explain one environmental consequence of deforestation. [4]",
+  "answer": "(a) Cattle ranching; soy farming/logging\n(b) Without roots the soil is washed away, which reduces fertility and silts rivers.",
+  "markScheme": "(a) BP1 (1): Cattle ranching\nBP2 (1): Crop farming, logging or roads\n(b) BP1 (1): Identifies a consequence, e.g. soil erosion\nBP2 (1): Explains: roots no longer hold the soil\nBP3 (1): Develops: heavy rain washes nutrients away\nBP4 (1): Links to river sediment or climate change",
+  "commandTerms": [
+   "Explain",
+   "List"
+  ],
+  "criterion": "A",
+  "criteria": {
+   "A": 6
+  },
+  "calculator": false,
+  "format": "H-Q1",
+  "tags": [
+   "pp",
+   "H-Q1"
+  ]
  }
 ]

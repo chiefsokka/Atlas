@@ -2807,5 +2807,167 @@
    "pp",
    "H-EXTENDED"
   ]
+ },
+ {
+  "id": "HIS-PP-101",
+  "subject": "History",
+  "topic": "Printing and the spread of ideas",
+  "subtopic": "Printing press",
+  "difficulty": "EASY",
+  "qType": "STRUCTURED",
+  "maxMarks": 6,
+  "title": "Printing and the spread of ideas: In 1454 Johannes Gutenberg began printing books in Mainz using movable",
+  "text": "In 1454 Johannes Gutenberg began printing books in Mainz using movable metal type. Within fifty years printing presses operated in more than 200 European towns.\n\n(a) List two ways that printed books differed from hand-copied manuscripts. [2]\n(b) Explain one consequence of the spread of printing for ordinary people. [4]",
+  "answer": "(a) Cheaper; made in larger quantities (or identical copies, quicker)\n(b) Reading and literacy grew because cheaper books were available, so ideas spread beyond the elite.",
+  "markScheme": "(a) BP1 (1): Cheaper to produce\nBP2 (1): Produced in large numbers or more quickly\n(b) BP1 (1): Identifies a consequence, e.g. more people learned to read\nBP2 (1): Explains why: books became cheaper and available\nBP3 (1): Develops: people could read texts for themselves rather than rely on the Church or elite\nBP4 (1): Links to a wider effect, e.g. ideas such as the Reformation spread quickly",
+  "commandTerms": [
+   "Explain",
+   "List"
+  ],
+  "criterion": "A",
+  "criteria": {
+   "A": 6
+  },
+  "calculator": false,
+  "format": "H-Q1",
+  "tags": [
+   "pp",
+   "H-Q1"
+  ]
+ },
+ {
+  "id": "HIS-PP-102",
+  "subject": "History",
+  "topic": "Partition of Bengal 1905",
+  "subtopic": "Partition of Bengal",
+  "difficulty": "MEDIUM",
+  "qType": "STRUCTURED",
+  "maxMarks": 6,
+  "title": "Partition of Bengal 1905: In 1905 the British Viceroy Lord Curzon divided the province of Bengal",
+  "text": "In 1905 the British Viceroy Lord Curzon divided the province of Bengal into two parts. The new province of Eastern Bengal and Assam had its capital at Dhaka and a Muslim majority.\n\n(a) List two reasons the British gave for dividing Bengal. [2]\n(b) Explain one consequence of the partition for relations between communities in Bengal. [4]",
+  "answer": "(a) Size/administration; development of the east\n(b) Opposition grew (Swadeshi boycott), seen as divide and rule, and it deepened communal politics until 1911.",
+  "markScheme": "(a) BP1 (1): Bengal was too large to administer efficiently\nBP2 (1): To develop the neglected eastern districts\n(b) BP1 (1): Identifies a consequence, e.g. protests and the Swadeshi movement\nBP2 (1): Explains who objected and why (many Hindus saw a divide-and-rule strategy)\nBP3 (1): Develops: boycotts of British goods spread across India\nBP4 (1): Links to later communal tension or the 1911 annulment",
+  "commandTerms": [
+   "Explain",
+   "List"
+  ],
+  "criterion": "A",
+  "criteria": {
+   "A": 6
+  },
+  "calculator": false,
+  "format": "H-Q1",
+  "tags": [
+   "pp",
+   "H-Q1"
+  ]
+ },
+ {
+  "id": "HIS-PP-103",
+  "subject": "History",
+  "topic": "Language Movement 1952",
+  "subtopic": "Language Movement",
+  "difficulty": "MEDIUM",
+  "qType": "STRUCTURED",
+  "maxMarks": 6,
+  "title": "Language Movement 1952: On 21 February 1952 students at the University of Dhaka marched to dem",
+  "text": "On 21 February 1952 students at the University of Dhaka marched to demand that Bengali be recognised as a state language of Pakistan. Police opened fire on the procession.\n\n(a) List two groups of people who took part in the Language Movement. [2]\n(b) Explain one long-term consequence of the Language Movement for East Pakistan. [4]",
+  "answer": "(a) Students; teachers/intellectuals/political parties\n(b) Bengali was recognised (1956), a shared identity formed, and it fed into later demands for autonomy and independence.",
+  "markScheme": "(a) BP1 (1): University students\nBP2 (1): Teachers, writers or political activists\n(b) BP1 (1): Identifies a consequence, e.g. Bengali was recognised as a state language in 1956\nBP2 (1): Explains how the movement achieved it through sustained protest\nBP3 (1): Develops: it strengthened Bengali national identity\nBP4 (1): Links to the independence movement of 1971",
+  "commandTerms": [
+   "Explain",
+   "List"
+  ],
+  "criterion": "A",
+  "criteria": {
+   "A": 6
+  },
+  "calculator": false,
+  "format": "H-Q1",
+  "tags": [
+   "pp",
+   "H-Q1"
+  ]
+ },
+ {
+  "id": "HIS-PP-104",
+  "subject": "History",
+  "topic": "The Silk Road",
+  "subtopic": "Silk Road",
+  "difficulty": "EASY",
+  "qType": "STRUCTURED",
+  "maxMarks": 6,
+  "title": "The Silk Road: From about 130 BCE a network of trade routes linked China with the Med",
+  "text": "From about 130 BCE a network of trade routes linked China with the Mediterranean. Merchants carried silk, spices and glassware, and also carried religious beliefs and new technologies.\n\n(a) List two goods that were traded along the Silk Road. [2]\n(b) Explain one consequence of the Silk Road for the cities along it. [4]",
+  "answer": "(a) Silk and spices (or similar)\n(b) Trade wealth built cities and caravanserais and brought religions and technologies.",
+  "markScheme": "(a) BP1 (1): Silk\nBP2 (1): Spices, glassware, paper, precious metals or horses\n(b) BP1 (1): Identifies a consequence, e.g. cities such as Samarkand grew rich\nBP2 (1): Explains how taxes and trade brought wealth\nBP3 (1): Develops: wealth paid for markets, caravanserais and learning\nBP4 (1): Links to cultural exchange, for example the spread of Buddhism or paper-making",
+  "commandTerms": [
+   "Explain",
+   "List"
+  ],
+  "criterion": "A",
+  "criteria": {
+   "A": 6
+  },
+  "calculator": false,
+  "format": "H-Q1",
+  "tags": [
+   "pp",
+   "H-Q1"
+  ]
+ },
+ {
+  "id": "HIS-PP-105",
+  "subject": "History",
+  "topic": "The Mughal Empire",
+  "subtopic": "Mughal Empire",
+  "difficulty": "HARD",
+  "qType": "STRUCTURED",
+  "maxMarks": 6,
+  "title": "The Mughal Empire: Under the emperor Akbar (ruled 1556-1605) the Mughal Empire introduced",
+  "text": "Under the emperor Akbar (ruled 1556-1605) the Mughal Empire introduced a land-revenue system based on measuring fields and fixing tax according to the crop and its price over ten years.\n\n(a) List two features of Akbar's land-revenue system. [2]\n(b) Explain one consequence of this system for peasants. [4]",
+  "answer": "(a) Measured land; tax from average yields and prices\n(b) Predictable tax helped planning, but cash demands could be hard in a poor harvest.",
+  "markScheme": "(a) BP1 (1): Land was measured\nBP2 (1): Tax was set from crop yields and prices\n(b) BP1 (1): Identifies a consequence, e.g. taxes became more predictable\nBP2 (1): Explains how a fixed assessment replaced arbitrary demands\nBP3 (1): Develops: peasants could plan and invest in farming\nBP4 (1): Evaluates a limit, e.g. harsh in bad harvests or collected in cash",
+  "commandTerms": [
+   "Explain",
+   "List"
+  ],
+  "criterion": "A",
+  "criteria": {
+   "A": 6
+  },
+  "calculator": false,
+  "format": "H-Q1",
+  "tags": [
+   "pp",
+   "H-Q1"
+  ]
+ },
+ {
+  "id": "HIS-PP-106",
+  "subject": "History",
+  "topic": "The Industrial Revolution",
+  "subtopic": "Urban growth",
+  "difficulty": "MEDIUM",
+  "qType": "STRUCTURED",
+  "maxMarks": 6,
+  "title": "The Industrial Revolution: Between 1760 and 1840 the number of people living in Manchester grew f",
+  "text": "Between 1760 and 1840 the number of people living in Manchester grew from about 20,000 to over 250,000 as factories opened and workers moved from the countryside.\n\n(a) List two reasons people moved to industrial towns. [2]\n(b) Explain one consequence of rapid urban growth for living conditions. [4]",
+  "answer": "(a) Factory jobs; wages\n(b) Overcrowding and poor sanitation spread disease and prompted public health reforms.",
+  "markScheme": "(a) BP1 (1): Work in factories\nBP2 (1): Higher or more regular wages than farming\n(b) BP1 (1): Identifies a consequence, e.g. overcrowded housing\nBP2 (1): Explains why houses were built quickly and cheaply near factories\nBP3 (1): Develops: poor sanitation led to disease such as cholera\nBP4 (1): Links to later reforms, e.g. Public Health Act 1848",
+  "commandTerms": [
+   "Explain",
+   "List"
+  ],
+  "criterion": "A",
+  "criteria": {
+   "A": 6
+  },
+  "calculator": false,
+  "format": "H-Q1",
+  "tags": [
+   "pp",
+   "H-Q1"
+  ]
  }
 ]
