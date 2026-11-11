@@ -187,7 +187,7 @@ a.dv-cell:hover{background:rgb(var(--color-accent) / .05)}
 .dv-part:hover{background:rgb(var(--color-accent) / .07)}.dv-part:hover::before{transform:scaleX(1)}
 .dv-part .top{display:flex;justify-content:space-between;align-items:flex-start;gap:8px;font:500 .6rem/1.3 var(--dv-mono);letter-spacing:.18em;text-transform:uppercase;color:var(--dv-mute);white-space:nowrap}
 .dv-part .top b{font-weight:500;color:var(--dv-a)}
-.dv-part .big{position:absolute;right:-6px;bottom:-34px;font:500 9.5rem/1 var(--dv-disp);color:rgb(var(--color-text-primary) / .045);pointer-events:none;transition:color .4s,transform .7s var(--dv-ease)}
+.dv-part .big{position:absolute;right:4px;bottom:-14px;font:500 8.5rem/1 var(--dv-disp);color:rgb(var(--color-text-primary) / .045);pointer-events:none;transition:color .4s,transform .7s var(--dv-ease)}
 .dv-part:hover .big{color:rgb(var(--color-accent) / .14);transform:translateY(-8px)}
 .dv-part .bot{position:relative}
 .dv-part .bot svg{width:20px;height:20px;color:var(--dv-a)}
