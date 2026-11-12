@@ -42,8 +42,8 @@ export const POST = handler(async (req: Request) => {
       data: { email, emailCanonical: canonical, name: data.name, passwordHash, twoFactorEnabled: Boolean(data.twoFactor), termsAcceptedAt: now, termsVersion: TERMS_VERSION, ageConfirmedAt: now },
     });
     const sent = await issueOtp(email, "SIGNUP");
-    if (!sent.ok) return Response.json({ error: sent.error, wait: sent.wait }, { status: 429 });
-    return Response.json({ ok: true, needsOtp: true }, { status: 201 });
+    if (!sent.ok && !sent.mailFailed) return Response.json({ error: sent.error, wait: sent.wait }, { status: 429 });
+    return Response.json({ ok: true, needsOtp: true, mailFailed: !sent.ok }, { status: 201 });
   }
 
   // Institution handling for teacher / institution-admin signups.
@@ -99,6 +99,8 @@ export const POST = handler(async (req: Request) => {
 
   // The account stays locked until the emailed code is entered.
   const sent = await issueOtp(email, "SIGNUP");
-  if (!sent.ok) return Response.json({ error: sent.error, wait: sent.wait }, { status: 429 });
-  return Response.json({ ok: true, needsOtp: true }, { status: 201 });
+  // If only the email hand-off failed, the account exists and the code screen can resend: do not strand the person on the form
+  // (a retry there would say "already exists").
+  if (!sent.ok && !sent.mailFailed) return Response.json({ error: sent.error, wait: sent.wait }, { status: 429 });
+  return Response.json({ ok: true, needsOtp: true, mailFailed: !sent.ok }, { status: 201 });
 });

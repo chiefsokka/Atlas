@@ -6,3 +6,4 @@
 - restore/2026-11-12-0247-hardening — before: scaling/anti-clone/polling/rate-limit hardening batch
 - restore/2026-11-12-0332-premium-polish — before: sitewide + dashboard premium polish
 - restore/2026-11-12-0910-exemplars-scroll — before: private exemplar PDFs + shorter landing scroll
+- restore/2026-11-12-1121-otp-debug — before: OTP engine debug

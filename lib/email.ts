@@ -13,12 +13,30 @@ export function emailConfigured() {
 
 /** Short reason for the most recent failed send (for diagnostics; contains no secrets). */
 export let lastEmailError = "";
+/** How long the last hand-off to the mail provider took, in ms (diagnostics). */
+export let lastEmailMs = 0;
+
+// One pooled SMTP connection is reused across sends on a warm instance: no new TLS handshake for every code.
+let pooled: { key: string; t: nodemailer.Transporter } | null = null;
+function smtpTransport(host: string, port: number, user: string, pass: string) {
+  const key = `${host}|${port}|${user}`;
+  if (pooled?.key === key) return pooled.t;
+  const t = nodemailer.createTransport({
+    host, port, secure: port === 465, requireTLS: port !== 465,
+    pool: true, maxConnections: 2, maxMessages: 50,
+    connectionTimeout: 8_000, greetingTimeout: 8_000, socketTimeout: 12_000,
+    auth: user ? { user, pass } : undefined,
+  });
+  pooled = { key, t };
+  return t;
+}
 
 export async function sendEmail(opts: { to: string; subject: string; html: string; text?: string }): Promise<boolean> {
   const from = process.env.EMAIL_FROM ?? (process.env.SMTP_USER ? `Atlas <${process.env.SMTP_USER}>` : "Atlas <noreply@localhost>");
 
   try {
     if (process.env.RESEND_API_KEY) {
+      const t0 = Date.now();
       const res = await fetch("https://api.resend.com/emails", {
         method: "POST",
         headers: {
@@ -31,6 +49,7 @@ export async function sendEmail(opts: { to: string; subject: string; html: strin
         console.error("[email] Resend error:", await res.text());
         return false;
       }
+      lastEmailMs = Date.now() - t0;
       return true;
     }
 
@@ -39,17 +58,10 @@ export async function sendEmail(opts: { to: string; subject: string; html: strin
       const clean = (v?: string) => (v ?? "").replace(/[\s\r\n]+/g, "").trim();
       const port = Number(clean(process.env.SMTP_PORT) || 587);
       const user = clean(process.env.SMTP_USER);
-      const transport = nodemailer.createTransport({
-        host: clean(process.env.SMTP_HOST),
-        port,
-        secure: port === 465,
-        requireTLS: port !== 465,
-        connectionTimeout: 10_000,
-        greetingTimeout: 10_000,
-        socketTimeout: 15_000,
-        auth: user ? { user, pass: clean(process.env.SMTP_PASS) } : undefined,
-      });
-      await transport.sendMail({ from, ...opts });
+      const transport = smtpTransport(clean(process.env.SMTP_HOST), port, user, clean(process.env.SMTP_PASS));
+      const t0 = Date.now();
+      await transport.sendMail({ from, ...opts, headers: { "X-Priority": "1", Importance: "high" } });
+      lastEmailMs = Date.now() - t0;
       lastEmailError = "";
       return true;
     }

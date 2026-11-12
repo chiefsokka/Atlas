@@ -28,7 +28,7 @@ const hash = (email: string, purpose: string, code: string) => {
   return crypto.createHmac("sha256", secret).update(`${email}|${purpose}|${code}`).digest("hex");
 };
 
-export async function issueOtp(emailRaw: string, purpose: OtpPurpose, label?: string): Promise<{ ok: true } | { ok: false; error: string; wait?: number }> {
+export async function issueOtp(emailRaw: string, purpose: OtpPurpose, label?: string): Promise<{ ok: true } | { ok: false; error: string; wait?: number; mailFailed?: boolean }> {
   const email = emailRaw.toLowerCase().trim();
   const now = Date.now();
   const recent = await prisma.otpCode.findMany({
@@ -42,13 +42,15 @@ export async function issueOtp(emailRaw: string, purpose: OtpPurpose, label?: st
   if (recent.length >= PER_HOUR) return { ok: false, error: "Too many codes requested. Try again in an hour." };
 
   const code = String(crypto.randomInt(0, 10_000)).padStart(4, "0");
-  await prisma.otpCode.updateMany({ where: { email, purpose, consumedAt: null }, data: { consumedAt: new Date(0) } });
-  await prisma.otpCode.create({ data: { email, purpose, codeHash: hash(email, purpose, code), expiresAt: new Date(now + TTL_MS) } });
+  await prisma.$transaction([
+    prisma.otpCode.updateMany({ where: { email, purpose, consumedAt: null }, data: { consumedAt: new Date(0) } }),
+    prisma.otpCode.create({ data: { email, purpose, codeHash: hash(email, purpose, code), expiresAt: new Date(now + TTL_MS) } }),
+  ]);
   const mail = otpEmail(code, label ?? LABEL[purpose]);
   const sent = await sendEmail({ to: email, ...mail });
   if (!sent) {
     if (process.env.NODE_ENV !== "production") { console.log(`[otp:dev] ${purpose} code for ${email}: ${code}`); return { ok: true }; }
-    return { ok: false, error: `We couldn't send the email just now. Please try again in a minute.${emailMod.lastEmailError ? ` (${emailMod.lastEmailError})` : ""}` };
+    return { ok: false, error: `We couldn't send the email just now. Please try again in a minute.${emailMod.lastEmailError ? ` (${emailMod.lastEmailError})` : ""}`, mailFailed: true };
   }
   return { ok: true };
 }
