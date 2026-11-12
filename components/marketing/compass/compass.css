@@ -1,6 +1,6 @@
 /* Compass anatomy landing (preview at /new). Colours come from the active palette (--lx-*). */
 .cx{--cx-mono:var(--font-mono),ui-monospace,Menlo,Consolas,monospace;--cx-ease:cubic-bezier(.22,1,.36,1)}
-.cx-track{position:relative;height:1000vh}
+.cx-track{position:relative;height:640vh}
 .cx-stage{position:sticky;top:0;height:100vh;height:100dvh;overflow:hidden;
   background:radial-gradient(120% 90% at 50% 40%,color-mix(in srgb,var(--lx-b1) 34%,var(--lx-bg)) 0%,var(--lx-bg) 62%)}
 .cx-canvas{position:absolute;inset:0;width:100%;height:100%;display:block;opacity:0;transition:opacity 1.2s var(--cx-ease)}
@@ -87,7 +87,7 @@
 .cx-soon{margin-top:18px;font:500 .66rem/1 var(--cx-mono);letter-spacing:.14em;text-transform:uppercase;color:var(--lx-mute)}
 
 @media (max-width:759px){
-  .cx-track{height:900vh}
+  .cx-track{height:560vh}
   .cx-hero{left:20px;right:20px;bottom:9vh}
   .cx-hint{display:none}
   .cx-rail{display:none}

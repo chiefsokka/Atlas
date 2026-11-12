@@ -1,4 +1,4 @@
-// Adds the Personal Project and e-portfolio exemplars in public/exemplars. Idempotent (keyed by fileUrl).
+// Adds the Personal Project and e-portfolio exemplars in private/exemplars (served only through /api/exemplars/file). Idempotent (keyed by fileUrl).
 import { PrismaClient } from "@prisma/client";
 const prisma = new PrismaClient();
 const PP = "Personal Project";

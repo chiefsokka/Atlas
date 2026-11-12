@@ -4,7 +4,7 @@ const nextConfig = {
   compress: true,
   poweredByHeader: false,
   // Import only the icons / helpers that are used: smaller JS for Chromium to parse.
-  experimental: { optimizePackageImports: ["lucide-react", "date-fns", "@radix-ui/react-dialog"] },
+  experimental: { outputFileTracingIncludes: { "/api/exemplars/file/[name]": ["./private/exemplars/**/*"] }, optimizePackageImports: ["lucide-react", "date-fns", "@radix-ui/react-dialog"] },
   // Nothing uses next/image, so the image-optimizer endpoint is switched off (it has had denial-of-service advisories).
   // ARCHITECTURE: if next/image is adopted later, re-enable it with explicit remotePatterns for the S3/R2 bucket.
   images: { unoptimized: true },
