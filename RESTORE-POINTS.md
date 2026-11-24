@@ -7,3 +7,4 @@
 - restore/2026-11-12-0332-premium-polish — before: sitewide + dashboard premium polish
 - restore/2026-11-12-0910-exemplars-scroll — before: private exemplar PDFs + shorter landing scroll
 - restore/2026-11-12-1121-otp-debug — before: OTP engine debug
+- restore/2026-11-24-2101-teacher-id-ai — before: automatic AI teacher ID verification

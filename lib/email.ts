@@ -31,7 +31,11 @@ function smtpTransport(host: string, port: number, user: string, pass: string) {
   return t;
 }
 
-export async function sendEmail(opts: { to: string; subject: string; html: string; text?: string }): Promise<boolean> {
+export async function sendEmail(opts: {
+  to: string; subject: string; html: string; text?: string;
+  /** content is base64 */
+  attachments?: { filename: string; content: string; contentType?: string }[];
+}): Promise<boolean> {
   const from = process.env.EMAIL_FROM ?? (process.env.SMTP_USER ? `Atlas <${process.env.SMTP_USER}>` : "Atlas <noreply@localhost>");
 
   try {
@@ -43,7 +47,10 @@ export async function sendEmail(opts: { to: string; subject: string; html: strin
           Authorization: `Bearer ${process.env.RESEND_API_KEY}`,
           "Content-Type": "application/json",
         },
-        body: JSON.stringify({ from, to: opts.to, subject: opts.subject, html: opts.html, text: opts.text }),
+        body: JSON.stringify({
+          from, to: opts.to, subject: opts.subject, html: opts.html, text: opts.text,
+          ...(opts.attachments ? { attachments: opts.attachments.map((a) => ({ filename: a.filename, content: a.content })) } : {}),
+        }),
       });
       if (!res.ok) {
         console.error("[email] Resend error:", await res.text());
@@ -60,7 +67,12 @@ export async function sendEmail(opts: { to: string; subject: string; html: strin
       const user = clean(process.env.SMTP_USER);
       const transport = smtpTransport(clean(process.env.SMTP_HOST), port, user, clean(process.env.SMTP_PASS));
       const t0 = Date.now();
-      await transport.sendMail({ from, ...opts, headers: { "X-Priority": "1", Importance: "high" } });
+      const { attachments, ...rest } = opts;
+      await transport.sendMail({
+        from, ...rest,
+        ...(attachments ? { attachments: attachments.map((a) => ({ filename: a.filename, content: Buffer.from(a.content, "base64"), contentType: a.contentType })) } : {}),
+        headers: { "X-Priority": "1", Importance: "high" },
+      });
       lastEmailMs = Date.now() - t0;
       lastEmailError = "";
       return true;

@@ -45,7 +45,7 @@ const SHARED_PREFIXES = [
   "login:", "signup:", "otp-", "pw-", "devices:", "pip:", "export:", "mockwebhook:", "ptsubmit:",
   "attempt:", "chgpw:", "join:", "launch:", "coursework:", "chat:",
   // AI-backed and code-guessing endpoints
-  "pw-tv:", "diagnostic:", "check:", "funfact:", "perfreport:", "ppideas:", "pipq:", "ptest:", "studyplan:",
+  "pw-tv:", "idv:", "diagnostic:", "check:", "funfact:", "perfreport:", "ppideas:", "pipq:", "ptest:", "studyplan:",
 ];
 
 /** Fixed-window counter in one atomic statement. Returns the hit count for this window, or null if the database is unreachable. */

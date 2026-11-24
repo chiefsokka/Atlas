@@ -25,6 +25,10 @@ export interface TeacherVerification {
   decidedAt?: string;
   decidedBy?: string;
   note?: string;
+  /** How the approval happened: the AI ID check, or an admin. */
+  method?: "AI" | "ADMIN";
+  /** Result of the latest ID-card check. The image itself is never stored. */
+  idCheck?: { at: string; result: "APPROVED" | "SENT_FOR_REVIEW"; reason: string };
 }
 
 export const teacherKey = (userId: string) => `teacher:${userId}`;

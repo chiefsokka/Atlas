@@ -140,9 +140,11 @@ export async function geminiJson<T>(opts: {
   user: string;
   maxTokens?: number;
   pdfs?: string[];
+  images?: { mimeType: string; data: string }[];
 }): Promise<T> {
   const parts: unknown[] = [
     ...(opts.pdfs ?? []).map((data) => ({ inlineData: { mimeType: "application/pdf", data } })),
+    ...(opts.images ?? []).map((im) => ({ inlineData: { mimeType: im.mimeType, data: im.data } })),
     { text: opts.user },
   ];
   const res = await callGemini("generateContent", {

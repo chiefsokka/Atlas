@@ -15,7 +15,7 @@ export const GET = handler(async () => {
   // no record = a teacher from before verification existed, or one made by an admin: approved
   if (!v || v.status === "APPROVED") return Response.json({ status: "APPROVED" }, { headers: { "Cache-Control": "no-store" } });
   return Response.json(
-    { status: v.status, code: v.status === "PENDING" ? v.code : undefined, note: v.note, requestedAt: v.requestedAt },
+    { status: v.status, code: v.status === "PENDING" ? v.code : undefined, note: v.note, requestedAt: v.requestedAt, idResult: v.idCheck?.result },
     { headers: { "Cache-Control": "no-store" } }
   );
 });
