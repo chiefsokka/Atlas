@@ -12,7 +12,10 @@ Cloudflare can only protect a domain served through it; atlas-myp.vercel.app can
    - `/api/ai/*`, `/api/help/chat`: 30 per minute
    - `/api/content/*`, `/api/exemplars`: 200 per minute
    Do NOT add a blanket per-IP rule for the whole site: a school shares one IP, so a class of 30 would be blocked.
-5. Turn on Bot Fight Mode; add Turnstile (free CAPTCHA) to signup and login.
-6. Exempt `/api/stripe/webhook` and `/api/cron/*` from bot rules.
-7. In code, once proxied, read the real client address from `cf-connecting-ip` (update `clientIp` in `lib/rate-limit.ts`).
+5. Add Turnstile (free CAPTCHA) to signup and login.
+6. Bot Fight Mode is OFF on purpose: on the free plan it cannot be skipped per path, so it could challenge Stripe webhooks and cron calls. Only turn it on if the Stripe webhook endpoint is pointed at the atlas-myp.vercel.app origin.
+
+## Status (Nov 2026)
+Domain atlasmyp.com (+ www) is live: Cloudflare proxy on, SSL Full (strict), Vercel project domains added (apex redirects to www). Free plan allows ONE rate-limit rule, so "Auth flood guard" covers /api/auth/callback/credentials, /api/auth/signup, /api/auth/otp/*, /api/auth/password/* at 40 req / 10 s per IP (block 10 s); the per-user limits stay in the app. NEXTAUTH_URL = https://www.atlasmyp.com (takes effect on next deploy). TRUST_CF_IP not set yet.
+7. Code is ready: `clientIp` (lib/rate-limit.ts) and the login limiter (lib/auth.ts) read `cf-connecting-ip` once you set `TRUST_CF_IP=1` in Vercel env. Set it ONLY after the domain is proxied (orange cloud) and visitors reach the site through it; before that the header can be forged. Also lock the origin so people cannot bypass Cloudflare via the .vercel.app URL if desired.
 8. Keep the in-app limits: Cloudflare stops floods, the app limits stop per-user abuse.

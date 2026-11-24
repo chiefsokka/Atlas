@@ -93,7 +93,10 @@ export async function enforceRateLimit(key: string, limit = 30, windowMs = 60_00
  * User-Agent + Accept-Language so unrelated clients land in different buckets.
  */
 export function clientIp(req: Request): string {
-  const ip = req.headers.get("x-forwarded-for")?.split(",")[0]?.trim() || req.headers.get("x-real-ip")?.trim();
+  // Behind Cloudflare the real visitor address is cf-connecting-ip. It can be forged on a site that is not proxied,
+  // so it is only trusted once TRUST_CF_IP=1 is set in the environment (after the domain is proxied).
+  const cf = process.env.TRUST_CF_IP === "1" ? req.headers.get("cf-connecting-ip")?.trim() : "";
+  const ip = cf || req.headers.get("x-forwarded-for")?.split(",")[0]?.trim() || req.headers.get("x-real-ip")?.trim();
   if (ip) return ip;
   const sig = `${req.headers.get("user-agent") ?? ""}|${req.headers.get("accept-language") ?? ""}`;
   let h = 5381;

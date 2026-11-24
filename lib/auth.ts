@@ -37,7 +37,9 @@ export const authOptions: NextAuthOptions = {
         // Generous enough for a classroom behind one school router, tight enough to make password guessing pointless.
         try {
           const fwd = req?.headers?.["x-forwarded-for"];
-          const ip = (Array.isArray(fwd) ? fwd[0] : fwd)?.split(",")[0]?.trim() || "unknown";
+          const cfRaw = process.env.TRUST_CF_IP === "1" ? req?.headers?.["cf-connecting-ip"] : undefined;
+          const cf = (Array.isArray(cfRaw) ? cfRaw[0] : cfRaw)?.trim();
+          const ip = cf || (Array.isArray(fwd) ? fwd[0] : fwd)?.split(",")[0]?.trim() || "unknown";
           const em = credentials.email.toLowerCase().trim();
           // The tight limit is per email + network address, so a stranger cannot lock someone out of their own account;
           // the per-email ceiling is only a backstop against a spread-out guessing attack.
