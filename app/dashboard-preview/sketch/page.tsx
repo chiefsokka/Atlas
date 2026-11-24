@@ -1,9 +1,6 @@
-import type { Metadata } from "next";
-import { SketchDemo } from "./demo";
+import { notFound } from "next/navigation";
 
-// Design check: the first-sign-in sketch drawn over a stand-in for the real Today page (same offsets as the portal shell).
-export const metadata: Metadata = { title: "Sketch preview · Atlas", robots: { index: false, follow: false } };
-
+// Temporary design-check route, switched off. (It broke the build: browser-only code ran during prerender.)
 export default function SketchPreviewPage() {
-  return <SketchDemo />;
+  notFound();
 }
