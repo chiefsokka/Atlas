@@ -1,0 +1,13 @@
+Plain-text signature (for replies, or apps that strip images):
+
+--
+Affan Tariq
+Founder, Atlas | The MYP, charted.
+atlasmyp.com | affantariq@atlasmyp.com
+
+Atlas is an independent platform and is not affiliated with the International Baccalaureate Organization.
+
+
+Short footer for automatic emails and quick replies:
+
+Atlas | The MYP, charted. | atlasmyp.com

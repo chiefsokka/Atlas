@@ -8,3 +8,4 @@
 - restore/2026-11-12-0910-exemplars-scroll — before: private exemplar PDFs + shorter landing scroll
 - restore/2026-11-12-1121-otp-debug — before: OTP engine debug
 - restore/2026-11-24-2101-teacher-id-ai — before: automatic AI teacher ID verification
+- restore/2026-11-24-2207-og-brandmark — before: compass OG image + Instagram brandmark
