@@ -1,0 +1,65 @@
+[
+  {
+    "id": "cmvplcmgi0000kz078w12iaj0",
+    "name": "Affan Tariq",
+    "email": "affantariq010808@gmail.com",
+    "emailCanonical": null,
+    "role": "STUDENT",
+    "createdAt": "2026-10-26T18:29:37.843Z",
+    "stripeCustomerId": null
+  },
+  {
+    "id": "cmvx5gt0l0000jt08qzkuawwy",
+    "name": "Affan Tariq",
+    "email": "yivbvi@gmail.com",
+    "emailCanonical": null,
+    "role": "STUDENT",
+    "createdAt": "2026-11-01T01:27:08.517Z",
+    "stripeCustomerId": null
+  },
+  {
+    "id": "cmvx96uey0000l0086aqc1qm5",
+    "name": "mendez",
+    "email": "mendez24365@gmail.com",
+    "emailCanonical": null,
+    "role": "STUDENT",
+    "createdAt": "2026-11-01T03:11:22.234Z",
+    "stripeCustomerId": null
+  },
+  {
+    "id": "cmvxhmb020000l808s0nfvknl",
+    "name": "Affan Tariq",
+    "email": "atlasmyp@gmail.com",
+    "emailCanonical": "atlasmyp@gmail.com",
+    "role": "STUDENT",
+    "createdAt": "2026-11-01T07:07:20.498Z",
+    "stripeCustomerId": null
+  },
+  {
+    "id": "cmvxk2lp90007l508cofs6ofv",
+    "name": "Affan",
+    "email": "farhanapoly@gmail.com",
+    "emailCanonical": "farhanapoly@gmail.com",
+    "role": "STUDENT",
+    "createdAt": "2026-11-01T08:16:00.094Z",
+    "stripeCustomerId": null
+  },
+  {
+    "id": "cmvz5zn5b0000jr080dw1j1de",
+    "name": "Affan",
+    "email": "arthurmorgan1603@gmail.com",
+    "emailCanonical": "arthurmorgan1603@gmail.com",
+    "role": "STUDENT",
+    "createdAt": "2026-11-02T11:17:19.727Z",
+    "stripeCustomerId": null
+  },
+  {
+    "id": "cmwc4ewj00000l208cm70a5fi",
+    "name": "affan tariq",
+    "email": "affantfarhan@gmail.com",
+    "emailCanonical": "affantfarhan@gmail.com",
+    "role": "STUDENT",
+    "createdAt": "2026-11-11T12:54:12.780Z",
+    "stripeCustomerId": null
+  }
+]

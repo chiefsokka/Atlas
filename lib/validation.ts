@@ -123,6 +123,34 @@ export async function parseBody<S extends z.ZodTypeAny>(req: Request, schema: S)
  * Wrap a route handler so `throw Response.json(...)` works as control flow
  * and unexpected errors become clean 500s.
  */
+/**
+ * Turns an unexpected exception into a plain message the user can act on instead of "Internal server error".
+ * The real error is always logged first (see handler). Never includes secrets or stack traces.
+ */
+export function friendlyError(err: unknown): Response {
+  const e = err as { name?: string; code?: string; kind?: string; status?: number; message?: string } | null;
+  // AI service problems (quota, busy, bad key) and AI answers that could not be read
+  if (e?.name === "GeminiError" || (typeof e?.message === "string" && e.message.startsWith("Gemini returned"))) {
+    const msg =
+      e?.kind === "quota" ? "Pip has used up the AI allowance for now. Please try again later."
+      : e?.kind === "busy" ? "The AI service is busy right now. Please try again in a moment."
+      : e?.kind === "auth" ? "The AI service is not set up correctly. The site owner needs to check it."
+      : "Pip could not answer just now. Please try again.";
+    return Response.json({ error: msg }, { status: 503 });
+  }
+  if (err instanceof SyntaxError) {
+    return Response.json({ error: "Pip's answer came back garbled. Please try again." }, { status: 502 });
+  }
+  // Database problems
+  const code = typeof e?.code === "string" ? e.code : "";
+  if (code === "P2002") return Response.json({ error: "That already exists." }, { status: 409 });
+  if (code === "P2025") return Response.json({ error: "That could not be found. It may have been removed." }, { status: 404 });
+  if (["P1001", "P1002", "P1008", "P1017", "P2024"].includes(code) || e?.name === "PrismaClientInitializationError") {
+    return Response.json({ error: "The database is busy right now. Please try again in a few seconds." }, { status: 503 });
+  }
+  return Response.json({ error: "Something went wrong on our side. Please try again; if it keeps happening, tell us at the contact address." }, { status: 500 });
+}
+
 export function handler<Args extends unknown[]>(
   fn: (...args: Args) => Promise<Response>
 ): (...args: Args) => Promise<Response> {
@@ -132,7 +160,7 @@ export function handler<Args extends unknown[]>(
     } catch (err) {
       if (err instanceof Response) return err;
       console.error("[api]", err);
-      return Response.json({ error: "Internal server error" }, { status: 500 });
+      return friendlyError(err);
     }
   };
 }

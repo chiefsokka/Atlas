@@ -14,3 +14,7 @@ call npx --yes vercel@latest deploy --prod --yes --force >> ship-new.log 2>&1
 echo DEPLOY_EXIT=%ERRORLEVEL% >> ship-new.log
 if exist .git-hidden ren .git-hidden .git
 echo DEPLOY_FINISHED >> ship-new.log
+echo.
+echo Last lines of the log:
+powershell -NoProfile -Command "Get-Content ship-new.log -Tail 12"
+pause

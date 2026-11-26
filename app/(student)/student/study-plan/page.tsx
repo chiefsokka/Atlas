@@ -45,36 +45,49 @@ export default function StudyPlanPage() {
 
   useEffect(() => {
     fetch("/api/student/study-plan")
-      .then((r) => r.json())
-      .then((d: { studyPlan: Plan | null }) => setPlan(d.studyPlan))
-      .catch(() => setPlan(null));
+      .then(async (r) => {
+        const d = (await r.json().catch(() => ({}))) as { studyPlan?: Plan | null; error?: string };
+        if (!r.ok) setError(d.error ?? "Could not load your study plan. Please refresh.");
+        setPlan(r.ok ? d.studyPlan ?? null : null);
+      })
+      .catch(() => {
+        setError("Could not load your study plan. Check your connection and refresh.");
+        setPlan(null);
+      });
   }, []);
 
   const regenerate = async () => {
     setBusy(true);
     setError(null);
-    // First choice: Pip's plan built from the performance record (targets the weakest criteria and topics).
-    const targeted = await fetch("/api/student/performance/report", { method: "POST" });
-    if (targeted.ok) {
-      const tb = (await targeted.json().catch(() => ({}))) as { plan?: Plan };
-      if (tb.plan) {
-        setPlan(tb.plan);
-        setWeek(0);
-        setTargetedPlan(true);
-        setBusy(false);
-        return;
+    try {
+      // First choice: Pip's plan built from the performance record (targets the weakest criteria and topics).
+      const targeted = await fetch("/api/student/performance/report", { method: "POST" }).catch(() => null);
+      if (targeted?.ok) {
+        const tb = (await targeted.json().catch(() => ({}))) as { plan?: Plan };
+        if (tb.plan?.weeks?.length) {
+          setPlan(tb.plan);
+          setWeek(0);
+          setTargetedPlan(true);
+          return;
+        }
       }
+      // Not enough performance data yet (or Pip was busy): fall back to the general plan.
+      const res = await fetch("/api/student/study-plan/regenerate", { method: "POST" });
+      const body = (await res.json().catch(() => ({}))) as { studyPlan?: Plan; error?: string };
+      if (!res.ok) {
+        setError(body.error ?? "Could not build the plan. Please try again.");
+      } else if (!body.studyPlan?.weeks?.length) {
+        setError("Pip returned an empty plan. Please try again.");
+      } else {
+        setPlan(body.studyPlan);
+        setWeek(0);
+        setTargetedPlan(false);
+      }
+    } catch {
+      setError("Could not reach the server. Check your connection and try again.");
+    } finally {
+      setBusy(false);
     }
-    // Not enough performance data yet: fall back to the general plan from subjects and target grades.
-    const res = await fetch("/api/student/study-plan/regenerate", { method: "POST" });
-    const body = (await res.json().catch(() => ({}))) as { studyPlan?: Plan; error?: string };
-    if (!res.ok) setError(body.error ?? "Could not regenerate the plan.");
-    else {
-      setPlan(body.studyPlan ?? null);
-      setWeek(0);
-      setTargetedPlan(false);
-    }
-    setBusy(false);
   };
 
   if (plan === undefined) return <LoadingSpinner />;

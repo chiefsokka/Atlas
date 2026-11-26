@@ -151,7 +151,7 @@ export async function geminiJson<T>(opts: {
     systemInstruction: { parts: [{ text: opts.system }] },
     contents: [{ role: "user", parts }],
     generationConfig: {
-      maxOutputTokens: opts.maxTokens ?? 4096,
+      maxOutputTokens: opts.maxTokens ?? 8192,
       temperature: 0.3,
       responseMimeType: "application/json",
       thinkingConfig: { thinkingBudget: 0 },
@@ -160,5 +160,49 @@ export async function geminiJson<T>(opts: {
   const data = await res.json();
   const text = ((data?.candidates?.[0]?.content?.parts ?? []) as { text?: string }[]).map((p) => p.text ?? "").join("");
   const cleaned = text.replace(/^```(?:json)?\s*/i, "").replace(/```\s*$/, "").trim();
-  return JSON.parse(cleaned) as T;
+  if (!cleaned) throw new Error("Gemini returned an empty answer");
+  try {
+    return JSON.parse(cleaned) as T;
+  } catch {
+    const repaired = repairJson(cleaned);
+    if (repaired !== null) return repaired as T;
+    throw new Error("Gemini returned JSON that could not be read");
+  }
+}
+
+/** Best-effort repair of JSON cut off mid-way (token limit): closes open strings, arrays and objects. */
+function repairJson(src: string): unknown | null {
+  // take from first { or [
+  const start = src.search(/[{[]/);
+  if (start < 0) return null;
+  let s = src.slice(start);
+  for (let cut = 0; cut < 40; cut++) {
+    const stack: string[] = [];
+    let inStr = false, esc = false;
+    for (const ch of s) {
+      if (inStr) {
+        if (esc) esc = false;
+        else if (ch === "\\") esc = true;
+        else if (ch === '"') inStr = false;
+        continue;
+      }
+      if (ch === '"') inStr = true;
+      else if (ch === "{") stack.push("}");
+      else if (ch === "[") stack.push("]");
+      else if (ch === "}" || ch === "]") stack.pop();
+    }
+    let t = s;
+    if (inStr) t += '"';
+    t = t.replace(/[,:\s]+$/, "");
+    t = t.replace(/,\s*"[^"]*"\s*$/, ""); // dangling key
+    try {
+      return JSON.parse(t + stack.reverse().join(""));
+    } catch {
+      // drop the last chunk back to the previous comma and retry
+      const i = s.lastIndexOf(",");
+      if (i <= 0) return null;
+      s = s.slice(0, i);
+    }
+  }
+  return null;
 }

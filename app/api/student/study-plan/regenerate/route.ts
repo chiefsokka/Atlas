@@ -3,7 +3,8 @@ import { requireRole } from "@/lib/auth";
 import { requirePro } from "@/lib/entitlement";
 import { handler } from "@/lib/validation";
 import { enforceRateLimit } from "@/lib/rate-limit";
-import { completeJson, studyPlanPrompt } from "@/lib/anthropic";
+import { completeJson, studyPlanPrompt, hasAi } from "@/lib/anthropic";
+import { GeminiError, aiErrorMessage } from "@/lib/gemini";
 
 export const POST = handler(async () => {
   const session = await requireRole(["STUDENT"]);
@@ -47,7 +48,28 @@ export const POST = handler(async () => {
     },
   });
 
-  const studyPlan = await completeJson(prompt);
+  if (!hasAi()) {
+    return Response.json({ error: "The AI planner is not available right now. Please try again later." }, { status: 503 });
+  }
+
+  type Plan = { weeks?: unknown[] } & Record<string, unknown>;
+  let studyPlan: Plan | null = null;
+  let lastErr: unknown = null;
+  for (let attempt = 0; attempt < 2 && !studyPlan; attempt++) {
+    try {
+      const out = await completeJson<Plan>({ ...prompt, maxTokens: 8192 });
+      if (out && Array.isArray(out.weeks) && out.weeks.length > 0) studyPlan = out;
+      else lastErr = new Error("plan had no weeks");
+    } catch (err) {
+      lastErr = err;
+      console.error("[study-plan] attempt", attempt + 1, err);
+      if (err instanceof GeminiError && (err.kind === "quota" || err.kind === "auth")) break;
+    }
+  }
+  if (!studyPlan) {
+    const msg = lastErr instanceof GeminiError ? aiErrorMessage(lastErr) : "Pip couldn't build your plan this time. Please try again.";
+    return Response.json({ error: msg }, { status: 503 });
+  }
   await prisma.studentProfile.update({ where: { id: profile.id }, data: { studyPlan: studyPlan as object } });
 
   return Response.json({ studyPlan });

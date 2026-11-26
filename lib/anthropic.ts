@@ -199,7 +199,8 @@ export function studyPlanPrompt(input: {
   return {
     system: `You are an IB MYP study planner. Create a realistic weekly study plan. Output JSON:
 { "weeks": [{ "weekNumber": number, "focus": string, "days": [{ "day": "Monday"|...|"Sunday", "tasks": [{ "subject": string, "task": string, "minutes": number }] }], "goals": string[] }], "topicPriorities": [{ "subject": string, "topics": string[] }], "advice": string }
-Keep daily load under 120 minutes. Balance subjects by target-grade gap.`,
+Keep daily load under 120 minutes. Balance subjects by target-grade gap.
+Plan exactly 2 weeks, with at most 3 tasks per day. Keep every string short (under 90 characters), "goals" to at most 3 items and "advice" to 2 sentences.`,
     user: JSON.stringify(input),
   };
 }
