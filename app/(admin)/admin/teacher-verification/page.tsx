@@ -6,7 +6,7 @@ import { PageHeader } from "@/components/shared/page-header";
 import { LoadingSpinner } from "@/components/shared/loading";
 import { Badge } from "@/components/ui/badge";
 import { Button } from "@/components/ui/button";
-import { Input, Select } from "@/components/ui/input";
+import { Select } from "@/components/ui/input";
 
 interface Row {
   userId: string;
@@ -19,12 +19,14 @@ interface Row {
   requestedAt: string;
   decidedAt: string | null;
   note: string | null;
+  idResult: "APPROVED" | "SENT_FOR_REVIEW" | null;
+  idReason: string | null;
+  method: "AI" | "ADMIN" | null;
 }
 
 export default function TeacherVerificationPage() {
   const [rows, setRows] = useState<Row[] | null>(null);
   const [filter, setFilter] = useState("PENDING");
-  const [codes, setCodes] = useState<Record<string, string>>({});
   const [msg, setMsg] = useState<Record<string, string>>({});
   const [busy, setBusy] = useState<string | null>(null);
 
@@ -54,7 +56,7 @@ export default function TeacherVerificationPage() {
     <div>
       <PageHeader
         title="Teacher verification"
-        description="Approve a teacher only after an email arrives from their school or work address containing the code shown on their screen. Type that code below to approve."
+        description="Teachers whose ID the AI couldn't confirm wait here (their photo is emailed to you with a one-click link). Press Verify teacher once you've checked them; they're emailed straight away."
       />
       <div className="mb-4 max-w-[12rem]">
         <Select value={filter} onChange={(e) => setFilter(e.target.value)} aria-label="Show">
@@ -86,24 +88,21 @@ export default function TeacherVerificationPage() {
                   <Badge variant={t.status === "APPROVED" ? "success" : "muted"}>{t.status === "PENDING" ? "Waiting" : t.status === "APPROVED" ? "Approved" : "Not approved"}</Badge>
                   {!t.emailConfirmed && <Badge variant="muted">Email not confirmed</Badge>}
                   {t.freeMail && <Badge variant="muted">Personal email provider</Badge>}
+                  {t.idResult === "SENT_FOR_REVIEW" && t.status === "PENDING" && <Badge variant="muted">ID sent for review</Badge>}
+                  {t.status === "APPROVED" && t.method === "AI" && <Badge variant="success">Verified by ID check</Badge>}
                 </div>
               </div>
+              {t.idReason && t.status === "PENDING" && <p className="mt-2 text-xs text-text-muted">ID check: {t.idReason} The photo was emailed to the review address.</p>}
 
               {t.status === "PENDING" ? (
                 <div className="mt-3 flex flex-wrap items-center gap-2">
-                  <Input
-                    className="max-w-[12rem] font-mono uppercase"
-                    placeholder="Code from their email"
-                    aria-label={`Verification code for ${t.email}`}
-                    value={codes[t.userId] ?? ""}
-                    onChange={(e) => setCodes((c) => ({ ...c, [t.userId]: e.target.value }))}
-                  />
-                  <Button size="sm" loading={busy === t.userId} disabled={!(codes[t.userId] ?? "").trim()} onClick={() => act(t.userId, { action: "approve", code: codes[t.userId] })}>
-                    Approve
+                  <Button size="sm" loading={busy === t.userId} disabled={!t.emailConfirmed} onClick={() => act(t.userId, { action: "approve" })}>
+                    Verify teacher
                   </Button>
                   <Button size="sm" variant="outline" className="text-error" disabled={busy === t.userId} onClick={() => act(t.userId, { action: "reject" })}>
                     Reject
                   </Button>
+                  {!t.emailConfirmed && <span className="text-xs text-text-muted">They need to confirm their email first.</span>}
                 </div>
               ) : (
                 <div className="mt-3 flex flex-wrap items-center gap-2 text-xs text-text-muted">

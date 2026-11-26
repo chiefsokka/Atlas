@@ -3,9 +3,8 @@ import { prisma } from "@/lib/prisma";
 import { requireRole } from "@/lib/auth";
 import { parseBody, handler } from "@/lib/validation";
 import { enforceRateLimit } from "@/lib/rate-limit";
-import { notify } from "@/lib/activity";
 import {
-  getVerification, setVerification, normaliseCode, isFreeMailAddress, type TeacherVerification,
+  getVerification, normaliseCode, isFreeMailAddress, approveTeacher, rejectTeacher, type TeacherVerification,
 } from "@/lib/teacher-verification";
 
 export const dynamic = "force-dynamic";
@@ -39,6 +38,7 @@ export const GET = handler(async (req: Request) => {
         emailConfirmed: Boolean(u.emailVerified),
         freeMail: isFreeMailAddress(u.email), // gmail / outlook etc: needs extra care
         status: r.v.status, requestedAt: r.v.requestedAt, decidedAt: r.v.decidedAt ?? null, note: r.v.note ?? null,
+        idResult: r.v.idCheck?.result ?? null, idReason: r.v.idCheck?.reason ?? null, method: r.v.method ?? null,
       }];
     })
     .sort((a, b) => b.requestedAt.localeCompare(a.requestedAt));
@@ -47,32 +47,29 @@ export const GET = handler(async (req: Request) => {
 });
 
 const schema = z.discriminatedUnion("action", [
-  z.object({ action: z.literal("approve"), userId: z.string(), code: z.string().min(4).max(20) }),
+  // One click from the admin screen. A code is optional: if one is sent it must match.
+  z.object({ action: z.literal("approve"), userId: z.string(), code: z.string().max(20).optional() }),
   z.object({ action: z.literal("reject"), userId: z.string(), note: z.string().max(300).optional() }),
 ]);
 
 export const POST = handler(async (req: Request) => {
   const session = await requireRole(["ADMIN"]);
-  await enforceRateLimit(`pw-tv:${session.user.id}`, 30, 10 * 60_000); // limits guessing codes
+  await enforceRateLimit(`pw-tv:${session.user.id}`, 60, 10 * 60_000);
   const data = await parseBody(req, schema);
 
   const v = await getVerification(data.userId);
   if (!v) return Response.json({ error: "That teacher has no verification request." }, { status: 404 });
 
   if (data.action === "approve") {
-    if (normaliseCode(data.code) !== normaliseCode(v.code)) {
+    if (data.code?.trim() && normaliseCode(data.code) !== normaliseCode(v.code)) {
       return Response.json({ error: "That code doesn't match this teacher's code. Check the email they sent." }, { status: 400 });
     }
-    const teacher = await prisma.user.findUnique({ where: { id: data.userId }, select: { role: true, emailVerified: true } });
-    if (!teacher || teacher.role !== "TEACHER") return Response.json({ error: "That account isn't a teacher." }, { status: 400 });
-    if (!teacher.emailVerified) return Response.json({ error: "This teacher hasn't confirmed their email address yet." }, { status: 400 });
-    await setVerification(data.userId, { status: "APPROVED", decidedAt: new Date().toISOString(), decidedBy: session.user.id, note: undefined });
-    await notify(data.userId, "Your teacher account is verified", "You can now create classrooms and use the teacher tools.", "/teacher/dashboard");
+    const out = await approveTeacher(data.userId, { decidedBy: session.user.id, method: "ADMIN" });
+    if (!out.ok) return Response.json({ error: out.error }, { status: out.status });
     return Response.json({ ok: true, status: "APPROVED" });
   }
 
   // reject, or take approval away from a teacher who was approved
-  await setVerification(data.userId, { status: "REJECTED", decidedAt: new Date().toISOString(), decidedBy: session.user.id, note: data.note });
-  await notify(data.userId, "Teacher verification not approved", data.note ?? "Email us if you think this is a mistake.", "/teacher-pending");
+  await rejectTeacher(data.userId, session.user.id, data.note);
   return Response.json({ ok: true, status: "REJECTED" });
 });

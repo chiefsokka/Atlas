@@ -56,7 +56,8 @@ export default function TeacherPendingPage() {
     }
   }, [router, update]);
 
-  usePoll(load, 20_000, { maxMs: 60_000 });
+  // keep checking while they wait for a person to look at their ID: they are taken in as soon as they're approved
+  usePoll(load, 10_000, { maxMs: 20 * 60_000 });
 
   const name = session?.user?.name ?? "";
   const subject = `Atlas teacher verification ${s?.code ?? ""}`.trim();

@@ -4,8 +4,8 @@ import { handler } from "@/lib/validation";
 import { enforceRateLimit } from "@/lib/rate-limit";
 import { geminiEnabled, geminiJson } from "@/lib/gemini";
 import { sendEmail } from "@/lib/email";
-import { notify } from "@/lib/activity";
-import { getVerification, setVerification } from "@/lib/teacher-verification";
+import { getVerification, setVerification, approveTeacher, reviewLinkParams } from "@/lib/teacher-verification";
+import { SITE_URL } from "@/lib/site";
 
 export const dynamic = "force-dynamic";
 export const maxDuration = 60;
@@ -102,25 +102,30 @@ export const POST = handler(async (req: Request) => {
 
   if (approved && reading) {
     const reason = String(reading.reason ?? "").slice(0, 300);
-    await setVerification(session.user.id, {
-      status: "APPROVED", decidedAt: new Date().toISOString(), decidedBy: "ai-id-check", method: "AI", note: undefined,
+    const out = await approveTeacher(session.user.id, {
+      decidedBy: "ai-id-check", method: "AI",
       idCheck: { at: new Date().toISOString(), result: "APPROVED", reason },
     });
-    await notify(session.user.id, "Your teacher account is verified", "You can now create classrooms and use the teacher tools.", "/teacher/dashboard");
-    return Response.json({ result: "APPROVED" });
+    if (out.ok) return Response.json({ result: "APPROVED" });
+    // approval refused for a rule reason (e.g. email not confirmed): fall through to a person
+    console.error("[teacher-id] AI approval refused:", out.error);
   }
 
   // 2) Not clearly valid: a person reviews it
   const reason = (reading ? String(reading.reason ?? "") : aiNote).slice(0, 300) || "The AI could not confirm the card.";
   const esc = (s: string) => s.replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" })[c] as string);
+  const lp = reviewLinkParams(session.user.id, v.code);
+  const reviewUrl = lp ? `${SITE_URL}/api/teacher/review?u=${encodeURIComponent(lp.u)}&e=${lp.e}&s=${lp.s}` : `${SITE_URL}/admin/teacher-verification`;
   const sent = await sendEmail({
     to: REVIEW_EMAIL,
     subject: `Teacher ID needs review: ${accountName || user.email}`,
     html: `<p>A teacher's ID card was not approved automatically.</p>
+<p style="margin:18px 0;"><a href="${reviewUrl}" style="background:#1C3A31;color:#ffffff;padding:13px 24px;text-decoration:none;font-weight:600;display:inline-block;">Review &amp; approve this teacher</a></p>
+<p style="font-size:13px;color:#647068;">Check the attached ID photo, then press Approve on the page that opens. They are emailed automatically. The link works for 14 days.</p>
 <p><b>Name on account:</b> ${esc(accountName)}<br><b>Email:</b> ${esc(user.email)}<br><b>Verification code:</b> ${esc(v.code)}<br>
 <b>AI said:</b> ${esc(reason)}${reading ? `<br><b>Name on card:</b> ${esc(String(reading.nameOnCard ?? ""))} · <b>Organisation:</b> ${esc(String(reading.organisation ?? ""))} · <b>Confidence:</b> ${esc(String(reading.confidence))}` : ""}</p>
-<p>The ID photo is attached. If it is genuine, approve them in Admin → Teacher verification using the code above.</p>`,
-    text: `Teacher ID needs review.\nName: ${accountName}\nEmail: ${user.email}\nCode: ${v.code}\nAI: ${reason}\nApprove in Admin > Teacher verification with the code above. Photo attached.`,
+<p>The ID photo is attached. You can also approve them in Admin → Teacher verification with one click.</p>`,
+    text: `Teacher ID needs review.\nName: ${accountName}\nEmail: ${user.email}\nAI: ${reason}\nPhoto attached. Review and approve here (emails them automatically): ${reviewUrl}`,
     attachments: [{ filename: `teacher-id.${kind.ext}`, content: buf.toString("base64"), contentType: kind.mime }],
   });
   if (!sent) {

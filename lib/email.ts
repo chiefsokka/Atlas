@@ -198,6 +198,22 @@ export function welcomeEmail(name: string | null | undefined, role: WelcomeRole,
   return { subject: `Welcome to Atlas, ${first}`, html, text };
 }
 
+export function teacherApprovedEmail(name: string | null | undefined, baseUrl: string) {
+  const first = (name ?? "").trim().split(/\s+/)[0] || "there";
+  const url = `${baseUrl}/teacher/dashboard`;
+  return {
+    subject: "Your Atlas teacher account is verified",
+    html: layout(
+      `${heading(`You're verified, ${first}`)}
+       <p style="margin:0 0 8px;">Your teacher account has been approved. You can now create classrooms, set assignments and use all the teacher tools.</p>
+       ${button(url, "Open your dashboard")}
+       <p style="margin:24px 0 0;">If you have any questions, reply to this email and we will help.</p>`,
+      "Your teacher account is verified. You can now sign in and start."
+    ),
+    text: `You're verified, ${first}.\n\nYour Atlas teacher account has been approved. You can now create classrooms, set assignments and use all the teacher tools.\n\nOpen your dashboard: ${url}`,
+  };
+}
+
 export function otpEmail(code: string, whatFor: string) {
   const boxes = code.split("").map((d) => `<td style="padding:0 5px;"><div style="width:52px;height:64px;line-height:64px;text-align:center;font-family:Georgia,'Times New Roman',serif;font-size:34px;color:#14201B;background:#FFFFFF;border:1px solid #D6D0C2;">${d}</div></td>`).join("");
   return {

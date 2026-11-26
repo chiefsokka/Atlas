@@ -10,3 +10,4 @@
 - restore/2026-11-24-2101-teacher-id-ai — before: automatic AI teacher ID verification
 - restore/2026-11-24-2207-og-brandmark — before: compass OG image + Instagram brandmark
 - restore/2026-11-26-0102-error-sweep — before: study planner internal error fix + error sweep
+- restore/2026-11-26-0836-teacher-oneclick — before: one-click teacher approval link + admin quick-verify
