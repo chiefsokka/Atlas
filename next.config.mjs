@@ -32,6 +32,10 @@ const nextConfig = {
           { key: "Permissions-Policy", value: "camera=(), microphone=(self), geolocation=(), payment=(self)" },
         ],
       },
+      // Fonts never change under the same file name: cache them for a year so repeat visits (and Cloudflare) never re-fetch them.
+      { source: "/fonts/:file(.+\\.woff2)", headers: [{ key: "Cache-Control", value: "public, max-age=31536000, immutable" }] },
+      // Brand images: a day, then revalidate in the background.
+      { source: "/brand/:file*", headers: [{ key: "Cache-Control", value: "public, max-age=86400, stale-while-revalidate=604800" }] },
     ];
   },
 };

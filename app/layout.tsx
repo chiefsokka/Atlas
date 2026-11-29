@@ -1,18 +1,12 @@
 import type { Metadata, Viewport } from "next";
 import { SITE_URL } from "@/lib/site";
 import { Providers } from "@/components/shared/providers";
-import { PipHelper } from "@/components/shared/pip-helper";
 import { PipTour } from "@/components/shared/pip-tour";
-import { GlassFx } from "@/components/shared/glass-fx";
 import { OrientationFix } from "@/components/shared/orientation-fix";
 import { ThemePicker } from "@/components/shared/theme-picker";
-import { ThemeFx } from "@/components/shared/theme-fx";
-import { TiltFx } from "@/components/shared/tilt-fx";
 import { FirstRun } from "@/components/shared/first-run";
 import { DeviceId } from "@/components/shared/device-id";
-import { GlideFx } from "@/components/shared/glide-fx";
-import { ModePrompt } from "@/components/shared/mode-prompt";
-import { SchoolPrompt } from "@/components/shared/school-prompt";
+import { DeferredGlobals } from "@/components/shared/deferred-globals";
 import { EphemeralSession } from "@/components/shared/ephemeral-session";
 import { SessionGuard } from "@/components/shared/session-guard";
 import { CookieConsent } from "@/components/shared/cookie-consent";
@@ -80,20 +74,14 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         <a href="#main" className="skip-link">Skip to content</a>
         <Providers>
           {children}
-          <PipHelper />
           <PipTour />
-          <GlassFx />
           <ThemePicker />
-          <ThemeFx />
           <DeviceId />
-          <ModePrompt />
-          <SchoolPrompt />
           <EphemeralSession />
           <SessionGuard />
-          <GlideFx />
           <FirstRun />
-          <TiltFx />
           <OrientationFix />
+          <DeferredGlobals />
           <CookieConsent />
           <OverlayGuard />
         </Providers>

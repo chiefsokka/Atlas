@@ -16,10 +16,10 @@ export const GET = handler(async (_req: Request, { params }: { params: { name: s
   const name = params.name;
   if (!/^[a-z0-9-]+\.pdf$/i.test(name)) return Response.json({ error: "Not found" }, { status: 404 });
 
-  const row = await prisma.exemplar.findFirst({ where: { fileUrl: `/exemplars/${name}` }, select: { subjectName: true } });
+  const row = await prisma.exemplar.findFirst({ where: { fileUrl: `/exemplars/${name}` }, select: { id: true } });
   if (!row) return Response.json({ error: "Not found" }, { status: 404 });
   const can = await exemplarAccess(session.user);
-  if (!can(row.subjectName)) return Response.json({ error: "Exemplars are part of the Pro plan." }, { status: 403 });
+  if (!can(row.id)) return Response.json({ error: "Your plan includes one exemplar. Pro unlocks them all.", paywalled: true, need: "PRO" }, { status: 403 });
 
   try {
     const data = await readFile(path.join(process.cwd(), "private", "exemplars", name));

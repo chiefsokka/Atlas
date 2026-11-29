@@ -6,14 +6,14 @@ export const PLAN_PRICE_CENTS: Record<"PLUS" | "PRO", number> = { PLUS: 500, PRO
 export const QUESTION_LIMIT: Record<Tier, number> = { FREE: 25, PLUS: 200, PRO: Infinity };
 
 export const TIER_INFO: Record<Tier, { name: string; blurb: string; features: string[] }> = {
-  FREE: { name: "Free", blurb: "Try Atlas on every subject you pick.", features: ["25 questions per subject", "Flashcards"] },
-  PLUS: { name: "Plus", blurb: "Serious question practice.", features: ["200 questions per subject", "Flashcards"] },
+  FREE: { name: "Free", blurb: "Try Atlas on every subject you pick.", features: ["25 questions per subject", "Flashcards", "1 coursework exemplar"] },
+  PLUS: { name: "Plus", blurb: "Serious question practice.", features: ["200 questions per subject", "Flashcards", "1 coursework exemplar"] },
   PRO: {
     name: "Pro",
     blurb: "Everything Atlas does, for that subject.",
     features: [
       "The full question bank",
-      "AI coursework checker and exemplars",
+      "AI coursework checker and all exemplars",
       "Diagnostic tests, custom practice tests and study planner",
       "Video solutions and mock exams",
       "Personal Project planner and human consultancy",

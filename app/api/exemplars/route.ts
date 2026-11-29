@@ -27,6 +27,6 @@ export const GET = handler(async (req: Request) => {
   });
   const all = await prisma.exemplar.findMany({ select: { subjectName: true }, distinct: ["subjectName"], orderBy: { subjectName: "asc" } });
   const can = await exemplarAccess(session.user);
-  const gated = items.map((it) => (can(it.subjectName) ? { ...it, fileUrl: exemplarDownloadUrl(it.fileUrl), locked: false } : { ...it, fileUrl: "", locked: true }));
+  const gated = items.map((it) => (can(it.id) ? { ...it, fileUrl: exemplarDownloadUrl(it.fileUrl), locked: false } : { ...it, fileUrl: "", locked: true }));
   return Response.json({ items: gated, subjects: all.map((a) => a.subjectName).filter(isExemplarSubject) });
 });

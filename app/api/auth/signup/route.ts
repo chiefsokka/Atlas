@@ -8,7 +8,7 @@ import { TERMS_VERSION } from "@/lib/terms";
 import { generateJoinCode } from "@/lib/utils";
 import { cleanSchool } from "@/lib/school";
 import { createVerification } from "@/lib/teacher-verification";
-import { notify } from "@/lib/activity";
+import { notifyAdmins } from "@/lib/activity";
 import { isEphemeralEmail, sweepEphemeral } from "@/lib/ephemeral";
 
 export const POST = handler(async (req: Request) => {
@@ -93,8 +93,13 @@ export const POST = handler(async (req: Request) => {
       await prisma.user.delete({ where: { id: created.id } }).catch(() => {});
       return Response.json({ error: "We couldn't finish creating your account. Please try again." }, { status: 500 });
     }
-    const admins = await prisma.user.findMany({ where: { role: "ADMIN" }, select: { id: true } });
-    await Promise.all(admins.map((a) => notify(a.id, "New teacher awaiting verification", `${data.name} (${email})`, "/admin/teacher-verification")));
+    await notifyAdmins("New teacher awaiting verification", `${data.name} (${email})`, "/admin/teacher-verification");
+  } else {
+    await notifyAdmins(
+      data.role === "INSTITUTION_ADMIN" ? "New institution signed up" : "New student joined",
+      `${data.name} (${email})`,
+      "/admin/users"
+    );
   }
 
   // The account stays locked until the emailed code is entered.

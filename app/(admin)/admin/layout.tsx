@@ -23,6 +23,7 @@ import {
   BadgeCheck,
 } from "lucide-react";
 import { PortalShell, type NavGroup } from "@/components/layout/portal-shell";
+import { AdminApp } from "@/components/shared/admin-app";
 
 const GROUPS: NavGroup[] = [
   {
@@ -76,6 +77,7 @@ export default function AdminLayout({ children }: { children: React.ReactNode })
   return (
     <PortalShell groups={GROUPS} title="Admin">
       {children}
+      <AdminApp />
     </PortalShell>
   );
 }

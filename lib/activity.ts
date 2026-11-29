@@ -21,6 +21,17 @@ export async function notify(userId: string, title: string, body?: string, href?
   }
 }
 
+/** Notify every admin (shows in their bell and the admin app). Never throws. */
+export async function notifyAdmins(title: string, body?: string, href?: string) {
+  try {
+    const admins = await prisma.user.findMany({ where: { role: "ADMIN" }, select: { id: true } });
+    if (admins.length === 0) return;
+    await prisma.notification.createMany({ data: admins.map((a) => ({ userId: a.id, title, body, href })) });
+  } catch (err) {
+    console.error("[notifyAdmins]", err);
+  }
+}
+
 /** Update the student's study streak based on activity today vs yesterday. */
 export async function touchStreak(userId: string) {
   const profile = await prisma.studentProfile.findUnique({ where: { userId } });

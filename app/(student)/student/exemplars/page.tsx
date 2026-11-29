@@ -68,7 +68,7 @@ export default function ExemplarsPage() {
     <div>
       <PageHeader
         title="Coursework exemplars"
-        description="Graded examples of arts portfolios and performances and of personal projects, with the grade each one earned. Arts subjects have no question bank; this is where you see what a strong piece looks like."
+        description="Graded examples of arts portfolios and performances and of personal projects, with the grade each one earned. Arts subjects have no question bank; this is where you see what a strong piece looks like. Free and Plus include one exemplar; Pro unlocks them all."
       />
       <Link href="/student/personal-project" className="no-glass mb-5 flex items-center gap-3 rounded-xl border border-accent/30 bg-accent-light/50 p-3 transition hover:border-accent/60">
         <Compass className="h-5 w-5 shrink-0 text-accent" aria-hidden />

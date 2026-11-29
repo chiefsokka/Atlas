@@ -12,6 +12,8 @@ interface Analytics {
   totalUsers: number;
   newUsers30d: number;
   activeSubscriptions: number;
+  payingStudents?: number;
+  byTier?: { PLUS: number; PRO: number };
   mrrCents: number;
   totalInstitutions: number;
   totalClassrooms: number;
@@ -30,7 +32,7 @@ export default function AdminDashboard() {
 
   const stats = [
     { label: "Total users", value: data.totalUsers, sub: `+${data.newUsers30d} in 30 days`, icon: Users, href: "/admin/users" },
-    { label: "Active subscriptions", value: data.activeSubscriptions, sub: `MRR ≈ ${formatCents(data.mrrCents)}`, icon: CreditCard, href: "/admin/subscriptions" },
+    { label: "Active subscriptions", value: data.activeSubscriptions ?? 0, sub: `${data.payingStudents ?? 0} paying · Plus ${data.byTier?.PLUS ?? 0} · Pro ${data.byTier?.PRO ?? 0} · MRR ≈ ${formatCents(data.mrrCents)}`, icon: CreditCard, href: "/admin/subscriptions" },
     { label: "Institutions", value: data.totalInstitutions, sub: `${data.totalClassrooms} active classrooms`, icon: Building2, href: "/admin/institutions" },
     { label: "Pending consultancy", value: data.pendingConsultancy, sub: "awaiting response", icon: MessageCircleQuestion, href: "/admin/consultancy" },
   ];

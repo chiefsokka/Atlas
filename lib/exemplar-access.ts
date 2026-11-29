@@ -1,16 +1,21 @@
 import { prisma } from "@/lib/prisma";
-import { tierMap, tierFor, hasAnyPro } from "@/lib/entitlement";
+import { tierMap } from "@/lib/entitlement";
 
 type SessionUser = Parameters<typeof tierMap>[0];
 
-/** Exemplar PDFs are a Pro feature: Pro in that subject, or Pro in any subject when the exemplar's subject is not a catalogue subject. */
-export async function exemplarAccess(user: SessionUser) {
-  const [m, subs] = await Promise.all([tierMap(user), prisma.subject.findMany({ select: { id: true, name: true } })]);
-  const idByName = new Map(subs.map((s) => [s.name.toLowerCase(), s.id]));
-  return (subjectName: string) => {
-    const sid = idByName.get(subjectName.toLowerCase());
-    return sid ? tierFor(m, sid) === "PRO" : hasAnyPro(m);
-  };
+/**
+ * Exemplar access by plan:
+ *   Free and Plus -> exactly one exemplar (the oldest one in the library, so the free sample never changes as new ones are added)
+ *   Pro (in any subject) -> every exemplar
+ * Staff (admins, institution admins, verified teachers) see everything.
+ * Returns a function: given an exemplar id, can this user open it?
+ */
+export async function exemplarAccess(user: SessionUser): Promise<(exemplarId: string) => boolean> {
+  const m = await tierMap(user);
+  const pro = m.all !== null || Object.values(m.bySubject).some((t) => t === "PRO");
+  if (pro) return () => true;
+  const first = await prisma.exemplar.findFirst({ orderBy: [{ createdAt: "asc" }, { id: "asc" }], select: { id: true } });
+  return (id: string) => id === first?.id;
 }
 
 /** Stored paths look like "/exemplars/<name>.pdf" (kept in the database); the file itself is only served by the gated route. */

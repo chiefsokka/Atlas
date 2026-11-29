@@ -1,6 +1,7 @@
 import { prisma } from "@/lib/prisma";
 import { requireRole } from "@/lib/auth";
 import { handler } from "@/lib/validation";
+import { PLAN_PRICE_CENTS } from "@/lib/plans";
 
 /** Platform-wide analytics for the admin dashboard. */
 export const GET = handler(async () => {
@@ -21,7 +22,8 @@ export const GET = handler(async () => {
     prisma.user.count(),
     prisma.user.groupBy({ by: ["role"], _count: true }),
     prisma.user.count({ where: { createdAt: { gte: thirtyDaysAgo } } }),
-    prisma.userSubscription.count({ where: { status: "ACTIVE" } }),
+    // Paid plans are per subject (SubjectPlan). Count the paid ones that are currently live.
+    prisma.subjectPlan.count({ where: { status: { in: ["ACTIVE", "PAST_DUE"] }, tier: { in: ["PLUS", "PRO"] } } }),
     prisma.institution.count(),
     prisma.classroom.count({ where: { archived: false } }),
     prisma.activityEvent.groupBy({
@@ -40,20 +42,21 @@ export const GET = handler(async () => {
   ]);
 
   // Revenue estimate from active subscriptions (authoritative source: Stripe dashboard).
-  const activeSubs = await prisma.userSubscription.findMany({
-    where: { status: "ACTIVE" },
-    include: { plan: { select: { priceCents: true, interval: true } } },
+  const livePlans = await prisma.subjectPlan.findMany({
+    where: { status: { in: ["ACTIVE", "PAST_DUE"] }, tier: { in: ["PLUS", "PRO"] } },
+    select: { tier: true, userId: true },
   });
-  const mrrCents = activeSubs.reduce(
-    (sum, s) => sum + (s.plan.interval === "year" ? Math.round(s.plan.priceCents / 12) : s.plan.priceCents),
-    0
-  );
+  const mrrCents = livePlans.reduce((sum, p) => sum + PLAN_PRICE_CENTS[p.tier as "PLUS" | "PRO"], 0);
+  const payingStudents = new Set(livePlans.map((p) => p.userId)).size;
+  const byTier = { PLUS: livePlans.filter((p) => p.tier === "PLUS").length, PRO: livePlans.filter((p) => p.tier === "PRO").length };
 
   return Response.json({
     totalUsers,
     usersByRole,
     newUsers30d,
     activeSubscriptions,
+    payingStudents,
+    byTier,
     mrrCents,
     totalInstitutions,
     totalClassrooms,
