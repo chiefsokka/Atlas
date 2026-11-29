@@ -19,8 +19,23 @@ import type { Role, SubscriptionStatus } from "@prisma/client";
  * Credentials (email+password) is the primary provider; Google OAuth is
  * enabled automatically when GOOGLE_CLIENT_ID/SECRET are present (SSO readiness).
  */
+/**
+ * Finds the existing Atlas account for a Google email: exact (any capitalisation) first, then the same inbox written
+ * another way (Gmail ignores dots and +tags). Without this, Google sign-in made a brand-new STUDENT account whenever the
+ * stored address was spelled slightly differently, so an admin appeared to "turn into a student".
+ */
+async function findUserForEmail(emailRaw: string) {
+  const email = emailRaw.toLowerCase().trim();
+  const exact = await prisma.user.findFirst({ where: { email: { equals: email, mode: "insensitive" } } });
+  if (exact) return exact;
+  return prisma.user.findFirst({ where: { emailCanonical: canonicalEmail(email) } });
+}
+
+const baseAdapter = PrismaAdapter(prisma);
+const adapter = { ...baseAdapter, getUserByEmail: async (email: string) => findUserForEmail(email) };
+
 export const authOptions: NextAuthOptions = {
-  adapter: PrismaAdapter(prisma) as NextAuthOptions["adapter"],
+  adapter: adapter as unknown as NextAuthOptions["adapter"],
   session: { strategy: "jwt", maxAge: 30 * 24 * 60 * 60 },
   pages: { signIn: "/login" },
   providers: [
@@ -125,7 +140,7 @@ export const authOptions: NextAuthOptions = {
       if (account?.provider === "google") {
         const p = profile as { email?: string; email_verified?: boolean } | undefined;
         if (!p?.email || p.email_verified !== true) return "/login?error=google_unverified";
-        const existing = await prisma.user.findUnique({ where: { email: p.email.toLowerCase().trim() }, select: { id: true } });
+        const existing = await findUserForEmail(p.email);
         if (!existing) {
           // Creating an account requires the terms + age boxes on the sign-up page (it sets this short-lived cookie).
           let agreed = false;
