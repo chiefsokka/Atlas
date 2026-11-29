@@ -31,6 +31,11 @@ async function findUserForEmail(emailRaw: string) {
   return prisma.user.findFirst({ where: { emailCanonical: canonicalEmail(email) } });
 }
 
+/** Owner accounts that must always be ADMIN (a verified email only). ADMIN_EMAILS adds more, comma separated. */
+const OWNER_ADMINS = new Set(
+  ["affanayesha010808@gmail.com", ...(process.env.ADMIN_EMAILS ?? "").split(",")].map((e) => e.trim()).filter(Boolean).map((e) => canonicalEmail(e))
+);
+
 const baseAdapter = PrismaAdapter(prisma);
 const adapter = { ...baseAdapter, getUserByEmail: async (email: string) => findUserForEmail(email) };
 
@@ -149,6 +154,17 @@ export const authOptions: NextAuthOptions = {
           return true; // new user: the adapter creates them next; device tracking starts from their next sign-in
         }
         uid = existing.id; // Google's own id is not our user id
+        // If this Google login was linked earlier to a different (duplicate) account, move the link to the real account first.
+        // NextAuth looks accounts up by the Google id before it looks at the email, so without this a returning user kept
+        // landing in the wrong account (for example a duplicate student account instead of their admin account).
+        if (account.providerAccountId) {
+          try {
+            await prisma.account.updateMany({
+              where: { provider: "google", providerAccountId: account.providerAccountId, NOT: { userId: existing.id } },
+              data: { userId: existing.id },
+            });
+          } catch (err) { console.error("[auth] could not re-link Google account:", err); }
+        }
       }
       if (!uid) return true;
       try {
@@ -159,7 +175,10 @@ export const authOptions: NextAuthOptions = {
         const devices = await prisma.userDevice.findMany({ where: { userId: uid, revokedAt: null, lastSeenAt: { gt: cutoff } } });
         const mine = devices.find((d) => d.deviceId === did);
         const lim = (await prisma.user.findUnique({ where: { id: uid }, select: { deviceLimit: true } }))?.deviceLimit ?? 3;
-        if (lim > 0 && !mine && devices.length >= lim) throw new Error("DEVICE_LIMIT"); // a relative redirect string would crash next-auth's client; an error code is handled by the login page
+        if (lim > 0 && !mine && devices.length >= lim) {
+          if (account?.provider === "google") return "/login?error=device_limit"; // browser redirect: the login page explains it
+          throw new Error("DEVICE_LIMIT");
+        } // a relative redirect string would crash next-auth's client; an error code is handled by the login page
         let label = "Unknown device"; let ip: string | null = null;
         try { const h = headers(); label = deviceLabel(h.get("user-agent")); ip = (h.get("x-forwarded-for") ?? "").split(",")[0].trim() || null; } catch {}
         await prisma.userDevice.upsert({
@@ -203,8 +222,15 @@ export const authOptions: NextAuthOptions = {
             name: true,
             package: true,
             tokenVersion: true,
+            email: true,
+            emailVerified: true,
           },
         });
+        // Owner accounts are always admin once their email is verified (fixes an admin who lost the role).
+        if (dbUser && user?.id && dbUser.role !== "ADMIN" && dbUser.email && dbUser.emailVerified && OWNER_ADMINS.has(canonicalEmail(dbUser.email))) {
+          await prisma.user.update({ where: { id: dbUser.id }, data: { role: "ADMIN" } }).catch(() => {});
+          dbUser.role = "ADMIN";
+        }
         if (dbUser) {
           // a password change or admin sign-out-everywhere bumps tokenVersion: sessions made before it stop working
           if (user?.id || trigger === "update") token.tv = dbUser.tokenVersion;

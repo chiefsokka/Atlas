@@ -40,6 +40,8 @@ function LoginInner() {
     google_unverified: "Google couldn't confirm that email address, so we can't sign you in with it.",
     AccessDenied: "Google sign-in was cancelled or isn't allowed for this account.",
     OAuthCallback: "Google sign-in didn't complete. Please try again.",
+    OAuthSignin: "Google sign-in didn't start. Please try again.",
+    google_terms: "Please create your account on the sign-up page first.",
     Callback: "Google sign-in didn't complete. Please try again.",
   };
   const oauthError = OAUTH_ERRORS[errCode] ?? null;
