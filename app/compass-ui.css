@@ -24,19 +24,14 @@ html[data-perf="on"] .cu-card{transition:none}
 *{scrollbar-width:thin;scrollbar-color:rgb(var(--color-accent) / .45) transparent}
 ::selection{background:rgb(var(--color-accent) / .3)}
 
-/* ── Pip's entrance: he drifts down, lands with a squash, and a ring ripples out ── */
+/* ── Pip's entrance: he pops out in his spot and stays there, with a ring ripple ── */
 @keyframes pip-drop{
-  0%{transform:translateY(-110vh) rotate(-14deg) scale(.9);opacity:0}
-  12%{opacity:1}
-  38%{transform:translateY(-34vh) rotate(11deg) scale(.95)}
-  62%{transform:translateY(-7vh) rotate(-6deg) scale(1)}
-  78%{transform:translateY(0) rotate(0) scale(1.14,.8)}
-  88%{transform:translateY(-14px) scale(.95,1.08)}
-  95%{transform:translateY(0) scale(1.04,.96)}
+  0%{transform:scale(.2);opacity:0}
+  60%{transform:scale(1.14);opacity:1}
   100%{transform:none;opacity:1}
 }
-.pip-launcher{animation:pip-drop 1.7s .5s cubic-bezier(.3,.7,.3,1) both!important;position:relative}
-.pip-launcher::after{content:"";position:absolute;inset:-2px;border-radius:9999px;border:1px solid rgb(var(--color-accent));opacity:0;pointer-events:none;animation:pip-ring 1.1s 1.95s cubic-bezier(.22,1,.36,1) both}
+.pip-launcher{animation:pip-drop .5s .25s cubic-bezier(.34,1.56,.64,1) both!important;position:relative}
+.pip-launcher::after{content:"";position:absolute;inset:-2px;border-radius:9999px;border:1px solid rgb(var(--color-accent));opacity:0;pointer-events:none;animation:pip-ring 1.1s .6s cubic-bezier(.22,1,.36,1) both}
 @keyframes pip-ring{0%{opacity:.9;transform:scale(.8)}100%{opacity:0;transform:scale(1.9)}}
 .pip-launcher-owl{animation:pip-hello 1.3s 2.3s ease-in-out both}
 @keyframes pip-hello{0%,100%{transform:none}25%{transform:rotate(-9deg) translateY(-2px)}50%{transform:rotate(8deg)}75%{transform:rotate(-5deg)}}

@@ -5,14 +5,14 @@ import { pageMeta } from "@/lib/seo";
 
 export const metadata = pageMeta({
   title: "Pricing: Free, Plus ($30) and Pro ($60) for 6 subjects",
-  description: "Start free with 25 questions per subject. Plus is $30 a month for 6 subjects (200 questions each, 2 coursework checks). Pro is $60 a month for 6 subjects with everything unlocked. Cancel any time.",
+  description: "Start free with 25 questions per subject. Plus is $30 a month for 6 subjects (200 questions each, 2 coursework checks). Pro is $60 a month for 6 subjects with everything unlocked. Save 17% with annual plans ($300 and $600). Cancel any time.",
   path: "/pricing",
 });
 
 /** Visible FAQ. The structured data below is built from the same list, so the page and the markup always match. */
 const FAQ: { q: string; a: string }[] = [
   { q: "Is Atlas free?", a: "Yes. Every account starts free with 25 questions per subject, flashcards and up to 6 subjects. You only pay if you choose to upgrade a subject." },
-  { q: "How does pricing work?", a: "Plus is $5 and Pro is $10 per subject per month, so a full set of 6 subjects is $30 on Plus or $60 on Pro. You can also upgrade only the subjects you need, and each subject has its own plan." },
+  { q: "How does pricing work?", a: "Plus is $5 and Pro is $10 per subject per month, so a full set of 6 subjects is $30 on Plus or $60 on Pro. Annual plans are the best value: $300 for Plus (save $60) and $600 for Pro (save $120), a 17% discount. You can also upgrade only the subjects you need, and each subject has its own plan." },
   { q: "What do I get with Plus and Pro?", a: "Plus ($30 for 6 subjects) gives 200 questions per subject, flashcards, 1 coursework exemplar and 2 AI coursework checks per month. It does not include the AI tutor or consultancy. Pro ($60 for 6 subjects) unlocks everything with no restrictions: the full question bank, unlimited coursework checks and all exemplars, the AI tutor, diagnostics, practice tests, the study planner, video solutions, mock exams, the Personal Project planner and consultancy." },
   { q: "Can I cancel at any time?", a: "Yes. You can cancel a subject's plan whenever you like and it stays active until the end of the period you paid for. See our Terms of Service for the full refund terms." },
   { q: "Do schools pay differently?", a: "Yes. Schools pay per seat and the price scales with enrolment. Email atlasmyp@gmail.com for a quote." },

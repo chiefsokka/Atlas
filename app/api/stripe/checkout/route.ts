@@ -3,13 +3,14 @@ import { prisma } from "@/lib/prisma";
 import { requireRole } from "@/lib/auth";
 import { parseBody, handler } from "@/lib/validation";
 import { getStripe } from "@/lib/stripe";
-import { PLAN_PRICE_CENTS, TIER_RANK, type Tier } from "@/lib/plans";
+import { PLAN_ANNUAL_CENTS, PLAN_PRICE_CENTS, TIER_RANK, type Tier } from "@/lib/plans";
 import { syncSubjectPlans } from "@/lib/billing";
 
 /** Start a Stripe Checkout for one or more subject plans (Plus $5 / Pro $10 per subject per month). */
 export const POST = handler(async (req: Request) => {
   const session = await requireRole(["STUDENT"]);
-  const { items } = await parseBody(req, z.object({
+  const { items, interval } = await parseBody(req, z.object({
+    interval: z.enum(["month", "year"]).default("month"),
     items: z.array(z.object({ subjectId: z.string().min(1), tier: z.enum(["PLUS", "PRO"]) })).min(1).max(12),
   }));
 
@@ -32,9 +33,9 @@ export const POST = handler(async (req: Request) => {
       quantity: 1,
       price_data: {
         currency: "usd",
-        unit_amount: PLAN_PRICE_CENTS[it.tier],
-        recurring: { interval: "month" as const },
-        product_data: { name: `Atlas ${it.tier === "PRO" ? "Pro" : "Plus"}: ${name.get(it.subjectId)}`, metadata: { atlasSubjectId: it.subjectId, atlasTier: it.tier } },
+        unit_amount: interval === "year" ? PLAN_ANNUAL_CENTS[it.tier] : PLAN_PRICE_CENTS[it.tier],
+        recurring: { interval },
+        product_data: { name: `Atlas ${it.tier === "PRO" ? "Pro" : "Plus"}${interval === "year" ? " (annual)" : ""}: ${name.get(it.subjectId)}`, metadata: { atlasSubjectId: it.subjectId, atlasTier: it.tier } },
       },
     });
   }

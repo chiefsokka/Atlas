@@ -306,6 +306,8 @@ export function CompassLanding() {
 
   return (
     <div className="lx cx" data-mode={mode}>
+      {/* Start fetching the 3D library as soon as the HTML is parsed, instead of after hydration. */}
+      <link rel="modulepreload" href="/vendor/three.module.min.js" />
       {offer && (
         <div className="mode-scrim" role="dialog" aria-modal="true" aria-labelledby="tour-title">
           <div className="mode-card">

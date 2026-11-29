@@ -5,7 +5,10 @@ import Link from "next/link";
 import { Check } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { cn } from "@/lib/utils";
+import { ANNUAL_DISCOUNT_PCT } from "@/lib/plans";
 import { CONTACT_EMAIL } from "@/components/marketing/legal-page";
+
+type Plan = { name: string; price: string; cadence: string; features: string[]; cta: string; highlighted: boolean; annual?: { price: string; save: string }; annualCadence?: string };
 
 const STUDENT_PLANS = [
   {
@@ -19,7 +22,9 @@ const STUDENT_PLANS = [
   {
     name: "Plus",
     price: "$30",
+    annual: { price: "$300", save: "Save $60" },
     cadence: "per month for 6 subjects ($5 each)",
+    annualCadence: "per year for 6 subjects ($50 each)",
     features: ["200 questions per subject", "Flashcards", "1 coursework exemplar", "2 AI coursework checks per month", "No AI tutor or consultancy"],
     cta: "Get started",
     highlighted: false,
@@ -27,7 +32,9 @@ const STUDENT_PLANS = [
   {
     name: "Pro",
     price: "$60",
+    annual: { price: "$600", save: "Save $120" },
     cadence: "per month for 6 subjects ($10 each)",
+    annualCadence: "per year for 6 subjects ($100 each)",
     features: ["Everything on the site, with no restrictions", "The full question bank for every subject", "Unlimited AI coursework checks and all exemplars", "The AI tutor, practice tests, study planner and mock exams", "Personal Project planner and human consultancy"],
     cta: "Get started",
     highlighted: true,
@@ -36,7 +43,7 @@ const STUDENT_PLANS = [
 
 /** Same limits the server enforces (lib/plans.ts and lib/entitlement.ts). */
 const COMPARE: [string, string, string, string][] = [
-  ["Price", "$0", "$30 per month for 6 subjects", "$60 per month for 6 subjects"],
+  ["Price", "$0", "$30 a month, or $300 a year (save 17%)", "$60 a month, or $600 a year (save 17%)"],
   ["Questions per subject", "25", "200", "All"],
   ["Mark schemes and flashcards", "Yes", "Yes", "Yes"],
   ["Coursework exemplars", "1", "1", "All"],
@@ -75,7 +82,8 @@ const INSTITUTION_PLANS = [
 
 export function PricingPreview() {
   const [tab, setTab] = useState<"student" | "institution">("student");
-  const plans = tab === "student" ? STUDENT_PLANS : INSTITUTION_PLANS;
+  const [annual, setAnnual] = useState(true);
+  const plans = (tab === "student" ? STUDENT_PLANS : INSTITUTION_PLANS) as Plan[];
 
   return (
     <div>
@@ -99,7 +107,17 @@ export function PricingPreview() {
         ))}
       </div>
 
-      <div className="mt-0 grid gap-px bg-border md:grid-cols-3" key={tab}>
+      {tab === "student" && (
+        <div className="mt-6 flex justify-center">
+          <div className="inline-flex rounded-full border border-border p-1" role="group" aria-label="Billing period">
+            <button type="button" aria-pressed={annual} onClick={() => setAnnual(true)} className={cn("rounded-full px-5 py-2 text-sm font-medium transition-colors", annual ? "bg-accent text-white" : "text-text-body hover:text-text-primary")}>
+              Annual <span className="ml-1 text-xs opacity-90">Best value, save {ANNUAL_DISCOUNT_PCT}%</span>
+            </button>
+            <button type="button" aria-pressed={!annual} onClick={() => setAnnual(false)} className={cn("rounded-full px-5 py-2 text-sm font-medium transition-colors", !annual ? "bg-accent text-white" : "text-text-body hover:text-text-primary")}>Monthly</button>
+          </div>
+        </div>
+      )}
+      <div className="mt-6 grid gap-px bg-border md:grid-cols-3" key={tab}>
         {plans.map((p, i) => (
           <article
             key={p.name}
@@ -109,8 +127,9 @@ export function PricingPreview() {
               p.highlighted ? "bg-accent text-white" : "bg-surface text-text-body"
             )}
           >
-            <h3 className={cn("font-display text-3xl", p.highlighted ? "text-white" : "text-text-primary")}>
+            <h3 className={cn("flex flex-wrap items-center gap-2 font-display text-3xl", p.highlighted ? "text-white" : "text-text-primary")}>
               {p.name}
+              {p.annual && annual && <span className={cn("rounded-full px-2.5 py-0.5 font-sans text-xs font-medium", p.highlighted ? "bg-white/20 text-white" : "bg-accent text-white")}>Recommended · {ANNUAL_DISCOUNT_PCT}% off</span>}
             </h3>
             <p className="mt-6 flex flex-wrap items-baseline gap-x-2">
               <span
@@ -119,10 +138,11 @@ export function PricingPreview() {
                   p.highlighted ? "text-white" : "text-text-primary"
                 )}
               >
-                {p.price}
+                {p.annual && annual ? p.annual.price : p.price}
               </span>
-              <span className={cn("text-sm", p.highlighted ? "text-white/75" : "text-text-muted")}>{p.cadence}</span>
+              <span className={cn("text-sm", p.highlighted ? "text-white/75" : "text-text-muted")}>{p.annual && annual ? p.annualCadence : p.cadence}</span>
             </p>
+            {p.annual && annual && <p className={cn("mt-2 text-sm font-medium", p.highlighted ? "text-white" : "text-success")}>{p.annual.save} a year compared with paying monthly ({ANNUAL_DISCOUNT_PCT}% discount)</p>}
             <ul className="mt-8 flex-1 space-y-3">
               {p.features.map((f) => (
                 <li key={f} className="flex items-start gap-3 text-[15px]">

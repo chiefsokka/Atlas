@@ -445,7 +445,7 @@ export async function startCompass(canvas: HTMLCanvasElement, onFrame: (s: Frame
     camera.aspect = W / H; camera.updateProjectionMatrix();
   }
   resize();
-  let cine = cinematic, introDur = cinematic ? 9 : 2.4;
+  let cine = cinematic, introDur = cinematic ? 9 : 1.5;
   let dragging = false, moved = 0, dAz = 0, dEl = 0, vAz = 0, vEl = 0, lx0 = 0, ly0 = 0, hover = -1, pick = -1, sx = 0, sy = 0, intro = 0;
   const hov = new Array(PART_COUNT).fill(0);
   const onMove = (e: PointerEvent) => {

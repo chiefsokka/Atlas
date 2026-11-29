@@ -247,7 +247,7 @@ body { text-rendering: optimizeLegibility; -webkit-font-smoothing: antialiased; 
   animation: pip-spark 0.8s 0.1s ease-out both;
 }
 @keyframes pip-drop {
-  0% { transform: translateY(40px) scale(0.4); opacity: 0; }
+  0% { transform: scale(0.3); opacity: 0; }
   100% { transform: none; opacity: 1; }
 }
 @keyframes pip-pop {
@@ -396,7 +396,7 @@ html.pip-cine::before {
   100% { opacity: 0; transform: translate(var(--dx), var(--dy)) scale(1.6); }
 }
 @keyframes pip-spin { to { transform: rotate(360deg); } }
-@keyframes pip-calm-in { from { opacity: 0; transform: translateY(-8vh) rotate(-9deg); } to { opacity: 1; transform: rotate(-9deg); } }
+@keyframes pip-calm-in { from { opacity: 0; transform: scale(0.3) rotate(-9deg); } to { opacity: 1; transform: rotate(-9deg); } }
 @keyframes pip-panel-fade { to { opacity: 0; } }
 
 /* Gentle version for people who asked their device to reduce motion: no shake, tumble, dust or slide. */

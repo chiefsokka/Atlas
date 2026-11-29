@@ -8,7 +8,7 @@ import { format } from "date-fns";
 import { PageHeader } from "@/components/shared/page-header";
 import { Button } from "@/components/ui/button";
 import { LoadingSpinner } from "@/components/shared/loading";
-import { TIER_INFO, TIER_RANK, type Tier } from "@/lib/plans";
+import { TIER_INFO, TIER_RANK, type Interval, type Tier } from "@/lib/plans";
 import { subjectColor } from "@/lib/subject-color";
 import { formatCents, cn } from "@/lib/utils";
 
@@ -18,12 +18,15 @@ interface Data {
   trialEndsAt: string | null;
   hasBilling: boolean;
   prices: { PLUS: number; PRO: number };
+  annualPrices: { PLUS: number; PRO: number };
+  annualDiscountPct: number;
   subjects: Sub[];
 }
 
 export default function SubscriptionPage() {
   const [data, setData] = useState<Data | null>(null);
   const [want, setWant] = useState<"PLUS" | "PRO" | null>(null);
+  const [interval, setInterval] = useState<Interval>("year");
   const [busy, setBusy] = useState(false);
   const [error, setError] = useState<string | null>(null);
   const { update: refreshSession } = useSession();
@@ -46,7 +49,8 @@ export default function SubscriptionPage() {
     () => (data && want ? data.subjects.filter((s) => TIER_RANK[want] > TIER_RANK[s.tier]).map((s) => ({ subjectId: s.id, tier: want })) : []),
     [data, want]
   );
-  const total = data && want ? items.length * data.prices[want] : 0;
+  const unit = data && want ? (interval === "year" ? data.annualPrices[want] : data.prices[want]) : 0;
+  const total = items.length * unit;
 
   const checkout = async () => {
     setBusy(true);
@@ -54,7 +58,7 @@ export default function SubscriptionPage() {
     const res = await fetch("/api/stripe/checkout", {
       method: "POST",
       headers: { "Content-Type": "application/json" },
-      body: JSON.stringify({ items }),
+      body: JSON.stringify({ items, interval }),
     });
     const body = (await res.json().catch(() => ({}))) as { url?: string; error?: string };
     if (!res.ok || !body.url) {
@@ -76,7 +80,7 @@ export default function SubscriptionPage() {
 
   return (
     <div>
-      <PageHeader title="Plans" description="Pick a plan and it applies to every subject you study. Plus is $5 and Pro is $10 per subject per month: $30 and $60 for all 6 subjects." />
+      <PageHeader title="Plans" description="Pick a plan and it applies to every subject you study. Plus is $30 a month and Pro is $60 a month for 6 subjects. Pay annually ($300 and $600) and save 17%." />
 
       {data.trialActive && data.trialEndsAt && (
         <p className="mb-6 rounded-card border border-accent/40 bg-accent-light/50 px-4 py-3 text-sm text-text-body">
@@ -85,6 +89,14 @@ export default function SubscriptionPage() {
         </p>
       )}
 
+      <div className="mb-4 inline-flex rounded-full border border-border p-1" role="group" aria-label="Billing period">
+        {(["year", "month"] as Interval[]).map((i) => (
+          <button key={i} type="button" aria-pressed={interval === i} onClick={() => setInterval(i)}
+            className={cn("rounded-full px-4 py-1.5 text-sm transition-colors", interval === i ? "bg-accent text-on-accent" : "text-text-body hover:text-text-primary")}>
+            {i === "year" ? <>Annual <span className="ml-1 text-xs opacity-90">Best value, save {data.annualDiscountPct}%</span></> : "Monthly"}
+          </button>
+        ))}
+      </div>
       <div className="mb-8 grid gap-4 md:grid-cols-3">
         {(["FREE", "PLUS", "PRO"] as Tier[]).map((t) => {
           const current = data.subjects.length > 0 && data.subjects.every((s) => s.tier === t);
@@ -106,11 +118,12 @@ export default function SubscriptionPage() {
             >
               <span className="flex items-center justify-between">
                 <span className="font-display text-2xl text-text-primary">{TIER_INFO[t].name}</span>
+                {t !== "FREE" && interval === "year" && <span className="rounded-full bg-accent px-2 py-0.5 text-xs text-on-accent">Save {data.annualDiscountPct}%</span>}
                 {current && <span className="rounded-full bg-success/15 px-2 py-0.5 text-xs text-success">Your plan</span>}
               </span>
               <span className="mt-1 block font-mono text-xl text-text-primary">
-                {t === "FREE" ? "$0" : formatCents(data.prices[t])}
-                {t !== "FREE" && <span className="text-sm text-text-muted"> / subject / month</span>}
+                {t === "FREE" ? "$0" : formatCents(interval === "year" ? data.annualPrices[t] : data.prices[t])}
+                {t !== "FREE" && <span className="text-sm text-text-muted"> / subject / {interval === "year" ? "year" : "month"}</span>}
               </span>
               <span className="mt-1 block text-sm text-text-muted">{TIER_INFO[t].blurb}</span>
               <ul className="mt-4 space-y-2">
@@ -158,7 +171,7 @@ export default function SubscriptionPage() {
 
       <div className="mt-6 flex flex-wrap items-center justify-between gap-3">
         <div>
-          <p className="text-sm text-text-muted">{want ? `${items.length} subject${items.length === 1 ? "" : "s"} × ${formatCents(data.prices[want])}, per month` : "Total per month"}</p>
+          <p className="text-sm text-text-muted">{want ? `${items.length} subject${items.length === 1 ? "" : "s"} × ${formatCents(unit)}, per ${interval === "year" ? "year" : "month"}` : `Total per ${interval === "year" ? "year" : "month"}`}</p>
           <p className="font-mono text-2xl text-text-primary">{formatCents(total)}</p>
         </div>
         <div className="flex gap-2">

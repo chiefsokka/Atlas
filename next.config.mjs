@@ -62,6 +62,7 @@ const nextConfig = {
       { source: "/api/:path*", headers: [{ key: "Cache-Control", value: "no-store" }] },
       { source: "/(student|teacher|admin|institution|account|onboarding|welcome)/:path*", headers: [{ key: "Cache-Control", value: "no-store" }] },
       // Fonts never change under the same file name: cache them for a year so repeat visits (and Cloudflare) never re-fetch them.
+      { source: "/vendor/three.module.min.js", headers: [{ key: "Cache-Control", value: "public, max-age=31536000, immutable" }] },
       { source: "/fonts/:file(.+\\.woff2)", headers: [{ key: "Cache-Control", value: "public, max-age=31536000, immutable" }] },
       // Brand images: a day, then revalidate in the background.
       { source: "/brand/:file*", headers: [{ key: "Cache-Control", value: "public, max-age=86400, stale-while-revalidate=604800" }] },
