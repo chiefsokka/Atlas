@@ -11,7 +11,7 @@
  * Nothing in the preferences group is written until the person has said yes (see GUARD_SCRIPT).
  */
 export const CONSENT_COOKIE = "atlas_consent";
-export const CONSENT_VERSION = 1;
+export const CONSENT_VERSION = 2; // 2: added the optional "analytics" group (Google Analytics), so everyone is asked again
 export const CONSENT_EVENT = "atlas:consent";
 export const CONSENT_OPEN_EVENT = "atlas:consent-open";
 
@@ -19,6 +19,8 @@ export interface Consent {
   decided: boolean;
   preferences: boolean;
   media: boolean;
+  /** Anonymous visit statistics (Google Analytics). Only loaded after a yes, and only if a measurement ID is configured. */
+  analytics: boolean;
 }
 
 /** localStorage keys / cookies that only exist to remember preferences. Blocked until "preferences" is allowed. */
@@ -37,13 +39,13 @@ export const PREFERENCE_KEYS = [
 ];
 export const PREFERENCE_COOKIES = ["atlas_intro"];
 
-const NONE: Consent = { decided: false, preferences: false, media: false };
+const NONE: Consent = { decided: false, preferences: false, media: false, analytics: false };
 
 export function parseConsent(raw: string | undefined | null): Consent {
   if (!raw) return NONE;
-  const [v, p, m] = raw.split(":");
+  const [v, p, m, a] = raw.split(":");
   if (Number(v) !== CONSENT_VERSION) return NONE; // a newer policy version asks again
-  return { decided: true, preferences: p === "1", media: m === "1" };
+  return { decided: true, preferences: p === "1", media: m === "1", analytics: a === "1" };
 }
 
 export function readConsent(): Consent {
@@ -66,13 +68,21 @@ export function clearPreferenceStorage() {
   } catch {}
 }
 
-export function saveConsent(c: { preferences: boolean; media: boolean }) {
+export function saveConsent(c: { preferences: boolean; media: boolean; analytics: boolean }) {
   const secure = typeof location !== "undefined" && location.protocol === "https:" ? "; secure" : "";
-  const value = `${CONSENT_VERSION}:${c.preferences ? 1 : 0}:${c.media ? 1 : 0}`;
+  const value = `${CONSENT_VERSION}:${c.preferences ? 1 : 0}:${c.media ? 1 : 0}:${c.analytics ? 1 : 0}`;
   try {
     document.cookie = `${CONSENT_COOKIE}=${encodeURIComponent(value)}; max-age=${60 * 60 * 24 * 180}; path=/; SameSite=Lax${secure}`;
   } catch {}
   if (!c.preferences) clearPreferenceStorage();
+  if (!c.analytics) {
+    // withdrawing: remove Google Analytics cookies (_ga, _ga_<id>) so they stop identifying the browser
+    try {
+      for (const name of document.cookie.split("; ").map((x) => x.split("=")[0])) {
+        if (name === "_ga" || name.startsWith("_ga_") || name === "_gid") document.cookie = `${name}=; max-age=0; path=/; SameSite=Lax`;
+      }
+    } catch {}
+  }
   window.dispatchEvent(new CustomEvent(CONSENT_EVENT));
 }
 

@@ -1,8 +1,20 @@
 import type { MetadataRoute } from "next";
 import { SITE_URL } from "@/lib/site";
 
+/** Public, indexable pages only. Signed-in areas, previews and API routes are excluded (and disallowed in robots.txt). */
+const PAGES: { path: string; priority: number; changeFrequency: "weekly" | "monthly" | "yearly"; updated: string }[] = [
+  { path: "", priority: 1, changeFrequency: "weekly", updated: "2026-11-30" },
+  { path: "/pricing", priority: 0.9, changeFrequency: "monthly", updated: "2026-11-30" },
+  { path: "/signup", priority: 0.8, changeFrequency: "monthly", updated: "2026-11-30" },
+  { path: "/plaza", priority: 0.7, changeFrequency: "monthly", updated: "2026-11-30" },
+  { path: "/about", priority: 0.7, changeFrequency: "monthly", updated: "2026-11-30" },
+  { path: "/login", priority: 0.5, changeFrequency: "yearly", updated: "2026-11-30" },
+  { path: "/terms", priority: 0.3, changeFrequency: "yearly", updated: "2026-11-30" },
+  { path: "/privacy", priority: 0.3, changeFrequency: "yearly", updated: "2026-11-30" },
+  { path: "/cookies", priority: 0.3, changeFrequency: "yearly", updated: "2026-11-30" },
+  { path: "/refunds", priority: 0.3, changeFrequency: "yearly", updated: "2026-11-30" },
+];
+
 export default function sitemap(): MetadataRoute.Sitemap {
-  const now = new Date();
-  const pages: [string, number][] = [["", 1], ["/pricing", 0.9], ["/about", 0.7], ["/signup", 0.8], ["/login", 0.5], ["/terms", 0.3], ["/privacy", 0.3], ["/cookies", 0.3]];
-  return pages.map(([p, priority]) => ({ url: `${SITE_URL}${p}`, lastModified: now, priority }));
+  return PAGES.map((p) => ({ url: `${SITE_URL}${p.path}`, lastModified: new Date(p.updated), changeFrequency: p.changeFrequency, priority: p.priority }));
 }

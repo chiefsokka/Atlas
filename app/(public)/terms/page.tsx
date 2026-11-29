@@ -1,12 +1,17 @@
-import type { Metadata } from "next";
 import { TERMS_VERSION } from "@/lib/terms";
 import { LegalPage, CONTACT_EMAIL } from "@/components/marketing/legal-page";
+import { pageMeta } from "@/lib/seo";
 
-export const metadata: Metadata = { title: "Terms of Service" };
+export const metadata = pageMeta({
+  title: "Terms of Service",
+  description: "The terms for using Atlas, the IB MYP revision platform: accounts, plans and payments, acceptable use, AI feedback, content and your rights.",
+  path: "/terms",
+});
 
 export default function TermsPage() {
   return (
     <LegalPage
+      path="/terms"
       title="Terms of Service"
       intro="These terms govern your use of Atlas, a revision platform for students in the International Baccalaureate Middle Years Programme. By creating an account or using Atlas you agree to them. If you do not agree, please do not use the service."
       other={{ href: "/privacy", label: "Privacy Policy" }}
@@ -31,7 +36,7 @@ export default function TermsPage() {
           body: [
             "Student accounts start on the free plan, which includes 25 questions per subject and flashcards. Plus ($5 per subject, per month) and Pro ($10 per subject, per month) are paid plans you can add for each subject.",
             "Paid plans renew automatically each billing period until cancelled. You can cancel at any time from the Subscription page; access continues until the end of the paid period. Payments are processed by Stripe, and we do not store card details.",
-            "Prices are shown before you pay and may change for future billing periods with notice. Unless the law gives you a right to a refund, payments already made are not refundable. Schools are billed per seat under the plan they choose.",
+            "Prices are shown before you pay and may change for future billing periods with notice. Refunds are covered by our Refund Policy at /refunds. Nothing in these terms or that policy limits any refund or cancellation right that the law of your country gives you. Schools are billed per seat under the plan they choose.",
           ],
         },
         {

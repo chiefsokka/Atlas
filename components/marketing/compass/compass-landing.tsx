@@ -377,7 +377,7 @@ export function CompassLanding() {
         <div className="fc4">
           <div><b>Platform</b><Link href="/pricing">Pricing</Link><Link href="/signup">Sign up</Link><Link href="/login">Log in</Link></div>
           <div><b>Company</b><Link href="/about">About</Link></div>
-          <div><b>Legal</b><Link href="/terms">Terms of service</Link><Link href="/privacy">Privacy policy</Link><Link href="/cookies">Cookie policy</Link><a href="#" data-cookie-settings>Cookie settings</a></div>
+          <div><b>Legal</b><Link href="/terms">Terms of service</Link><Link href="/privacy">Privacy policy</Link><Link href="/cookies">Cookie policy</Link><Link href="/refunds">Refund policy</Link><a href="#" data-cookie-settings>Cookie settings</a></div>
           <p>Atlas is independent and is not affiliated with the International Baccalaureate Organization.</p>
         </div>
         <div ref={mega} className="mega" role="img" aria-label="Atlas" />

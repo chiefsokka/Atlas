@@ -1,14 +1,19 @@
-import type { Metadata } from "next";
 import { LegalPage, CONTACT_EMAIL } from "@/components/marketing/legal-page";
 import { CookieSettingsButton } from "@/components/shared/cookie-settings-button";
+import { pageMeta } from "@/lib/seo";
 
-export const metadata: Metadata = { title: "Cookie Policy" };
+export const metadata = pageMeta({
+  title: "Cookie Policy",
+  description: "Every cookie and piece of browser storage Atlas uses, what it is for and how long it lasts, and how to change your choices.",
+  path: "/cookies",
+});
 
 export default function CookiesPage() {
   return (
     <LegalPage
+      path="/cookies"
       title="Cookie Policy"
-      intro="This page lists every cookie and piece of browser storage Atlas uses, what it is for and how long it lasts. We don't use advertising, analytics or tracking cookies, and we don't load fonts or code from third-party networks."
+      intro="This page lists every cookie and piece of browser storage Atlas uses, what it is for and how long it lasts. We don't use advertising cookies. Anonymous visit statistics (Google Analytics) load only if you allow them, and we don't load fonts or code from other third-party networks."
       other={{ href: "/privacy", label: "Privacy Policy" }}
       extra={<CookieSettingsButton />}
       sections={[
@@ -47,9 +52,16 @@ export default function CookiesPage() {
           ],
         },
         {
+          title: "Analytics (only with your consent)",
+          body: [
+            "If you tick “Analytics”, Atlas loads Google Analytics 4 on the public pages only (never in the signed-in student, teacher, admin or institution areas). It sets the cookies _ga and _ga_<ID> for up to 2 years to tell visits apart, and sends Google your page views, approximate location and device type. IP anonymisation is on and advertising personalisation is off.",
+            "Until you tick it, nothing is loaded and nothing is sent. Withdrawing consent with “Cookie settings” deletes those cookies.",
+          ],
+        },
+        {
           title: "What we don't use",
           body: [
-            "No advertising cookies, no analytics or tracking cookies from third parties, no social-media pixels, and no profiling across other websites. Our fonts and maths tools are hosted on Atlas itself, so loading them sends nothing to Google or any CDN.",
+            "No advertising cookies, no social-media pixels, and no profiling across other websites. Our fonts and maths tools are hosted on Atlas itself, so loading them sends nothing to Google or any CDN.",
           ],
         },
         {

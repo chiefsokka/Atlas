@@ -32,6 +32,35 @@ const nextConfig = {
           { key: "Permissions-Policy", value: "camera=(), microphone=(self), geolocation=(), payment=(self)" },
         ],
       },
+      // Full script/style policy, REPORT-ONLY for now: it blocks nothing, it only logs "Content-Security-Policy-Report-Only"
+      // violations in the browser console. Browse the site once with the console open, fix anything flagged, then rename the
+      // header to Content-Security-Policy to enforce it. (Enforcing it blind could break Pip, the 3D scenes or Stripe.)
+      {
+        source: "/(.*)",
+        headers: [
+          {
+            key: "Content-Security-Policy-Report-Only",
+            value: [
+              "default-src 'self'",
+              "script-src 'self' 'unsafe-inline' 'unsafe-eval' https://www.googletagmanager.com https://js.stripe.com",
+              "style-src 'self' 'unsafe-inline'",
+              "img-src 'self' data: blob: https:",
+              "media-src 'self' blob: https:",
+              "font-src 'self' data:",
+              "worker-src 'self' blob:",
+              "connect-src 'self' https://www.google-analytics.com https://*.google-analytics.com https://*.analytics.google.com https://www.googletagmanager.com https://api.stripe.com",
+              "frame-src 'self' https://www.youtube-nocookie.com https://player.vimeo.com https://www.loom.com https://drive.google.com https://js.stripe.com https://hooks.stripe.com",
+              "form-action 'self' https://accounts.google.com",
+              "object-src 'none'",
+              "base-uri 'self'",
+              "frame-ancestors 'self'",
+            ].join("; "),
+          },
+        ],
+      },
+      // Signed-in pages and every API response: never stored by the browser or a shared school computer's cache.
+      { source: "/api/:path*", headers: [{ key: "Cache-Control", value: "no-store" }] },
+      { source: "/(student|teacher|admin|institution|account|onboarding|welcome)/:path*", headers: [{ key: "Cache-Control", value: "no-store" }] },
       // Fonts never change under the same file name: cache them for a year so repeat visits (and Cloudflare) never re-fetch them.
       { source: "/fonts/:file(.+\\.woff2)", headers: [{ key: "Cache-Control", value: "public, max-age=31536000, immutable" }] },
       // Brand images: a day, then revalidate in the background.

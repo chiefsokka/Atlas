@@ -1,11 +1,16 @@
-import type { Metadata } from "next";
 import { LegalPage, CONTACT_EMAIL } from "@/components/marketing/legal-page";
+import { pageMeta } from "@/lib/seo";
 
-export const metadata: Metadata = { title: "Privacy Policy" };
+export const metadata = pageMeta({
+  title: "Privacy Policy",
+  description: "What personal information Atlas collects, why, who it is shared with, how long it is kept and how to access, export or delete your data.",
+  path: "/privacy",
+});
 
 export default function PrivacyPage() {
   return (
     <LegalPage
+      path="/privacy"
       title="Privacy Policy"
       intro="This policy explains what personal information Atlas collects, why we collect it, who we share it with, how long we keep it and the choices you have. Many Atlas users are students, so we keep data collection to what the service needs."
       other={{ href: "/terms", label: "Terms of Service" }}
@@ -19,7 +24,7 @@ export default function PrivacyPage() {
         {
           title: "Information we collect",
           body: [
-            "Account details: your name, email address, role (student, teacher, institution administrator), a securely hashed password, and a record of when you accepted our Terms and confirmed your age.",
+            "Account details: your name, email address, role (student, teacher, institution administrator), a securely hashed password, and a record of when you accepted our Terms and confirmed your age. If you choose “Continue with Google”, Google tells us your name, email address (and that Google has verified it) and profile picture; we do not receive your Google password or access your Google data.",
             "Learning profile: your MYP year, chosen subjects, target grades, study plan, flashcard progress, question attempts, practice tests, mock exam results, streaks and activity events (such as “viewed a lesson”).",
             "Content you provide: AI tutor messages, coursework drafts and files you upload, consultancy requests, and classroom activity such as submissions and attendance recorded by teachers.",
             "Billing: subscription status and plan. Card details are handled by Stripe and never stored by us.",
@@ -45,7 +50,8 @@ export default function PrivacyPage() {
         {
           title: "Who we share it with",
           body: [
-            "Service providers that help us operate Atlas, such as hosting and database (Vercel, Neon), payments (Stripe), email delivery and the AI providers above, under terms that limit their use of the data.",
+            "Service providers that help us operate Atlas, such as hosting and database (Vercel, Neon), content delivery and security (Cloudflare), payments (Stripe), email delivery (Resend), sign-in with Google, and the AI providers above, under terms that limit their use of the data.",
+            "Google Analytics, only if you tick “Analytics” in the cookie settings: it receives your page visits, approximate location and device type, with IP anonymisation on and advertising features off. It is never loaded in the signed-in areas of Atlas.",
             "Video hosts (YouTube, Vimeo, Loom, Google Drive) only if you allow external videos in the cookie settings. Until then nothing is sent to them.",
             "Your teacher or school, if you join their classroom or your account belongs to an institution. They can see your classroom activity, grades and relevant progress.",
             "Authorities when the law requires it, or to protect the safety of our users.",
@@ -61,7 +67,7 @@ export default function PrivacyPage() {
         {
           title: "Cookies and local storage",
           body: [
-            "We use essential cookies to keep you signed in and your account secure, and, only if you agree, preference cookies and external video embeds. We do not use advertising or cross-site tracking cookies. Our fonts and maths tools are hosted on Atlas itself. The full list, with durations, is in the Cookie Policy at /cookies, and you can change your choices at any time with “Cookie settings” in the footer.",
+            "We use essential cookies to keep you signed in and your account secure, and, only if you agree, preference cookies, external video embeds and anonymous Google Analytics statistics. We do not use advertising or cross-site tracking cookies. Our fonts and maths tools are hosted on Atlas itself. The full list, with durations, is in the Cookie Policy at /cookies, and you can change your choices at any time with “Cookie settings” in the footer.",
           ],
         },
         {

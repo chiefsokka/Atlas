@@ -30,7 +30,7 @@ export function GoogleButton({
       document.cookie = `atlas-oauth-terms=1; max-age=600; path=/; SameSite=Lax${secure}`;
     }
     setBusy(true);
-    void signIn("google", { callbackUrl: "/" });
+    void signIn("google", { callbackUrl: "/welcome" }); // /welcome sends new students through profile setup, everyone else to their dashboard
   };
 
   return (

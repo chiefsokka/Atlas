@@ -13,11 +13,13 @@ export function CookieConsent() {
   const [custom, setCustom] = useState(false);
   const [prefs, setPrefs] = useState(false);
   const [media, setMedia] = useState(false);
+  const [analytics, setAnalytics] = useState(false);
 
   const open = useCallback((customise: boolean) => {
     const c = readConsent();
     setPrefs(c.preferences);
     setMedia(c.media);
+    setAnalytics(c.analytics);
     setCustom(customise);
     setShow(true);
   }, []);
@@ -40,8 +42,8 @@ export function CookieConsent() {
     };
   }, [open]);
 
-  const choose = (p: boolean, m: boolean) => {
-    saveConsent({ preferences: p, media: m });
+  const choose = (p: boolean, m: boolean, a: boolean) => {
+    saveConsent({ preferences: p, media: m, analytics: a });
     setShow(false);
     setCustom(false);
   };
@@ -63,7 +65,7 @@ export function CookieConsent() {
       <p className="font-display text-2xl text-text-primary">Cookies on Atlas</p>
       <p className="mt-1.5 text-sm leading-relaxed text-text-body">
         We always use a few essential cookies to keep you signed in and your account secure. With your OK we also remember your
-        look and settings, and play videos from YouTube, Vimeo and similar sites. We don&apos;t use advertising or tracking cookies.{" "}
+        look and settings, play videos from YouTube, Vimeo and similar sites, and count visits with Google Analytics. We don&apos;t use advertising cookies.{" "}
         <Link href="/cookies" className="text-accent underline-offset-2 hover:underline">Cookie policy</Link>
       </p>
 
@@ -81,17 +83,21 @@ export function CookieConsent() {
             <input type="checkbox" checked={media} onChange={(e) => setMedia(e.target.checked)} className="mt-1 h-4 w-4" />
             <span><b className="text-text-primary">External videos</b><br />Load lesson videos from YouTube, Vimeo, Loom and Google Drive, which set their own cookies.</span>
           </label>
+          <label className="flex items-start gap-3">
+            <input type="checkbox" checked={analytics} onChange={(e) => setAnalytics(e.target.checked)} className="mt-1 h-4 w-4" />
+            <span><b className="text-text-primary">Analytics</b><br />Anonymous visit statistics from Google Analytics, so we can see which pages help and which don&apos;t.</span>
+          </label>
         </div>
       )}
 
       <div className="mt-4 flex flex-col gap-2 sm:flex-row">
         {custom ? (
-          <button type="button" className={btn} onClick={() => choose(prefs, media)}>Save choices</button>
+          <button type="button" className={btn} onClick={() => choose(prefs, media, analytics)}>Save choices</button>
         ) : (
           <button type="button" className={btn} onClick={() => open(true)}>Choose</button>
         )}
-        <button type="button" className={btn} onClick={() => choose(false, false)}>Essential only</button>
-        <button type="button" className={btn} onClick={() => choose(true, true)}>Accept all</button>
+        <button type="button" className={btn} onClick={() => choose(false, false, false)}>Essential only</button>
+        <button type="button" className={btn} onClick={() => choose(true, true, true)}>Accept all</button>
       </div>
     </div>
   );

@@ -36,7 +36,7 @@ export function ConsentIframe({ src, title, className, allow }: { src: string; t
           className="h-10 rounded-md bg-accent px-4 text-sm font-medium text-white hover:bg-accent/90"
           onClick={() => {
             const c = readConsent();
-            saveConsent({ preferences: c.preferences, media: true });
+            saveConsent({ preferences: c.preferences, media: true, analytics: c.analytics });
           }}
         >
           Allow external videos

@@ -7,6 +7,8 @@ import { ThemePicker } from "@/components/shared/theme-picker";
 import { FirstRun } from "@/components/shared/first-run";
 import { DeviceId } from "@/components/shared/device-id";
 import { DeferredGlobals } from "@/components/shared/deferred-globals";
+import { Analytics } from "@/components/shared/analytics";
+import { JsonLd } from "@/components/seo/json-ld";
 import { EphemeralSession } from "@/components/shared/ephemeral-session";
 import { SessionGuard } from "@/components/shared/session-guard";
 import { CookieConsent } from "@/components/shared/cookie-consent";
@@ -27,12 +29,37 @@ import "./premium.css";
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
-  openGraph: { siteName: "Atlas", type: "website", title: "Atlas — The MYP, charted.", description: "Exam-style questions, an AI tutor that teaches, and a plan that adapts to you." },
+  // "./" = each page's own address, so every page gets a self-referencing canonical tag.
+  alternates: { canonical: "./" },
+  applicationName: "Atlas",
+  keywords: ["IB MYP revision", "MYP question bank", "MYP past papers", "MYP flashcards", "MYP AI tutor", "MYP coursework feedback", "IB Middle Years Programme"],
+  openGraph: { siteName: "Atlas", type: "website", locale: "en", title: "Atlas — The MYP, charted.", description: "Exam-style questions, an AI tutor that teaches, and a plan that adapts to you." },
   twitter: { card: "summary_large_image" },
-  title: { default: "Atlas — MYP Revision Platform", template: "%s · Atlas" },
+  title: { default: "Atlas — IB MYP Revision: Question Bank, AI Tutor & Flashcards", template: "%s · Atlas" },
   description:
-    "Revision for IB Middle Years students: video solutions, topical questions, flashcards, an AI tutor and coursework feedback.",
+    "Atlas is an IB MYP revision platform: exam-style question bank with mark schemes, an AI tutor, flashcards, coursework feedback and a study plan for every subject.",
+  // Search Console "HTML tag" verification (optional; the DNS method needs nothing here).
+  verification: process.env.NEXT_PUBLIC_GSC_VERIFICATION ? { google: process.env.NEXT_PUBLIC_GSC_VERIFICATION } : undefined,
 };
+
+const ORG_LD = [
+  {
+    "@context": "https://schema.org",
+    "@type": "Organization",
+    name: "Atlas",
+    url: SITE_URL,
+    logo: `${SITE_URL}/brand/atlas-logo-sig.png`,
+    email: "atlasmyp@gmail.com",
+    description: "An independent revision platform for IB Middle Years Programme students.",
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "WebSite",
+    name: "Atlas",
+    url: SITE_URL,
+    inLanguage: "en",
+  },
+];
 
 export const viewport: Viewport = {
   width: "device-width",
@@ -84,7 +111,9 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
           <DeferredGlobals />
           <CookieConsent />
           <OverlayGuard />
+          <Analytics />
         </Providers>
+        <JsonLd data={ORG_LD} />
       </body>
     </html>
   );

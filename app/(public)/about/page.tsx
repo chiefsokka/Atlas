@@ -1,10 +1,16 @@
-import type { Metadata } from "next";
+import { pageMeta } from "@/lib/seo";
+import { Breadcrumbs } from "@/components/seo/breadcrumbs";
 
-export const metadata: Metadata = { title: "About" };
+export const metadata = pageMeta({
+  title: "About Atlas — an IB MYP revision platform",
+  description: "Atlas is an independent study platform for IB Middle Years students: topical questions with mark schemes, flashcards, an AI tutor and coursework feedback for all eight subject groups.",
+  path: "/about",
+});
 
 export default function AboutPage() {
   return (
     <div className="mx-auto grid max-w-content gap-10 px-5 py-16 md:grid-cols-12 md:gap-16 md:px-6 md:py-24">
+      <Breadcrumbs trail={[{ name: "About", href: "/about" }]} className="md:col-span-12 -mb-4" />
       <h1 className="font-display text-5xl text-text-primary md:col-span-5 md:text-7xl md:leading-[1]">
         About Atlas
       </h1>

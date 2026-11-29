@@ -32,3 +32,8 @@ _archive/
 *.dump
 *.sql
 *.sql.gz
+
+# secrets: never commit (note: .env and .env.local were committed earlier and are still tracked; see the security report)
+.env
+.env.*
+!.env.example

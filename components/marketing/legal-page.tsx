@@ -1,7 +1,8 @@
 import Link from "next/link";
+import { Breadcrumbs } from "@/components/seo/breadcrumbs";
 
 export const CONTACT_EMAIL = "atlasmyp@gmail.com";
-export const LEGAL_UPDATED = "2 November 2026";
+export const LEGAL_UPDATED = "30 November 2026";
 
 export interface LegalSection {
   title: string;
@@ -11,12 +12,15 @@ export interface LegalSection {
 /** Shared layout for the Terms and Privacy pages. */
 export function LegalPage({
   title,
+  path,
   intro,
   sections,
   other,
   extra,
 }: {
   title: string;
+  /** This page's address, for the breadcrumb trail. */
+  path: string;
   intro: string;
   sections: LegalSection[];
   other: { href: string; label: string };
@@ -25,6 +29,7 @@ export function LegalPage({
 }) {
   return (
     <div className="mx-auto max-w-3xl px-5 py-14 md:py-20">
+      <Breadcrumbs trail={[{ name: title, href: path }]} className="mb-5" />
       <p className="text-sm text-text-muted">Last updated {LEGAL_UPDATED}</p>
       <h1 className="mt-2 font-display text-5xl text-text-primary md:text-6xl">{title}</h1>
       <p className="mt-5 text-lg leading-relaxed text-text-body">{intro}</p>
