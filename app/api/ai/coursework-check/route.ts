@@ -1,6 +1,6 @@
 import { prisma } from "@/lib/prisma";
 import { requireRole } from "@/lib/auth";
-import { requirePro } from "@/lib/entitlement";
+import { requireCourseworkCheck } from "@/lib/entitlement";
 import { handler } from "@/lib/validation";
 import { completeJson, courseworkPrompt, getAiSettings } from "@/lib/anthropic";
 import { enforceRateLimit } from "@/lib/rate-limit";
@@ -27,7 +27,7 @@ const VALID_TYPES = new Set([
  */
 export const POST = handler(async (req: Request) => {
   const session = await requireRole(["STUDENT"]);
-  await requirePro(session.user, null, "The coursework checker");
+  await requireCourseworkCheck(session.user);
   const settings = await getAiSettings();
   await enforceRateLimit(`coursework:${session.user.id}`, settings.courseworkCheckLimit, 86_400_000);
 

@@ -4,16 +4,16 @@ import { JsonLd } from "@/components/seo/json-ld";
 import { pageMeta } from "@/lib/seo";
 
 export const metadata = pageMeta({
-  title: "Pricing — Free, Plus and Pro per subject",
-  description: "Start free with 25 questions per subject. Add Plus ($5) or Pro ($10) per subject, per month for 200 questions, the full bank, the AI coursework checker and more. Cancel any time.",
+  title: "Pricing: Free, Plus ($30) and Pro ($60) for 6 subjects",
+  description: "Start free with 25 questions per subject. Plus is $30 a month for 6 subjects (200 questions each, 2 coursework checks). Pro is $60 a month for 6 subjects with everything unlocked. Cancel any time.",
   path: "/pricing",
 });
 
 /** Visible FAQ. The structured data below is built from the same list, so the page and the markup always match. */
 const FAQ: { q: string; a: string }[] = [
   { q: "Is Atlas free?", a: "Yes. Every account starts free with 25 questions per subject, flashcards and up to 6 subjects. You only pay if you choose to upgrade a subject." },
-  { q: "How does pricing work?", a: "Plus is $5 and Pro is $10, per subject, per month. You can upgrade only the subjects you need, and each subject has its own plan." },
-  { q: "What do I get with Plus and Pro?", a: "Plus unlocks 200 questions per subject. Pro unlocks the full question bank, the AI coursework checker with all exemplars, diagnostic and practice tests, the study planner, video solutions and mock exams." },
+  { q: "How does pricing work?", a: "Plus is $5 and Pro is $10 per subject per month, so a full set of 6 subjects is $30 on Plus or $60 on Pro. You can also upgrade only the subjects you need, and each subject has its own plan." },
+  { q: "What do I get with Plus and Pro?", a: "Plus ($30 for 6 subjects) gives 200 questions per subject, flashcards, 1 coursework exemplar and 2 AI coursework checks per month. It does not include the AI tutor or consultancy. Pro ($60 for 6 subjects) unlocks everything with no restrictions: the full question bank, unlimited coursework checks and all exemplars, the AI tutor, diagnostics, practice tests, the study planner, video solutions, mock exams, the Personal Project planner and consultancy." },
   { q: "Can I cancel at any time?", a: "Yes. You can cancel a subject's plan whenever you like and it stays active until the end of the period you paid for. See our Terms of Service for the full refund terms." },
   { q: "Do schools pay differently?", a: "Yes. Schools pay per seat and the price scales with enrolment. Email atlasmyp@gmail.com for a quote." },
   { q: "Is Atlas affiliated with the IB?", a: "No. Atlas is an independent platform and is not affiliated with or endorsed by the International Baccalaureate Organization." },
@@ -30,7 +30,7 @@ export default function PricingPage() {
       <Breadcrumbs trail={[{ name: "Pricing", href: "/pricing" }]} className="mb-6" />
       <h1 className="text-center font-display text-5xl text-text-primary md:text-7xl">Pricing</h1>
       <p className="mx-auto mt-5 max-w-lg text-center text-lg text-text-body">
-        Start free, then add Plus or Pro for each subject. Cancel at any time. Schools pay per seat, and the price scales with enrolment.
+        Start free, then add Plus ($30 a month for 6 subjects) or Pro ($60 a month for 6 subjects). Cancel at any time. Schools pay per seat, and the price scales with enrolment.
       </p>
       <div className="mt-14">
         <PricingPreview />

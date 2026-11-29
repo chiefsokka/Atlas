@@ -1,6 +1,6 @@
 import { prisma } from "@/lib/prisma";
 import { hasActiveSubscription, hasPremiumAccess } from "@/lib/auth";
-import { QUESTION_LIMIT, TIER_RANK, type Tier } from "@/lib/plans";
+import { PLUS_COURSEWORK_CHECKS, QUESTION_LIMIT, TIER_RANK, type Tier } from "@/lib/plans";
 
 /** Does the 7-day sign-up trial unlock everything? Set to false to make the trial a no-op. */
 export const TRIAL_GRANTS_PRO = false;
@@ -41,6 +41,35 @@ export function tierFor(m: { all: Tier | null; bySubject: Record<string, Tier> }
 
 export function hasAnyPro(m: { all: Tier | null; bySubject: Record<string, Tier> }): boolean {
   return m.all === "PRO" || Object.values(m.bySubject).includes("PRO");
+}
+
+export function hasAnyPlus(m: { all: Tier | null; bySubject: Record<string, Tier> }): boolean {
+  return m.all === "PLUS" || m.all === "PRO" || Object.values(m.bySubject).some((t) => t === "PLUS" || t === "PRO");
+}
+
+function monthStart(): Date {
+  const d = new Date();
+  return new Date(Date.UTC(d.getUTCFullYear(), d.getUTCMonth(), 1));
+}
+
+/** AI coursework checks used this month and the allowance: unlimited on Pro, a small monthly allowance on Plus, none on Free. */
+export async function courseworkAllowance(user: U) {
+  const m = await tierMap(user);
+  if (hasAnyPro(m)) return { tier: "PRO" as const, limit: Infinity, used: 0 };
+  const used = await prisma.courseWorkSubmission.count({ where: { studentId: user.id, submittedAt: { gte: monthStart() } } });
+  return { tier: hasAnyPlus(m) ? ("PLUS" as const) : ("FREE" as const), limit: hasAnyPlus(m) ? PLUS_COURSEWORK_CHECKS : 0, used };
+}
+
+/** Throw a paywalled 403 unless this user may run another coursework check. */
+export async function requireCourseworkCheck(user: U) {
+  const a = await courseworkAllowance(user);
+  if (a.used >= a.limit) {
+    const msg = a.tier === "PLUS"
+      ? `You have used your ${PLUS_COURSEWORK_CHECKS} coursework checks for this month. Pro has unlimited checks.`
+      : "The coursework checker is part of the Plus and Pro plans.";
+    throw Response.json({ error: msg, paywalled: true, need: a.tier === "PLUS" ? "PRO" : "PLUS" }, { status: 403 });
+  }
+  return a;
 }
 
 /** Throw a paywalled 403 unless the user has Pro in this subject (or in any subject when none is given). */

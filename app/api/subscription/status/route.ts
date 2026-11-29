@@ -1,7 +1,7 @@
 import { prisma } from "@/lib/prisma";
 import { requireAuth } from "@/lib/auth";
 import { handler } from "@/lib/validation";
-import { tierMap, tierFor, hasAnyPro, TRIAL_GRANTS_PRO } from "@/lib/entitlement";
+import { tierMap, tierFor, hasAnyPro, hasAnyPlus, courseworkAllowance, TRIAL_GRANTS_PRO } from "@/lib/entitlement";
 import { PLAN_PRICE_CENTS, QUESTION_LIMIT } from "@/lib/plans";
 
 // Per-request data: never prerender or cache.
@@ -24,6 +24,8 @@ export const GET = handler(async () => {
     trialActive: Boolean(trial),
     trialEndsAt: me.trialEndsAt?.toISOString() ?? null,
     hasPro: hasAnyPro(m),
+    hasPlus: hasAnyPlus(m),
+    coursework: await courseworkAllowance({ id: me.id, role: me.role, subscriptionStatus: me.subscriptionStatus, trialEndsAt: me.trialEndsAt?.toISOString() ?? null }).then((a) => ({ tier: a.tier, limit: Number.isFinite(a.limit) ? a.limit : null, used: a.used })),
     hasBilling: Boolean(me.stripeCustomerId),
     prices: PLAN_PRICE_CENTS,
     limits: { FREE: QUESTION_LIMIT.FREE, PLUS: QUESTION_LIMIT.PLUS },

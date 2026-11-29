@@ -12,3 +12,4 @@
 - restore/2026-11-26-0102-error-sweep — before: study planner internal error fix + error sweep
 - restore/2026-11-26-0836-teacher-oneclick — before: one-click teacher approval link + admin quick-verify
 - restore/2026-11-29-0919-speed-paywall-firebase — before: speed, paywalls, admin fixes, firebase login, admin app
+- restore/2026-11-30-0234-conversion-pages — before: pricing clarity, subject landing pages, free notes, Personal Project hub, MYP comparison page, MYP 5 eAssessment hub

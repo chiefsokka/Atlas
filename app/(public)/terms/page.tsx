@@ -34,7 +34,7 @@ export default function TermsPage() {
         {
           title: "Plans, subscriptions and payments",
           body: [
-            "Student accounts start on the free plan, which includes 25 questions per subject and flashcards. Plus ($5 per subject, per month) and Pro ($10 per subject, per month) are paid plans you can add for each subject.",
+            "Student accounts start on the free plan, which includes 25 questions per subject and flashcards. Plus ($5 per subject per month, or $30 for all 6 subjects) and Pro ($10 per subject per month, or $60 for all 6 subjects) are paid plans you can add for each subject.",
             "Paid plans renew automatically each billing period until cancelled. You can cancel at any time from the Subscription page; access continues until the end of the paid period. Payments are processed by Stripe, and we do not store card details.",
             "Prices are shown before you pay and may change for future billing periods with notice. Refunds are covered by our Refund Policy at /refunds. Nothing in these terms or that policy limits any refund or cancellation right that the law of your country gives you. Schools are billed per seat under the plan they choose.",
           ],

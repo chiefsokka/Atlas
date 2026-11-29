@@ -38,7 +38,8 @@ export function SiteFooter() {
       <footer><div className="wrap">
         <div className="fc4">
           <div><b>Platform</b><Link href="/pricing">Pricing</Link><Link href="/signup">Sign up</Link><Link href="/login">Log in</Link><Link href="/plaza">Atlas Plaza tour</Link></div>
-          <div><b>Company</b><Link href="/about">About</Link></div>
+          <div><b>Revise</b><Link href="/subjects">Subjects</Link><Link href="/personal-project">Personal Project</Link><Link href="/myp-5-eassessment">MYP 5 eAssessment</Link><Link href="/command-terms">Command terms</Link></div>
+          <div><b>Company</b><Link href="/about">About</Link><Link href="/compare">Compare</Link></div>
           <div><b>Legal</b><Link href="/terms">Terms of service</Link><Link href="/privacy">Privacy policy</Link><Link href="/cookies">Cookie policy</Link><Link href="/refunds">Refund policy</Link><a href="#" data-cookie-settings>Cookie settings</a></div>
           <p>Atlas is independent and is not affiliated with the International Baccalaureate Organization.</p>
         </div>

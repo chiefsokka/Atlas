@@ -334,7 +334,7 @@ export function CompassLanding() {
             <p className="cx-eyebrow"><span>ATLAS / 00</span> Built for IB MYP students</p>
             <h1>The MYP, <em>charted.</em></h1>
             <p className="cx-lede">Every tool an MYP student reaches for, built into one instrument. Scroll to take it apart and see how each piece works.</p>
-            <div className="cx-cta"><Link className="cx-btn" href="/signup">Get started free →</Link><span>Free to start. Plus $5, Pro $10 per subject, per month.</span></div>
+            <div className="cx-cta"><Link className="cx-btn" href="/signup">Get started free →</Link><span>Free to start. Plus $30, Pro $60 a month for 6 subjects.</span></div>
           </div>
           <div ref={hint} className="cx-hint" aria-hidden><i />Scroll to open the compass · drag to look around</div>
 
@@ -376,7 +376,8 @@ export function CompassLanding() {
       <footer><div className="wrap">
         <div className="fc4">
           <div><b>Platform</b><Link href="/pricing">Pricing</Link><Link href="/signup">Sign up</Link><Link href="/login">Log in</Link></div>
-          <div><b>Company</b><Link href="/about">About</Link></div>
+          <div><b>Revise</b><Link href="/subjects">Subjects</Link><Link href="/personal-project">Personal Project</Link><Link href="/myp-5-eassessment">MYP 5 eAssessment</Link><Link href="/command-terms">Command terms</Link></div>
+          <div><b>Company</b><Link href="/about">About</Link><Link href="/compare">Compare</Link></div>
           <div><b>Legal</b><Link href="/terms">Terms of service</Link><Link href="/privacy">Privacy policy</Link><Link href="/cookies">Cookie policy</Link><Link href="/refunds">Refund policy</Link><a href="#" data-cookie-settings>Cookie settings</a></div>
           <p>Atlas is independent and is not affiliated with the International Baccalaureate Organization.</p>
         </div>

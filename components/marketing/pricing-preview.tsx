@@ -18,20 +18,32 @@ const STUDENT_PLANS = [
   },
   {
     name: "Plus",
-    price: "$5",
-    cadence: "per subject, per month",
-    features: ["200 questions per subject", "Flashcards", "Everything in Free"],
+    price: "$30",
+    cadence: "per month for 6 subjects ($5 each)",
+    features: ["200 questions per subject", "Flashcards", "1 coursework exemplar", "2 AI coursework checks per month", "No AI tutor or consultancy"],
     cta: "Get started",
     highlighted: false,
   },
   {
     name: "Pro",
-    price: "$10",
-    cadence: "per subject, per month",
-    features: ["The full question bank", "AI coursework checker and exemplars", "Diagnostic tests, practice tests and study planner", "Video solutions and mock exams", "Personal Project planner and human consultancy"],
+    price: "$60",
+    cadence: "per month for 6 subjects ($10 each)",
+    features: ["Everything on the site, with no restrictions", "The full question bank for every subject", "Unlimited AI coursework checks and all exemplars", "The AI tutor, practice tests, study planner and mock exams", "Personal Project planner and human consultancy"],
     cta: "Get started",
     highlighted: true,
   },
+];
+
+/** Same limits the server enforces (lib/plans.ts and lib/entitlement.ts). */
+const COMPARE: [string, string, string, string][] = [
+  ["Price", "$0", "$30 per month for 6 subjects", "$60 per month for 6 subjects"],
+  ["Questions per subject", "25", "200", "All"],
+  ["Mark schemes and flashcards", "Yes", "Yes", "Yes"],
+  ["Coursework exemplars", "1", "1", "All"],
+  ["AI coursework checks", "None", "2 per month", "Unlimited"],
+  ["AI tutor", "No", "No", "Yes"],
+  ["Diagnostics, practice tests, study planner, mock exams", "No", "No", "Yes"],
+  ["Personal Project planner and consultancy", "No", "No", "Yes"],
 ];
 
 const INSTITUTION_PLANS = [
@@ -140,6 +152,31 @@ export function PricingPreview() {
           </article>
         ))}
       </div>
+      {tab === "student" && (
+        <div className="mt-12 overflow-x-auto">
+          <table className="w-full min-w-[34rem] border-collapse text-left text-[15px]">
+            <caption className="sr-only">What is included in each student plan</caption>
+            <thead>
+              <tr className="border-b border-border text-text-primary">
+                <th scope="col" className="py-3 pr-4 font-medium">What you get</th>
+                <th scope="col" className="px-4 py-3 font-medium">Free</th>
+                <th scope="col" className="px-4 py-3 font-medium">Plus</th>
+                <th scope="col" className="px-4 py-3 font-medium">Pro</th>
+              </tr>
+            </thead>
+            <tbody className="divide-y divide-border text-text-body">
+              {COMPARE.map((r) => (
+                <tr key={r[0]}>
+                  <th scope="row" className="py-3 pr-4 font-normal text-text-primary">{r[0]}</th>
+                  <td className="px-4 py-3">{r[1]}</td>
+                  <td className="px-4 py-3">{r[2]}</td>
+                  <td className="px-4 py-3">{r[3]}</td>
+                </tr>
+              ))}
+            </tbody>
+          </table>
+        </div>
+      )}
       <p className="mt-6 text-center text-xs text-text-muted">
         Prices are in US dollars. You can cancel at any time. Schools: email {CONTACT_EMAIL} for a quote.
       </p>

@@ -76,7 +76,7 @@ export default function SubscriptionPage() {
 
   return (
     <div>
-      <PageHeader title="Plans" description="Pick a plan and it applies to every subject you study. Plus is $5 and Pro is $10 per subject, per month." />
+      <PageHeader title="Plans" description="Pick a plan and it applies to every subject you study. Plus is $5 and Pro is $10 per subject per month: $30 and $60 for all 6 subjects." />
 
       {data.trialActive && data.trialEndsAt && (
         <p className="mb-6 rounded-card border border-accent/40 bg-accent-light/50 px-4 py-3 text-sm text-text-body">

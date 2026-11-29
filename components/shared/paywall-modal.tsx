@@ -48,8 +48,8 @@ export function PaywallModal() {
         <DialogTitle className="text-center font-display text-2xl">{need === "PRO" ? "Part of Pro" : "Unlock more"}</DialogTitle>
         <DialogDescription className="text-center">
           {need === "PRO"
-            ? "This is part of the Pro plan ($10 per subject, per month): the full question bank, AI coursework checker, exemplars, diagnostics, practice tests, study planner, video solutions, mock exams and more."
-            : "Free covers 25 questions per subject. Plus ($5 per subject, per month) opens 200, and Pro ($10) opens everything."}
+            ? "This is part of the Pro plan ($10 per subject per month, or $60 for all 6 subjects): the full question bank, AI coursework checker, exemplars, diagnostics, practice tests, study planner, video solutions, mock exams and more."
+            : "Free covers 25 questions per subject. Plus ($5 per subject, or $30 for all 6 subjects) opens 200 questions per subject, and Pro ($10 per subject, or $60 for all 6) opens everything."}
         </DialogDescription>
         <div className="mt-6 flex flex-col gap-2">
           <Button
