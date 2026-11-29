@@ -78,6 +78,9 @@ export const authOptions: NextAuthOptions = {
           GoogleProvider({
             clientId: process.env.GOOGLE_CLIENT_ID,
             clientSecret: process.env.GOOGLE_CLIENT_SECRET,
+            // Someone who first signed up with email + password can now also use Google for the same address.
+            // Safe because the signIn callback below only lets Google through when Google itself says the email is verified.
+            allowDangerousEmailAccountLinking: true,
           }),
         ]
       : []),
