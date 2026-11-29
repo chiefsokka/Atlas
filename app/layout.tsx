@@ -48,7 +48,7 @@ const ORG_LD = [
     "@type": "Organization",
     name: "Atlas",
     url: SITE_URL,
-    logo: `${SITE_URL}/brand/atlas-logo-sig.png`,
+    logo: `${SITE_URL}/icon.png`,
     email: "atlasmyp@gmail.com",
     description: "An independent revision platform for IB Middle Years Programme students.",
   },
