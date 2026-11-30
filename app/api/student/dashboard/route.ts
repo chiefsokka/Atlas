@@ -3,12 +3,15 @@ import { requireRole } from "@/lib/auth";
 import { tierMap, hasAnyPro } from "@/lib/entitlement";
 import { handler } from "@/lib/validation";
 import { updatePerformance, weakPoints, type Factors } from "@/lib/performance";
+import { syncLaunchpadResultsThrottled } from "@/lib/launchpad-sync";
 import { levelForScore, nextLevel, progressInLevel } from "@/lib/levels";
 
 /** Aggregated data for the student dashboard's four zones. */
 export const GET = handler(async () => {
   const session = await requireRole(["STUDENT", "ADMIN"]);
   const userId = session.user.id;
+  // Bring in any newly released Launchpad results (new ones raise a notification). Not awaited: never slows the dashboard.
+  if (session.user.role === "STUDENT") void syncLaunchpadResultsThrottled(userId, session.user.name ?? null);
 
   const [profile, recentActivity, upcomingAssignments, latestDiagnostic, recentMocks, attemptStats, perfRow, tiers, perSubject] =
     await Promise.all([
