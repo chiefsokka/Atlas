@@ -28,6 +28,7 @@ export default function MockExamsPage() {
   const [history, setHistory] = useState<Mock[]>([]);
   const [error, setError] = useState<string | null>(null);
   const [launching, setLaunching] = useState<string | null>(null);
+  const [verify, setVerify] = useState<{ assignmentId: string; sent: boolean; code: string; busy: boolean } | null>(null);
 
   const loadHistory = () =>
     fetch("/api/student/dashboard")
@@ -53,7 +54,12 @@ export default function MockExamsPage() {
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify({ assignmentId }),
       });
-      const body = (await res.json()) as { launchUrl?: string; error?: string };
+      const body = (await res.json()) as { launchUrl?: string; error?: string; needVerify?: boolean };
+      if (res.status === 403 && body.needVerify) {
+        setVerify({ assignmentId, sent: false, code: "", busy: false });
+        setLaunching(null);
+        return;
+      }
       if (!res.ok || !body.launchUrl) throw new Error(body.error ?? "Could not open Launchpad");
       window.location.assign(body.launchUrl);
     } catch (e) {
@@ -62,11 +68,59 @@ export default function MockExamsPage() {
     }
   };
 
+  const verifyStep = async () => {
+    if (!verify) return;
+    setVerify({ ...verify, busy: true });
+    setError(null);
+    const res = await fetch("/api/mock-exams/launchpad/verify-email", {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify(verify.sent ? { code: verify.code } : {}),
+    });
+    const body = (await res.json()) as { error?: string; verified?: boolean; sent?: boolean };
+    if (!res.ok) {
+      setError(body.error ?? "Could not confirm your email.");
+      setVerify({ ...verify, busy: false });
+    } else if (body.verified) {
+      const id = verify.assignmentId;
+      setVerify(null);
+      void launch(id);
+    } else {
+      setVerify({ ...verify, sent: true, busy: false });
+    }
+  };
+
   return (
     <div>
       <PageHeader mascot="think" title="Mock Exams" description="On-screen practice exams under real conditions, run by Launchpad." />
 
       {error && <p className="mb-4 rounded-btn bg-warning/15 px-3 py-2 text-sm text-warning">{error}</p>}
+
+      {verify && (
+        <Card className="mb-6">
+          <CardHeader><CardTitle className="text-base">Confirm your email to open Launchpad</CardTitle></CardHeader>
+          <CardContent className="space-y-3 text-sm text-text-body">
+            <p>Launchpad links your exam account to your Atlas email, so we need to confirm it is yours first. This only happens once.</p>
+            {verify.sent && (
+              <input
+                inputMode="numeric"
+                maxLength={4}
+                value={verify.code}
+                onChange={(e) => setVerify({ ...verify, code: e.target.value.replace(/\D/g, "") })}
+                placeholder="4-digit code"
+                aria-label="4-digit code from your email"
+                className="h-10 w-40 rounded-btn border border-border bg-surface px-3 text-text-primary"
+              />
+            )}
+            <div className="flex gap-2">
+              <Button size="sm" onClick={verifyStep} loading={verify.busy} disabled={verify.sent && verify.code.length !== 4}>
+                {verify.sent ? "Confirm and open Launchpad" : "Email me a code"}
+              </Button>
+              <Button size="sm" variant="ghost" onClick={() => setVerify(null)}>Cancel</Button>
+            </div>
+          </CardContent>
+        </Card>
+      )}
 
       <h2 className="mb-3 text-lg font-semibold text-text-primary">Exam bundle</h2>
       {exams === null ? (

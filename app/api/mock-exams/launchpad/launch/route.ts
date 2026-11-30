@@ -16,6 +16,7 @@ export const POST = handler(async (req: Request) => {
   const { assignmentId } = await parseBody(req, schema);
   const user = await prisma.user.findUnique({ where: { id: session.user.id }, select: { id: true, email: true, name: true, emailVerified: true } });
   if (!user?.email) return Response.json({ error: "Your account needs an email address." }, { status: 400 });
-  const token = signLaunchToken({ id: user.id, email: user.email, name: user.name, emailVerified: user.emailVerified !== null }, assignmentId);
+  if (!user.emailVerified) return Response.json({ error: "Confirm your email to open Launchpad.", needVerify: true }, { status: 403 });
+  const token = signLaunchToken({ id: user.id, email: user.email, name: user.name, emailVerified: true }, assignmentId);
   return Response.json({ launchUrl: `${LAUNCHPAD_URL}/api/atlas/launch?token=${encodeURIComponent(token)}&assignment=${assignmentId}` });
 });
