@@ -17,8 +17,8 @@ const b64 = (s: string) => Buffer.from(s).toString("base64url");
 const sign = (data: string) => crypto.createHmac("sha256", secret()).update(data).digest("hex");
 
 /** Ten-minute, single-use sign-in token for one student (and optionally one exam). */
-export function signLaunchToken(user: { id: string; email: string; name?: string | null }, assignmentId?: string) {
-  const payload = b64(JSON.stringify({ sub: user.id, email: user.email, name: user.name ?? "", aid: assignmentId ?? null, jti: crypto.randomUUID(), exp: Date.now() + 10 * 60_000 }));
+export function signLaunchToken(user: { id: string; email: string; name?: string | null; emailVerified?: boolean }, assignmentId?: string) {
+  const payload = b64(JSON.stringify({ sub: user.id, email: user.email, email_verified: user.emailVerified === true, name: user.name ?? "", aid: assignmentId ?? null, jti: crypto.randomUUID(), exp: Date.now() + 10 * 60_000 }));
   return `${payload}.${sign(payload)}`;
 }
 
