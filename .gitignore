@@ -37,3 +37,4 @@ _archive/
 .env
 .env.*
 !.env.example
+.launchpad-ref/

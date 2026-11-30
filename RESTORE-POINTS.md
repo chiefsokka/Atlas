@@ -18,3 +18,4 @@
 - restore/2026-11-30-1153-idle-premium — before: idle screen premium redo (aura)
 - restore/2026-11-30-1220-idle-compass — before: idle screen uses the 3D compass scene
 - restore/2026-11-30-1908-aeo-geo — before: AEO/GEO setup and compare page
+- restore/2026-11-30-1933-launchpad — before: Launchpad mock-exam integration

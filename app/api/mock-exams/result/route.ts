@@ -2,8 +2,7 @@ import crypto from "crypto";
 import { prisma } from "@/lib/prisma";
 import { parseBody, mockExamResultSchema, handler } from "@/lib/validation";
 import { enforceRateLimit, clientIp } from "@/lib/rate-limit";
-import { notify, trackEvent } from "@/lib/activity";
-import { generateDiagnostic } from "@/lib/diagnostics";
+import { recordMockResult } from "@/lib/mock-results";
 
 export const runtime = "nodejs";
 export const maxDuration = 120;
@@ -69,48 +68,7 @@ export const POST = handler(async (req: Request) => {
     return Response.json({ error: "Unknown studentId" }, { status: 404 });
   }
 
-  // Idempotent upsert on the simulator's session id.
-  const mockExam = await prisma.mockExam.upsert({
-    where: { externalSessionId: data.externalSessionId },
-    update: {
-      score: data.score,
-      maxScore: data.maxScore,
-      breakdown: data.breakdown,
-      completedAt: new Date(data.completedAt),
-    },
-    create: {
-      studentId: data.studentId,
-      subjectId: data.subjectId ?? null,
-      externalSessionId: data.externalSessionId,
-      score: data.score,
-      maxScore: data.maxScore,
-      breakdown: data.breakdown,
-      completedAt: new Date(data.completedAt),
-    },
-  });
-
-  // Notify the student's teachers.
-  const teachers = await prisma.classroom.findMany({
-    where: { enrollments: { some: { studentId: data.studentId } } },
-    select: { teacherId: true },
-    distinct: ["teacherId"],
-  });
-  const pct = Math.round((data.score / data.maxScore) * 100);
-  await Promise.all(
-    teachers.map((t) =>
-      notify(
-        t.teacherId,
-        `Mock exam completed: ${student.name ?? "A student"}`,
-        `Score: ${data.score}/${data.maxScore} (${pct}%)`,
-        `/teacher/mock-results`
-      )
-    )
-  );
-  await notify(data.studentId, "Mock exam result recorded", `You scored ${pct}%.`, "/student/mock-exams");
-  void trackEvent(data.studentId, "mock_completed", { mockExamId: mockExam.id, score: data.score, maxScore: data.maxScore });
-
-  // Best-effort diagnostic refresh (does not block the webhook response).
-  void generateDiagnostic(data.studentId, data.subjectId ?? null);
+  const mockExam = await recordMockResult(data, student.name);
 
   return Response.json({ ok: true, mockExamId: mockExam.id });
 });
