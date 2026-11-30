@@ -38,3 +38,5 @@ _archive/
 .env.*
 !.env.example
 .launchpad-ref/
+launchpad-secret.txt
+*.log
