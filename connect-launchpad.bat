@@ -1,11 +1,6 @@
 @echo off
 cd /d "%~dp0.launchpad-ref"
-echo === launchpad rebase and push === > "%~dp0connect-launchpad3.log"
-git fetch origin >> "%~dp0connect-launchpad3.log" 2>&1
-git rebase origin/master >> "%~dp0connect-launchpad3.log" 2>&1
-echo REBASE_EXIT=%ERRORLEVEL% >> "%~dp0connect-launchpad3.log"
-if errorlevel 1 ( git rebase --abort >> "%~dp0connect-launchpad3.log" 2>&1 & goto done )
-git push origin atlas-integration:master >> "%~dp0connect-launchpad3.log" 2>&1
-echo PUSHMASTER_EXIT=%ERRORLEVEL% >> "%~dp0connect-launchpad3.log"
-:done
-echo CONNECT_DONE >> "%~dp0connect-launchpad3.log"
+echo === push link-existing branch === > "%~dp0connect-launchpad5.log"
+git push -u origin atlas-link-existing >> "%~dp0connect-launchpad5.log" 2>&1
+echo PUSH_EXIT=%ERRORLEVEL% >> "%~dp0connect-launchpad5.log"
+echo CONNECT_DONE >> "%~dp0connect-launchpad5.log"

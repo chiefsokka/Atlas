@@ -33,24 +33,6 @@ export async function launchpadGet<T>(path: string): Promise<T> {
   return (await res.json()) as T;
 }
 
-/** Signed server-to-server POST. The signature covers the timestamp, path and a hash of the body. */
-export async function launchpadPost<T>(path: string, body: unknown): Promise<T> {
-  const ts = String(Date.now());
-  const raw = JSON.stringify(body);
-  const res = await fetch(`${LAUNCHPAD_URL}${path}`, {
-    method: "POST",
-    headers: { "content-type": "application/json", "x-atlas-timestamp": ts, "x-atlas-signature": sign(`${ts}.${path}.${crypto.createHash("sha256").update(raw).digest("hex")}`) },
-    body: raw,
-    cache: "no-store",
-  });
-  if (!res.ok) throw Response.json({ error: "Launchpad did not answer. Try again shortly." }, { status: 502 });
-  return (await res.json()) as T;
-}
-
-/** Links (and creates where missing) Launchpad accounts for these Atlas students, matched by email. */
-export const syncStudentsToLaunchpad = (users: { id: string; email: string; name: string | null }[]) =>
-  launchpadPost<{ linked: number; skipped: { email: string; reason: string }[] }>("/api/atlas/sync-users", { users: users.map((u) => ({ id: u.id, email: u.email, name: u.name ?? "" })) });
-
 export interface BundleExam {
   assignmentId: string;
   title: string;
