@@ -14,3 +14,4 @@
 - restore/2026-11-29-0919-speed-paywall-firebase — before: speed, paywalls, admin fixes, firebase login, admin app
 - restore/2026-11-30-0234-conversion-pages — before: pricing clarity, subject landing pages, free notes, Personal Project hub, MYP comparison page, MYP 5 eAssessment hub
 - restore/2026-11-30-0308-google-admin-fix — before: Google returning-user account re-link, admin recovery, payments
+- restore/2026-11-30-0834-idle-fluid — before: idle screen liquid redesign

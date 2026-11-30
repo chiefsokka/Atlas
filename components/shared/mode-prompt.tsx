@@ -52,7 +52,7 @@ export function ModePrompt() {
   if (!open) return null;
   return (
     <div className="mode-scrim" role="dialog" aria-modal="true" aria-labelledby="mode-title">
-      <div className="mode-card">
+      <div className="mode-card mode-card-dark">
         <h2 id="mode-title" className="mode-title">How should Atlas feel today?</h2>
         <p className="mode-sub">Pick a mode for this session. You can change it any time from Account &amp; security.</p>
         <div className="mode-opts">

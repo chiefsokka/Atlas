@@ -310,7 +310,7 @@ export function CompassLanding() {
       <link rel="modulepreload" href="/vendor/three.module.min.js" />
       {offer && (
         <div className="mode-scrim" role="dialog" aria-modal="true" aria-labelledby="tour-title">
-          <div className="mode-card">
+          <div className="mode-card mode-card-dark">
             <h2 id="tour-title" className="mode-title">Want to see Atlas in action?</h2>
             <p className="mode-sub">Take a two-minute drive through Atlas Plaza and try each tool yourself. You can come back to the tour any time from the bottom of this page.</p>
             <div className="mode-opts">

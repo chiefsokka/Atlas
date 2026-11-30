@@ -55,7 +55,7 @@ export function SchoolPrompt() {
   if (!open) return null;
   return (
     <div className="mode-scrim" role="dialog" aria-modal="true" aria-labelledby="school-title">
-      <div className="mode-card" style={{ overflow: "visible" }}>
+      <div className="mode-card mode-card-dark" style={{ overflow: "visible" }}>
         <School className="mb-2 h-6 w-6 text-accent" aria-hidden />
         <h2 id="school-title" className="mode-title">Which school are you at?</h2>
         <p className="mode-sub">This only tells us which schools use Atlas. It doesn&apos;t join you to a school account.</p>

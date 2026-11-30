@@ -206,3 +206,13 @@ html[data-perf="on"] .cu-portal-backdrop{opacity:.6}
 .bp[data-phase="zoom"],.bp[data-phase="out"]{pointer-events:none}
 @media (prefers-reduced-motion:reduce){.bp-stage{animation-duration:.01s}.bp-l,.bp-write,.bp-date,.bp-flash,.bp-grid{animation-duration:.01s!important;animation-delay:0s!important}}
 .cu-year,.cu-grade,.cu-head h1,.cu-card-title{font-variant-numeric:lining-nums}
+
+/* Landing tour offer: always a dark card with light text. It used the theme's surface colour for the card and the theme's
+   text colour for the words, and the two sometimes came from different palettes (cream text on a cream card). */
+.mode-card-dark{background-color:#0f1a16;color:#ece7da;border-color:rgba(236,231,218,.14)}
+.mode-card-dark .mode-title{color:#ece7da}
+.mode-card-dark .mode-sub,.mode-card-dark .mode-opt span{color:rgba(236,231,218,.7)}
+.mode-card-dark .mode-opt{color:#ece7da;background:rgba(236,231,218,.06);border-color:rgba(236,231,218,.16)}
+.mode-card-dark .mode-opt[data-on="true"]{border-color:#c4a672}
+.mode-card-dark .mode-opt em{color:#c4a672}
+.mode-card-dark{background-image:linear-gradient(#c4a672,#c4a672),linear-gradient(#c4a672,#c4a672)}
