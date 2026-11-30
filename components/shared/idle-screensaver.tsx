@@ -2,7 +2,6 @@
 
 import { useCallback, useEffect, useRef, useState } from "react";
 import { usePathname } from "next/navigation";
-import { Mascot } from "@/components/shared/mascot";
 import { cn } from "@/lib/utils";
 
 /** Minutes of no input before Atlas falls asleep. */
@@ -127,6 +126,8 @@ export function IdleScreensaver() {
   const [shown, setShown] = useState(false);
   const canvasRef = useRef<HTMLCanvasElement>(null);
   const driftRef = useRef<HTMLDivElement>(null);
+  const sceneRef = useRef<HTMLCanvasElement>(null);
+  const [sceneOn, setSceneOn] = useState(false);
   const clock = useClock();
   const timer = useRef<ReturnType<typeof setTimeout> | null>(null);
   const blocked = NEVER_SLEEP.some((r) => r.test(path));
@@ -160,9 +161,27 @@ export function IdleScreensaver() {
     const id = requestAnimationFrame(() => setShown(true));
     const reduced = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
     const cvs = canvasRef.current;
-    const stop = cvs
+    const stopAura = cvs
       ? startAura(cvs, reduced, (x, y) => { if (driftRef.current) driftRef.current.style.transform = `translate3d(${(x * -7).toFixed(2)}px, ${(y * -5).toFixed(2)}px, 0)`; })
       : () => {};
+    // The real thing: the same 3D compass as the landing page, in its quiet hero state, floating in fog and light, with a
+    // very slow camera breath and the usual cursor tilt. Reduced motion and performance mode keep the calm aura instead.
+    let cancelled = false, handle: { stop(): void } | null = null, auraStopped = false;
+    const perf = document.documentElement.getAttribute("data-perf") === "on";
+    const sc = sceneRef.current;
+    if (sc && !reduced && !perf) {
+      const lite = (navigator.hardwareConcurrency || 8) <= 4 || ((navigator as Navigator & { deviceMemory?: number }).deviceMemory ?? 8) <= 4 || window.innerWidth < 700;
+      sc.width = Math.round(window.innerWidth); sc.height = Math.round(window.innerHeight);
+      import("@/components/marketing/compass/compass-scene")
+        .then((m) => m.startCompass(sc, () => {}, () => 0.003 + 0.004 * (1 - Math.cos(performance.now() / 16000)), undefined, false, false, lite))
+        .then((h) => {
+          if (cancelled) { h.stop(); return; }
+          handle = h; setSceneOn(true);
+          setTimeout(() => { if (!cancelled && !auraStopped) { auraStopped = true; stopAura(); } }, 1800); // the aura stays underneath until the scene has faded in
+        })
+        .catch(() => { /* keep the aura */ });
+    }
+    const stop = () => { cancelled = true; handle?.stop(); handle = null; if (!auraStopped) { auraStopped = true; stopAura(); } setSceneOn(false); };
     const wake = (e: Event) => {
       e.preventDefault();
       setAsleep(false);
@@ -197,16 +216,20 @@ export function IdleScreensaver() {
       className={cn("fixed inset-0 z-[9999] overflow-hidden bg-bg transition-opacity duration-[1600ms] ease-out", shown ? "opacity-100" : "opacity-0")}
     >
       <canvas ref={canvasRef} className="absolute inset-0 h-full w-full" aria-hidden />
+      <canvas ref={sceneRef} className={cn("absolute inset-0 h-full w-full transition-opacity duration-[2200ms] ease-out", sceneOn ? "opacity-100" : "opacity-0")} aria-hidden />
       {/* fine grain + a soft vignette: the part that makes it feel like a surface instead of a screen */}
-      <div className="pointer-events-none absolute inset-0 mix-blend-soft-light opacity-[0.16]" style={{ backgroundImage: `url(${grain()})`, backgroundSize: "128px 128px" }} aria-hidden />
-      <div className="pointer-events-none absolute inset-0" style={{ background: "radial-gradient(ellipse at 50% 45%, transparent 45%, rgb(var(--color-bg) / 0.55) 100%)" }} aria-hidden />
-      <div ref={driftRef} className="pointer-events-none absolute inset-0 flex flex-col items-center justify-center px-6 text-center will-change-transform">
-        <p className="font-display text-[clamp(4.5rem,15vw,9.5rem)] font-light leading-none tracking-tight text-text-primary tabular-nums" style={{ opacity: 0.94 }}>{clock.time}</p>
-        <p className="mt-4 text-[0.95rem] font-medium tracking-[0.02em] text-text-primary/70 sm:text-lg">{clock.date}</p>
-        <div className="mt-12 opacity-80"><Mascot pose="sleep" float className="w-14 sm:w-16" /></div>
-        <p className="mt-6 text-[0.7rem] font-medium uppercase tracking-[0.32em] text-text-primary/45">Atlas is resting</p>
+      <div className="pointer-events-none absolute inset-0 mix-blend-soft-light opacity-[0.12]" style={{ backgroundImage: `url(${grain()})`, backgroundSize: "128px 128px" }} aria-hidden />
+      <div className="pointer-events-none absolute inset-0" style={{ background: "radial-gradient(ellipse at 50% 48%, transparent 40%, rgb(var(--color-bg) / 0.6) 100%)" }} aria-hidden />
+      <div ref={driftRef} className="pointer-events-none absolute inset-0 flex flex-col items-center justify-between px-6 pb-[9vh] pt-[10vh] text-center will-change-transform">
+        <div className="[text-shadow:0_2px_40px_rgba(0,0,0,0.35)]">
+          <p className="font-display text-[clamp(4rem,12vw,8rem)] font-light leading-none tracking-tight text-text-primary tabular-nums" style={{ opacity: 0.95 }}>{clock.time}</p>
+          <p className="mt-3 text-[0.9rem] font-medium tracking-[0.02em] text-text-primary/70 sm:text-lg">{clock.date}</p>
+        </div>
+        <div className="[text-shadow:0_2px_30px_rgba(0,0,0,0.4)]">
+          <p className="text-[0.68rem] font-medium uppercase tracking-[0.34em] text-text-primary/55">Atlas is resting</p>
+          <p className="mt-4 text-xs tracking-[0.08em] text-text-primary/40 motion-safe:animate-[idle-hint_5s_ease-in-out_infinite]">Click or press any key to wake</p>
+        </div>
       </div>
-      <p className="pointer-events-none absolute inset-x-0 bottom-9 text-center text-xs tracking-[0.08em] text-text-primary/40 motion-safe:animate-[idle-hint_5s_ease-in-out_infinite]">Click or press any key to wake</p>
     </div>
   );
 }

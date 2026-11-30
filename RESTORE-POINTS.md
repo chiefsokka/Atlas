@@ -16,3 +16,4 @@
 - restore/2026-11-30-0308-google-admin-fix — before: Google returning-user account re-link, admin recovery, payments
 - restore/2026-11-30-0834-idle-fluid — before: idle screen liquid redesign
 - restore/2026-11-30-1153-idle-premium — before: idle screen premium redo (aura)
+- restore/2026-11-30-1220-idle-compass — before: idle screen uses the 3D compass scene
