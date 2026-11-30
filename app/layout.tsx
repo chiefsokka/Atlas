@@ -51,6 +51,22 @@ const ORG_LD = [
     logo: `${SITE_URL}/icon.png`,
     email: "atlasmyp@gmail.com",
     description: "An independent revision platform for IB Middle Years Programme students.",
+    knowsAbout: ["IB Middle Years Programme", "MYP assessment criteria", "MYP revision", "MYP Personal Project", "MYP eAssessment"],
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "SoftwareApplication",
+    name: "Atlas",
+    url: SITE_URL,
+    applicationCategory: "EducationalApplication",
+    operatingSystem: "Web",
+    audience: { "@type": "EducationalAudience", educationalRole: "student", audienceType: "IB MYP students" },
+    description: "MYP revision: exam-style questions with mark schemes, an AI tutor, flashcards, coursework feedback and an adaptive study plan.",
+    offers: [
+      { "@type": "Offer", name: "Free", price: "0", priceCurrency: "USD" },
+      { "@type": "Offer", name: "Plus (6 subjects, monthly)", price: "30", priceCurrency: "USD" },
+      { "@type": "Offer", name: "Pro (6 subjects, monthly)", price: "60", priceCurrency: "USD" },
+    ],
   },
   {
     "@context": "https://schema.org",

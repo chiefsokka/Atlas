@@ -10,6 +10,7 @@ const PAGES: { path: string; priority: number; changeFrequency: "weekly" | "mont
   { path: "/personal-project", priority: 0.7, changeFrequency: "monthly", updated: "2026-11-30" },
   { path: "/myp-5-eassessment", priority: 0.7, changeFrequency: "monthly", updated: "2026-11-30" },
   { path: "/command-terms", priority: 0.6, changeFrequency: "monthly", updated: "2026-11-30" },
+  { path: "/faq", priority: 0.7, changeFrequency: "monthly", updated: "2026-11-30" },
   { path: "/compare", priority: 0.6, changeFrequency: "monthly", updated: "2026-11-30" },
   { path: "/signup", priority: 0.8, changeFrequency: "monthly", updated: "2026-11-30" },
   { path: "/plaza", priority: 0.7, changeFrequency: "monthly", updated: "2026-11-30" },
