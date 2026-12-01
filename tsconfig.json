@@ -19,5 +19,5 @@
     }
   },
   "include": ["next-env.d.ts", "**/*.ts", "**/*.tsx", ".next/types/**/*.ts"],
-  "exclude": ["node_modules", "_archive", "tools", "ui-concept", "_backup-pre-newui", "_backup-pre-liquidglass", "_backup-pre-themes", "_backup-pre-landing-v2", "_backup-pre-streak", "_restore", "_restore-2026-11-02", "_restore-question-bank-v1", "design-concept", "landing-redesign"]
+  "exclude": ["atlas-math-tools", "node_modules", "_archive", "tools", "ui-concept", "_backup-pre-newui", "_backup-pre-liquidglass", "_backup-pre-themes", "_backup-pre-landing-v2", "_backup-pre-streak", "_restore", "_restore-2026-11-02", "_restore-question-bank-v1", "design-concept", "landing-redesign"]
 }
