@@ -1,6 +1,6 @@
 "use client";
 
-import { useEffect, useState } from "react";
+import { useEffect, useRef, useState } from "react";
 import { format } from "date-fns";
 import { ClipboardCheck, ExternalLink, ShieldCheck } from "lucide-react";
 import { PageHeader } from "@/components/shared/page-header";
@@ -29,6 +29,15 @@ export default function MockExamsPage() {
   const [error, setError] = useState<string | null>(null);
   const [launching, setLaunching] = useState<string | null>(null);
   const [verify, setVerify] = useState<{ assignmentId: string; sent: boolean; code: string; busy: boolean } | null>(null);
+
+  const verifyRef = useRef<HTMLDivElement>(null);
+  const verifyOpen = verify !== null;
+  // Bring the confirmation card into view (and the page to the top) as soon as it appears.
+  useEffect(() => {
+    if (!verifyOpen) return;
+    window.scrollTo({ top: 0, behavior: "smooth" });
+    verifyRef.current?.scrollIntoView({ behavior: "smooth", block: "start" });
+  }, [verifyOpen]);
 
   const loadHistory = () =>
     fetch("/api/student/dashboard")
@@ -97,7 +106,7 @@ export default function MockExamsPage() {
       {error && <p className="mb-4 rounded-btn bg-warning/15 px-3 py-2 text-sm text-warning">{error}</p>}
 
       {verify && (
-        <Card className="mb-6">
+        <Card ref={verifyRef} className="mb-6 scroll-mt-4">
           <CardHeader><CardTitle className="text-base">Confirm your email to open Launchpad</CardTitle></CardHeader>
           <CardContent className="space-y-3 text-sm text-text-body">
             <p>Launchpad links your exam account to your Atlas email, so we need to confirm it is yours first. This only happens once.</p>

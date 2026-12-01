@@ -1,0 +1,286 @@
+[
+ {
+  "subject": "Extended Mathematics",
+  "topic": "Geometry and trigonometry",
+  "subtopic": "Coordinate geometry",
+  "difficulty": "MEDIUM",
+  "qType": "STRUCTURED",
+  "maxMarks": 11,
+  "title": "Coordinate geometry: ABCD is a rectangle with A(-3, 4), B(7, 8), C(x, 3) and D(-1, -1)",
+  "text": "ABCD is a rectangle with vertices A(-3, 4), B(7, 8), C(x, 3) and D(-1, -1).\n\n(a) Using gradients, show that AB is perpendicular to AD. [4]\n(b) Determine the x coordinate of point C. [2]\n(c) Calculate the length of AB. Give your answer in simplest surd form. [3]\n(d) The diagonals of the rectangle intersect at point E. Determine the coordinates of E. [2]",
+  "answer": "(a) shown (2/5 × −5/2 = −1)\n(b) x = 9\n(c) AB = 2√29\n(d) E = (3, 3.5)",
+  "markScheme": "(a) BP1 (1): gradient AB = (8 − 4)/(7 + 3)\nBP2 (1): = 2/5\nBP3 (1): gradient AD = (−1 − 4)/(−1 + 3) = −5/2\nBP4 (1): (2/5) × (−5/2) = −1, so AB ⟂ AD\n(b) BP1 (1): DC is a translation of AB, so x − (−1) = 7 − (−3)\nBP2 (1): x = 9\n(c) BP1 (1): AB² = 10² + 4²\nBP2 (1): = 116\nBP3 (1): AB = √116 = 2√29\n(d) BP1 (1): E is the midpoint of AC\nBP2 (1): E = ((−3 + 9)/2, (4 + 3)/2) = (3, 3.5)",
+  "commandTerms": [
+   "Show that",
+   "Determine",
+   "Calculate"
+  ],
+  "criterion": "A",
+  "criteria": {
+   "A": 11
+  },
+  "calculator": false,
+  "format": "A-SET",
+  "tags": [
+   "pp",
+   "A-SET"
+  ],
+  "id": "EXT-CV-001"
+ },
+ {
+  "subject": "Extended Mathematics",
+  "topic": "Algebra",
+  "subtopic": "Simultaneous equations",
+  "difficulty": "MEDIUM",
+  "qType": "STRUCTURED",
+  "maxMarks": 9,
+  "title": "Simultaneous equations: cycle paths in a park, AB + BE = 13 km and AB + BD + DE = 14 km",
+  "text": "The cycle paths in a woodland park join the visitor sites A (car park), B, D and E. The lengths of the paths, in km, are:\n\nAB = 4x,  BE = 3y,  BD = 2y − 1,  DE = 2x + y.\n\nThe route A → B → E is 13 km long. The route A → B → D → E is 14 km long.\n\n(a) By solving simultaneous equations, show that x = 1 and y = 3. [4]\n(b) Hence write down the length of each of the paths AB, BE, BD and DE. [2]\n(c) A ranger starts at A and cycles A → B → D → E, then returns E → B → A along the same paths. Calculate the total distance the ranger cycles. [3]",
+  "answer": "(a) shown\n(b) AB = 4 km, BE = 9 km, BD = 5 km, DE = 5 km\n(c) 27 km",
+  "markScheme": "(a) BP1 (1): 4x + 3y = 13\nBP2 (1): 4x + (2y − 1) + (2x + y) = 14, so 6x + 3y = 15\nBP3 (1): subtract: 2x = 2, so x = 1\nBP4 (1): y = 3\n(b) BP1 (1): AB = 4, BE = 9\nBP2 (1): BD = 5, DE = 5\n(c) BP1 (1): outward A→B→D→E = 4 + 5 + 5 = 14\nBP2 (1): return E→B→A = 9 + 4 = 13\nBP3 (1): total = 27 km",
+  "commandTerms": [
+   "Show that",
+   "Write down",
+   "Calculate"
+  ],
+  "criterion": "A",
+  "criteria": {
+   "A": 9
+  },
+  "calculator": false,
+  "format": "A-SET",
+  "tags": [
+   "pp",
+   "A-SET"
+  ],
+  "id": "EXT-CV-002"
+ },
+ {
+  "subject": "Extended Mathematics",
+  "topic": "Sequences and series",
+  "subtopic": "Geometric sequences and logarithms",
+  "difficulty": "HARD",
+  "qType": "STRUCTURED",
+  "maxMarks": 6,
+  "title": "Geometric sequence: log 3, log 9, log 81, log 6561 with common ratio 2",
+  "text": "A geometric sequence has first term u₁ = log 3 and begins\n\nlog 3, log 9, log 81, log 6561, …\n\n(a) Using laws of logarithms, show that the common ratio r is 2. [1]\n(b) Given that log 19683 + log 6561 − log 3 = t, use laws of logarithms to show that t is the 5th term of the sequence. [3]\n(c) Determine the sum of the first 6 terms. Give your answer in terms of log 3. [2]",
+  "answer": "(a) shown\n(b) t = 16 log 3 = u₅\n(c) 63 log 3",
+  "markScheme": "(a) BP1 (1): log 9 = 2 log 3, so r = 2 (and log 81 = 4 log 3 = 2 × log 9)\n(b) BP1 (1): 19683 = 3⁹ and 6561 = 3⁸, so t = 9 log 3 + 8 log 3 − log 3\nBP2 (1): t = 16 log 3\nBP3 (1): u₅ = log 3 × 2⁴ = 16 log 3, so t = u₅\n(c) BP1 (1): S₆ = log 3 × (2⁶ − 1)/(2 − 1)\nBP2 (1): = 63 log 3",
+  "commandTerms": [
+   "Show that",
+   "Determine"
+  ],
+  "criterion": "A",
+  "criteria": {
+   "A": 6
+  },
+  "calculator": false,
+  "format": "A-SET",
+  "tags": [
+   "pp",
+   "A-SET"
+  ],
+  "id": "EXT-CV-003"
+ },
+ {
+  "subject": "Extended Mathematics",
+  "topic": "Geometry and trigonometry",
+  "subtopic": "Cosine rule and quadratic models",
+  "difficulty": "HARD",
+  "qType": "STRUCTURED",
+  "maxMarks": 10,
+  "title": "Cosine rule and quadratics: skiing ramps with a triangle cross-section and a parabola P(x) = a(x − 3)² + 1.5",
+  "text": "An engineer designs two ramps for a skiing event.\n\nRamp 1. The cross-section is a triangle with two sides of 8 m and 11 m. The angle between these sides is 62°.\n\nRamp 2. The curved path of the cross-section is modelled by P(x) = a(x − 3)² + 1.5, where P(x) is the height of the ramp, in metres, and x is the horizontal distance, in metres, from the start of the ramp. The ramp starts at a height of 5.1 m (so P(0) = 5.1).\n\n(a) Calculate the length of the third side of the triangle for Ramp 1. Give your answer correct to three significant figures. [3]\n(b) Write down the minimum height of Ramp 2. [1]\n(c) Show that a = 0.4. [2]\n(d) The ramp ends at the same height at which it starts. Hence find the horizontal length of Ramp 2. [4]",
+  "answer": "(a) 10.1 m\n(b) 1.5 m\n(c) shown\n(d) 6 m",
+  "markScheme": "(a) BP1 (1): c² = 8² + 11² − 2(8)(11)cos 62°\nBP2 (1): c² = 102.4…\nBP3 (1): c = 10.1 m\n(b) BP1 (1): minimum height = 1.5 m (vertex of the parabola)\n(c) BP1 (1): substitute (0, 5.1): 5.1 = a(0 − 3)² + 1.5\nBP2 (1): 9a = 3.6, so a = 0.4\n(d) BP1 (1): 0.4(x − 3)² + 1.5 = 5.1\nBP2 (1): (x − 3)² = 9\nBP3 (1): x = 0 or x = 6\nBP4 (1): horizontal length = 6 m",
+  "commandTerms": [
+   "Calculate",
+   "Write down",
+   "Show that",
+   "Hence find"
+  ],
+  "criterion": "A",
+  "criteria": {
+   "A": 10
+  },
+  "calculator": true,
+  "format": "A-SET",
+  "tags": [
+   "pp",
+   "A-SET"
+  ],
+  "id": "EXT-CV-004"
+ },
+ {
+  "subject": "Extended Mathematics",
+  "topic": "Statistics and probability",
+  "subtopic": "Probability trees and Venn diagrams",
+  "difficulty": "HARD",
+  "qType": "STRUCTURED",
+  "maxMarks": 12,
+  "title": "Probability: inheriting two red hair genes G and having red hair C, a tree diagram for 1200 people and a Venn diagram for 800 people",
+  "text": "In a community, a research group A studies the link between inheriting two red hair genes and having red hair. A random sample of 1200 people is taken.\n\nEvent G: the person has two red hair genes. Event C: the person has red hair.\nP(G) = 0.2.  P(C | G) = 0.7.  P(C | G′) = 0.15.\n\n(a) Write down the probability notation for \"a person who does not have two red hair genes and does not have red hair\", and describe P(G ∩ C′) in words. [2]\n(b) Calculate P(C). [2]\n(c) Estimate the number of people in the sample who have red hair. [1]\n(d) Given that a person has red hair, find the probability that they have two red hair genes. [2]\n\nResearch group B studies another sample of 800 people. 160 people have two red hair genes, 216 have red hair and 112 have both.\n\n(e) Write down the number of people who have neither two red hair genes nor red hair. [1]\n(f) Group B concludes: \"Approximately 1 in N people from this community have red hair.\" Given that N is a whole number, find N. [3]\n(g) Find the difference between the values of P(C) found by the two groups, as a percentage. [1]",
+  "answer": "(a) P(G′ ∩ C′); the probability of selecting a person who has two red hair genes and does not have red hair\n(b) 0.26\n(c) 312\n(d) 7/13\n(e) 536\n(f) N = 4\n(g) 1 percentage point (0.27 − 0.26)",
+  "markScheme": "(a) BP1 (1): P(G′ ∩ C′)\nBP2 (1): the person has two red hair genes and does not have red hair\n(b) BP1 (1): P(C) = 0.2 × 0.7 + 0.8 × 0.15\nBP2 (1): = 0.14 + 0.12 = 0.26\n(c) BP1 (1): 1200 × 0.26 = 312\n(d) BP1 (1): P(G | C) = 0.14 ÷ 0.26\nBP2 (1): = 7/13 (0.538)\n(e) BP1 (1): 800 − (160 + 216 − 112) = 536\n(f) BP1 (1): P(C) = 216/800 = 0.27\nBP2 (1): 1/N = 0.27, so N = 3.7…\nBP3 (1): N = 4\n(g) BP1 (1): 0.27 − 0.26 = 0.01 = 1%",
+  "commandTerms": [
+   "Write down",
+   "Calculate",
+   "Estimate",
+   "Find"
+  ],
+  "criterion": "A",
+  "criteria": {
+   "A": 12
+  },
+  "calculator": true,
+  "format": "A-SET",
+  "tags": [
+   "pp",
+   "A-SET"
+  ],
+  "id": "EXT-CV-005"
+ },
+ {
+  "subject": "Extended Mathematics",
+  "topic": "Statistics and probability",
+  "subtopic": "Grouped data and modelling",
+  "difficulty": "HARD",
+  "qType": "STRUCTURED",
+  "maxMarks": 19,
+  "title": "Statistics and modelling: ages of 331 residents, a maintenance budget and whether it is suitable for the recreational area",
+  "text": "An apartment building has 90 apartments with 331 residents. The table shows the age groups of the residents.\n\nAge A (years) | Residents\n0 < A ≤ 10 | 48\n10 < A ≤ 20 | 75\n20 < A ≤ 40 | k\n40 < A ≤ 60 | 64\n60 < A ≤ 80 | 32\n\n(a) Find k. [1]\n(b) Calculate an estimate for the mean age of the residents. [4]\n\nThe recreational area has a children's playground for residents aged 14 and under and a fitness centre. The residents aged 10 < A ≤ 20 are in the ratio (10 < A ≤ 14) : (14 < A ≤ 20) = 3 : 2.\n\n(c) Show that 45 of these residents are allowed in the playground. [2]\n\nEach apartment pays an annual maintenance fee of $44 per month (that is, $44 × 12 per year). 8% of the total fees is the annual maintenance budget for the recreational area.\n\n(d) Determine the annual maintenance budget for the recreational area. [2]\n\nThe monthly maintenance cost of the recreational area uses this information.\nPlayground: 15 m² of space for every 6 children aged 14 and under, at $2 per m² per month.\nFitness centre: aged over 14 residents use it; assume 40% of them do. Monthly cost depends on the number of users: 1–100 users $200, 101–200 users $350, 201–300 users $500.\n\n(e) To what extent is the maintenance budget suitable for the recreational area? In your answer you should:\n• identify three relevant factors\n• calculate the monthly and annual cost of the playground\n• calculate the total annual maintenance cost of the recreational area\n• show suitable rounding in your working and results\n• justify whether the budget is suitable. [10]",
+  "answer": "(a) k = 112\n(b) 30.7 years\n(c) shown\n(d) $3,801.60\n(e) Playground $465/month ($5580/year); fitness centre (95 users) $200/month ($2400/year); total $7980/year against a budget of $3,801.60: not suitable, shortfall about $4178 (budget covers about 48% of the cost)",
+  "markScheme": "(a) BP1 (1): k = 331 − (48 + 75 + 64 + 32) = 112\n(b) BP1 (1): midpoints 5, 15, 30, 50, 70\nBP2 (1): Σfx = 240 + 1125 + 3360 + 3200 + 2240\nBP3 (1): = 10165\nBP4 (1): mean ≈ 10165 ÷ 331 = 30.7 years\n(c) BP1 (1): 75 × 3/5\nBP2 (1): = 45\n(d) BP1 (1): 44 × 90 × 12 = 47520 per year in fees\nBP2 (1): 8% of 47520 = $3801.60\n(e) BP1 (1): factors: children aged 14 and under, playground area per child, fitness centre users and their cost band\nBP2 (1): children aged 14 and under = 48 + 45 = 93\nBP3 (1): playground area = 93 ÷ 6 × 15 = 232.5 m²\nBP4 (1): monthly cost = 232.5 × 2 = $465\nBP5 (1): annual cost = $5580\nBP6 (1): residents over 14 = 331 − 93 = 238; users = 0.4 × 238 = 95.2 ≈ 95\nBP7 (1): 95 users is in the 1–100 band: $200 per month = $2400 per year\nBP8 (1): total annual cost = 5580 + 2400 = $7980\nBP9 (1): compares with budget $3801.60: shortfall ≈ $4178\nBP10 (1): conclusion: the budget is not suitable (covers only about 48% of the cost)",
+  "commandTerms": [
+   "Find",
+   "Calculate",
+   "Show that",
+   "Determine",
+   "To what extent"
+  ],
+  "criterion": "D",
+  "criteria": {
+   "D": 19
+  },
+  "calculator": true,
+  "format": "D-REALLIFE",
+  "tags": [
+   "pp",
+   "D-REALLIFE"
+  ],
+  "id": "EXT-CV-006"
+ },
+ {
+  "subject": "Extended Mathematics",
+  "topic": "Investigating patterns (Criterion B)",
+  "subtopic": "Arithmetic sequences and general rules",
+  "difficulty": "HARD",
+  "qType": "STRUCTURED",
+  "maxMarks": 18,
+  "title": "Investigating patterns: squares in a staircase pattern and bricks placed on the squares",
+  "text": "In this task you investigate a pattern of squares. The number of squares Q at each stage n is shown.\n\nStage n | 1 | 2 | 3 | 4 | 5 | 6\nSquares Q | 1 | 3 | 5 | 7 | ? | ?\n\n(a) Write down the missing values of Q for stages 5 and 6. [1]\n(b) Describe, in words, two patterns in the values of Q. [2]\n(c) Write down, in simplest form, a general rule for Q in terms of n. [2]\n(d) Verify your general rule for Q by testing it on two stages. [3]\n\nBricks are then placed on the squares. The k-th square holds 4k − 1 bricks. The total number of bricks B at stages 1, 2, 3 and 4 is 3, 21, 55 and 105.\n\n(e) The numbers of bricks on the squares follow an arithmetic sequence with first term u₁ and common difference d. Write down u₁ and d. [1]\n(f) Hence show that the number of bricks on the 7th square is 27. [1]\n(g) Show that the total number of bricks when there are Q squares is B = Q(2Q + 1). [3]\n(h) Find the total number of bricks at stage 10. [2]\n(i) Find the first stage at which the total number of bricks is more than 1000. [3]",
+  "answer": "(a) 9 and 11\n(b) Q increases by 2 each stage; Q is always odd\n(c) Q = 2n − 1\n(d) e.g. n = 4 gives 7; n = 6 gives 11\n(e) u₁ = 3, d = 4\n(f) shown (27)\n(g) shown\n(h) 741\n(i) stage 12",
+  "markScheme": "(a) BP1 (1): 9 and 11\n(b) BP1 (1): Q goes up by 2 each stage (constant difference)\nBP2 (1): Q is always an odd number\n(c) BP1 (1): Q = 2n + c with Q(1) = 1\nBP2 (1): Q = 2n − 1\n(d) BP1 (1): n = 4: 2(4) − 1 = 7\nBP2 (1): n = 6: 2(6) − 1 = 11\nBP3 (1): both agree with the table, so the rule holds\n(e) BP1 (1): u₁ = 3 and d = 4\n(f) BP1 (1): u₇ = 3 + 6 × 4 = 27\n(g) BP1 (1): B = Sum of the first Q terms = (Q/2)[2(3) + (Q − 1)(4)]\nBP2 (1): = (Q/2)(4Q + 2)\nBP3 (1): = Q(2Q + 1)\n(h) BP1 (1): stage 10: Q = 2(10) − 1 = 19\nBP2 (1): B = 19 × 39 = 741\n(i) BP1 (1): need Q(2Q + 1) > 1000 with Q = 2n − 1\nBP2 (1): Q = 21 gives 903, Q = 23 gives 1081\nBP3 (1): Q = 23 means n = 12, so stage 12",
+  "commandTerms": [
+   "Write down",
+   "Describe",
+   "Verify",
+   "Show that",
+   "Find"
+  ],
+  "criterion": "B",
+  "criteria": {
+   "B": 18
+  },
+  "calculator": false,
+  "format": "B-INVESTIGATION",
+  "tags": [
+   "pp",
+   "B-INVESTIGATION"
+  ],
+  "id": "EXT-CV-007"
+ },
+ {
+  "subject": "Extended Mathematics",
+  "topic": "Statistics and probability",
+  "subtopic": "Two-way tables and probability without replacement",
+  "difficulty": "MEDIUM",
+  "qType": "STRUCTURED",
+  "maxMarks": 9,
+  "title": "Probability: a two-way table of how 140 students and teachers travel to school, and picking three teachers without replacement",
+  "text": "A school community of 140 people is surveyed on how they travel to school.\n\nGroup | Car | Bus | Train | Walk\nStudents | 28 | 32 | 12 | 18\nTeachers | 20 | 15 | 7 | 8\n\nOne person is selected at random from the sample group.\n\n(a) Determine the probability that the person is a student who does not travel by train. [2]\n(b) Given that the person is a teacher, write down the probability that this teacher travels by car. [1]\n(c) Find the probability that the person is a teacher or travels by bus. [2]\n(d) Three teachers are selected at random from the 50 teachers in the sample, without replacement. Find the probability that exactly two of them travel by bus. [4]",
+  "answer": "(a) 39/70\n(b) 2/5\n(c) 41/70\n(d) 3/16 (0.1875)",
+  "markScheme": "(a) BP1 (1): students not by train = 28 + 32 + 18 = 78\nBP2 (1): 78/140 = 39/70\n(b) BP1 (1): 20/50 = 2/5\n(c) BP1 (1): 50 teachers + 32 students on the bus = 82\nBP2 (1): 82/140 = 41/70\n(d) BP1 (1): P(bus, bus, not bus) = 15/50 × 14/49 × 35/48\nBP2 (1): = 1/16 for one order\nBP3 (1): multiply by 3 for the three orders\nBP4 (1): = 3/16 (0.1875)",
+  "commandTerms": [
+   "Determine",
+   "Write down",
+   "Find"
+  ],
+  "criterion": "A",
+  "criteria": {
+   "A": 9
+  },
+  "calculator": true,
+  "format": "A-SET",
+  "tags": [
+   "pp",
+   "A-SET"
+  ],
+  "id": "EXT-CV-008"
+ },
+ {
+  "subject": "Extended Mathematics",
+  "topic": "Functions and graphs",
+  "subtopic": "Transformations and quadratic inequalities",
+  "difficulty": "MEDIUM",
+  "qType": "STRUCTURED",
+  "maxMarks": 7,
+  "title": "Functions: f(x) = x² is transformed to g(x) = (x + 2)² − 9, then solving g(x) = 0 and g(x) < 0",
+  "text": "The function f(x) = x² is transformed to g(x) = (x + 2)² − 9.\n\n(a) Determine the transformation that maps f(x) onto g(x). [2]\n(b) Solve g(x) = 0. [3]\n(c) Hence write down the range of values of x that satisfies the inequality g(x) < 0. [2]",
+  "answer": "(a) translation by the vector (−2, −9)\n(b) x = 1 and x = −5\n(c) −5 < x < 1",
+  "markScheme": "(a) BP1 (1): translation 2 units to the left (horizontal shift −2)\nBP2 (1): translation 9 units down, i.e. vector (−2, −9)\n(b) BP1 (1): (x + 2)² = 9\nBP2 (1): x + 2 = ±3\nBP3 (1): x = 1 and x = −5\n(c) BP1 (1): parabola opens upward, so g(x) < 0 between the roots\nBP2 (1): −5 < x < 1",
+  "commandTerms": [
+   "Determine",
+   "Solve",
+   "Write down"
+  ],
+  "criterion": "A",
+  "criteria": {
+   "A": 7
+  },
+  "calculator": false,
+  "format": "A-SET",
+  "tags": [
+   "pp",
+   "A-SET"
+  ],
+  "id": "EXT-CV-009"
+ },
+ {
+  "subject": "Extended Mathematics",
+  "topic": "Geometry and trigonometry",
+  "subtopic": "Pythagoras and volume",
+  "difficulty": "MEDIUM",
+  "qType": "STRUCTURED",
+  "maxMarks": 8,
+  "title": "Pythagoras: lifting a storage unit with a square base of side x cm into a room of ceiling height 240 cm",
+  "text": "A storage unit is a prism with a square base of side x cm and height h cm. When it is delivered it is lifted into a vertical position in a room with a ceiling height of 240 cm. The unit can be lifted only if the diagonal of its side face, √(x² + h²), is not more than the ceiling height.\n\n(a) A storage unit has x = 60 cm and h = 235 cm. Show that it cannot be lifted to the vertical position in the room. [3]\n(b) Determine the maximum possible value of h in terms of x. [2]\n(c) Hence determine the maximum possible value of h when x = 60 cm. Give your answer to one decimal place. [1]\n(d) You choose a storage unit with x = 60 cm and h = 230 cm. Determine its volume in cm³. [2]",
+  "answer": "(a) shown (√(60² + 235²) = 242.5 > 240)\n(b) h = √(57600 − x²)\n(c) 232.4 cm\n(d) 828 000 cm³",
+  "markScheme": "(a) BP1 (1): diagonal = √(60² + 235²)\nBP2 (1): = √58 825 ≈ 242.5 cm\nBP3 (1): 242.5 > 240, so it cannot be lifted\n(b) BP1 (1): h² + x² ≤ 240²\nBP2 (1): h ≤ √(57 600 − x²)\n(c) BP1 (1): h ≤ √(57 600 − 3600) = √54 000 ≈ 232.4 cm\n(d) BP1 (1): V = 60 × 60 × 230\nBP2 (1): = 828 000 cm³",
+  "commandTerms": [
+   "Show that",
+   "Determine"
+  ],
+  "criterion": "A",
+  "criteria": {
+   "A": 8
+  },
+  "calculator": true,
+  "format": "A-SET",
+  "tags": [
+   "pp",
+   "A-SET"
+  ],
+  "id": "EXT-CV-010"
+ }
+]

@@ -15,8 +15,10 @@ const FILES = [
   { file: "geography.json", name: "Geography", group: "individuals-and-societies", match: (n) => n === "Geography", color: "#BBF7D0", icon: "Globe" },
   { file: "integrated-humanities.json", name: "Integrated Humanities", group: "individuals-and-societies", match: (n) => /integrated humanit/i.test(n), color: "#FDE68A", icon: "Landmark" },
   // Past-paper-style (context stem + lettered parts) sets, added to the same subjects
+  { file: "extended-mathematics-cv.json", name: "Extended Mathematics", group: "mathematics", match: (n) => /extended/i.test(n) && /math/i.test(n), color: "#C7D2FE", icon: "Sigma" },
   { file: "extended-mathematics-pp.json", name: "Extended Mathematics", group: "mathematics", match: (n) => /extended/i.test(n) && /math/i.test(n), color: "#C7D2FE", icon: "Sigma" },
   { file: "standard-mathematics-pp.json", name: "Standard Mathematics", group: "mathematics", match: (n) => /standard/i.test(n) || n === "Mathematics", color: "#BFDBFE", icon: "Calculator" },
+  { file: "physics-cv.json", name: "Physics", group: "sciences", match: (n) => n === "Physics", color: "#FDE68A", icon: "Atom" },
   { file: "physics-pp.json", name: "Physics", group: "sciences", match: (n) => n === "Physics", color: "#FDE68A", icon: "Atom" },
   { file: "chemistry-pp.json", name: "Chemistry", group: "sciences", match: (n) => n === "Chemistry", color: "#BBF7D0", icon: "FlaskConical" },
   { file: "biology-pp.json", name: "Biology", group: "sciences", match: (n) => n === "Biology", color: "#A7F3D0", icon: "Dna" },
